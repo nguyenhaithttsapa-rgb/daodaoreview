@@ -1,5 +1,280 @@
 [
   {
+    "id": "series-long-11085307_41956463",
+    "slug": "phan-5-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-6463",
+    "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+    "description": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây...",
+    "thumbnail": "/api/thumbnail/1108530741956463",
+    "coverImage": "/api/thumbnail/1108530741956463",
+    "channelName": "Tô Uyển Nhi. đồng",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 18,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-38036775_59779188",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 1,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Nạp Lan Khanh. khách (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3803677559779188",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3803677559779188&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/3803677559779188",
+        "viewsCount": 25733,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-29772332_10903662_7",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 2,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29772332109036627",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29772332109036627&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/29772332109036627",
+        "viewsCount": 41438,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-22805582_45822503",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 3,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2280558245822503",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2280558245822503&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/2280558245822503",
+        "viewsCount": 52316,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-10924871_43550599",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 4,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1092487143550599",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1092487143550599&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/1092487143550599",
+        "viewsCount": 37517,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-18573030_25688366",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 5,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857303025688366",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857303025688366&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/1857303025688366",
+        "viewsCount": 31403,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-17685837_80829109",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 6,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Xem full tại: | Brylee Edwards (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1768583780829109",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1768583780829109&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/1768583780829109",
+        "viewsCount": 30000,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-99827673_5944091",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 7,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Mộ Dung Tuyết. hồng (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=998276735944091",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D998276735944091&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/998276735944091",
+        "viewsCount": 18621,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-21953090_08037344",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 8,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. | Mơ Review Phim (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2195309008037344",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2195309008037344&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/2195309008037344",
+        "viewsCount": 36419,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-17060931_90471106",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 9,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1706093190471106",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1706093190471106&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1706093190471106",
+        "viewsCount": 39398,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-16410919_24243721",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 10,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Main linh căn kém. Người đời khinh. Main mở hắc động. Hắc động nuốt vạn vật. Nuốt pháp bảo. Nuốt đan dược. Sức mạnh tăng bạo. Kẻ thù kinh hãi. Kẻ thù chết. Tu tiên vô địch. Xem ngay. | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1641091924243721",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1641091924243721&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1641091924243721",
+        "viewsCount": 20000,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-11085307_41956463",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 12,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1664366451723838",
+        "viewsCount": 53754,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-23321142_84026769",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 13,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/2332114284026769",
+        "viewsCount": 19409,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-18701412_61076432",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 14,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1870141261076432",
+        "viewsCount": 42611,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-11327099_35825311",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 15,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1132709935825311",
+        "viewsCount": 20908,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-26084039_33008425",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 16,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/2608403933008425",
+        "viewsCount": 54768,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-19772969_52946844",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 17,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1977296952946844",
+        "viewsCount": 50742,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-11705860_11982724",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 18,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/1170586011982724",
+        "viewsCount": 31992,
+        "publishedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-16713072_07883778",
     "slug": "mua-23-thai-huyen-thai-chau-truyen-tran-truong-an-nguoi-da-van-nam-kho-3778",
     "title": "Mùa 23 | Thái Huyền Thai Châu Truyện Trần Trường An, người đã vạn năm không thể tu luyện, bị sư phụ đuổi khỏi sư môn. Mang theo thần thú Kỳ Lân, hắn trở về gia tộc họ Trần đang sa sút. Nhờ chín viên Thai Châu cộng sinh, hắn mở ra con đường tu luyện nghịch thiên. Dẫn dắt gia tộc gây dựng lại huy hoàng, đào tạo những hậu bối thiên tài, hắn gặp gỡ Cố Tiên Nhi, người sở hữu Phượng Hoàng Tiên Thể. Trong thời loạn thế khi ba bảng Thiên – Địa – Nhân lần lượt xuất thế, Trần Trường An từng bước khám phá bí mật về thân thế của mình, bảo vệ người thân, bằng hữu và chúng sinh. Với một trái tim bất khuất, hắn viết nên một truyền kỳ huyền huyễn phương Đông đầy nhiệt huyết và cảm hứng. | Linh Anh Phim Hay (Full Trọn Bộ 2:06:09)",
@@ -1845,7 +2120,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -1990,9 +2265,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-38036775_59779188",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-38036775_59779188",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -2006,7 +2295,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -2020,7 +2309,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -2034,7 +2323,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -2048,7 +2337,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -2062,7 +2351,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -2076,7 +2365,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -19200,7 +19489,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -19345,9 +19634,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-16643664_51723838",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-16643664_51723838",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -19361,7 +19664,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -19375,7 +19678,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -19389,7 +19692,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -19403,7 +19706,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -19417,7 +19720,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -19431,7 +19734,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -19461,7 +19764,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -19606,9 +19909,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-23321142_84026769",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-23321142_84026769",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -19622,7 +19939,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -19636,7 +19953,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -19650,7 +19967,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -19664,7 +19981,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -19678,7 +19995,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -19692,7 +20009,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -19722,7 +20039,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -19867,9 +20184,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-29772332_10903662_7",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-29772332_10903662_7",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -19883,7 +20214,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -19897,7 +20228,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -19911,7 +20242,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -19925,7 +20256,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -19939,7 +20270,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -19953,7 +20284,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -19983,7 +20314,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -20128,9 +20459,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-22805582_45822503",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-22805582_45822503",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -20144,7 +20489,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -20158,7 +20503,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -20172,7 +20517,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -20186,7 +20531,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -20200,7 +20545,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -20214,7 +20559,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -20244,7 +20589,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -20389,9 +20734,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-10924871_43550599",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-10924871_43550599",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -20405,7 +20764,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -20419,7 +20778,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -20433,7 +20792,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -20447,7 +20806,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -20461,7 +20820,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -20475,7 +20834,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -47801,7 +48160,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -47946,9 +48305,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-18701412_61076432",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-18701412_61076432",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -47962,7 +48335,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -47976,7 +48349,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -47990,7 +48363,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -48004,7 +48377,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -48018,7 +48391,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -48032,7 +48405,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -48062,7 +48435,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -48207,9 +48580,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-11327099_35825311",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-11327099_35825311",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -48223,7 +48610,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -48237,7 +48624,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -48251,7 +48638,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -48265,7 +48652,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -48279,7 +48666,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -48293,7 +48680,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -48323,7 +48710,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -48468,9 +48855,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-18573030_25688366",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-18573030_25688366",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -48484,7 +48885,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -48498,7 +48899,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -48512,7 +48913,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -48526,7 +48927,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -48540,7 +48941,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -48554,7 +48955,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -48621,7 +49022,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -48766,9 +49167,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-99827673_5944091",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-99827673_5944091",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -48782,7 +49197,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -48796,7 +49211,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -48810,7 +49225,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -48824,7 +49239,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -48838,7 +49253,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -48852,7 +49267,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -51962,7 +52377,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -52107,9 +52522,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-11705860_11982724",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-11705860_11982724",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -52123,7 +52552,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -52137,7 +52566,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -52151,7 +52580,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -52165,7 +52594,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -52179,7 +52608,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -52193,7 +52622,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -77953,7 +78382,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -78098,9 +78527,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-26084039_33008425",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-26084039_33008425",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -78114,7 +78557,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -78128,7 +78571,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -78142,7 +78585,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -78156,7 +78599,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -78170,7 +78613,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -78184,7 +78627,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -112070,7 +112513,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -112215,9 +112658,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-21953090_08037344",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-21953090_08037344",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -112231,7 +112688,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -112245,7 +112702,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -112259,7 +112716,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -112273,7 +112730,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -112287,7 +112744,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -112301,7 +112758,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -116877,7 +117334,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -117022,9 +117479,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-17060931_90471106",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-17060931_90471106",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -117038,7 +117509,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -117052,7 +117523,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -117066,7 +117537,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -117080,7 +117551,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -117094,7 +117565,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -117108,7 +117579,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -145081,7 +145552,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -145226,9 +145697,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-17685837_80829109",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-17685837_80829109",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -145242,7 +145727,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -145256,7 +145741,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -145270,7 +145755,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -145284,7 +145769,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -145298,7 +145783,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -145312,7 +145797,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -145342,7 +145827,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -145487,9 +145972,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-16410919_24243721",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-16410919_24243721",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -145503,7 +146002,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -145517,7 +146016,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -145531,7 +146030,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -145545,7 +146044,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -145559,7 +146058,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -145573,7 +146072,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -145603,7 +146102,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 17,
+    "totalEpisodes": 18,
     "featured": true,
     "updatedAt": "2026-11-28",
     "episodes": [
@@ -145748,9 +146247,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-16643664_51723838",
+        "id": "ep-long-11085307_41956463",
         "seriesId": "series-long-19772969_52946844",
         "partNumber": 11,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-19772969_52946844",
+        "partNumber": 12,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
@@ -145764,7 +146277,7 @@
       {
         "id": "ep-long-23321142_84026769",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
@@ -145778,7 +146291,7 @@
       {
         "id": "ep-long-18701412_61076432",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
@@ -145792,7 +146305,7 @@
       {
         "id": "ep-long-11327099_35825311",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
@@ -145806,7 +146319,7 @@
       {
         "id": "ep-long-26084039_33008425",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
@@ -145820,7 +146333,7 @@
       {
         "id": "ep-long-19772969_52946844",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
@@ -145834,7 +146347,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
