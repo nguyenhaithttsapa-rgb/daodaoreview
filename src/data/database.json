@@ -1,5 +1,154 @@
 [
   {
+    "id": "series-long-14721456_51453893",
+    "slug": "phan-1-2-xuyen-khong-da-truong-sinh-he-thong-tang-vo-han-tho-nguyen-na-3893",
+    "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+    "description": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch!",
+    "thumbnail": "/api/thumbnail/1472145651453893",
+    "coverImage": "/api/thumbnail/1472145651453893",
+    "channelName": "Rosabella",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 9,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-17736132_90357461",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 2,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1773613290357461",
+        "viewsCount": 20905,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-28921480_56417202_0",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 3,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/28921480564172020",
+        "viewsCount": 29024,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-15317002_05386523",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 4,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1531700205386523",
+        "viewsCount": 40864,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-44329300_13596602",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 5,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/4432930013596602",
+        "viewsCount": 47209,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-15752236_31289974",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 6,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1575223631289974",
+        "viewsCount": 23094,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-11142344_54833112",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 7,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1114234454833112",
+        "viewsCount": 43338,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-14373613_38545180",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 8,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1437361338545180",
+        "viewsCount": 49702,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-15733566_44597638",
+        "seriesId": "series-long-14721456_51453893",
+        "partNumber": 9,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1573356644597638",
+        "viewsCount": 22370,
+        "publishedAt": "2026-11-03"
+      }
+    ]
+  },
+  {
     "id": "series-long-15896742_29217938",
     "slug": "lao-to-ngu-mot-giac-tinh-day-da-dung-tren-dinh-tu-luyen-gioi-xuyen-kho-7938",
     "title": " Lão tổ ngủ một giấc, tỉnh dậy đã đứng trên đỉnh tu luyện giới! Xuyên Không Trở Thành Lão Tổ Vô Địch, Mở Bát Liền Nhận Ngay Tu Vi Đại Đế, Cứu Vớt Gia Tộc Xem trọn bộ tại | George Hill (Full Trọn Bộ 1:00:00)",
@@ -17796,14 +17945,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 8,
+    "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-17736132_90357461",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
       {
         "id": "ep-long-17736132_90357461",
         "seriesId": "series-long-17736132_90357461",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
@@ -17817,7 +17980,7 @@
       {
         "id": "ep-long-28921480_56417202_0",
         "seriesId": "series-long-17736132_90357461",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
@@ -17831,7 +17994,7 @@
       {
         "id": "ep-long-15317002_05386523",
         "seriesId": "series-long-17736132_90357461",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
@@ -17845,7 +18008,7 @@
       {
         "id": "ep-long-44329300_13596602",
         "seriesId": "series-long-17736132_90357461",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
@@ -17859,7 +18022,7 @@
       {
         "id": "ep-long-15752236_31289974",
         "seriesId": "series-long-17736132_90357461",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
@@ -17873,7 +18036,7 @@
       {
         "id": "ep-long-11142344_54833112",
         "seriesId": "series-long-17736132_90357461",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
@@ -17887,7 +18050,7 @@
       {
         "id": "ep-long-14373613_38545180",
         "seriesId": "series-long-17736132_90357461",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
@@ -17901,7 +18064,7 @@
       {
         "id": "ep-long-15733566_44597638",
         "seriesId": "series-long-17736132_90357461",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
@@ -18733,14 +18896,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 8,
+    "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-28921480_56417202_0",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
       {
         "id": "ep-long-17736132_90357461",
         "seriesId": "series-long-28921480_56417202_0",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
@@ -18754,7 +18931,7 @@
       {
         "id": "ep-long-28921480_56417202_0",
         "seriesId": "series-long-28921480_56417202_0",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
@@ -18768,7 +18945,7 @@
       {
         "id": "ep-long-15317002_05386523",
         "seriesId": "series-long-28921480_56417202_0",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
@@ -18782,7 +18959,7 @@
       {
         "id": "ep-long-44329300_13596602",
         "seriesId": "series-long-28921480_56417202_0",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
@@ -18796,7 +18973,7 @@
       {
         "id": "ep-long-15752236_31289974",
         "seriesId": "series-long-28921480_56417202_0",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
@@ -18810,7 +18987,7 @@
       {
         "id": "ep-long-11142344_54833112",
         "seriesId": "series-long-28921480_56417202_0",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
@@ -18824,7 +19001,7 @@
       {
         "id": "ep-long-14373613_38545180",
         "seriesId": "series-long-28921480_56417202_0",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
@@ -18838,7 +19015,7 @@
       {
         "id": "ep-long-15733566_44597638",
         "seriesId": "series-long-28921480_56417202_0",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
@@ -19269,14 +19446,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 8,
+    "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-15317002_05386523",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
       {
         "id": "ep-long-17736132_90357461",
         "seriesId": "series-long-15317002_05386523",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
@@ -19290,7 +19481,7 @@
       {
         "id": "ep-long-28921480_56417202_0",
         "seriesId": "series-long-15317002_05386523",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
@@ -19304,7 +19495,7 @@
       {
         "id": "ep-long-15317002_05386523",
         "seriesId": "series-long-15317002_05386523",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
@@ -19318,7 +19509,7 @@
       {
         "id": "ep-long-44329300_13596602",
         "seriesId": "series-long-15317002_05386523",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
@@ -19332,7 +19523,7 @@
       {
         "id": "ep-long-15752236_31289974",
         "seriesId": "series-long-15317002_05386523",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
@@ -19346,7 +19537,7 @@
       {
         "id": "ep-long-11142344_54833112",
         "seriesId": "series-long-15317002_05386523",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
@@ -19360,7 +19551,7 @@
       {
         "id": "ep-long-14373613_38545180",
         "seriesId": "series-long-15317002_05386523",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
@@ -19374,7 +19565,7 @@
       {
         "id": "ep-long-15733566_44597638",
         "seriesId": "series-long-15317002_05386523",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
@@ -81811,14 +82002,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 8,
+    "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-44329300_13596602",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
       {
         "id": "ep-long-17736132_90357461",
         "seriesId": "series-long-44329300_13596602",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
@@ -81832,7 +82037,7 @@
       {
         "id": "ep-long-28921480_56417202_0",
         "seriesId": "series-long-44329300_13596602",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
@@ -81846,7 +82051,7 @@
       {
         "id": "ep-long-15317002_05386523",
         "seriesId": "series-long-44329300_13596602",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
@@ -81860,7 +82065,7 @@
       {
         "id": "ep-long-44329300_13596602",
         "seriesId": "series-long-44329300_13596602",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
@@ -81874,7 +82079,7 @@
       {
         "id": "ep-long-15752236_31289974",
         "seriesId": "series-long-44329300_13596602",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
@@ -81888,7 +82093,7 @@
       {
         "id": "ep-long-11142344_54833112",
         "seriesId": "series-long-44329300_13596602",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
@@ -81902,7 +82107,7 @@
       {
         "id": "ep-long-14373613_38545180",
         "seriesId": "series-long-44329300_13596602",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
@@ -81916,7 +82121,7 @@
       {
         "id": "ep-long-15733566_44597638",
         "seriesId": "series-long-44329300_13596602",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
@@ -103264,14 +103469,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 8,
+    "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-15752236_31289974",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
       {
         "id": "ep-long-17736132_90357461",
         "seriesId": "series-long-15752236_31289974",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
@@ -103285,7 +103504,7 @@
       {
         "id": "ep-long-28921480_56417202_0",
         "seriesId": "series-long-15752236_31289974",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
@@ -103299,7 +103518,7 @@
       {
         "id": "ep-long-15317002_05386523",
         "seriesId": "series-long-15752236_31289974",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
@@ -103313,7 +103532,7 @@
       {
         "id": "ep-long-44329300_13596602",
         "seriesId": "series-long-15752236_31289974",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
@@ -103327,7 +103546,7 @@
       {
         "id": "ep-long-15752236_31289974",
         "seriesId": "series-long-15752236_31289974",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
@@ -103341,7 +103560,7 @@
       {
         "id": "ep-long-11142344_54833112",
         "seriesId": "series-long-15752236_31289974",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
@@ -103355,7 +103574,7 @@
       {
         "id": "ep-long-14373613_38545180",
         "seriesId": "series-long-15752236_31289974",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
@@ -103369,7 +103588,7 @@
       {
         "id": "ep-long-15733566_44597638",
         "seriesId": "series-long-15752236_31289974",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
@@ -103399,14 +103618,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 8,
+    "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-11142344_54833112",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
       {
         "id": "ep-long-17736132_90357461",
         "seriesId": "series-long-11142344_54833112",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
@@ -103420,7 +103653,7 @@
       {
         "id": "ep-long-28921480_56417202_0",
         "seriesId": "series-long-11142344_54833112",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
@@ -103434,7 +103667,7 @@
       {
         "id": "ep-long-15317002_05386523",
         "seriesId": "series-long-11142344_54833112",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
@@ -103448,7 +103681,7 @@
       {
         "id": "ep-long-44329300_13596602",
         "seriesId": "series-long-11142344_54833112",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
@@ -103462,7 +103695,7 @@
       {
         "id": "ep-long-15752236_31289974",
         "seriesId": "series-long-11142344_54833112",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
@@ -103476,7 +103709,7 @@
       {
         "id": "ep-long-11142344_54833112",
         "seriesId": "series-long-11142344_54833112",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
@@ -103490,7 +103723,7 @@
       {
         "id": "ep-long-14373613_38545180",
         "seriesId": "series-long-11142344_54833112",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
@@ -103504,7 +103737,7 @@
       {
         "id": "ep-long-15733566_44597638",
         "seriesId": "series-long-11142344_54833112",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
@@ -103534,14 +103767,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 8,
+    "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-14373613_38545180",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
       {
         "id": "ep-long-17736132_90357461",
         "seriesId": "series-long-14373613_38545180",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
@@ -103555,7 +103802,7 @@
       {
         "id": "ep-long-28921480_56417202_0",
         "seriesId": "series-long-14373613_38545180",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
@@ -103569,7 +103816,7 @@
       {
         "id": "ep-long-15317002_05386523",
         "seriesId": "series-long-14373613_38545180",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
@@ -103583,7 +103830,7 @@
       {
         "id": "ep-long-44329300_13596602",
         "seriesId": "series-long-14373613_38545180",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
@@ -103597,7 +103844,7 @@
       {
         "id": "ep-long-15752236_31289974",
         "seriesId": "series-long-14373613_38545180",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
@@ -103611,7 +103858,7 @@
       {
         "id": "ep-long-11142344_54833112",
         "seriesId": "series-long-14373613_38545180",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
@@ -103625,7 +103872,7 @@
       {
         "id": "ep-long-14373613_38545180",
         "seriesId": "series-long-14373613_38545180",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
@@ -103639,7 +103886,7 @@
       {
         "id": "ep-long-15733566_44597638",
         "seriesId": "series-long-14373613_38545180",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
@@ -107248,14 +107495,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 8,
+    "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
+      {
+        "id": "ep-long-14721456_51453893",
+        "seriesId": "series-long-15733566_44597638",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472145651453893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472145651453893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:50:26",
+        "thumbnail": "/api/thumbnail/1472145651453893",
+        "viewsCount": 36193,
+        "publishedAt": "2026-11-28"
+      },
       {
         "id": "ep-long-17736132_90357461",
         "seriesId": "series-long-15733566_44597638",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Huỳnh Lê (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1773613290357461",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1773613290357461&show_text=0&autoplay=0",
@@ -107269,7 +107530,7 @@
       {
         "id": "ep-long-28921480_56417202_0",
         "seriesId": "series-long-15733566_44597638",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Rosabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=28921480564172020",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28921480564172020&show_text=0&autoplay=0",
@@ -107283,7 +107544,7 @@
       {
         "id": "ep-long-15317002_05386523",
         "seriesId": "series-long-15733566_44597638",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Annabella (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1531700205386523",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1531700205386523&show_text=0&autoplay=0",
@@ -107297,7 +107558,7 @@
       {
         "id": "ep-long-44329300_13596602",
         "seriesId": "series-long-15733566_44597638",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Vương Bá Phong (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=4432930013596602",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4432930013596602&show_text=0&autoplay=0",
@@ -107311,7 +107572,7 @@
       {
         "id": "ep-long-15752236_31289974",
         "seriesId": "series-long-15733566_44597638",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Jasmine (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1575223631289974",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1575223631289974&show_text=0&autoplay=0",
@@ -107325,7 +107586,7 @@
       {
         "id": "ep-long-11142344_54833112",
         "seriesId": "series-long-15733566_44597638",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Lloyd (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1114234454833112",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114234454833112&show_text=0&autoplay=0",
@@ -107339,7 +107600,7 @@
       {
         "id": "ep-long-14373613_38545180",
         "seriesId": "series-long-15733566_44597638",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Keva (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1437361338545180",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1437361338545180&show_text=0&autoplay=0",
@@ -107353,7 +107614,7 @@
       {
         "id": "ep-long-15733566_44597638",
         "seriesId": "series-long-15733566_44597638",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Maximus (Full Trọn Bộ 7:50:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1573356644597638",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573356644597638&show_text=0&autoplay=0",
