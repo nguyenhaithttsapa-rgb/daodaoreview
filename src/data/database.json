@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10886171_17093184",
+    "slug": "full-phan-18-tro-tan-cuu-chau-linh-dac-chung-xuyen-khong-lam-tot-thi-l-3184",
+    "title": "Full Phần 18: Tro Tàn Cửu Châu - Lính Đặc Chủng Xuyên Không Làm Tốt Thí, Lập Chiến Công Mở Thương Lộ! | Thị Nở Vietsub (Full Trọn Bộ 2:16:58)",
+    "description": "Full Phần 18: Tro Tàn Cửu Châu - Lính Đặc Chủng Xuyên Không Làm Tốt Thí, Lập Chiến Công Mở Thương Lộ!",
+    "thumbnail": "/api/thumbnail/1088617117093184",
+    "coverImage": "/api/thumbnail/1088617117093184",
+    "channelName": "Lạc Vào Cổ Đại Mang Bếp Về Cổ Đại Review Phim #138.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-10886171_17093184",
+        "seriesId": "series-long-10886171_17093184",
+        "partNumber": 1,
+        "title": "Full Phần 18: Tro Tàn Cửu Châu - Lính Đặc Chủng Xuyên Không Làm Tốt Thí, Lập Chiến Công Mở Thương Lộ! | Thị Nở Vietsub (Full Trọn Bộ 2:16:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1088617117093184",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1088617117093184&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:58",
+        "thumbnail": "/api/thumbnail/1088617117093184",
+        "viewsCount": 12000,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-18758310_36877393",
     "slug": "xem-full-tai-yt-ha-lao-luc-phan-1-xuyen-khong-bi-cuop-doat-thien-phu-t-7393",
     "title": "Xem Full tại YT - Hà Lão Lục Phần 1 : Xuyên Không Bị Cướp Đoạt Thiên Phú - Từ Phế Vật Ta Lột Xác Hóa Ma Thần Đạp Nát Kẻ Thù Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Lão Lục nhé ! | Hà Nhân Vietsub (Full Trọn Bộ 1:58:28)",
@@ -16643,7 +16680,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
       {
         "id": "ep-long-20915333_01502263",
