@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23157477_69184410",
+    "slug": "full-mua-3-tieu-su-muoi-mang-ngu-hanh-linh-can-nhung-lai-duoc-ca-kiem--4410",
+    "title": "Full Mùa 3 | Tiểu Sư Muội Mang Ngũ Hành Linh Căn Nhưng Lại Được Cả Kiếm Tông Sủng Ái | Tiểu Miêu Mê Phim (Full Trọn Bộ 3:53:22)",
+    "description": "Full Mùa 3 | Tiểu Sư Muội Mang Ngũ Hành Linh Căn Nhưng Lại Được Cả Kiếm Tông Sủng Ái",
+    "thumbnail": "/api/thumbnail/2315747769184410",
+    "coverImage": "/api/thumbnail/2315747769184410",
+    "channelName": "Tiểu Sư Muội Được Cả Kiếm Tông Sủng Ái",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-23157477_69184410",
+        "seriesId": "series-long-23157477_69184410",
+        "partNumber": 1,
+        "title": "Full Mùa 3 | Tiểu Sư Muội Mang Ngũ Hành Linh Căn Nhưng Lại Được Cả Kiếm Tông Sủng Ái | Tiểu Miêu Mê Phim (Full Trọn Bộ 3:53:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2315747769184410",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2315747769184410&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:53:22",
+        "thumbnail": "/api/thumbnail/2315747769184410",
+        "viewsCount": 11000,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-16405274_20309246",
     "slug": "nhat-menh-nghich-can-khon-tap-11-hem-suong-khoc-moi-nhu-tu-mach-dan-th-9246",
     "title": "Nhất Mệnh Nghịch Càn Khôn — Tập 11: Hẻm Sương Khóc — Mồi nhử Tụ Mạch Đan. Theo dõi hành trình của Tạ Vân Sinh trong bản tập đầy đủ. Hình ảnh và giọng đọc có sử dụng công nghệ AI. | Talevique (Full Trọn Bộ 1:13:10)",
