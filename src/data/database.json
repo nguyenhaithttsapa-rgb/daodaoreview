@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-16577196_65716355",
+    "slug": "xuyen-thanh-an-may-anh-ban-cong-phap-cho-nguoi-khac-luyen-roi-nam-khon-6355",
+    "title": "Xuyên Thành Ăn Mày, Anh Bán Công Pháp Cho Người Khác Luyện Rồi Nằm Không Cũng Vô Địch. | Thế Giới Donghua 3D (Full Trọn Bộ 7:04:04)",
+    "description": "Xuyên Thành Ăn Mày, Anh Bán Công Pháp Cho Người Khác Luyện Rồi Nằm Không Cũng Vô Địch.",
+    "thumbnail": "/api/thumbnail/1657719665716355",
+    "coverImage": "/api/thumbnail/1657719665716355",
+    "channelName": "Thế Giới Donghua 3D",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-16577196_65716355",
+        "seriesId": "series-long-16577196_65716355",
+        "partNumber": 1,
+        "title": "Xuyên Thành Ăn Mày, Anh Bán Công Pháp Cho Người Khác Luyện Rồi Nằm Không Cũng Vô Địch. | Thế Giới Donghua 3D (Full Trọn Bộ 7:04:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1657719665716355",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1657719665716355&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:04:04",
+        "thumbnail": "/api/thumbnail/1657719665716355",
+        "viewsCount": 21048,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "series-long-17635324_44742464",
+    "slug": "bi-phe-tu-vi-gia-toc-diet-vong-thieu-nien-thuc-tinh-than-an-so-huu-hon-2464",
+    "title": "Bị Phế Tu Vi, Gia Tộc Diệt Vong! Thiếu Niên Thức Tỉnh Thần Ấn, Sở Hữu Hỗn Độn Tiên Đỉnh Luyện Đan | Thế Giới Donghua 3D (Full Trọn Bộ 2:07:30)",
+    "description": "Bị Phế Tu Vi, Gia Tộc Diệt Vong! Thiếu Niên Thức Tỉnh Thần Ấn, Sở Hữu Hỗn Độn Tiên Đỉnh Luyện Đan",
+    "thumbnail": "/api/thumbnail/1763532444742464",
+    "coverImage": "/api/thumbnail/1763532444742464",
+    "channelName": "Thế Giới Donghua 3D",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-17635324_44742464",
+        "seriesId": "series-long-17635324_44742464",
+        "partNumber": 1,
+        "title": "Bị Phế Tu Vi, Gia Tộc Diệt Vong! Thiếu Niên Thức Tỉnh Thần Ấn, Sở Hữu Hỗn Độn Tiên Đỉnh Luyện Đan | Thế Giới Donghua 3D (Full Trọn Bộ 2:07:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1763532444742464",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1763532444742464&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:07:30",
+        "thumbnail": "/api/thumbnail/1763532444742464",
+        "viewsCount": 19581,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-23265394_48199988",
     "slug": "hanh-trinh-tu-ke-bi-coi-thuong-den-nha-vo-dich-toan-quoc-review-phim-h-9988",
     "title": "Hành trình từ kẻ bị coi thường đến nhà vô địch toàn quốc - Review phim Hàn Bộ Đồ Ngủ Nữ JUSOKA Pijama Cổ Phối Nơ Chất Đũi Hàn Siêu Xinh DU50 Nhiều Họa Tiết Dễ Thương | phim cổ trang cung đấu (Full Trọn Bộ 1:22:17)",
