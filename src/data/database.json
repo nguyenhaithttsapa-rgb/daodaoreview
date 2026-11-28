@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21626910_54593974",
+    "slug": "phan-6-vo-linh-chung-dao-ai-bao-khong-co-linh-can-thi-khong-the-tu-tie-3974",
+    "title": "PHẦN 6: VÔ LINH CHỨNG ĐẠO – AI BẢO KHÔNG CÓ LINH CĂN THÌ KHÔNG THỂ TU TIÊN?  Người ta tu tiên sợ thiếu tài nguyên, hắn chỉ sợ thanh kiếm tàn chưa kịp ăn no — nhặt đồ phế mà nuôi ra thần khí, đúng kiểu ve chai phiên bản tiên giới! Cơ duyên từ thanh kiếm tàn dần hé lộ, giúp thiếu niên không linh căn vượt qua áp chế, đối đầu cường địch và chứng minh phế vật cũng có ngày khiến thiên tài phải né đường. ️ Tu tiên, tiên hiệp, huyền huyễn  Kiếm đạo, nghịch thiên, trưởng thành  Bị coi thường càng nhiều, vả mặt càng vui  Xem đúng thứ tự để theo dõi trọn bộ! | Rì Viu Phim (Full Trọn Bộ 2:34:00)",
+    "description": "PHẦN 6: VÔ LINH CHỨNG ĐẠO – AI BẢO KHÔNG CÓ LINH CĂN THÌ KHÔNG THỂ TU TIÊN?  Người ta tu tiên sợ thiếu tài nguyên, hắn chỉ sợ thanh kiếm tàn chưa kịp ăn no — nhặt đồ phế mà nuôi ra thần khí, đúng...",
+    "thumbnail": "/api/thumbnail/2162691054593974",
+    "coverImage": "/api/thumbnail/2162691054593974",
+    "channelName": "Sóc Tu Tiên 2.0",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-21626910_54593974",
+        "seriesId": "series-long-21626910_54593974",
+        "partNumber": 1,
+        "title": "PHẦN 6: VÔ LINH CHỨNG ĐẠO – AI BẢO KHÔNG CÓ LINH CĂN THÌ KHÔNG THỂ TU TIÊN?  Người ta tu tiên sợ thiếu tài nguyên, hắn chỉ sợ thanh kiếm tàn chưa kịp ăn no — nhặt đồ phế mà nuôi ra thần khí, đúng kiểu ve chai phiên bản tiên giới! Cơ duyên từ thanh kiếm tàn dần hé lộ, giúp thiếu niên không linh căn vượt qua áp chế, đối đầu cường địch và chứng minh phế vật cũng có ngày khiến thiên tài phải né đường. ️ Tu tiên, tiên hiệp, huyền huyễn  Kiếm đạo, nghịch thiên, trưởng thành  Bị coi thường càng nhiều, vả mặt càng vui  Xem đúng thứ tự để theo dõi trọn bộ! | Rì Viu Phim (Full Trọn Bộ 2:34:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2162691054593974",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2162691054593974&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:34:00",
+        "thumbnail": "/api/thumbnail/2162691054593974",
+        "viewsCount": 40777,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-16577196_65716355",
     "slug": "xuyen-thanh-an-may-anh-ban-cong-phap-cho-nguoi-khac-luyen-roi-nam-khon-6355",
     "title": "Xuyên Thành Ăn Mày, Anh Bán Công Pháp Cho Người Khác Luyện Rồi Nằm Không Cũng Vô Địch. | Thế Giới Donghua 3D (Full Trọn Bộ 7:04:04)",
@@ -99733,7 +99770,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
       {
         "id": "ep-long-11336837_08995248",
@@ -112013,7 +112050,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "episodes": [
       {
         "id": "ep-long-11336837_08995248",
