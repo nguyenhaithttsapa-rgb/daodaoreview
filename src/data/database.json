@@ -1,5 +1,107 @@
 [
   {
+    "id": "series-long-11282099_46686048",
+    "slug": "mua-7-lao-to-tro-ve-toan-toc-thanh-de-kai-vietsub-lao-to-co-gia-mot-ni-6048",
+    "title": "Mùa 7 | Lão Tổ Trở Về, Toàn Tộc Thanh Đế | Kai Vietsub Lão tổ Cố gia một niệm, thiên kiêu một tộc — cửu long mở đường, hai vị Tiên Vương lấy pháp tắc luận đạo!  Tinh Hàn Tuyết chứng kiến màn giao thủ nghẹt thở giữa Kiếm Vô Cực và Thanh Sơn, đao quang kiếm ảnh đổi nhịp liên tục. Lão tổ chỉ điểm đôi câu mà thế trận xoay chiều ️ Rồi Vạn Giới Thương Hội kéo tới, Song Hà cổ tộc âm mưu cướp tổ khí, còn dưới đáy băng quật là thứ gì khiến ai cũng phải nín thở?  Các ngươi đoán Cố thiếu chủ có nuốt nổi con ma chủng kia không, hay lại phải nhờ Kiếm thúc ra tay? Bình luận ngay!  | Kai Vietsub - Chính (Full Trọn Bộ 1:42:06)",
+    "description": "Mùa 7 | Lão Tổ Trở Về, Toàn Tộc Thanh Đế | Kai Vietsub Lão tổ Cố gia một niệm, thiên kiêu một tộc — cửu long mở đường, hai vị Tiên Vương lấy pháp tắc luận đạo!  Tinh Hàn Tuyết chứng kiến màn giao...",
+    "thumbnail": "/api/thumbnail/1128209946686048",
+    "coverImage": "/api/thumbnail/1128209946686048",
+    "channelName": "New Anime 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-25060294_10206450",
+        "seriesId": "series-long-11282099_46686048",
+        "partNumber": 1,
+        "title": "Mùa 3 | Lão Tổ Trở Về, Toàn Tộc Thanh Đế | Kai Vietsub | Kai Vietsub (Full Trọn Bộ 2:06:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2506029410206450",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2506029410206450&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:36",
+        "thumbnail": "/api/thumbnail/2506029410206450",
+        "viewsCount": 2000,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-11282099_46686048",
+        "seriesId": "series-long-11282099_46686048",
+        "partNumber": 2,
+        "title": "Mùa 7 | Lão Tổ Trở Về, Toàn Tộc Thanh Đế | Kai Vietsub Lão tổ Cố gia một niệm, thiên kiêu một tộc — cửu long mở đường, hai vị Tiên Vương lấy pháp tắc luận đạo!  Tinh Hàn Tuyết chứng kiến màn giao thủ nghẹt thở giữa Kiếm Vô Cực và Thanh Sơn, đao quang kiếm ảnh đổi nhịp liên tục. Lão tổ chỉ điểm đôi câu mà thế trận xoay chiều ️ Rồi Vạn Giới Thương Hội kéo tới, Song Hà cổ tộc âm mưu cướp tổ khí, còn dưới đáy băng quật là thứ gì khiến ai cũng phải nín thở?  Các ngươi đoán Cố thiếu chủ có nuốt nổi con ma chủng kia không, hay lại phải nhờ Kiếm thúc ra tay? Bình luận ngay!  | Kai Vietsub - Chính (Full Trọn Bộ 1:42:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1128209946686048",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1128209946686048&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:42:06",
+        "thumbnail": "/api/thumbnail/1128209946686048",
+        "viewsCount": 6500,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "series-long-25060294_10206450",
+    "slug": "mua-3-lao-to-tro-ve-toan-toc-thanh-de-kai-vietsub-kai-vietsub-full-tro-6450",
+    "title": "Mùa 3 | Lão Tổ Trở Về, Toàn Tộc Thanh Đế | Kai Vietsub | Kai Vietsub (Full Trọn Bộ 2:06:36)",
+    "description": "Mùa 3 | Lão Tổ Trở Về, Toàn Tộc Thanh Đế | Kai Vietsub",
+    "thumbnail": "/api/thumbnail/2506029410206450",
+    "coverImage": "/api/thumbnail/2506029410206450",
+    "channelName": "New Anime 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-25060294_10206450",
+        "seriesId": "series-long-25060294_10206450",
+        "partNumber": 1,
+        "title": "Mùa 3 | Lão Tổ Trở Về, Toàn Tộc Thanh Đế | Kai Vietsub | Kai Vietsub (Full Trọn Bộ 2:06:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2506029410206450",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2506029410206450&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:36",
+        "thumbnail": "/api/thumbnail/2506029410206450",
+        "viewsCount": 2000,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-11282099_46686048",
+        "seriesId": "series-long-25060294_10206450",
+        "partNumber": 2,
+        "title": "Mùa 7 | Lão Tổ Trở Về, Toàn Tộc Thanh Đế | Kai Vietsub Lão tổ Cố gia một niệm, thiên kiêu một tộc — cửu long mở đường, hai vị Tiên Vương lấy pháp tắc luận đạo!  Tinh Hàn Tuyết chứng kiến màn giao thủ nghẹt thở giữa Kiếm Vô Cực và Thanh Sơn, đao quang kiếm ảnh đổi nhịp liên tục. Lão tổ chỉ điểm đôi câu mà thế trận xoay chiều ️ Rồi Vạn Giới Thương Hội kéo tới, Song Hà cổ tộc âm mưu cướp tổ khí, còn dưới đáy băng quật là thứ gì khiến ai cũng phải nín thở?  Các ngươi đoán Cố thiếu chủ có nuốt nổi con ma chủng kia không, hay lại phải nhờ Kiếm thúc ra tay? Bình luận ngay!  | Kai Vietsub - Chính (Full Trọn Bộ 1:42:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1128209946686048",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1128209946686048&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:42:06",
+        "thumbnail": "/api/thumbnail/1128209946686048",
+        "viewsCount": 6500,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-21626910_54593974",
     "slug": "phan-6-vo-linh-chung-dao-ai-bao-khong-co-linh-can-thi-khong-the-tu-tie-3974",
     "title": "PHẦN 6: VÔ LINH CHỨNG ĐẠO – AI BẢO KHÔNG CÓ LINH CĂN THÌ KHÔNG THỂ TU TIÊN?  Người ta tu tiên sợ thiếu tài nguyên, hắn chỉ sợ thanh kiếm tàn chưa kịp ăn no — nhặt đồ phế mà nuôi ra thần khí, đúng kiểu ve chai phiên bản tiên giới! Cơ duyên từ thanh kiếm tàn dần hé lộ, giúp thiếu niên không linh căn vượt qua áp chế, đối đầu cường địch và chứng minh phế vật cũng có ngày khiến thiên tài phải né đường. ️ Tu tiên, tiên hiệp, huyền huyễn  Kiếm đạo, nghịch thiên, trưởng thành  Bị coi thường càng nhiều, vả mặt càng vui  Xem đúng thứ tự để theo dõi trọn bộ! | Rì Viu Phim (Full Trọn Bộ 2:34:00)",
