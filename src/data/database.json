@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-46903915_31194786",
+    "slug": "dau-pha-thuong-khung-tieu-viem-mot-minh-dai-nao-trong-di-tich-vien-co--4786",
+    "title": "Đấu Phá Thương Khung: Tiêu Viêm một mình đại náo trong Di Tích Viễn Cổ | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 1:27:10)",
+    "description": "Đấu Phá Thương Khung: Tiêu Viêm một mình đại náo trong Di Tích Viễn Cổ",
+    "thumbnail": "/api/thumbnail/4690391531194786",
+    "coverImage": "/api/thumbnail/4690391531194786",
+    "channelName": "Hoạt Hình 3D Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-46903915_31194786",
+        "seriesId": "series-long-46903915_31194786",
+        "partNumber": 1,
+        "title": "Đấu Phá Thương Khung: Tiêu Viêm một mình đại náo trong Di Tích Viễn Cổ | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 1:27:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4690391531194786",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4690391531194786&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:27:10",
+        "thumbnail": "/api/thumbnail/4690391531194786",
+        "viewsCount": 2800,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-11287225_18479812",
     "slug": "dau-pha-thuong-khung-phan-1-full-thuyet-minh-ban-cu-hhtq-3d-anime-full-9812",
     "title": "ĐẤU PHÁ THƯƠNG KHUNG PHẦN 1 FULL THUYẾT MINH (BẢN CŨ) | HHTQ 3D Anime (Full Trọn Bộ 3:01:48)",
@@ -228404,7 +228441,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-11-28",
     "episodes": [
       {
         "id": "ep-long-65637954_6880468",
