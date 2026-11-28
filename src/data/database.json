@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11772659_41304428",
+    "slug": "cuoc-doi-ma-than-khi-tu-van-thien-mua-4-phan-2-gom-phan-1-va-phan-2-an-4428",
+    "title": "Cuộc Đời Ma Thần: Khí Tử Vấn Thiên – Mùa 4 - Phần 2 (Gồm Phần 1 và Phần 2) | Animơ (Full Trọn Bộ 2:47:40)",
+    "description": "Cuộc Đời Ma Thần: Khí Tử Vấn Thiên – Mùa 4 - Phần 2 (Gồm Phần 1 và Phần 2)",
+    "thumbnail": "/api/thumbnail/1177265941304428",
+    "coverImage": "/api/thumbnail/1177265941304428",
+    "channelName": "Tiên Tôn Xuất Sơn Review #62",
+    "genres": [
+      "Tiên Hiệp",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-11772659_41304428",
+        "seriesId": "series-long-11772659_41304428",
+        "partNumber": 1,
+        "title": "Cuộc Đời Ma Thần: Khí Tử Vấn Thiên – Mùa 4 - Phần 2 (Gồm Phần 1 và Phần 2) | Animơ (Full Trọn Bộ 2:47:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1177265941304428",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177265941304428&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:47:40",
+        "thumbnail": "/api/thumbnail/1177265941304428",
+        "viewsCount": 8500,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-13053269_61790397",
     "slug": "chang-trai-bi-che-gieu-la-phe-vat-bat-ngo-kich-hoat-he-thong-khien-ca--0397",
     "title": "Chàng Trai Bị Chế Giễu Là Phế Vật, Bất Ngờ Kích Hoạt Hệ Thống Khiến Cả Thánh Địa Tranh Nhau Thu Nhận | Review Phim Hay Mỗi Ngày (Full Trọn Bộ 2:42:46)",
