@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-11860585_73021597",
+    "slug": "review-phim-be-ngoan-tro-ve-full-tron-bo-tong-tai-tinh-lai-sau-hon-me--1597",
+    "title": "REVIEW PHIM : BÉ NGOAN TRỞ VỀ.FULL TRỌN BỘ Tổng tài tỉnh lại sau hôn mê lại thấy cô vợ xung hỷ của mình có thai liền nghi ngờ | Anh Đạt Gaming (Full Trọn Bộ 2:02:47)",
+    "description": "REVIEW PHIM : BÉ NGOAN TRỞ VỀ.FULL TRỌN BỘ Tổng tài tỉnh lại sau hôn mê lại thấy cô vợ xung hỷ của mình có thai liền nghi ngờ",
+    "thumbnail": "/api/thumbnail/1186058573021597",
+    "coverImage": "/api/thumbnail/1186058573021597",
+    "channelName": "Review Phim Full bộ",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-11860585_73021597",
+        "seriesId": "series-long-11860585_73021597",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : BÉ NGOAN TRỞ VỀ.FULL TRỌN BỘ Tổng tài tỉnh lại sau hôn mê lại thấy cô vợ xung hỷ của mình có thai liền nghi ngờ | Anh Đạt Gaming (Full Trọn Bộ 2:02:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1186058573021597",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1186058573021597&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:02:47",
+        "thumbnail": "/api/thumbnail/1186058573021597",
+        "viewsCount": 9900,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "series-long-77250826_5310156",
+    "slug": "full-tron-bo-review-phim-tieu-diem-vuong-dau-thai-khien-hoang-de-nghe--0156",
+    "title": "[ FULL TRỌN BỘ ] REVIEW PHIM - TIỂU DIÊM VƯƠNG ĐẦU THAI KHIẾN HOÀNG ĐẾ NGHE ĐƯỢC TIÊNG LÒNG VÀ CÁI KẾT TỪ HÔN QUÂN THÀNH MINH QUÂN | Vita Tomahawk (Full Trọn Bộ 2:40:04)",
+    "description": "[ FULL TRỌN BỘ ] REVIEW PHIM - TIỂU DIÊM VƯƠNG ĐẦU THAI KHIẾN HOÀNG ĐẾ NGHE ĐƯỢC TIÊNG LÒNG VÀ CÁI KẾT TỪ HÔN QUÂN THÀNH MINH QUÂN",
+    "thumbnail": "/api/thumbnail/772508265310156",
+    "coverImage": "/api/thumbnail/772508265310156",
+    "channelName": "Review Phim Full bộ",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-28",
+    "episodes": [
+      {
+        "id": "ep-long-77250826_5310156",
+        "seriesId": "series-long-77250826_5310156",
+        "partNumber": 1,
+        "title": "[ FULL TRỌN BỘ ] REVIEW PHIM - TIỂU DIÊM VƯƠNG ĐẦU THAI KHIẾN HOÀNG ĐẾ NGHE ĐƯỢC TIÊNG LÒNG VÀ CÁI KẾT TỪ HÔN QUÂN THÀNH MINH QUÂN | Vita Tomahawk (Full Trọn Bộ 2:40:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=772508265310156",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D772508265310156&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:40:04",
+        "thumbnail": "/api/thumbnail/772508265310156",
+        "viewsCount": 6000,
+        "publishedAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-13277997_02902261",
     "slug": "full-mua-1-3-tren-doi-khong-ai-cao-hon-van-co-vo-dich-lqt-yi-full-tron-2261",
     "title": "Full Mùa 1–3 | Trên Đời Không Ai Cao Hơn, Vạn Cổ Vô Địch | LQT YI (Full Trọn Bộ 7:04:39)",
