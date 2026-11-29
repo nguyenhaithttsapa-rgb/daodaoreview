@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-12375610_14654598",
+    "slug": "2-4-trieu-luot-xem-42k-cam-xuc-review-phim-tron-bo-full-phim-nu-tong-t-4598",
+    "title": "2,4 triệu lượt xem · 42K cảm xúc | Review phim trọn bộ (full phim) - Nữ tổng tài không ngờ anh nhân viên gác cửa lại là bạn trai cũ | Vita Media Review Phim Hay (Full Trọn Bộ 1:46:28)",
+    "description": "Review phim trọn bộ (full phim) - Nữ tổng tài không ngờ anh nhân viên gác cửa lại là bạn trai cũ",
+    "thumbnail": "/api/thumbnail/1237561014654598",
+    "coverImage": "/api/thumbnail/1237561014654598",
+    "channelName": "Vita Media Review Phim Hay",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-12375610_14654598",
+        "seriesId": "series-long-12375610_14654598",
+        "partNumber": 1,
+        "title": "2,4 triệu lượt xem · 42K cảm xúc | Review phim trọn bộ (full phim) - Nữ tổng tài không ngờ anh nhân viên gác cửa lại là bạn trai cũ | Vita Media Review Phim Hay (Full Trọn Bộ 1:46:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1237561014654598",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1237561014654598&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:46:28",
+        "thumbnail": "/api/thumbnail/1237561014654598",
+        "viewsCount": 894000,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "series-long-23570591_91380397",
+    "slug": "4-trieu-luot-xem-69k-cam-xuc-review-phim-tron-bo-full-phim-nay-em-gi-d-0397",
+    "title": "4 triệu lượt xem · 69K cảm xúc | Review phim trọn bộ (full phim) - Này Em Gì Đó Ơi | Vita Media Review Phim Hay (Full Trọn Bộ 1:44:18)",
+    "description": "Review phim trọn bộ (full phim) - Này Em Gì Đó Ơi",
+    "thumbnail": "/api/thumbnail/2357059191380397",
+    "coverImage": "/api/thumbnail/2357059191380397",
+    "channelName": "Vita Media Review Phim Hay",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-23570591_91380397",
+        "seriesId": "series-long-23570591_91380397",
+        "partNumber": 1,
+        "title": "4 triệu lượt xem · 69K cảm xúc | Review phim trọn bộ (full phim) - Này Em Gì Đó Ơi | Vita Media Review Phim Hay (Full Trọn Bộ 1:44:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2357059191380397",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2357059191380397&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:44:18",
+        "thumbnail": "/api/thumbnail/2357059191380397",
+        "viewsCount": 18044,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-18827776_76034933",
     "slug": "tap-3-phim-hay-tron-bo-3-nam-pha-cuc-phim-thuyet-minh-moi-nhat-phim-ai-4933",
     "title": "Tập 3: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 31:04)",
