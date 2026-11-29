@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15377890_57504845",
+    "slug": "review-phim-thien-nu-pho-de-tron-bo-khi-con-gai-mang-thien-menh-cha-se-4845",
+    "title": "REVIEW PHIM : THIÊN NỮ PHÒ ĐẾ.TRỌN BỘ Khi con gái mang thiên mệnh, cha sẽ trở thành đế vương | AĐG TV1 (Full Trọn Bộ 1:53:14)",
+    "description": "REVIEW PHIM : THIÊN NỮ PHÒ ĐẾ.TRỌN BỘ Khi con gái mang thiên mệnh, cha sẽ trở thành đế vương",
+    "thumbnail": "/api/thumbnail/1537789057504845",
+    "coverImage": "/api/thumbnail/1537789057504845",
+    "channelName": "AĐG TV1",
+    "genres": [
+      "Xuyên Không",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-15377890_57504845",
+        "seriesId": "series-long-15377890_57504845",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : THIÊN NỮ PHÒ ĐẾ.TRỌN BỘ Khi con gái mang thiên mệnh, cha sẽ trở thành đế vương | AĐG TV1 (Full Trọn Bộ 1:53:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1537789057504845",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1537789057504845&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:53:14",
+        "thumbnail": "/api/thumbnail/1537789057504845",
+        "viewsCount": 18732,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-10338843_62474001",
     "slug": "meomeo-audio-full-tiem-thu-cung-dac-biet-follow-kenh-de-khong-bo-lo-ba-4001",
     "title": "[MEOMEO AUDIO - FULL] Tiệm Thú Cưng Đặc Biệt Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 31:36)",
