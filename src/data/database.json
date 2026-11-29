@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11648274_26229065",
+    "slug": "tron-bo-xem-tai-day-tong-chu-van-phap-tong-khoi-dau-la-dai-de-phan-lan-9065",
+    "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Tông Chủ Vạn Pháp Tông: Khởi Đầu Là Đại Đế | Phan Lan Linh (Full Trọn Bộ 3:42:41)",
+    "description": "[TRỌN BỘ] XEM TẠI ĐÂY: Tông Chủ Vạn Pháp Tông: Khởi Đầu Là Đại Đế",
+    "thumbnail": "/api/thumbnail/1164827426229065",
+    "coverImage": "/api/thumbnail/1164827426229065",
+    "channelName": "Phan Lan Linh",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-11648274_26229065",
+        "seriesId": "series-long-11648274_26229065",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Tông Chủ Vạn Pháp Tông: Khởi Đầu Là Đại Đế | Phan Lan Linh (Full Trọn Bộ 3:42:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1164827426229065",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1164827426229065&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:42:41",
+        "thumbnail": "/api/thumbnail/1164827426229065",
+        "viewsCount": 55324,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-17872627_42566924",
     "slug": "124-luot-chia-se-5-binh-luan-giam-ngay-10-khi-dang-ky-trong-thang-11-n-6924",
     "title": "124 lượt chia sẻ · 5 bình luận | Giảm ngay 10% khi đăng ký trong tháng 11 | Naveen Uniyal (Full Trọn Bộ 35:58)",
