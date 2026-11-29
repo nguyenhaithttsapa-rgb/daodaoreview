@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-19042469_90556046",
+    "slug": "full-phim-hay-tron-bo-de-nhat-tong-mon-s1-phim-thuyet-minh-moi-nhat-ph-6046",
+    "title": "FULL: Phim hay trọn bộ Đệ nhất tông môn S1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Chưởng Môn Tông Môn Hạng Bét, Hệ Thống Giúp Tu Vi Đột Phá Đại Đế, Thu Nhận Thiên Kiêu, Trấn Áp Vạn Tiên! | Phim Ngắn Cổ Trang (Full Trọn Bộ 2:59:55)",
+    "description": "FULL: Phim hay trọn bộ Đệ nhất tông môn S1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Chưởng Môn Tông Môn Hạng Bét, Hệ Thống Giúp Tu Vi Đột Phá Đại Đế, Thu Nhận Thiên Kiêu, Trấn Áp Vạn...",
+    "thumbnail": "/api/thumbnail/1904246990556046",
+    "coverImage": "/api/thumbnail/1904246990556046",
+    "channelName": "Y Thánh Xuất Sơn Phim Dài Full #193.2",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-19042469_90556046",
+        "seriesId": "series-long-19042469_90556046",
+        "partNumber": 1,
+        "title": "FULL: Phim hay trọn bộ Đệ nhất tông môn S1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Chưởng Môn Tông Môn Hạng Bét, Hệ Thống Giúp Tu Vi Đột Phá Đại Đế, Thu Nhận Thiên Kiêu, Trấn Áp Vạn Tiên! | Phim Ngắn Cổ Trang (Full Trọn Bộ 2:59:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1904246990556046",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1904246990556046&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:59:55",
+        "thumbnail": "/api/thumbnail/1904246990556046",
+        "viewsCount": 2400,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11797065_97714224",
+    "slug": "tap-1-phim-hay-tron-bo-dai-tieu-thu-xuat-son-phim-thuyet-minh-moi-nhat-4224",
+    "title": "Tập 1: Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 33:02)",
+    "description": "Tập 1: Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/1179706597714224",
+    "coverImage": "/api/thumbnail/1179706597714224",
+    "channelName": "Y Thánh Xuất Sơn Phim Dài Full #193.2",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-11797065_97714224",
+        "seriesId": "series-long-11797065_97714224",
+        "partNumber": 1,
+        "title": "Tập 1: Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 33:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1179706597714224",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1179706597714224&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "33:02",
+        "thumbnail": "/api/thumbnail/1179706597714224",
+        "viewsCount": 51603,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-11181570_27232489",
     "slug": "phim-hay-tron-bo-ke-vo-on-phim-thuyet-minh-moi-nhat-phim-ai-news-36-fu-2489",
     "title": "Phim hay trọn bộ Kẻ vô ơn, phim thuyết minh mới nhất, phim AI | News 36 (Full Trọn Bộ 44:50)",
