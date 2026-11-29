@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21358960_97133812",
+    "slug": "xem-tap-moi-link-phu-mot-tinh-tiet-bat-ngo-vua-xuat-hien-xem-tiep-de-b-3812",
+    "title": " Xem Tập Mới   Link Phụ   Một tình tiết bất ngờ vừa xuất hiện! Xem tiếp để biết kết quả! ️ Like + Follow để cập nhật liên tục! | Gary B Robinson (Full Trọn Bộ 1:22:33)",
+    "description": " Xem Tập Mới   Link Phụ   Một tình tiết bất ngờ vừa xuất hiện! Xem tiếp để biết kết quả! ️ Like + Follow để cập nhật...",
+    "thumbnail": "/api/thumbnail/2135896097133812",
+    "coverImage": "/api/thumbnail/2135896097133812",
+    "channelName": "Gary Pierce",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-21358960_97133812",
+        "seriesId": "series-long-21358960_97133812",
+        "partNumber": 1,
+        "title": " Xem Tập Mới   Link Phụ   Một tình tiết bất ngờ vừa xuất hiện! Xem tiếp để biết kết quả! ️ Like + Follow để cập nhật liên tục! | Gary B Robinson (Full Trọn Bộ 1:22:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2135896097133812",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2135896097133812&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:22:33",
+        "thumbnail": "/api/thumbnail/2135896097133812",
+        "viewsCount": 37701,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-81902864_7514926",
     "slug": "review-phim-tiem-an-thoi-co-dai-tron-bo-mot-nu-sinh-vien-dai-hoc-sau-k-4926",
     "title": "REVIEW PHIM : TIỆM ĂN THỜI CỔ ĐẠI.TRỌN BỘ Một nữ sinh viên đại học sau khi tốt nghiệp đã mở cửa hàng đồ ăn nhẹ bán mì ly và trà sữa có thể đi qua thời cổ đại kiếm tiền | Doremon trùng sinh (Full Trọn Bộ 1:45:08)",
