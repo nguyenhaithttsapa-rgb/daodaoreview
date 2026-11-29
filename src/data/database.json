@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16921549_88999581",
+    "slug": "tron-bo-dem-tan-hon-dinh-menh-nang-chi-con-bay-ngay-de-song-mua-3-phim-9581",
+    "title": "Trọn bộ  Đêm Tân Hôn Định Mệnh, Nàng Chỉ Còn Bảy Ngày Để Sống - Mùa 3 | Phim Ngắn Quá (Full Trọn Bộ 2:37:36)",
+    "description": "Trọn bộ  Đêm Tân Hôn Định Mệnh, Nàng Chỉ Còn Bảy Ngày Để Sống - Mùa 3 ...",
+    "thumbnail": "/api/thumbnail/1692154988999581",
+    "coverImage": "/api/thumbnail/1692154988999581",
+    "channelName": "Phim Ngắn Vietsub",
+    "genres": [
+      "Phim Ngắn Full Vietsub",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-16921549_88999581",
+        "seriesId": "series-long-16921549_88999581",
+        "partNumber": 1,
+        "title": "Trọn bộ  Đêm Tân Hôn Định Mệnh, Nàng Chỉ Còn Bảy Ngày Để Sống - Mùa 3 | Phim Ngắn Quá (Full Trọn Bộ 2:37:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1692154988999581",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1692154988999581&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:37:36",
+        "thumbnail": "/api/thumbnail/1692154988999581",
+        "viewsCount": 3300,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-16325254_07905551",
     "slug": "tron-bo-ai-nu-thua-tuong-bi-thai-tu-phu-bac-va-cai-ket-dang-phim-co-tr-5551",
     "title": "[TRỌN BỘ] Ái Nữ Thừa Tướng Bị Thái Tử Phụ Bạc Và Cái Kết Đắng | Phim Cổ Trang Trọng Sinh Báo Thù Cực Gắt | Arisa Cosmetics - Mỹ Phẩm Chính Hãng (Full Trọn Bộ 1:30:43)",
