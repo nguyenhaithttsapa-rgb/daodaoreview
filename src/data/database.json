@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17635054_21520705",
+    "slug": "full-tron-bo-black-myth-wukong-hanh-trinh-hac-am-tay-du-rong-con-viets-0705",
+    "title": "Full Trọn Bộ | Black Myth Wukong - Hành Trình Hắc Ám Tây Du | Rồng Con Vietsub | Esther (Full Trọn Bộ 1:30:13)",
+    "description": "Full Trọn Bộ | Black Myth Wukong - Hành Trình Hắc Ám Tây Du | Rồng Con Vietsub",
+    "thumbnail": "/api/thumbnail/1763505421520705",
+    "coverImage": "/api/thumbnail/1763505421520705",
+    "channelName": "Esther",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-17635054_21520705",
+        "seriesId": "series-long-17635054_21520705",
+        "partNumber": 1,
+        "title": "Full Trọn Bộ | Black Myth Wukong - Hành Trình Hắc Ám Tây Du | Rồng Con Vietsub | Esther (Full Trọn Bộ 1:30:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1763505421520705",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1763505421520705&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:30:13",
+        "thumbnail": "/api/thumbnail/1763505421520705",
+        "viewsCount": 57413,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-13181278_70394138",
     "slug": "anime-review-thu-nhan-de-tu-cap-sss-tu-vi-ta-tang-vot-than-toc-nguoi-t-4138",
     "title": "Anime Review | Thu Nhận Đệ Tử Cấp SSS, Tu Vi Ta Tăng Vọt Thần Tốc@người theo dõi@fan cứngRiview Film Không Có Phần kết | Riview Film Không Có Phần kết (Full Trọn Bộ 2:26:41)",
