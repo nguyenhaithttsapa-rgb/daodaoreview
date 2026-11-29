@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18827776_76034933",
+    "slug": "tap-3-phim-hay-tron-bo-3-nam-pha-cuc-phim-thuyet-minh-moi-nhat-phim-ai-4933",
+    "title": "Tập 3: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 31:04)",
+    "description": "Tập 3: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/1882777676034933",
+    "coverImage": "/api/thumbnail/1882777676034933",
+    "channelName": "Hội Quán Phim Trung Quốc",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-18827776_76034933",
+        "seriesId": "series-long-18827776_76034933",
+        "partNumber": 1,
+        "title": "Tập 3: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 31:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1882777676034933",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1882777676034933&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "31:04",
+        "thumbnail": "/api/thumbnail/1882777676034933",
+        "viewsCount": 29431,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-28964738_89985159_1",
     "slug": "phim-hay-tron-bo-mong-ho-diep-phim-thuyet-minh-moi-nhat-phim-ai-phim-h-1591",
     "title": "Phim hay trọn bộ Mộng hồ điệp, phim thuyết minh mới nhất, phim AI | Phim hay mỗi ngày 87 (Full Trọn Bộ 1:20:47)",
