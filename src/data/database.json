@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-18686101_23491640",
+    "slug": "phim-top-viet-kenh-giai-tri-hang-dau-luon-cap-nhap-nhung-bo-phim-hay-n-1640",
+    "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | THTV - Truyền Hình TOP VIỆT (Full Trọn Bộ 45:27)",
+    "description": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng,...",
+    "thumbnail": "/api/thumbnail/1868610123491640",
+    "coverImage": "/api/thumbnail/1868610123491640",
+    "channelName": "THTV - Truyền Hình TOP VIỆT",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-18686101_23491640",
+        "seriesId": "series-long-18686101_23491640",
+        "partNumber": 1,
+        "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | THTV - Truyền Hình TOP VIỆT (Full Trọn Bộ 45:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1868610123491640",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1868610123491640&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:27",
+        "thumbnail": "/api/thumbnail/1868610123491640",
+        "viewsCount": 49036,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11502313_42350752",
+    "slug": "phim-top-viet-kenh-giai-tri-hang-dau-luon-cap-nhap-nhung-bo-phim-hay-n-0752",
+    "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | THTV - Truyền Hình TOP VIỆT (Full Trọn Bộ 45:19)",
+    "description": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng,...",
+    "thumbnail": "/api/thumbnail/1150231342350752",
+    "coverImage": "/api/thumbnail/1150231342350752",
+    "channelName": "THTV - Truyền Hình TOP VIỆT",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-11502313_42350752",
+        "seriesId": "series-long-11502313_42350752",
+        "partNumber": 1,
+        "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | THTV - Truyền Hình TOP VIỆT (Full Trọn Bộ 45:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1150231342350752",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150231342350752&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:19",
+        "thumbnail": "/api/thumbnail/1150231342350752",
+        "viewsCount": 38704,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-19811158_96208870",
     "slug": "mang-danh-thieu-gia-phe-vat-nhung-thuc-chat-la-ke-tham-sau-nhat-tron-b-8870",
     "title": "Mang Danh Thiếu Gia Phế Vật Nhưng Thực Chất Là Kẻ Thâm Sâu Nhất - Trọn Bộ Full SS14 | Tiểu Khả Ái Tu Tiên (Full Trọn Bộ 4:10:14)",
