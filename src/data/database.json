@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13082147_27557252",
+    "slug": "2-8-trieu-luot-xem-45k-cam-xuc-review-phim-thien-dai-tong-su-tron-bo-t-7252",
+    "title": "2,8 triệu lượt xem · 45K cảm xúc | REVIEW PHIM : THIÊN ĐẠI TÔNG SƯ.TRỌN BỘ Thân là tần vương lại còn sở hữu kỹ năng cùng sức mạnh vô địch và cách anh trở thành bậc đế vương ở tương lai. | AĐG Review (Full Trọn Bộ 2:20:43)",
+    "description": "REVIEW PHIM : THIÊN ĐẠI TÔNG SƯ.TRỌN BỘ Thân là tần vương lại còn sở hữu kỹ năng cùng sức mạnh vô địch và cách anh trở thành bậc đế vương ở tương lai.",
+    "thumbnail": "/api/thumbnail/1308214727557252",
+    "coverImage": "/api/thumbnail/1308214727557252",
+    "channelName": "Chiến Thần Vô Địch Review Phim #135.2",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-13082147_27557252",
+        "seriesId": "series-long-13082147_27557252",
+        "partNumber": 1,
+        "title": "2,8 triệu lượt xem · 45K cảm xúc | REVIEW PHIM : THIÊN ĐẠI TÔNG SƯ.TRỌN BỘ Thân là tần vương lại còn sở hữu kỹ năng cùng sức mạnh vô địch và cách anh trở thành bậc đế vương ở tương lai. | AĐG Review (Full Trọn Bộ 2:20:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1308214727557252",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1308214727557252&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:20:43",
+        "thumbnail": "/api/thumbnail/1308214727557252",
+        "viewsCount": 29508,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-16921549_88999581",
     "slug": "tron-bo-dem-tan-hon-dinh-menh-nang-chi-con-bay-ngay-de-song-mua-3-phim-9581",
     "title": "Trọn bộ  Đêm Tân Hôn Định Mệnh, Nàng Chỉ Còn Bảy Ngày Để Sống - Mùa 3 | Phim Ngắn Quá (Full Trọn Bộ 2:37:36)",
