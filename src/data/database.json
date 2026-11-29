@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24298198_19987310_7",
+    "slug": "full-tron-bo-review-phim-hay-co-gai-nong-thon-xau-xi-tro-thanh-phu-nha-3107",
+    "title": "FULL TRỌN BỘ - REVIEW PHIM HAY - Cô gái nông thôn xấu xí trở thành phu nhân nhà hào môn    | Phim Mà Không Vui Sao Cày? (Full Trọn Bộ 2:00:46)",
+    "description": "FULL TRỌN BỘ - REVIEW PHIM HAY - Cô gái nông thôn xấu xí trở thành phu nhân nhà hào môn   ",
+    "thumbnail": "/api/thumbnail/24298198199873107",
+    "coverImage": "/api/thumbnail/24298198199873107",
+    "channelName": "Phim Mà Không Vui Sao Cày?",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-24298198_19987310_7",
+        "seriesId": "series-long-24298198_19987310_7",
+        "partNumber": 1,
+        "title": "FULL TRỌN BỘ - REVIEW PHIM HAY - Cô gái nông thôn xấu xí trở thành phu nhân nhà hào môn    | Phim Mà Không Vui Sao Cày? (Full Trọn Bộ 2:00:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=24298198199873107",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D24298198199873107&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:00:46",
+        "thumbnail": "/api/thumbnail/24298198199873107",
+        "viewsCount": 56354,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-11648274_26229065",
     "slug": "tron-bo-xem-tai-day-tong-chu-van-phap-tong-khoi-dau-la-dai-de-phan-lan-9065",
     "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Tông Chủ Vạn Pháp Tông: Khởi Đầu Là Đại Đế | Phan Lan Linh (Full Trọn Bộ 3:42:41)",
