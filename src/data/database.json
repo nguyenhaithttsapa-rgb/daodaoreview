@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18290331_64942193",
+    "slug": "full-tron-bo-review-phim-co-trang-hoa-ngu-hay-bd-nang-nhin-thay-thinh--2193",
+    "title": "[Full trọn bộ] review phim cổ trang Hoa ngữ hay, BD ; NÀNG NHÌN THẤY THỊNH SUY DV ; Lâm Thu Nại & Hoàng Hạo Vân Chúc mọi người có những phút giây xem phim thư giãn Thỏ Review phim | Thỏ Review phim (Full Trọn Bộ 3:11:27)",
+    "description": "[Full trọn bộ] review phim cổ trang Hoa ngữ hay, BD ; NÀNG NHÌN THẤY THỊNH SUY DV ; Lâm Thu Nại & Hoàng Hạo Vân Chúc mọi người có những phút giây xem phim thư giãn Thỏ Review phim",
+    "thumbnail": "/api/thumbnail/1829033164942193",
+    "coverImage": "/api/thumbnail/1829033164942193",
+    "channelName": "Phim Hoa Ngữ",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-29",
+    "episodes": [
+      {
+        "id": "ep-long-18290331_64942193",
+        "seriesId": "series-long-18290331_64942193",
+        "partNumber": 1,
+        "title": "[Full trọn bộ] review phim cổ trang Hoa ngữ hay, BD ; NÀNG NHÌN THẤY THỊNH SUY DV ; Lâm Thu Nại & Hoàng Hạo Vân Chúc mọi người có những phút giây xem phim thư giãn Thỏ Review phim | Thỏ Review phim (Full Trọn Bộ 3:11:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1829033164942193",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829033164942193&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:11:27",
+        "thumbnail": "/api/thumbnail/1829033164942193",
+        "viewsCount": 86000,
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-17746832_63694669",
     "slug": "meomeo-audio-full-thu-phuc-vi-dai-thieu-gia-ngo-nghich-follow-kenh-de--4669",
     "title": "[MEOMEO AUDIO - FULL] Thu Phục Vị Đại Thiếu Gia Ngỗ Nghịch Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 36:55)",
