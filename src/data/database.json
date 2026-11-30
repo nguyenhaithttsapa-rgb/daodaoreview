@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-33996618_63577099",
+    "slug": "full-tron-bo-quan-chua-hoi-kinh-ca-trieu-dai-deu-duoi-theo-hong-chuyen-7099",
+    "title": "️ 《FULL TRỌN BỘ》 《QUẬN CHÚA HỒI KINH! CẢ TRIỀU ĐẠI ĐỀU ĐUỔI THEO HÓNG CHUYỆN》 | Lovely (Full Trọn Bộ 2:18:16)",
+    "description": "️ 《FULL TRỌN BỘ》 《QUẬN CHÚA HỒI KINH! CẢ TRIỀU ĐẠI ĐỀU ĐUỔI THEO HÓNG CHUYỆN》",
+    "thumbnail": "/api/thumbnail/3399661863577099",
+    "coverImage": "/api/thumbnail/3399661863577099",
+    "channelName": "Vương Gia Khuấy Đảo Triều Đình Full Tập #211.3",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-33996618_63577099",
+        "seriesId": "series-long-33996618_63577099",
+        "partNumber": 1,
+        "title": "️ 《FULL TRỌN BỘ》 《QUẬN CHÚA HỒI KINH! CẢ TRIỀU ĐẠI ĐỀU ĐUỔI THEO HÓNG CHUYỆN》 | Lovely (Full Trọn Bộ 2:18:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3399661863577099",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3399661863577099&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:18:16",
+        "thumbnail": "/api/thumbnail/3399661863577099",
+        "viewsCount": 20424,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-47349606_16779986",
     "slug": "dau-pha-thuong-khung-tap-200-218-thuyet-minh-moi-nhat-full-4k-dau-pha--9986",
     "title": "Đấu Phá Thương Khung Tập 200 - 218 Thuyết Minh Mới Nhất Full 4K | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 5:10:51)",
