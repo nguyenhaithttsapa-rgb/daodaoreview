@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18529139_05336888",
+    "slug": "co-gai-nong-thon-lai-mac-chiec-vay-co-dien-tram-t-y-tham-gia-hop-lop-k-6888",
+    "title": "Cô gái nông thôn lại mặc chiếc váy cổ điển trăm t ỷ tham gia họp lớp, khiến giới nhà giàu nhìn lác cả mắt | Mê Phim Hay (Full Trọn Bộ 1:41:02)",
+    "description": "Cô gái nông thôn lại mặc chiếc váy cổ điển trăm t ỷ tham gia họp lớp, khiến giới nhà giàu nhìn lác cả mắt",
+    "thumbnail": "/api/thumbnail/1852913905336888",
+    "coverImage": "/api/thumbnail/1852913905336888",
+    "channelName": "Mễ Lạc Review Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-18529139_05336888",
+        "seriesId": "series-long-18529139_05336888",
+        "partNumber": 1,
+        "title": "Cô gái nông thôn lại mặc chiếc váy cổ điển trăm t ỷ tham gia họp lớp, khiến giới nhà giàu nhìn lác cả mắt | Mê Phim Hay (Full Trọn Bộ 1:41:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1852913905336888",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1852913905336888&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:41:02",
+        "thumbnail": "/api/thumbnail/1852913905336888",
+        "viewsCount": 43038,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-16203696_82827042",
     "slug": "phim-hay-tron-bo-phuong-hoang-menh-phim-thuyet-minh-moi-nhat-phim-ai-p-7042",
     "title": "Phim hay trọn bộ Phượng hoàng mệnh, phim thuyết minh mới nhất, phim AI | Phim Ngắn Cổ Trang (Full Trọn Bộ 1:04:12)",
