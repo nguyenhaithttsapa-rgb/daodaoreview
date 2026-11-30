@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20968497_17828578",
+    "slug": "1-4-trieu-luot-xem-30k-cam-xuc-review-phim-tron-bo-full-phim-co-gai-mi-8578",
+    "title": "1,4 triệu lượt xem · 30K cảm xúc | Review phim trọn bộ (full phim) - Cô gái miệng quạ vừa nói một điều đã khiến mọi người đều bật cười | Vita Media Review Phim Hay (Full Trọn Bộ 1:53:38)",
+    "description": "Review phim trọn bộ (full phim) - Cô gái miệng quạ vừa nói một điều đã khiến mọi người đều bật cười",
+    "thumbnail": "/api/thumbnail/2096849717828578",
+    "coverImage": "/api/thumbnail/2096849717828578",
+    "channelName": "Điêu Thuyền Review - Phim Hay Mỗi Ngày",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-20968497_17828578",
+        "seriesId": "series-long-20968497_17828578",
+        "partNumber": 1,
+        "title": "1,4 triệu lượt xem · 30K cảm xúc | Review phim trọn bộ (full phim) - Cô gái miệng quạ vừa nói một điều đã khiến mọi người đều bật cười | Vita Media Review Phim Hay (Full Trọn Bộ 1:53:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2096849717828578",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2096849717828578&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:53:38",
+        "thumbnail": "/api/thumbnail/2096849717828578",
+        "viewsCount": 628000,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-10362692_25883746",
     "slug": "audio-nhat-ky-cua-me-khong-co-toi-full-tron-bo-meomeo-audio-full-tron--3746",
     "title": "Audio | Nhật Ký Của Mẹ Không Có Tôi | Full Trọn Bộ | MeoMeo Audio (Full Trọn Bộ 34:01)",
