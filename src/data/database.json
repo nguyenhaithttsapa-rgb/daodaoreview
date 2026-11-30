@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16203696_82827042",
+    "slug": "phim-hay-tron-bo-phuong-hoang-menh-phim-thuyet-minh-moi-nhat-phim-ai-p-7042",
+    "title": "Phim hay trọn bộ Phượng hoàng mệnh, phim thuyết minh mới nhất, phim AI | Phim Ngắn Cổ Trang (Full Trọn Bộ 1:04:12)",
+    "description": "Phim hay trọn bộ Phượng hoàng mệnh, phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/1620369682827042",
+    "coverImage": "/api/thumbnail/1620369682827042",
+    "channelName": "Phượng Hoàng Lật Kèo Thuyết Minh Hot #217.3",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-16203696_82827042",
+        "seriesId": "series-long-16203696_82827042",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Phượng hoàng mệnh, phim thuyết minh mới nhất, phim AI | Phim Ngắn Cổ Trang (Full Trọn Bộ 1:04:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1620369682827042",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1620369682827042&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:04:12",
+        "thumbnail": "/api/thumbnail/1620369682827042",
+        "viewsCount": 27494,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-16925688_95813352",
     "slug": "phim-hay-tron-bo-dai-tieu-thu-xuat-son-phim-thuyet-minh-moi-nhat-phim--3352",
     "title": "Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI | News 36 (Full Trọn Bộ 2:24:44)",
