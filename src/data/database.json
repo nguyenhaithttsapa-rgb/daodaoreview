@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18484646_66496329",
+    "slug": "thanh-le-cau-cho-cac-linh-hon-giao-xu-hai-giap-thanh-dia-giao-xu-hai-g-6329",
+    "title": "THÁNH LỄ CẦU CHO CÁC LINH HỒN - GIÁO XỨ HAI GIÁP THÁNH ĐỊA GIÁO XỨ HAI GIÁP | Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê (Full Trọn Bộ 1:39:32)",
+    "description": "THÁNH LỄ CẦU CHO CÁC LINH HỒN - GIÁO XỨ HAI GIÁP THÁNH ĐỊA GIÁO XỨ HAI GIÁP",
+    "thumbnail": "/api/thumbnail/1848464666496329",
+    "coverImage": "/api/thumbnail/1848464666496329",
+    "channelName": "Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-18484646_66496329",
+        "seriesId": "series-long-18484646_66496329",
+        "partNumber": 1,
+        "title": "THÁNH LỄ CẦU CHO CÁC LINH HỒN - GIÁO XỨ HAI GIÁP THÁNH ĐỊA GIÁO XỨ HAI GIÁP | Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê (Full Trọn Bộ 1:39:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1848464666496329",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1848464666496329&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:39:32",
+        "thumbnail": "/api/thumbnail/1848464666496329",
+        "viewsCount": 3400,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-23132706_59469220",
     "slug": "sunday-churc-service-08-11-26-cop-mckeown-temple-asokwa-kumasi-full-tr-9220",
     "title": "SUNDAY CHURC SERVICE 08.11.26 | COP McKeown Temple Asokwa Kumasi (Full Trọn Bộ 44:24)",
