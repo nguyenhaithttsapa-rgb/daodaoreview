@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-87018201_6121299",
+    "slug": "mong-thanh-huyen-tieu-su-muoi-duoc-ca-tong-mon-cung-chieu-mot-kiem-huy-1299",
+    "title": "Mộng Thanh Huyền: Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều – Một Kiếm Hủy Thiên Địa, Phần 7 殺沈 | Animơ (Full Trọn Bộ 3:12:25)",
+    "description": "Mộng Thanh Huyền: Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều – Một Kiếm Hủy Thiên Địa, Phần 7 殺沈",
+    "thumbnail": "/api/thumbnail/870182016121299",
+    "coverImage": "/api/thumbnail/870182016121299",
+    "channelName": "Tiểu Ly Review",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-87018201_6121299",
+        "seriesId": "series-long-87018201_6121299",
+        "partNumber": 1,
+        "title": "Mộng Thanh Huyền: Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều – Một Kiếm Hủy Thiên Địa, Phần 7 殺沈 | Animơ (Full Trọn Bộ 3:12:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=870182016121299",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D870182016121299&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:12:25",
+        "thumbnail": "/api/thumbnail/870182016121299",
+        "viewsCount": 25000,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-16690421_71537298",
     "slug": "phan-7-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-7298",
     "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
