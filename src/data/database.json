@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10362692_25883746",
+    "slug": "audio-nhat-ky-cua-me-khong-co-toi-full-tron-bo-meomeo-audio-full-tron--3746",
+    "title": "Audio | Nhật Ký Của Mẹ Không Có Tôi | Full Trọn Bộ | MeoMeo Audio (Full Trọn Bộ 34:01)",
+    "description": "Audio | Nhật Ký Của Mẹ Không Có Tôi | Full Trọn Bộ",
+    "thumbnail": "/api/thumbnail/1036269225883746",
+    "coverImage": "/api/thumbnail/1036269225883746",
+    "channelName": "Tỏi Audio",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-10362692_25883746",
+        "seriesId": "series-long-10362692_25883746",
+        "partNumber": 1,
+        "title": "Audio | Nhật Ký Của Mẹ Không Có Tôi | Full Trọn Bộ | MeoMeo Audio (Full Trọn Bộ 34:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1036269225883746",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1036269225883746&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "34:01",
+        "thumbnail": "/api/thumbnail/1036269225883746",
+        "viewsCount": 24000,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-17807279_33193824",
     "slug": "phim-hay-tron-bo-dai-tieu-thu-xuat-son-phim-thuyet-minh-moi-nhat-phim--3824",
     "title": "Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI | Phương Linh (Full Trọn Bộ 2:24:44)",
