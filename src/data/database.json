@@ -1,5 +1,153 @@
 [
   {
+    "id": "series-long-66024549_3754836",
+    "slug": "tap-119-van-dap-phat-phap-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chi-4836",
+    "title": "Tập 119 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 3:01:53)",
+    "description": "Tập 119 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN",
+    "thumbnail": "/api/thumbnail/660245493754836",
+    "coverImage": "/api/thumbnail/660245493754836",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-66024549_3754836",
+        "seriesId": "series-long-66024549_3754836",
+        "partNumber": 1,
+        "title": "Tập 119 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 3:01:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=660245493754836",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D660245493754836&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:01:53",
+        "thumbnail": "/api/thumbnail/660245493754836",
+        "viewsCount": 57768,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "series-long-82577016_3764819",
+    "slug": "van-dap-phat-phap-ky-174-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chie-4819",
+    "title": "Vấn Đáp Phật Pháp Kỳ 174, TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:03:04)",
+    "description": "Vấn Đáp Phật Pháp Kỳ 174, TT. Thích Đạo Thịnh - CKN",
+    "thumbnail": "/api/thumbnail/825770163764819",
+    "coverImage": "/api/thumbnail/825770163764819",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-82577016_3764819",
+        "seriesId": "series-long-82577016_3764819",
+        "partNumber": 1,
+        "title": "Vấn Đáp Phật Pháp Kỳ 174, TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:03:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=825770163764819",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D825770163764819&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:03:04",
+        "thumbnail": "/api/thumbnail/825770163764819",
+        "viewsCount": 32756,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "series-long-13190280_73119235",
+    "slug": "tap-118-van-dap-phat-phap-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chi-9235",
+    "title": "Tập 118 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:25:39)",
+    "description": "Tập 118 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN",
+    "thumbnail": "/api/thumbnail/1319028073119235",
+    "coverImage": "/api/thumbnail/1319028073119235",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-13190280_73119235",
+        "seriesId": "series-long-13190280_73119235",
+        "partNumber": 1,
+        "title": "Tập 118 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:25:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1319028073119235",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1319028073119235&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:25:39",
+        "thumbnail": "/api/thumbnail/1319028073119235",
+        "viewsCount": 52562,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "series-long-10720883_24444880",
+    "slug": "tap-097-van-dap-phat-phap-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chi-4880",
+    "title": "Tập 097 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:27:15)",
+    "description": "Tập 097 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN",
+    "thumbnail": "/api/thumbnail/1072088324444880",
+    "coverImage": "/api/thumbnail/1072088324444880",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-10720883_24444880",
+        "seriesId": "series-long-10720883_24444880",
+        "partNumber": 1,
+        "title": "Tập 097 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:27:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1072088324444880",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1072088324444880&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:27:15",
+        "thumbnail": "/api/thumbnail/1072088324444880",
+        "viewsCount": 18999,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-87018201_6121299",
     "slug": "mong-thanh-huyen-tieu-su-muoi-duoc-ca-tong-mon-cung-chieu-mot-kiem-huy-1299",
     "title": "Mộng Thanh Huyền: Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều – Một Kiếm Hủy Thiên Địa, Phần 7 殺沈 | Animơ (Full Trọn Bộ 3:12:25)",
