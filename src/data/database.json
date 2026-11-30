@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10053081_24468333",
+    "slug": "review-phim-cam-tu-cau-co-gai-bat-ngo-khi-thay-minh-quay-ve-qua-khu-la-8333",
+    "title": "REVIEW PHIM : CẨM TÚ CẦU Cô gái bất ngờ khi thấy mình quay về quá khứ, lấy một chàng trai mà cô biết tương lai là tỷ phú giàu nhất.FULL TRỌN BỘ | Anh Đạt Gaming (Full Trọn Bộ 1:42:16)",
+    "description": "REVIEW PHIM : CẨM TÚ CẦU Cô gái bất ngờ khi thấy mình quay về quá khứ, lấy một chàng trai mà cô biết tương lai là tỷ phú giàu nhất.FULL TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/1005308124468333",
+    "coverImage": "/api/thumbnail/1005308124468333",
+    "channelName": "Anh Đạt Gaming Tv",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-10053081_24468333",
+        "seriesId": "series-long-10053081_24468333",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : CẨM TÚ CẦU Cô gái bất ngờ khi thấy mình quay về quá khứ, lấy một chàng trai mà cô biết tương lai là tỷ phú giàu nhất.FULL TRỌN BỘ | Anh Đạt Gaming (Full Trọn Bộ 1:42:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1005308124468333",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1005308124468333&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:42:16",
+        "thumbnail": "/api/thumbnail/1005308124468333",
+        "viewsCount": 5500,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-18156428_46420550",
     "slug": "full-phim-hay-tron-bo-nguoi-thua-ke-phim-thuyet-minh-moi-nhat-phim-ai--0550",
     "title": "Full: Phim hay trọn bộ Người thừa kế , phim thuyết minh mới nhất, phim AI | Mèo Rì Viu (Full Trọn Bộ 1:59:12)",
