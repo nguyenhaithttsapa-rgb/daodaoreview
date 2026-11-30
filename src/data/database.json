@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15738485_71127637",
+    "slug": "mot-cau-chuyen-ve-cuoc-song-vo-lo-giua-nong-thon-toi-to-mo-cam-giac-ma-7637",
+    "title": "Một câu chuyện về cuộc sống vô lo giữa nông thôn. Tôi tò mò cảm giác mà phim tạo nên từ không gian quê nhà. Tựa phim mở kỳ vọng về một mạch kể nhẹ nhàng để tự khám phá. Mời bạn xem phần tiếp theo tại đường dẫn đầu caption. FULL PHIM (Tập 1 – Tập cuối) | Tám Lạng Nửa Cân, Cuộc Sống Của Những Chú Chó Nông Thôn Vô Lo Vô Nghĩ | Diane Ramsey (Full Trọn Bộ 38:03)",
+    "description": "Một câu chuyện về cuộc sống vô lo giữa nông thôn. Tôi tò mò cảm giác mà phim tạo nên từ không gian quê nhà. Tựa phim mở kỳ vọng về một mạch kể nhẹ nhàng để tự...",
+    "thumbnail": "/api/thumbnail/1573848571127637",
+    "coverImage": "/api/thumbnail/1573848571127637",
+    "channelName": "Y Tiên Truyền Thừa Phim Dài Full #153",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-15738485_71127637",
+        "seriesId": "series-long-15738485_71127637",
+        "partNumber": 1,
+        "title": "Một câu chuyện về cuộc sống vô lo giữa nông thôn. Tôi tò mò cảm giác mà phim tạo nên từ không gian quê nhà. Tựa phim mở kỳ vọng về một mạch kể nhẹ nhàng để tự khám phá. Mời bạn xem phần tiếp theo tại đường dẫn đầu caption. FULL PHIM (Tập 1 – Tập cuối) | Tám Lạng Nửa Cân, Cuộc Sống Của Những Chú Chó Nông Thôn Vô Lo Vô Nghĩ | Diane Ramsey (Full Trọn Bộ 38:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1573848571127637",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573848571127637&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "38:03",
+        "thumbnail": "/api/thumbnail/1573848571127637",
+        "viewsCount": 37391,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-11072639_65121419",
     "slug": "phan-1-2-phe-vat-ngu-hanh-linh-can-co-duoc-tu-bao-bon-co-bien-phe-dan--1419",
     "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Thị Lệ (Full Trọn Bộ 4:07:45)",
