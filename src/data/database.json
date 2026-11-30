@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15230438_16326710",
+    "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-6710",
+    "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: BỊ CHÊ PHẾ VẬT SUỐT 10 NĂM, THIẾU NIÊN TU THÀNH ĐẤU CHIẾN THÁNH PHÁP KHIẾN CẢ GIA TỘC CHẤN ĐỘNG | Victoria Claire Nguyen (Full Trọn Bộ 5:13:08)",
+    "description": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: BỊ CHÊ PHẾ VẬT SUỐT 10 NĂM, THIẾU NIÊN TU...",
+    "thumbnail": "/api/thumbnail/1523043816326710",
+    "coverImage": "/api/thumbnail/1523043816326710",
+    "channelName": "Victoria Claire Nguyen",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-15230438_16326710",
+        "seriesId": "series-long-15230438_16326710",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: BỊ CHÊ PHẾ VẬT SUỐT 10 NĂM, THIẾU NIÊN TU THÀNH ĐẤU CHIẾN THÁNH PHÁP KHIẾN CẢ GIA TỘC CHẤN ĐỘNG | Victoria Claire Nguyen (Full Trọn Bộ 5:13:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1523043816326710",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1523043816326710&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:13:08",
+        "thumbnail": "/api/thumbnail/1523043816326710",
+        "viewsCount": 48823,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-14575770_52991012",
     "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-1012",
     "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: XUYÊN KHÔNG GIẢ DANH QUAN HUYỆN, DÙNG KIẾN THỨC HIỆN ĐẠI KHIẾN HOÀNG ĐẾ KINH NGẠC | Madison Marie Aguilar (Full Trọn Bộ 2:39:53)",
