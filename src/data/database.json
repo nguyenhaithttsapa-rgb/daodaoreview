@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11658764_88811891",
+    "slug": "review-phim-su-de-xuong-nui-tron-bo-tieu-su-de-phai-xuong-nui-tim-8-su-1891",
+    "title": "REVIEW PHIM : SƯ ĐỆ XUỐNG NÚI.TRỌN BỘ Tiểu sư đệ phải xuống núi tìm 8 sư tỷ vô tình để lấy đồ do sư phụ để lại | AĐG Review (Full Trọn Bộ 3:05:45)",
+    "description": "REVIEW PHIM : SƯ ĐỆ XUỐNG NÚI.TRỌN BỘ Tiểu sư đệ phải xuống núi tìm 8 sư tỷ vô tình để lấy đồ do sư phụ để lại",
+    "thumbnail": "/api/thumbnail/1165876488811891",
+    "coverImage": "/api/thumbnail/1165876488811891",
+    "channelName": "KITA Review Phim",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-11658764_88811891",
+        "seriesId": "series-long-11658764_88811891",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : SƯ ĐỆ XUỐNG NÚI.TRỌN BỘ Tiểu sư đệ phải xuống núi tìm 8 sư tỷ vô tình để lấy đồ do sư phụ để lại | AĐG Review (Full Trọn Bộ 3:05:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1165876488811891",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1165876488811891&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:05:45",
+        "thumbnail": "/api/thumbnail/1165876488811891",
+        "viewsCount": 203000,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-10170629_41427053",
     "slug": "phan-2-phe-vat-tap-dich-ngu-linh-can-van-ma-quat-ao-thun-nu-that-eo-om-7053",
     "title": "Phần 2 | Phế Vật Tạp Dịch Ngũ Linh Căn - Vạn Ma Quật Áo Thun Nữ Thắt Eo Ôm Body BYJANE | Nạp Lan Khanh. khách (Full Trọn Bộ 1:49:36)",
