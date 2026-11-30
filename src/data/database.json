@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-16925688_95813352",
+    "slug": "phim-hay-tron-bo-dai-tieu-thu-xuat-son-phim-thuyet-minh-moi-nhat-phim--3352",
+    "title": "Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI | News 36 (Full Trọn Bộ 2:24:44)",
+    "description": "Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/1692568895813352",
+    "coverImage": "/api/thumbnail/1692568895813352",
+    "channelName": "Y Thánh Xuất Sơn Phim Dài Full #193.2",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-16925688_95813352",
+        "seriesId": "series-long-16925688_95813352",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI | News 36 (Full Trọn Bộ 2:24:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1692568895813352",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1692568895813352&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:24:44",
+        "thumbnail": "/api/thumbnail/1692568895813352",
+        "viewsCount": 52579,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "series-long-22589851_81333509",
+    "slug": "tap-3-phim-hay-tron-bo-dai-tieu-thu-xuat-son-phim-thuyet-minh-moi-nhat-3509",
+    "title": "Tập 3 : Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 33:02)",
+    "description": "Tập 3 : Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/2258985181333509",
+    "coverImage": "/api/thumbnail/2258985181333509",
+    "channelName": "Y Thánh Xuất Sơn Phim Dài Full #193.2",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-22589851_81333509",
+        "seriesId": "series-long-22589851_81333509",
+        "partNumber": 1,
+        "title": "Tập 3 : Phim hay trọn bộ Đại tiểu thư xuất sơn , phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 33:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2258985181333509",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2258985181333509&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "33:02",
+        "thumbnail": "/api/thumbnail/2258985181333509",
+        "viewsCount": 53035,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-22504616_32460172",
     "slug": "phim-hay-tron-bo-ke-vo-on-phim-thuyet-minh-moi-nhat-phim-ai-phim-hay-t-0172",
     "title": "Phim hay trọn bộ Kẻ vô ơn, phim thuyết minh mới nhất, phim AI | Phim hay trọn bộ 87 (Full Trọn Bộ 44:50)",
