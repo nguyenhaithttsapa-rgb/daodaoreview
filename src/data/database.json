@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-23132706_59469220",
+    "slug": "sunday-churc-service-08-11-26-cop-mckeown-temple-asokwa-kumasi-full-tr-9220",
+    "title": "SUNDAY CHURC SERVICE 08.11.26 | COP McKeown Temple Asokwa Kumasi (Full Trọn Bộ 44:24)",
+    "description": "SUNDAY CHURC SERVICE 08.11.26",
+    "thumbnail": "/api/thumbnail/2313270659469220",
+    "coverImage": "/api/thumbnail/2313270659469220",
+    "channelName": "COP McKeown Temple Asokwa Kumasi",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-23132706_59469220",
+        "seriesId": "series-long-23132706_59469220",
+        "partNumber": 1,
+        "title": "SUNDAY CHURC SERVICE 08.11.26 | COP McKeown Temple Asokwa Kumasi (Full Trọn Bộ 44:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2313270659469220",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2313270659469220&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "44:24",
+        "thumbnail": "/api/thumbnail/2313270659469220",
+        "viewsCount": 26234,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "series-long-15651739_22112762",
+    "slug": "sunday-service-29-11-2026-cop-mckeown-temple-asokwa-kumasi-full-tron-b-2762",
+    "title": "SUNDAY SERVICE 29.11.2026 | COP McKeown Temple Asokwa Kumasi (Full Trọn Bộ 2:38:54)",
+    "description": "SUNDAY SERVICE 29.11.2026",
+    "thumbnail": "/api/thumbnail/1565173922112762",
+    "coverImage": "/api/thumbnail/1565173922112762",
+    "channelName": "COP McKeown Temple Asokwa Kumasi",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-15651739_22112762",
+        "seriesId": "series-long-15651739_22112762",
+        "partNumber": 1,
+        "title": "SUNDAY SERVICE 29.11.2026 | COP McKeown Temple Asokwa Kumasi (Full Trọn Bộ 2:38:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1565173922112762",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1565173922112762&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:38:54",
+        "thumbnail": "/api/thumbnail/1565173922112762",
+        "viewsCount": 33903,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-15780022_66987456",
     "slug": "phim-hay-tron-bo-canh-cua-moi-phim-thuyet-minh-moi-nhat-phim-ai-meo-ke-7456",
     "title": "Phim hay trọn bộ Cánh cửa mới , phim thuyết minh mới nhất, phim AI | Mèo Kể Truyện (Full Trọn Bộ 1:43:00)",
