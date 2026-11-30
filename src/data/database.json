@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18004181_24644457",
+    "slug": "u-minh-van-gioi-ma-chu-phan-32-luffy-mu-rom-full-tron-bo-30-00-4457",
+    "title": "U Minh Vạn Giới Ma Chủ Phần 32 | Luffy Mũ Rơm (Full Trọn Bộ 30:00)",
+    "description": "U Minh Vạn Giới Ma Chủ Phần 32",
+    "thumbnail": "/api/thumbnail/1800418124644457",
+    "coverImage": "/api/thumbnail/1800418124644457",
+    "channelName": "Tiểu Hồ Review",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-11-30",
+    "episodes": [
+      {
+        "id": "ep-long-18004181_24644457",
+        "seriesId": "series-long-18004181_24644457",
+        "partNumber": 1,
+        "title": "U Minh Vạn Giới Ma Chủ Phần 32 | Luffy Mũ Rơm (Full Trọn Bộ 30:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1800418124644457",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1800418124644457&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1800418124644457",
+        "viewsCount": 36233,
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-10000522_25763835",
     "slug": "full-phim-hay-tron-bo-nguoi-thua-ke-phim-thuyet-minh-moi-nhat-phim-ai--3835",
     "title": "Full: Phim hay trọn bộ Người thừa kế , phim thuyết minh mới nhất, phim AI | Vitamin Sách 1988 (Full Trọn Bộ 1:59:12)",
@@ -125223,7 +125260,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
@@ -162344,7 +162381,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
@@ -184232,7 +184269,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
@@ -184381,7 +184418,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
@@ -184530,7 +184567,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
@@ -187259,7 +187296,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
@@ -188886,7 +188923,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
@@ -189035,7 +189072,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
@@ -215196,7 +215233,7 @@
     ],
     "totalEpisodes": 9,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "episodes": [
       {
         "id": "ep-long-10841703_81097192",
