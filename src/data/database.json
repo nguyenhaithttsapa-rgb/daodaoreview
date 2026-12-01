@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-97554584_4915998",
+    "slug": "full-ss1-ss2-van-nam-ngu-say-sau-khi-thuc-tinh-suc-manh-toi-thuong-ta--5998",
+    "title": "Full-SS1-SS2-Vạn Năm Ngủ Say Sau Khi Thức Tỉnh Sức Mạnh Tối Thượng Ta Trấn Áp Chư Thiên Vạn Giới | HÔM NAY XEM GÌ? (Full Trọn Bộ 5:14:27)",
+    "description": "Full-SS1-SS2-Vạn Năm Ngủ Say Sau Khi Thức Tỉnh Sức Mạnh Tối Thượng Ta Trấn Áp Chư Thiên Vạn Giới",
+    "thumbnail": "/api/thumbnail/975545844915998",
+    "coverImage": "/api/thumbnail/975545844915998",
+    "channelName": "Đại Lục Review",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-97554584_4915998",
+        "seriesId": "series-long-97554584_4915998",
+        "partNumber": 1,
+        "title": "Full-SS1-SS2-Vạn Năm Ngủ Say Sau Khi Thức Tỉnh Sức Mạnh Tối Thượng Ta Trấn Áp Chư Thiên Vạn Giới | HÔM NAY XEM GÌ? (Full Trọn Bộ 5:14:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=975545844915998",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D975545844915998&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:14:27",
+        "thumbnail": "/api/thumbnail/975545844915998",
+        "viewsCount": 25000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-45979672_13855143",
     "slug": "phan-7-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-5143",
     "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
