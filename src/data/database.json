@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16510120_56552012",
+    "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-2012",
+    "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: GIA TỘC BỊ DIỆT MÔN, THIẾU NIÊN MANG THẦN ĐỈNH LUYỆN ĐAN NGHỊCH THIÊN QUYẾT BÁO THÙ | Đặng Phúc (Full Trọn Bộ 4:30:37)",
+    "description": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: GIA TỘC BỊ DIỆT MÔN, THIẾU NIÊN MANG THẦN...",
+    "thumbnail": "/api/thumbnail/1651012056552012",
+    "coverImage": "/api/thumbnail/1651012056552012",
+    "channelName": "Tiên Nghịch và Mục Thần Ký Thuyết Minh",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-16510120_56552012",
+        "seriesId": "series-long-16510120_56552012",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: GIA TỘC BỊ DIỆT MÔN, THIẾU NIÊN MANG THẦN ĐỈNH LUYỆN ĐAN NGHỊCH THIÊN QUYẾT BÁO THÙ | Đặng Phúc (Full Trọn Bộ 4:30:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1651012056552012",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1651012056552012&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:30:37",
+        "thumbnail": "/api/thumbnail/1651012056552012",
+        "viewsCount": 48869,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-16246213_52195872",
     "slug": "full-phim-hay-tron-bo-qui-phi-tham-tien-phim-thuyet-minh-moi-nhat-phim-5872",
     "title": "FULL: Phim hay trọn bộ Quí phi tham tiền, phim thuyết minh mới nhất, phim AI | Phim hay mỗi ngày 87 (Full Trọn Bộ 51:15)",
