@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21600230_18218157",
+    "slug": "tap-cuoi-phim-hay-tron-bo-van-le-vuong-phim-thuyet-minh-moi-nhat-phim--8157",
+    "title": "Tập Cuối: Phim hay trọn bộ Vân lệ vương, phim thuyết minh mới nhất, phim AI Từ một cô gái bị h ã m h ạ i, Nam Mạt trở thành Vân Lệ Vương, mở nữ học, phá bỏ xiềng xích lễ giáo và viết nên huyền thoại của một nữ nhân thay đổi cả thời đại. | Huyền Trang (Full Trọn Bộ 37:13)",
+    "description": "Tập Cuối: Phim hay trọn bộ Vân lệ vương, phim thuyết minh mới nhất, phim AI Từ một cô gái bị h ã m h ạ i, Nam Mạt trở thành Vân Lệ Vương, mở nữ học, phá bỏ xiềng xích lễ giáo và viết nên huyền thoại...",
+    "thumbnail": "/api/thumbnail/2160023018218157",
+    "coverImage": "/api/thumbnail/2160023018218157",
+    "channelName": "Huyền Huyễn 3D Phàm Nhân Bản Chuẩn #237.3",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-21600230_18218157",
+        "seriesId": "series-long-21600230_18218157",
+        "partNumber": 1,
+        "title": "Tập Cuối: Phim hay trọn bộ Vân lệ vương, phim thuyết minh mới nhất, phim AI Từ một cô gái bị h ã m h ạ i, Nam Mạt trở thành Vân Lệ Vương, mở nữ học, phá bỏ xiềng xích lễ giáo và viết nên huyền thoại của một nữ nhân thay đổi cả thời đại. | Huyền Trang (Full Trọn Bộ 37:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2160023018218157",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2160023018218157&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "37:13",
+        "thumbnail": "/api/thumbnail/2160023018218157",
+        "viewsCount": 26742,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-15754884_00970334",
     "slug": "phim-hay-tron-bo-dich-nu-pha-cuc-phim-thuyet-minh-moi-nhat-phim-ai-me--0334",
     "title": "Phim hay trọn bộ Đích nữ phá cục, phim thuyết minh mới nhất, phim AI | Mê phim trung (Full Trọn Bộ 56:51)",
