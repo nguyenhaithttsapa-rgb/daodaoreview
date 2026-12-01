@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11322882_62526706",
+    "slug": "16-don-xem-mua-9-cua-nhat-mong-thanh-huyen-voi-tua-de-nhat-kiem-pha-cu-6706",
+    "title": "[16+] Đón xem Mùa 9 của Nhất Mộng Thanh Huyền với tựa đề Nhất Kiếm Phá Cửu Thiên, xoay quanh câu chuyện về tiểu sư muội được cả nhà yêu chiều và hành trình chinh phục đỉnh cao. (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi) | Mễ Lạc Review Phim (Full Trọn Bộ 3:20:04)",
+    "description": "[16+] Đón xem Mùa 9 của Nhất Mộng Thanh Huyền với tựa đề Nhất Kiếm Phá Cửu Thiên, xoay quanh câu chuyện về tiểu sư muội được cả nhà yêu chiều và hành trình chinh phục đỉnh cao. (Nội dung giải trí hư...",
+    "thumbnail": "/api/thumbnail/1132288262526706",
+    "coverImage": "/api/thumbnail/1132288262526706",
+    "channelName": "Mễ Lạc Review (Nhất Mộng Thanh Huyền Series)",
+    "genres": [
+      "Kiếm Hiệp Tu Chân",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-11322882_62526706",
+        "seriesId": "series-long-11322882_62526706",
+        "partNumber": 1,
+        "title": "[16+] Đón xem Mùa 9 của Nhất Mộng Thanh Huyền với tựa đề Nhất Kiếm Phá Cửu Thiên, xoay quanh câu chuyện về tiểu sư muội được cả nhà yêu chiều và hành trình chinh phục đỉnh cao. (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi) | Mễ Lạc Review Phim (Full Trọn Bộ 3:20:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1132288262526706",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132288262526706&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:20:04",
+        "thumbnail": "/api/thumbnail/1132288262526706",
+        "viewsCount": 51802,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-46068665_19527147",
     "slug": "the-gioi-hoan-my-tap-131-140-thuyet-minh-moi-nhat-full-4k-the-gioi-hoa-7147",
     "title": "Thế Giới Hoàn Mỹ Tập 131 - 140 Thuyết Minh Mới Nhất Full 4K | Thế Giới Hoàn Mỹ (Full Trọn Bộ 2:42:28)",
