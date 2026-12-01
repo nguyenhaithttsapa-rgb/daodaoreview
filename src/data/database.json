@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17504819_36729510",
+    "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-9510",
+    "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Xuyên Không Thành Sở Vương, Ta Cưới Nữ Phản Diện Thay Đổi Cả Cốt Truyện | Võ Bích Quỳnh (Full Trọn Bộ 2:03:12)",
+    "description": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Xuyên Không Thành Sở Vương, Ta Cưới Nữ Phản...",
+    "thumbnail": "/api/thumbnail/1750481936729510",
+    "coverImage": "/api/thumbnail/1750481936729510",
+    "channelName": "Vương Phi Trừng Trị Thuyết Minh Hot #241",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-17504819_36729510",
+        "seriesId": "series-long-17504819_36729510",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Xuyên Không Thành Sở Vương, Ta Cưới Nữ Phản Diện Thay Đổi Cả Cốt Truyện | Võ Bích Quỳnh (Full Trọn Bộ 2:03:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1750481936729510",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1750481936729510&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:03:12",
+        "thumbnail": "/api/thumbnail/1750481936729510",
+        "viewsCount": 28478,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-21600230_18218157",
     "slug": "tap-cuoi-phim-hay-tron-bo-van-le-vuong-phim-thuyet-minh-moi-nhat-phim--8157",
     "title": "Tập Cuối: Phim hay trọn bộ Vân lệ vương, phim thuyết minh mới nhất, phim AI Từ một cô gái bị h ã m h ạ i, Nam Mạt trở thành Vân Lệ Vương, mở nữ học, phá bỏ xiềng xích lễ giáo và viết nên huyền thoại của một nữ nhân thay đổi cả thời đại. | Huyền Trang (Full Trọn Bộ 37:13)",
