@@ -1,5 +1,153 @@
 [
   {
+    "id": "series-long-11828609_93726224",
+    "slug": "van-dap-phat-phap-ky-166-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chie-6224",
+    "title": "Vấn Đáp Phật Pháp Kỳ 166, TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 1:22:05)",
+    "description": "Vấn Đáp Phật Pháp Kỳ 166, TT. Thích Đạo Thịnh - CKN",
+    "thumbnail": "/api/thumbnail/1182860993726224",
+    "coverImage": "/api/thumbnail/1182860993726224",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-11828609_93726224",
+        "seriesId": "series-long-11828609_93726224",
+        "partNumber": 1,
+        "title": "Vấn Đáp Phật Pháp Kỳ 166, TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 1:22:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1182860993726224",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1182860993726224&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:05",
+        "thumbnail": "/api/thumbnail/1182860993726224",
+        "viewsCount": 21297,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "series-long-12742800_71207439",
+    "slug": "van-dap-phat-phap-ky-126-khoa-tu-dia-tang-chu-nhat-13-12-2020-tt-thich-7439",
+    "title": "Vấn Đáp Phật Pháp Kỳ 126, Khóa Tu Địa Tạng Chủ Nhật 13/12/2020, TT. Thích Đạo Thịnh | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:32:47)",
+    "description": "Vấn Đáp Phật Pháp Kỳ 126, Khóa Tu Địa Tạng Chủ Nhật 13/12/2020, TT. Thích Đạo Thịnh",
+    "thumbnail": "/api/thumbnail/1274280071207439",
+    "coverImage": "/api/thumbnail/1274280071207439",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-12742800_71207439",
+        "seriesId": "series-long-12742800_71207439",
+        "partNumber": 1,
+        "title": "Vấn Đáp Phật Pháp Kỳ 126, Khóa Tu Địa Tạng Chủ Nhật 13/12/2020, TT. Thích Đạo Thịnh | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:32:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1274280071207439",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1274280071207439&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:32:47",
+        "thumbnail": "/api/thumbnail/1274280071207439",
+        "viewsCount": 37231,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "series-long-40352941_60053195",
+    "slug": "tap-115-van-dap-phat-phap-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chi-3195",
+    "title": "Tập 115 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:17:32)",
+    "description": "Tập 115 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN",
+    "thumbnail": "/api/thumbnail/4035294160053195",
+    "coverImage": "/api/thumbnail/4035294160053195",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-40352941_60053195",
+        "seriesId": "series-long-40352941_60053195",
+        "partNumber": 1,
+        "title": "Tập 115 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:17:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4035294160053195",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4035294160053195&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:32",
+        "thumbnail": "/api/thumbnail/4035294160053195",
+        "viewsCount": 41724,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14973733_69165103",
+    "slug": "tap-005-giang-kinh-dia-tang-lan-thu-1-2015-tt-thich-dao-thinh-chua-kha-5103",
+    "title": "Tập 005, Giảng Kinh Địa Tạng, Lần thứ 1, 2015, TT. Thích Đạo Thịnh - Chùa Khai Nguyên. | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:13:52)",
+    "description": "Tập 005, Giảng Kinh Địa Tạng, Lần thứ 1, 2015, TT. Thích Đạo Thịnh - Chùa Khai Nguyên.",
+    "thumbnail": "/api/thumbnail/1497373369165103",
+    "coverImage": "/api/thumbnail/1497373369165103",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-14973733_69165103",
+        "seriesId": "series-long-14973733_69165103",
+        "partNumber": 1,
+        "title": "Tập 005, Giảng Kinh Địa Tạng, Lần thứ 1, 2015, TT. Thích Đạo Thịnh - Chùa Khai Nguyên. | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:13:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1497373369165103",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1497373369165103&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:52",
+        "thumbnail": "/api/thumbnail/1497373369165103",
+        "viewsCount": 29926,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-11322882_62526706",
     "slug": "16-don-xem-mua-9-cua-nhat-mong-thanh-huyen-voi-tua-de-nhat-kiem-pha-cu-6706",
     "title": "[16+] Đón xem Mùa 9 của Nhất Mộng Thanh Huyền với tựa đề Nhất Kiếm Phá Cửu Thiên, xoay quanh câu chuyện về tiểu sư muội được cả nhà yêu chiều và hành trình chinh phục đỉnh cao. (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi) | Mễ Lạc Review Phim (Full Trọn Bộ 3:20:04)",
