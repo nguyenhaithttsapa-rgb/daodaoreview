@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16991194_61398539",
+    "slug": "tu-bao-tien-bon-linh-gioi-thien-ngu-hanh-tap-linh-can-ta-co-tu-bao-tie-8539",
+    "title": "Tụ Bảo Tiên Bồn Linh Giới Thiên_ Ngũ Hành Tạp Linh Căn, Ta Có Tụ Bảo Tiên Bồn Đăng lâm Linh Giới | Điêu Thuyền Review Phim Hay (Full Trọn Bộ 8:05:12)",
+    "description": "Tụ Bảo Tiên Bồn Linh Giới Thiên_ Ngũ Hành Tạp Linh Căn, Ta Có Tụ Bảo Tiên Bồn Đăng lâm Linh Giới",
+    "thumbnail": "/api/thumbnail/1699119461398539",
+    "coverImage": "/api/thumbnail/1699119461398539",
+    "channelName": "Tiểu Bá Vương",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-16991194_61398539",
+        "seriesId": "series-long-16991194_61398539",
+        "partNumber": 1,
+        "title": "Tụ Bảo Tiên Bồn Linh Giới Thiên_ Ngũ Hành Tạp Linh Căn, Ta Có Tụ Bảo Tiên Bồn Đăng lâm Linh Giới | Điêu Thuyền Review Phim Hay (Full Trọn Bộ 8:05:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1699119461398539",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1699119461398539&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:05:12",
+        "thumbnail": "/api/thumbnail/1699119461398539",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-13978337_82375439",
     "slug": "dau-pha-thuong-khung-phan-5-6-tap-60-80-thuyet-minh-full-4k-dau-pha-th-5439",
     "title": "Đấu Phá Thương Khung Phần 5-6 Tập 60 - 80 Thuyết Minh Full 4K | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 5:30:25)",
@@ -203796,7 +203833,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-15719336_81286506",
@@ -259116,7 +259153,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-15719336_81286506",
