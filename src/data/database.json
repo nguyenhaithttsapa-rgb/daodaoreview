@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-16765199_47471625",
+    "slug": "phan-5-thien-dao-suy-tan-tam-gioi-review-2-full-tron-bo-1-53-52-1625",
+    "title": "Phần 5 | Thiên Đạo Suy Tàn | Tam Giới Review 2 (Full Trọn Bộ 1:53:52)",
+    "description": "Phần 5 | Thiên Đạo Suy Tàn",
+    "thumbnail": "/api/thumbnail/1676519947471625",
+    "coverImage": "/api/thumbnail/1676519947471625",
+    "channelName": "Tam Giới Review",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-16393578_64266874",
+        "seriesId": "series-long-16765199_47471625",
+        "partNumber": 1,
+        "title": "Phần 3 | Thiên Đạo Suy Tàn: Dư Tiên nghịch mệnh tu tiên – Một phàm nhân độc bước trên con đường tiên lộ!  Thiên Đạo sụp đổ, tàn đạo lưu thế! Một phàm nhân liệu có thể nghịch thiên cải mệnh, bước đến đỉnh cao tiên đạo? Thiếu niên Dư Tiện (余羡) xuất thân từ một ngôi làng phàm tục, nhờ cơ duyên mà bước chân vào con đường tu tiên và bái nhập Bạch Vân Tông. Từ những cuộc khảo nghiệm sinh tử, hành trình thăm viếng các đại tông môn cho đến việc khám phá những di tích thượng cổ bí ẩn, từng lớp bí mật bị chôn vùi về sự sụp đổ của Thiên Đạo dần được hé lộ. Trên con đường tu tiên đầy rẫy kiếp nạn và cám dỗ, Dư Tiện không mù quáng theo đuổi ảo vọng trường sinh. Với thân phận một phàm nhân, chàng vẫn kiên định tìm kiếm những dấu vết Thiên Đạo còn sót lại, giữ vững đạo tâm và dũng cảm bước đi trên con đường mênh mông mà chưa ai dám đặt chân tới.  Tiên lộ vô tận, Thiên Đạo đã tàn. Liệu Dư Tiện có thể tìm ra chân tướng và mở ra một con đường tu tiên mới?  THỂ LOẠI: Hoạt hình 3D Trung Quốc | Tiên hiệp | Tu tiên | Huyền huyễn | Phiêu lưu  Đây là PHẦN 3 của hành trình tu tiên đầy bí ẩn. Theo dõi trang TAM GIỚI AI để tiếp tục khám phá những bộ phim hoạt hình tiên hiệp hấp dẫn! Ẩn bớt | Tam Giới Review (Full Trọn Bộ 7:36:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1639357864266874",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1639357864266874&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:36:25",
+        "thumbnail": "/api/thumbnail/1639357864266874",
+        "viewsCount": 8200,
+        "publishedAt": "2026-10-19"
+      },
+      {
+        "id": "ep-long-16765199_47471625",
+        "seriesId": "series-long-16765199_47471625",
+        "partNumber": 2,
+        "title": "Phần 5 | Thiên Đạo Suy Tàn | Tam Giới Review 2 (Full Trọn Bộ 1:53:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1676519947471625",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1676519947471625&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:53:52",
+        "thumbnail": "/api/thumbnail/1676519947471625",
+        "viewsCount": 10000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-13546699_70043199",
     "slug": "pham-nhan-tu-tien-bat-dau-tu-mot-tap-dich-o-phong-dan-duoc-phe-bo-lqt--3199",
     "title": "Phàm Nhân Tu Tiên: Bắt Đầu Từ Một Tạp Dịch Ở Phòng Đan Dược Phế Bỏ | LQT YI (Full Trọn Bộ 11:58:06)",
@@ -224150,9 +224201,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-16393578_64266874",
@@ -224167,6 +224218,20 @@
         "thumbnail": "/api/thumbnail/1639357864266874",
         "viewsCount": 8200,
         "publishedAt": "2026-10-19"
+      },
+      {
+        "id": "ep-long-16765199_47471625",
+        "seriesId": "series-long-16393578_64266874",
+        "partNumber": 2,
+        "title": "Phần 5 | Thiên Đạo Suy Tàn | Tam Giới Review 2 (Full Trọn Bộ 1:53:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1676519947471625",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1676519947471625&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:53:52",
+        "thumbnail": "/api/thumbnail/1676519947471625",
+        "viewsCount": 10000,
+        "publishedAt": "2026-12-01"
       }
     ]
   },
