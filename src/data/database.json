@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25252599_64601217",
+    "slug": "truyen-audio-full-cuoc-hop-tong-ket-va-cu-xoa-ten-like-video-comment-c-1217",
+    "title": "[TRUYỆN AUDIO - FULL] CUỘC HỌP TỔNG KẾT VÀ CÚ XOÁ TÊN - LIKE video , COMMENT  cảm nhận của bạn, FOLLOW kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng COLTON MAXWELL Audio ! | Colton Maxwell (Full Trọn Bộ 36:49)",
+    "description": "[TRUYỆN AUDIO - FULL] CUỘC HỌP TỔNG KẾT VÀ CÚ XOÁ TÊN - LIKE video , COMMENT  cảm nhận của bạn, FOLLOW kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng COLTON...",
+    "thumbnail": "/api/thumbnail/2525259964601217",
+    "coverImage": "/api/thumbnail/2525259964601217",
+    "channelName": "Truyện audio tổng hợp",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-25252599_64601217",
+        "seriesId": "series-long-25252599_64601217",
+        "partNumber": 1,
+        "title": "[TRUYỆN AUDIO - FULL] CUỘC HỌP TỔNG KẾT VÀ CÚ XOÁ TÊN - LIKE video , COMMENT  cảm nhận của bạn, FOLLOW kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng COLTON MAXWELL Audio ! | Colton Maxwell (Full Trọn Bộ 36:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2525259964601217",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2525259964601217&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "36:49",
+        "thumbnail": "/api/thumbnail/2525259964601217",
+        "viewsCount": 41943,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-14644664_21824780",
     "slug": "phan-1-full-review-full-tron-bo-phim-gia-nh-lai-v-o-ye-u-thuy-duong-fu-4780",
     "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Thùy Dương (Full Trọn Bộ 3:46:13)",
