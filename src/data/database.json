@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-10542924_70901680",
+    "slug": "update-mua-3-tieu-su-muoi-duoc-ca-kiem-tong-sung-ai-gao-review-phim-fu-1680",
+    "title": "【 UPDATE • MÙA 3 】  TIỂU SƯ MUỘI ĐƯỢC CẢ KIẾM TÔNG SỦNG ÁI | Gạo Review Phim (Full Trọn Bộ 3:53:13)",
+    "description": "【 UPDATE • MÙA 3 】  TIỂU SƯ MUỘI ĐƯỢC CẢ KIẾM TÔNG SỦNG ÁI",
+    "thumbnail": "/api/thumbnail/1054292470901680",
+    "coverImage": "/api/thumbnail/1054292470901680",
+    "channelName": "Tiểu Sư Muội Được Cả Kiếm Tông Sủng Ái",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-10542924_70901680",
+        "seriesId": "series-long-10542924_70901680",
+        "partNumber": 1,
+        "title": "【 UPDATE • MÙA 3 】  TIỂU SƯ MUỘI ĐƯỢC CẢ KIẾM TÔNG SỦNG ÁI | Gạo Review Phim (Full Trọn Bộ 3:53:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1054292470901680",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1054292470901680&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:53:13",
+        "thumbnail": "/api/thumbnail/1054292470901680",
+        "viewsCount": 26000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "series-long-19367767_84150584",
+    "slug": "full-5-tieng-mua-9-10-tieu-su-muoi-duoc-ca-tong-mon-cung-chieu-mot-kie-0584",
+    "title": "《Full 5 Tiếng - Mùa 9 & 10》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn Săn Phim  Đã có trên Rell Hột Xoàn Mùa 1 - 10  Mùa 11 khi nào có, Xoàn sẽ cập nhật tiếp nhé Xoàn chúc cả nhà xem phim vui nhé 﫶 | Hột Xoàn Săn Phim (Full Trọn Bộ 5:39:47)",
+    "description": "《Full 5 Tiếng - Mùa 9 & 10》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn Săn Phim  Đã có trên Rell Hột Xoàn Mùa 1 - 10  Mùa 11 khi nào có, Xoàn sẽ cập nhật...",
+    "thumbnail": "/api/thumbnail/1936776784150584",
+    "coverImage": "/api/thumbnail/1936776784150584",
+    "channelName": "Tiểu Sư Muội Được Cả Kiếm Tông Sủng Ái",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-19367767_84150584",
+        "seriesId": "series-long-19367767_84150584",
+        "partNumber": 1,
+        "title": "《Full 5 Tiếng - Mùa 9 & 10》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn Săn Phim  Đã có trên Rell Hột Xoàn Mùa 1 - 10  Mùa 11 khi nào có, Xoàn sẽ cập nhật tiếp nhé Xoàn chúc cả nhà xem phim vui nhé 﫶 | Hột Xoàn Săn Phim (Full Trọn Bộ 5:39:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1936776784150584",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1936776784150584&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:39:47",
+        "thumbnail": "/api/thumbnail/1936776784150584",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-20372861_90287339",
     "slug": "vo-phan-boi-ep-anh-ky-don-ly-hon-nao-ngo-he-thong-ban-thuong-10-ty-te--7339",
     "title": "Vợ Phản Bội Ép Anh Ký Đơn Ly Hôn, Nào Ngờ Hệ Thống Ban Thưởng 10 Tỷ Tệ Khiến Anh Đổi Đời | Movie Xàm (Full Trọn Bộ 1:06:15)",
