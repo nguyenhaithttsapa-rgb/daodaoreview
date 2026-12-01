@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-71641950_4122634",
+    "slug": "review-phim-he-thong-tich-luy-tron-bo-chang-trai-da-toi-the-gioi-tu-ti-2634",
+    "title": "REVIEW PHIM : HỆ THỐNG TÍCH LŨY.TRỌN BỘ Chàng trai đã tới thế giới tu tiên được 100 năm cùng hệ thống đã trở nên vô địch từ lúc nào. | AĐG Review (Full Trọn Bộ 2:39:04)",
+    "description": "REVIEW PHIM : HỆ THỐNG TÍCH LŨY.TRỌN BỘ Chàng trai đã tới thế giới tu tiên được 100 năm cùng hệ thống đã trở nên vô địch từ lúc nào.",
+    "thumbnail": "/api/thumbnail/716419504122634",
+    "coverImage": "/api/thumbnail/716419504122634",
+    "channelName": "Vạn Giới Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-71641950_4122634",
+        "seriesId": "series-long-71641950_4122634",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : HỆ THỐNG TÍCH LŨY.TRỌN BỘ Chàng trai đã tới thế giới tu tiên được 100 năm cùng hệ thống đã trở nên vô địch từ lúc nào. | AĐG Review (Full Trọn Bộ 2:39:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=716419504122634",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D716419504122634&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:39:04",
+        "thumbnail": "/api/thumbnail/716419504122634",
+        "viewsCount": 53000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-39423902_39403206",
     "slug": "xuyen-thanh-ky-lan-phe-vat-an-nhan-tu-luyen-thanh-ba-chu-hong-hoang-fu-3206",
     "title": "Xuyên Thành Kỳ Lân Phế Vật Ẩn Nhẫn Tu Luyện Thành Bá Chủ Hồng Hoang (Full Bộ)  Mọi người cho em xin 1 CLICK em cám ơn nhiều lắm ạ  | Mít Review (Full Trọn Bộ 1:13:12)",
