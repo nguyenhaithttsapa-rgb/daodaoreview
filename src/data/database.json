@@ -1,5 +1,126 @@
 [
   {
+    "id": "series-long-11624264_76448263",
+    "slug": "phan-1-2-phe-vat-ngu-hanh-linh-can-co-duoc-tu-bao-bon-co-bien-phe-dan--8263",
+    "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
+    "description": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan",
+    "thumbnail": "/api/thumbnail/1162426476448263",
+    "coverImage": "/api/thumbnail/1162426476448263",
+    "channelName": "Linh Giới 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 7,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-11624264_76448263",
+        "seriesId": "series-long-11624264_76448263",
+        "partNumber": 1,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162426476448263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162426476448263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1162426476448263",
+        "viewsCount": 36148,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-11072639_65121419",
+        "seriesId": "series-long-11624264_76448263",
+        "partNumber": 2,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Thị Lệ (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1107263965121419",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107263965121419&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1107263965121419",
+        "viewsCount": 50242,
+        "publishedAt": "2026-11-30"
+      },
+      {
+        "id": "ep-long-10480234_64890607",
+        "seriesId": "series-long-11624264_76448263",
+        "partNumber": 3,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Jezebel (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1048023464890607",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048023464890607&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1048023464890607",
+        "viewsCount": 36280,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-16310217_88619796",
+        "seriesId": "series-long-11624264_76448263",
+        "partNumber": 4,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Săn Sale Hàng Hiệu (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1631021788619796",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1631021788619796&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1631021788619796",
+        "viewsCount": 28381,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-14418478_67759751",
+        "seriesId": "series-long-11624264_76448263",
+        "partNumber": 5,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Huỳnh Kim (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1441847867759751",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1441847867759751&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1441847867759751",
+        "viewsCount": 50526,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-17476646_66284542",
+        "seriesId": "series-long-11624264_76448263",
+        "partNumber": 6,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Đoàn Phan An Khánh (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1747664666284542",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1747664666284542&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1747664666284542",
+        "viewsCount": 29224,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-10982451_16065182",
+        "seriesId": "series-long-11624264_76448263",
+        "partNumber": 7,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Đình Tĩnh (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1098245116065182",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1098245116065182&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1098245116065182",
+        "viewsCount": 40525,
+        "publishedAt": "2026-11-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-23091513_76595937",
     "slug": "phan-7-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-5937",
     "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
@@ -8352,14 +8473,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "episodes": [
+      {
+        "id": "ep-long-11624264_76448263",
+        "seriesId": "series-long-11072639_65121419",
+        "partNumber": 1,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162426476448263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162426476448263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1162426476448263",
+        "viewsCount": 36148,
+        "publishedAt": "2026-12-01"
+      },
       {
         "id": "ep-long-11072639_65121419",
         "seriesId": "series-long-11072639_65121419",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Thị Lệ (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1107263965121419",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107263965121419&show_text=0&autoplay=0",
@@ -8373,7 +8508,7 @@
       {
         "id": "ep-long-10480234_64890607",
         "seriesId": "series-long-11072639_65121419",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Jezebel (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1048023464890607",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048023464890607&show_text=0&autoplay=0",
@@ -8387,7 +8522,7 @@
       {
         "id": "ep-long-16310217_88619796",
         "seriesId": "series-long-11072639_65121419",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Săn Sale Hàng Hiệu (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1631021788619796",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1631021788619796&show_text=0&autoplay=0",
@@ -8401,7 +8536,7 @@
       {
         "id": "ep-long-14418478_67759751",
         "seriesId": "series-long-11072639_65121419",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Huỳnh Kim (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1441847867759751",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1441847867759751&show_text=0&autoplay=0",
@@ -8415,7 +8550,7 @@
       {
         "id": "ep-long-17476646_66284542",
         "seriesId": "series-long-11072639_65121419",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Đoàn Phan An Khánh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1747664666284542",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1747664666284542&show_text=0&autoplay=0",
@@ -8429,7 +8564,7 @@
       {
         "id": "ep-long-10982451_16065182",
         "seriesId": "series-long-11072639_65121419",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Đình Tĩnh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1098245116065182",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1098245116065182&show_text=0&autoplay=0",
@@ -106114,14 +106249,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "episodes": [
+      {
+        "id": "ep-long-11624264_76448263",
+        "seriesId": "series-long-10480234_64890607",
+        "partNumber": 1,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162426476448263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162426476448263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1162426476448263",
+        "viewsCount": 36148,
+        "publishedAt": "2026-12-01"
+      },
       {
         "id": "ep-long-11072639_65121419",
         "seriesId": "series-long-10480234_64890607",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Thị Lệ (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1107263965121419",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107263965121419&show_text=0&autoplay=0",
@@ -106135,7 +106284,7 @@
       {
         "id": "ep-long-10480234_64890607",
         "seriesId": "series-long-10480234_64890607",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Jezebel (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1048023464890607",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048023464890607&show_text=0&autoplay=0",
@@ -106149,7 +106298,7 @@
       {
         "id": "ep-long-16310217_88619796",
         "seriesId": "series-long-10480234_64890607",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Săn Sale Hàng Hiệu (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1631021788619796",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1631021788619796&show_text=0&autoplay=0",
@@ -106163,7 +106312,7 @@
       {
         "id": "ep-long-14418478_67759751",
         "seriesId": "series-long-10480234_64890607",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Huỳnh Kim (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1441847867759751",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1441847867759751&show_text=0&autoplay=0",
@@ -106177,7 +106326,7 @@
       {
         "id": "ep-long-17476646_66284542",
         "seriesId": "series-long-10480234_64890607",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Đoàn Phan An Khánh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1747664666284542",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1747664666284542&show_text=0&autoplay=0",
@@ -106191,7 +106340,7 @@
       {
         "id": "ep-long-10982451_16065182",
         "seriesId": "series-long-10480234_64890607",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Đình Tĩnh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1098245116065182",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1098245116065182&show_text=0&autoplay=0",
@@ -106547,14 +106696,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "episodes": [
+      {
+        "id": "ep-long-11624264_76448263",
+        "seriesId": "series-long-16310217_88619796",
+        "partNumber": 1,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162426476448263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162426476448263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1162426476448263",
+        "viewsCount": 36148,
+        "publishedAt": "2026-12-01"
+      },
       {
         "id": "ep-long-11072639_65121419",
         "seriesId": "series-long-16310217_88619796",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Thị Lệ (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1107263965121419",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107263965121419&show_text=0&autoplay=0",
@@ -106568,7 +106731,7 @@
       {
         "id": "ep-long-10480234_64890607",
         "seriesId": "series-long-16310217_88619796",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Jezebel (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1048023464890607",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048023464890607&show_text=0&autoplay=0",
@@ -106582,7 +106745,7 @@
       {
         "id": "ep-long-16310217_88619796",
         "seriesId": "series-long-16310217_88619796",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Săn Sale Hàng Hiệu (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1631021788619796",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1631021788619796&show_text=0&autoplay=0",
@@ -106596,7 +106759,7 @@
       {
         "id": "ep-long-14418478_67759751",
         "seriesId": "series-long-16310217_88619796",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Huỳnh Kim (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1441847867759751",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1441847867759751&show_text=0&autoplay=0",
@@ -106610,7 +106773,7 @@
       {
         "id": "ep-long-17476646_66284542",
         "seriesId": "series-long-16310217_88619796",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Đoàn Phan An Khánh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1747664666284542",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1747664666284542&show_text=0&autoplay=0",
@@ -106624,7 +106787,7 @@
       {
         "id": "ep-long-10982451_16065182",
         "seriesId": "series-long-16310217_88619796",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Đình Tĩnh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1098245116065182",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1098245116065182&show_text=0&autoplay=0",
@@ -106654,14 +106817,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "episodes": [
+      {
+        "id": "ep-long-11624264_76448263",
+        "seriesId": "series-long-14418478_67759751",
+        "partNumber": 1,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162426476448263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162426476448263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1162426476448263",
+        "viewsCount": 36148,
+        "publishedAt": "2026-12-01"
+      },
       {
         "id": "ep-long-11072639_65121419",
         "seriesId": "series-long-14418478_67759751",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Thị Lệ (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1107263965121419",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107263965121419&show_text=0&autoplay=0",
@@ -106675,7 +106852,7 @@
       {
         "id": "ep-long-10480234_64890607",
         "seriesId": "series-long-14418478_67759751",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Jezebel (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1048023464890607",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048023464890607&show_text=0&autoplay=0",
@@ -106689,7 +106866,7 @@
       {
         "id": "ep-long-16310217_88619796",
         "seriesId": "series-long-14418478_67759751",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Săn Sale Hàng Hiệu (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1631021788619796",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1631021788619796&show_text=0&autoplay=0",
@@ -106703,7 +106880,7 @@
       {
         "id": "ep-long-14418478_67759751",
         "seriesId": "series-long-14418478_67759751",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Huỳnh Kim (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1441847867759751",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1441847867759751&show_text=0&autoplay=0",
@@ -106717,7 +106894,7 @@
       {
         "id": "ep-long-17476646_66284542",
         "seriesId": "series-long-14418478_67759751",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Đoàn Phan An Khánh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1747664666284542",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1747664666284542&show_text=0&autoplay=0",
@@ -106731,7 +106908,7 @@
       {
         "id": "ep-long-10982451_16065182",
         "seriesId": "series-long-14418478_67759751",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Đình Tĩnh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1098245116065182",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1098245116065182&show_text=0&autoplay=0",
@@ -106761,14 +106938,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "episodes": [
+      {
+        "id": "ep-long-11624264_76448263",
+        "seriesId": "series-long-17476646_66284542",
+        "partNumber": 1,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162426476448263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162426476448263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1162426476448263",
+        "viewsCount": 36148,
+        "publishedAt": "2026-12-01"
+      },
       {
         "id": "ep-long-11072639_65121419",
         "seriesId": "series-long-17476646_66284542",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Thị Lệ (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1107263965121419",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107263965121419&show_text=0&autoplay=0",
@@ -106782,7 +106973,7 @@
       {
         "id": "ep-long-10480234_64890607",
         "seriesId": "series-long-17476646_66284542",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Jezebel (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1048023464890607",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048023464890607&show_text=0&autoplay=0",
@@ -106796,7 +106987,7 @@
       {
         "id": "ep-long-16310217_88619796",
         "seriesId": "series-long-17476646_66284542",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Săn Sale Hàng Hiệu (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1631021788619796",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1631021788619796&show_text=0&autoplay=0",
@@ -106810,7 +107001,7 @@
       {
         "id": "ep-long-14418478_67759751",
         "seriesId": "series-long-17476646_66284542",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Huỳnh Kim (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1441847867759751",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1441847867759751&show_text=0&autoplay=0",
@@ -106824,7 +107015,7 @@
       {
         "id": "ep-long-17476646_66284542",
         "seriesId": "series-long-17476646_66284542",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Đoàn Phan An Khánh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1747664666284542",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1747664666284542&show_text=0&autoplay=0",
@@ -106838,7 +107029,7 @@
       {
         "id": "ep-long-10982451_16065182",
         "seriesId": "series-long-17476646_66284542",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Đình Tĩnh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1098245116065182",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1098245116065182&show_text=0&autoplay=0",
@@ -106905,14 +107096,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "episodes": [
+      {
+        "id": "ep-long-11624264_76448263",
+        "seriesId": "series-long-10982451_16065182",
+        "partNumber": 1,
+        "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162426476448263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162426476448263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:07:45",
+        "thumbnail": "/api/thumbnail/1162426476448263",
+        "viewsCount": 36148,
+        "publishedAt": "2026-12-01"
+      },
       {
         "id": "ep-long-11072639_65121419",
         "seriesId": "series-long-10982451_16065182",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Thị Lệ (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1107263965121419",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107263965121419&show_text=0&autoplay=0",
@@ -106926,7 +107131,7 @@
       {
         "id": "ep-long-10480234_64890607",
         "seriesId": "series-long-10982451_16065182",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Jezebel (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1048023464890607",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048023464890607&show_text=0&autoplay=0",
@@ -106940,7 +107145,7 @@
       {
         "id": "ep-long-16310217_88619796",
         "seriesId": "series-long-10982451_16065182",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Săn Sale Hàng Hiệu (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1631021788619796",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1631021788619796&show_text=0&autoplay=0",
@@ -106954,7 +107159,7 @@
       {
         "id": "ep-long-14418478_67759751",
         "seriesId": "series-long-10982451_16065182",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Huỳnh Kim (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1441847867759751",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1441847867759751&show_text=0&autoplay=0",
@@ -106968,7 +107173,7 @@
       {
         "id": "ep-long-17476646_66284542",
         "seriesId": "series-long-10982451_16065182",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Đoàn Phan An Khánh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1747664666284542",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1747664666284542&show_text=0&autoplay=0",
@@ -106982,7 +107187,7 @@
       {
         "id": "ep-long-10982451_16065182",
         "seriesId": "series-long-10982451_16065182",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Nguyễn Đình Tĩnh (Full Trọn Bộ 4:07:45)",
         "originalUrl": "https://www.facebook.com/watch/?v=1098245116065182",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1098245116065182&show_text=0&autoplay=0",
