@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27778407_59244669",
+    "slug": "review-phim-tron-bo-thon-thien-ma-cong-noi-dung-phim-tu-hoang-tu-khong-4669",
+    "title": "Review Phim trọn Bộ: Thôn thiên ma công Nội dung phim: Tứ hoàng tử không tiếc bại lộ thân phận “chủ nhân Dạ Mạc”, dùng thế cờ sinh tử nghiền nát truy binh, cứng rắn đối kháng Phật pháp, phản chế kiếm tiên. Chiến lực kinh thế, lấy thân nhập cục, khuấy động giang hồ dậy sóng Diễn viên: Trương Lam Nguyệt & Lưu Kiếm Vũ Ẩn bớt | PHIM HAY (Full Trọn Bộ 2:25:32)",
+    "description": "Review Phim trọn Bộ: Thôn thiên ma công Nội dung phim: Tứ hoàng tử không tiếc bại lộ thân phận “chủ nhân Dạ Mạc”, dùng thế cờ sinh tử nghiền nát truy binh, cứng rắn đối kháng Phật pháp, phản chế kiếm...",
+    "thumbnail": "/api/thumbnail/2777840759244669",
+    "coverImage": "/api/thumbnail/2777840759244669",
+    "channelName": "Chử Hương",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-27778407_59244669",
+        "seriesId": "series-long-27778407_59244669",
+        "partNumber": 1,
+        "title": "Review Phim trọn Bộ: Thôn thiên ma công Nội dung phim: Tứ hoàng tử không tiếc bại lộ thân phận “chủ nhân Dạ Mạc”, dùng thế cờ sinh tử nghiền nát truy binh, cứng rắn đối kháng Phật pháp, phản chế kiếm tiên. Chiến lực kinh thế, lấy thân nhập cục, khuấy động giang hồ dậy sóng Diễn viên: Trương Lam Nguyệt & Lưu Kiếm Vũ Ẩn bớt | PHIM HAY (Full Trọn Bộ 2:25:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2777840759244669",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2777840759244669&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:25:32",
+        "thumbnail": "/api/thumbnail/2777840759244669",
+        "viewsCount": 54013,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-10503183_47909802",
     "slug": "phan-31-tu-ten-tap-dich-khong-linh-can-ta-dung-tan-kiem-nghich-chuyen--9802",
     "title": "Phần 31｜Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Phong Vân Review (Full Trọn Bộ 2:14:40)",
