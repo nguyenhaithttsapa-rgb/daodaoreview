@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-43162616_9682644",
+    "slug": "kham-pha-nganh-hoc-hap-dan-quan-tri-dich-vu-du-lich-va-lu-hanh-va-ngan-2644",
+    "title": "Khám phá ngành học hấp dẫn Quản trị Dịch vụ Du lịch và Lữ hành và ngành Quản trị Khách sạn qua phần chia sẻ của Thạc sĩ Sui Nghiệp Phát - Phó trưởng bộ môn Lữ hành Khoa Du lịch - Nhà hàng - Khách sạn Trường Đại học Hùng Vương TPHCM. Buổi trò chuyện còn có sự tham gia của MC Hạnh Nguyên và bạn Trúc Ngân - sinh viên Khoa Du lịch - Nhà hàng - Khách sạn của trường. Các bạn 2K6 ơi, nếu đam mê và yêu thích ngành học này thì xem ngay clip bên dưới nhé! | DHV - Trường Đại Học Hùng Vương TP.HCM (Full Trọn Bộ 33:52)",
+    "description": "Khám phá ngành học hấp dẫn Quản trị Dịch vụ Du lịch và Lữ hành và ngành Quản trị Khách sạn qua phần chia sẻ của Thạc sĩ Sui Nghiệp Phát - Phó trưởng bộ môn Lữ hành Khoa Du lịch - Nhà hàng - Khách...",
+    "thumbnail": "/api/thumbnail/431626169682644",
+    "coverImage": "/api/thumbnail/431626169682644",
+    "channelName": "Đại Bản Doanh Bá Đạo Kịch Tính #287",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-43162616_9682644",
+        "seriesId": "series-long-43162616_9682644",
+        "partNumber": 1,
+        "title": "Khám phá ngành học hấp dẫn Quản trị Dịch vụ Du lịch và Lữ hành và ngành Quản trị Khách sạn qua phần chia sẻ của Thạc sĩ Sui Nghiệp Phát - Phó trưởng bộ môn Lữ hành Khoa Du lịch - Nhà hàng - Khách sạn Trường Đại học Hùng Vương TPHCM. Buổi trò chuyện còn có sự tham gia của MC Hạnh Nguyên và bạn Trúc Ngân - sinh viên Khoa Du lịch - Nhà hàng - Khách sạn của trường. Các bạn 2K6 ơi, nếu đam mê và yêu thích ngành học này thì xem ngay clip bên dưới nhé! | DHV - Trường Đại Học Hùng Vương TP.HCM (Full Trọn Bộ 33:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=431626169682644",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D431626169682644&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "33:52",
+        "thumbnail": "/api/thumbnail/431626169682644",
+        "viewsCount": 7000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-14805601_77358464",
     "slug": "tom-tat-ban-dai-be-5-tuoi-tim-5-nguoi-cau-ai-cung-la-trum-ba-gau-revie-8464",
     "title": "[Tóm tắt bản dài] Bé 5 Tuổi Tìm 5 Người Cậu Ai Cũng Là Trùm | Ba Gấu Review  Ba Gấu tóm nhanh nè: Bé Đoàn Đoàn 5 tuổi đi tìm 5 ông cậu, ông nào cũng là trùm tu tiên. Bạn đoán cậu nào mạnh nhất? comment thử coi! | Hoạt Ảnh Review (Full Trọn Bộ 2:34:21)",
