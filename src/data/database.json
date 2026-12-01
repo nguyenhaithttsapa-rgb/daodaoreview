@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27031440_20119705",
+    "slug": "16-15h-mua-14-20-tro-tan-cuu-chau-ta-xuyen-khong-ve-co-dai-dung-kien-t-9705",
+    "title": "[16+]15H Mùa 14-20 | Tro Tàn Cửu Châu Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn Tóm tắt : Tiết Mạnh Đông, lệnh trưng đinh phá vỡ sự yên bình của thôn Hòe Thụ. Giữa lúc dân làng đang hoảng loạn, Tiêu Trần, thiếu niên nhị phòng nhà họ Tiêu lại kỳ tích tỉnh lại. Cậu không còn là quả hồng mềm mặc người bắt nạt nữa, mà là một linh hồn hoàn toàn mới mang theo ký ức hiện đại. Đối mặt với người bà thiên vị và bác cả cay nghiệt, cậu quyết tâm dùng thực lực của mình để giúp cha mẹ có được cuộc sống tốt đẹp. | Cậu Hai Review Phim (Full Trọn Bộ 15:01:45)",
+    "description": "[16+]15H Mùa 14-20 | Tro Tàn Cửu Châu Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn Tóm tắt : Tiết Mạnh Đông, lệnh trưng đinh phá vỡ sự yên bình của thôn Hòe Thụ. Giữa lúc dân...",
+    "thumbnail": "/api/thumbnail/2703144020119705",
+    "coverImage": "/api/thumbnail/2703144020119705",
+    "channelName": "Lạc Vào Cổ Đại Mang Bếp Về Cổ Đại Review Phim #138.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-27031440_20119705",
+        "seriesId": "series-long-27031440_20119705",
+        "partNumber": 1,
+        "title": "[16+]15H Mùa 14-20 | Tro Tàn Cửu Châu Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn Tóm tắt : Tiết Mạnh Đông, lệnh trưng đinh phá vỡ sự yên bình của thôn Hòe Thụ. Giữa lúc dân làng đang hoảng loạn, Tiêu Trần, thiếu niên nhị phòng nhà họ Tiêu lại kỳ tích tỉnh lại. Cậu không còn là quả hồng mềm mặc người bắt nạt nữa, mà là một linh hồn hoàn toàn mới mang theo ký ức hiện đại. Đối mặt với người bà thiên vị và bác cả cay nghiệt, cậu quyết tâm dùng thực lực của mình để giúp cha mẹ có được cuộc sống tốt đẹp. | Cậu Hai Review Phim (Full Trọn Bộ 15:01:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2703144020119705",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2703144020119705&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "15:01:45",
+        "thumbnail": "/api/thumbnail/2703144020119705",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-14365671_41223177",
     "slug": "phan-8-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-3177",
     "title": "Phần 8 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. Ngũ Hành Linh Căn – thiên hạ coi là rác rưởi.  Thân phận tạp dịch, ai cũng muốn dẫm đạp. Bọn chúng không ngờ: Trong tay ta có Thần Thụ nghịch thiên!  Phế dược vứt bỏ? Vào Thần Thụ liền hóa Tuyệt Phẩm Bảo Đan! Kẻ hôm qua cười nhạo, hôm nay phải quỳ gối cầu xin một viên đan dược. Từ đáy bùn ngoi lên chấn động toàn tông môn. Bí mật Thần Thụ bắt đầu lộ tẩy? Xem ngay!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 3:20:10)",
@@ -18078,7 +18115,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -20248,7 +20285,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -21240,7 +21277,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -60568,7 +60605,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -60955,7 +60992,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -61421,7 +61458,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -66951,7 +66988,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -97728,7 +97765,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -98115,7 +98152,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -124348,7 +124385,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -124883,7 +124920,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -142113,7 +142150,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -142500,7 +142537,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -142887,7 +142924,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -143274,7 +143311,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -171174,7 +171211,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -171710,7 +171747,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -172097,7 +172134,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -172521,7 +172558,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -175931,7 +175968,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -176355,7 +176392,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -203677,7 +203714,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -205975,7 +206012,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -224250,7 +224287,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -227785,7 +227822,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
@@ -228172,7 +228209,7 @@
     ],
     "totalEpisodes": 26,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "episodes": [
       {
         "id": "ep-long-17674925_67839413",
