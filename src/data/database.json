@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12554294_22706679",
+    "slug": "review-phim-ke-thu-tron-bo-co-gai-dang-thuong-ban-hang-rong-de-kiem-ti-6679",
+    "title": "REVIEW PHIM KẺ THÙ.TRỌN BỘ Cô gái đáng thương bán hàng rong để kiếm tiền để chữa bệnh cho cô em gái bé nhỏ của mình | AĐG TV2 (Full Trọn Bộ 2:25:40)",
+    "description": "REVIEW PHIM KẺ THÙ.TRỌN BỘ Cô gái đáng thương bán hàng rong để kiếm tiền để chữa bệnh cho cô em gái bé nhỏ của mình",
+    "thumbnail": "/api/thumbnail/1255429422706679",
+    "coverImage": "/api/thumbnail/1255429422706679",
+    "channelName": "AĐG TV2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-12554294_22706679",
+        "seriesId": "series-long-12554294_22706679",
+        "partNumber": 1,
+        "title": "REVIEW PHIM KẺ THÙ.TRỌN BỘ Cô gái đáng thương bán hàng rong để kiếm tiền để chữa bệnh cho cô em gái bé nhỏ của mình | AĐG TV2 (Full Trọn Bộ 2:25:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1255429422706679",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1255429422706679&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:25:40",
+        "thumbnail": "/api/thumbnail/1255429422706679",
+        "viewsCount": 2900,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-19308027_94232387",
     "slug": "review-phim-tron-bo-full-phim-vita-media-review-phim-hay-full-tron-bo--2387",
     "title": "Review phim trọn bộ (full phim) | Vita Media Review Phim Hay (Full Trọn Bộ 1:22:41)",
