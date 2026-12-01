@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10624273_39670279",
+    "slug": "xem-tiep-tai-phe-vat-khong-the-tu-tien-tu-vi-khong-co-nhung-lai-truong-0279",
+    "title": "Xem Tiếp tại Phế Vật Không Thể Tu Tiên, Tu Vi Không Có Nhưng Lại Trường Sinh Bất Tử, Người Đời Gọi Ta Là - TRẦN TRƯỜNG AN | P7 - Tập 1 | Tu Tiên Truyện (Full Trọn Bộ 1:06:20)",
+    "description": "Xem Tiếp tại Phế Vật Không Thể Tu Tiên, Tu Vi Không Có Nhưng Lại Trường Sinh Bất Tử, Người Đời Gọi Ta Là - TRẦN TRƯỜNG AN | P7 - Tập 1 ...",
+    "thumbnail": "/api/thumbnail/1062427339670279",
+    "coverImage": "/api/thumbnail/1062427339670279",
+    "channelName": "Tu Tiên Truyện",
+    "genres": [
+      "Huyền Ảo",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-10624273_39670279",
+        "seriesId": "series-long-10624273_39670279",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại Phế Vật Không Thể Tu Tiên, Tu Vi Không Có Nhưng Lại Trường Sinh Bất Tử, Người Đời Gọi Ta Là - TRẦN TRƯỜNG AN | P7 - Tập 1 | Tu Tiên Truyện (Full Trọn Bộ 1:06:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1062427339670279",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1062427339670279&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:06:20",
+        "thumbnail": "/api/thumbnail/1062427339670279",
+        "viewsCount": 44845,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-21943337_04809421",
     "slug": "luyen-khi-muoi-van-nam-tap-61-70-thuyet-minh-hay-full-hd-phim-hoat-hin-9421",
     "title": "Luyện Khí Mười Vạn Năm - Tập 61 - 70 Thuyết Minh Hay FULL HD Phim Hoạt Hình 3D Hay | Bố Bỉm Sữa (Full Trọn Bộ 1:10:02)",
