@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20240028_11628167",
+    "slug": "truc-tiep-khoi-minh-fc-vs-tan-hai-anh-fc-giai-bong-da-cong-doan-xa-que-8167",
+    "title": "TRỰC TIẾP: KHỞI MINH FC -vs- TÂN HẢI ANH FC GIẢI BÓNG ĐÁ CỘNG ĐOÀN XA QUÊ MẸ VÔ NHIỄM HAI GIÁP 2026 ⏰ 30.11.2026 ️ SÂN BÓNG THÀNH CÔNG, HÀ NỘI | Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê (Full Trọn Bộ 1:18:08)",
+    "description": "TRỰC TIẾP: KHỞI MINH FC -vs- TÂN HẢI ANH FC GIẢI BÓNG ĐÁ CỘNG ĐOÀN XA QUÊ MẸ VÔ NHIỄM HAI GIÁP 2026 ⏰ 30.11.2026 ️ SÂN BÓNG THÀNH CÔNG, HÀ NỘI",
+    "thumbnail": "/api/thumbnail/2024002811628167",
+    "coverImage": "/api/thumbnail/2024002811628167",
+    "channelName": "Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-20240028_11628167",
+        "seriesId": "series-long-20240028_11628167",
+        "partNumber": 1,
+        "title": "TRỰC TIẾP: KHỞI MINH FC -vs- TÂN HẢI ANH FC GIẢI BÓNG ĐÁ CỘNG ĐOÀN XA QUÊ MẸ VÔ NHIỄM HAI GIÁP 2026 ⏰ 30.11.2026 ️ SÂN BÓNG THÀNH CÔNG, HÀ NỘI | Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê (Full Trọn Bộ 1:18:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2024002811628167",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2024002811628167&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:18:08",
+        "thumbnail": "/api/thumbnail/2024002811628167",
+        "viewsCount": 28389,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-12554294_22706679",
     "slug": "review-phim-ke-thu-tron-bo-co-gai-dang-thuong-ban-hang-rong-de-kiem-ti-6679",
     "title": "REVIEW PHIM KẺ THÙ.TRỌN BỘ Cô gái đáng thương bán hàng rong để kiếm tiền để chữa bệnh cho cô em gái bé nhỏ của mình | AĐG TV2 (Full Trọn Bộ 2:25:40)",
