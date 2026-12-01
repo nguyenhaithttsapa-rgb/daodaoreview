@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13546699_70043199",
+    "slug": "pham-nhan-tu-tien-bat-dau-tu-mot-tap-dich-o-phong-dan-duoc-phe-bo-lqt--3199",
+    "title": "Phàm Nhân Tu Tiên: Bắt Đầu Từ Một Tạp Dịch Ở Phòng Đan Dược Phế Bỏ | LQT YI (Full Trọn Bộ 11:58:06)",
+    "description": "Phàm Nhân Tu Tiên: Bắt Đầu Từ Một Tạp Dịch Ở Phòng Đan Dược Phế Bỏ",
+    "thumbnail": "/api/thumbnail/1354669970043199",
+    "coverImage": "/api/thumbnail/1354669970043199",
+    "channelName": "LQT YI",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-13546699_70043199",
+        "seriesId": "series-long-13546699_70043199",
+        "partNumber": 1,
+        "title": "Phàm Nhân Tu Tiên: Bắt Đầu Từ Một Tạp Dịch Ở Phòng Đan Dược Phế Bỏ | LQT YI (Full Trọn Bộ 11:58:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1354669970043199",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1354669970043199&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:58:06",
+        "thumbnail": "/api/thumbnail/1354669970043199",
+        "viewsCount": 78000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-11624264_76448263",
     "slug": "phan-1-2-phe-vat-ngu-hanh-linh-can-co-duoc-tu-bao-bon-co-bien-phe-dan--8263",
     "title": "Phần 1-2| Phế Vật Ngũ Hành Linh Căn Có Được Tụ Bảo Bồn Có Biến Phế đan thành bảo Đan | Kaylin (Full Trọn Bộ 4:07:45)",
