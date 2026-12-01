@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19308027_94232387",
+    "slug": "review-phim-tron-bo-full-phim-vita-media-review-phim-hay-full-tron-bo--2387",
+    "title": "Review phim trọn bộ (full phim) | Vita Media Review Phim Hay (Full Trọn Bộ 1:22:41)",
+    "description": "Review phim trọn bộ (full phim)",
+    "thumbnail": "/api/thumbnail/1930802794232387",
+    "coverImage": "/api/thumbnail/1930802794232387",
+    "channelName": "Vita Media Review Phim Hay",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-01",
+    "episodes": [
+      {
+        "id": "ep-long-19308027_94232387",
+        "seriesId": "series-long-19308027_94232387",
+        "partNumber": 1,
+        "title": "Review phim trọn bộ (full phim) | Vita Media Review Phim Hay (Full Trọn Bộ 1:22:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1930802794232387",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1930802794232387&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:22:41",
+        "thumbnail": "/api/thumbnail/1930802794232387",
+        "viewsCount": 258000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-11828609_93726224",
     "slug": "van-dap-phat-phap-ky-166-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chie-6224",
     "title": "Vấn Đáp Phật Pháp Kỳ 166, TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 1:22:05)",
