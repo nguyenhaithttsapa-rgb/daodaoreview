@@ -1,5 +1,140 @@
 [
   {
+    "id": "series-long-13851404_80046544",
+    "slug": "tien-nghich-tap-131-den-tap-132-vu-tru-hoat-hinh-3d-tq-full-tron-bo-34-6544",
+    "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+    "description": "Tiên Nghịch - Tập 131 đến Tập 132",
+    "thumbnail": "/api/thumbnail/1385140480046544",
+    "coverImage": "/api/thumbnail/1385140480046544",
+    "channelName": "Vũ Trụ 3D Tiên Nghịch Siêu Nét #261",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 8,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-14729826_70368401",
+        "seriesId": "series-long-13851404_80046544",
+        "partNumber": 1,
+        "title": "Tiên Nghịch - Tập 11,12,13,14,15 Thuyết Minh 4K FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 1:18:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472982670368401",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472982670368401&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:18:39",
+        "thumbnail": "/api/thumbnail/1472982670368401",
+        "viewsCount": 29997,
+        "publishedAt": "2026-10-09"
+      },
+      {
+        "id": "ep-long-10945313_35861710",
+        "seriesId": "series-long-13851404_80046544",
+        "partNumber": 2,
+        "title": "Tiên Nghịch - Tập 16,17,18,19,20 Thuyết Minh 4K FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 1:22:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1094531335861710",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1094531335861710&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:55",
+        "thumbnail": "/api/thumbnail/1094531335861710",
+        "viewsCount": 22000,
+        "publishedAt": "2026-10-31"
+      },
+      {
+        "id": "ep-long-19344260_74034591",
+        "seriesId": "series-long-13851404_80046544",
+        "partNumber": 3,
+        "title": "Tiên Nghịch - Tập 26,27,28,29,30 Thuyết Minh 4K FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 1:17:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1934426074034591",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1934426074034591&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:17:13",
+        "thumbnail": "/api/thumbnail/1934426074034591",
+        "viewsCount": 51650,
+        "publishedAt": "2026-10-09"
+      },
+      {
+        "id": "ep-long-66495078_3355658",
+        "seriesId": "series-long-13851404_80046544",
+        "partNumber": 4,
+        "title": "Tiên Nghịch - Tập 101 đến Tập 111 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 3:13:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=664950783355658",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D664950783355658&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:13:20",
+        "thumbnail": "/api/thumbnail/664950783355658",
+        "viewsCount": 323000,
+        "publishedAt": "2026-10-24"
+      },
+      {
+        "id": "ep-long-17747663_76531415",
+        "seriesId": "series-long-13851404_80046544",
+        "partNumber": 5,
+        "title": "Tiên Nghịch - Tập 117 đến Tập 120 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 1:12:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1774766376531415",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1774766376531415&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:12:14",
+        "thumbnail": "/api/thumbnail/1774766376531415",
+        "viewsCount": 24000,
+        "publishedAt": "2026-10-24"
+      },
+      {
+        "id": "ep-long-12365146_31935051",
+        "seriesId": "series-long-13851404_80046544",
+        "partNumber": 6,
+        "title": "Tiên Nghịch - Tập 126 đến Tập 130 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 1:30:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1236514631935051",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1236514631935051&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:30:43",
+        "thumbnail": "/api/thumbnail/1236514631935051",
+        "viewsCount": 176000,
+        "publishedAt": "2026-10-31"
+      },
+      {
+        "id": "ep-long-13851404_80046544",
+        "seriesId": "series-long-13851404_80046544",
+        "partNumber": 7,
+        "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1385140480046544",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1385140480046544&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:25",
+        "thumbnail": "/api/thumbnail/1385140480046544",
+        "viewsCount": 44000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17102115_97025896",
+        "seriesId": "series-long-13851404_80046544",
+        "partNumber": 8,
+        "title": "Tiên Nghịch - Tập 134 đến Tập 135 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1710211597025896",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1710211597025896&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:12",
+        "thumbnail": "/api/thumbnail/1710211597025896",
+        "viewsCount": 436000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-16789393_87241457",
     "slug": "phan-5-xuyen-thanh-lao-to-gia-toc-suy-tan-xuat-quan-kich-hoat-he-thong-1457",
     "title": "Phần 5 | Xuyên Thành Lão Tổ Gia Tộc Suy Tàn, Xuất Quan Kích Hoạt Hệ Thống Vạn Giới Đế Tộc | Melanie (Full Trọn Bộ 2:59:25)",
@@ -14515,9 +14650,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-14729826_70368401",
@@ -14604,9 +14739,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-17102115_97025896",
+        "id": "ep-long-13851404_80046544",
         "seriesId": "series-long-17102115_97025896",
         "partNumber": 7,
+        "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1385140480046544",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1385140480046544&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:25",
+        "thumbnail": "/api/thumbnail/1385140480046544",
+        "viewsCount": 44000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17102115_97025896",
+        "seriesId": "series-long-17102115_97025896",
+        "partNumber": 8,
         "title": "Tiên Nghịch - Tập 134 đến Tập 135 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:12)",
         "originalUrl": "https://www.facebook.com/watch/?v=1710211597025896",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1710211597025896&show_text=0&autoplay=0",
@@ -240559,9 +240708,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-14729826_70368401",
@@ -240648,9 +240797,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-17102115_97025896",
+        "id": "ep-long-13851404_80046544",
         "seriesId": "series-long-10945313_35861710",
         "partNumber": 7,
+        "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1385140480046544",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1385140480046544&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:25",
+        "thumbnail": "/api/thumbnail/1385140480046544",
+        "viewsCount": 44000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17102115_97025896",
+        "seriesId": "series-long-10945313_35861710",
+        "partNumber": 8,
         "title": "Tiên Nghịch - Tập 134 đến Tập 135 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:12)",
         "originalUrl": "https://www.facebook.com/watch/?v=1710211597025896",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1710211597025896&show_text=0&autoplay=0",
@@ -242184,9 +242347,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-14729826_70368401",
@@ -242273,9 +242436,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-17102115_97025896",
+        "id": "ep-long-13851404_80046544",
         "seriesId": "series-long-12365146_31935051",
         "partNumber": 7,
+        "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1385140480046544",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1385140480046544&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:25",
+        "thumbnail": "/api/thumbnail/1385140480046544",
+        "viewsCount": 44000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17102115_97025896",
+        "seriesId": "series-long-12365146_31935051",
+        "partNumber": 8,
         "title": "Tiên Nghịch - Tập 134 đến Tập 135 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:12)",
         "originalUrl": "https://www.facebook.com/watch/?v=1710211597025896",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1710211597025896&show_text=0&autoplay=0",
@@ -248144,9 +248321,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-14729826_70368401",
@@ -248233,9 +248410,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-17102115_97025896",
+        "id": "ep-long-13851404_80046544",
         "seriesId": "series-long-66495078_3355658",
         "partNumber": 7,
+        "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1385140480046544",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1385140480046544&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:25",
+        "thumbnail": "/api/thumbnail/1385140480046544",
+        "viewsCount": 44000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17102115_97025896",
+        "seriesId": "series-long-66495078_3355658",
+        "partNumber": 8,
         "title": "Tiên Nghịch - Tập 134 đến Tập 135 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:12)",
         "originalUrl": "https://www.facebook.com/watch/?v=1710211597025896",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1710211597025896&show_text=0&autoplay=0",
@@ -248265,9 +248456,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-14729826_70368401",
@@ -248354,9 +248545,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-17102115_97025896",
+        "id": "ep-long-13851404_80046544",
         "seriesId": "series-long-17747663_76531415",
         "partNumber": 7,
+        "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1385140480046544",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1385140480046544&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:25",
+        "thumbnail": "/api/thumbnail/1385140480046544",
+        "viewsCount": 44000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17102115_97025896",
+        "seriesId": "series-long-17747663_76531415",
+        "partNumber": 8,
         "title": "Tiên Nghịch - Tập 134 đến Tập 135 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:12)",
         "originalUrl": "https://www.facebook.com/watch/?v=1710211597025896",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1710211597025896&show_text=0&autoplay=0",
@@ -295136,9 +295341,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-14729826_70368401",
@@ -295225,9 +295430,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-17102115_97025896",
+        "id": "ep-long-13851404_80046544",
         "seriesId": "series-long-14729826_70368401",
         "partNumber": 7,
+        "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1385140480046544",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1385140480046544&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:25",
+        "thumbnail": "/api/thumbnail/1385140480046544",
+        "viewsCount": 44000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17102115_97025896",
+        "seriesId": "series-long-14729826_70368401",
+        "partNumber": 8,
         "title": "Tiên Nghịch - Tập 134 đến Tập 135 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:12)",
         "originalUrl": "https://www.facebook.com/watch/?v=1710211597025896",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1710211597025896&show_text=0&autoplay=0",
@@ -295730,9 +295949,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-14729826_70368401",
@@ -295819,9 +296038,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-17102115_97025896",
+        "id": "ep-long-13851404_80046544",
         "seriesId": "series-long-19344260_74034591",
         "partNumber": 7,
+        "title": "Tiên Nghịch - Tập 131 đến Tập 132 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1385140480046544",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1385140480046544&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "34:25",
+        "thumbnail": "/api/thumbnail/1385140480046544",
+        "viewsCount": 44000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17102115_97025896",
+        "seriesId": "series-long-19344260_74034591",
+        "partNumber": 8,
         "title": "Tiên Nghịch - Tập 134 đến Tập 135 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 34:12)",
         "originalUrl": "https://www.facebook.com/watch/?v=1710211597025896",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1710211597025896&show_text=0&autoplay=0",
