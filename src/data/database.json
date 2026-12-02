@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11468819_87814214",
+    "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-tieu-de-4214",
+    "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà Tiêu đề: Bị Triệu Hồi Thành Bộ Xương Cấp 1 Yếu Nhất, Tôi Tiến Hóa Thành Chúa Tế Vong Bảo Vệ Nữ Thân Linh | Văn Quang (Full Trọn Bộ 3:05:24)",
+    "description": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà Tiêu đề: Bị Triệu Hồi Thành Bộ Xương Cấp 1 Yếu Nhất, Tôi Tiến Hóa Thành Chúa Tế Vong Bảo Vệ Nữ Thân Linh Video được tạo bằng AI với...",
+    "thumbnail": "/api/thumbnail/1146881987814214",
+    "coverImage": "/api/thumbnail/1146881987814214",
+    "channelName": "Phim Hay Cho Mọi Nhà",
+    "genres": [
+      "Trọn Bộ Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-11468819_87814214",
+        "seriesId": "series-long-11468819_87814214",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà Tiêu đề: Bị Triệu Hồi Thành Bộ Xương Cấp 1 Yếu Nhất, Tôi Tiến Hóa Thành Chúa Tế Vong Bảo Vệ Nữ Thân Linh | Văn Quang (Full Trọn Bộ 3:05:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1146881987814214",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146881987814214&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:05:24",
+        "thumbnail": "/api/thumbnail/1146881987814214",
+        "viewsCount": 33721,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-16246230_72279499",
     "slug": "xuyen-khong-thanh-thieu-chu-giang-gia-ta-co-he-thong-van-boi-phan-hoi--9499",
     "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Jade (Full Trọn Bộ 4:29:31)",
