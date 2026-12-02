@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-48981123_73754860",
+    "slug": "meomeo-audio-full-ban-cung-ban-cua-toi-la-tong-tai-si-tinh-follow-kenh-4860",
+    "title": "[MEOMEO AUDIO - FULL] Bạn Cùng Bàn Của Tôi Là Tổng Tài Si Tình Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 32:10)",
+    "description": "[MEOMEO AUDIO - FULL] Bạn Cùng Bàn Của Tôi Là Tổng Tài Si Tình Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! ...",
+    "thumbnail": "/api/thumbnail/4898112373754860",
+    "coverImage": "/api/thumbnail/4898112373754860",
+    "channelName": "MeoMeo thích nghe truyện",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-48981123_73754860",
+        "seriesId": "series-long-48981123_73754860",
+        "partNumber": 1,
+        "title": "[MEOMEO AUDIO - FULL] Bạn Cùng Bàn Của Tôi Là Tổng Tài Si Tình Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 32:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4898112373754860",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4898112373754860&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "32:10",
+        "thumbnail": "/api/thumbnail/4898112373754860",
+        "viewsCount": 100000,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-10457450_94039319",
     "slug": "1-6-trieu-luot-xem-24k-cam-xuc-review-phim-ke-bat-tu-tron-bo-dan-gai-x-9319",
     "title": "1,6 triệu lượt xem · 24K cảm xúc | REVIEW PHIM : KẺ BẤT TỬ.TRỌN BỘ Đàn gái xông vào muốn hủy hôn nào ngờ người cô muốn hủy lại chính là kẻ mạnh nhất từ trước tới nay | AĐG Review (Full Trọn Bộ 2:32:26)",
