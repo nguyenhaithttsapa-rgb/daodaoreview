@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-11150762_18037973",
+    "slug": "phan-24-thai-huyen-thai-chau-truyen-ao-mua-canh-doi-che-phu-toan-than--7973",
+    "title": "Phần 24 | Thái Huyền Thai Châu Truyện ️ Áo Mưa Cánh Dơi Che Phủ Toàn Thân Chắn Nước, Chống thấm, Dày Dặn Dễ Dàng Sử Dụng Điện Thoại Dùng Cho Xe Đạp Và Xe Máy : | Ông Chú Nghiện Phim AI (Full Trọn Bộ 2:09:07)",
+    "description": "Phần 24 | Thái Huyền Thai Châu Truyện ️ Áo Mưa Cánh Dơi Che Phủ Toàn Thân Chắn Nước, Chống thấm, Dày Dặn Dễ Dàng Sử Dụng Điện Thoại Dùng Cho Xe Đạp Và Xe Máy :",
+    "thumbnail": "/api/thumbnail/1115076218037973",
+    "coverImage": "/api/thumbnail/1115076218037973",
+    "channelName": "Linh Anh Phim Hay",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-11349792_05791099",
+        "seriesId": "series-long-11150762_18037973",
+        "partNumber": 1,
+        "title": "Phần 16 | Thái Huyền Thai Châu Truyện ️ Set 3 Bánh Xà Phòng Tắm 100g KHÔNG PHỤ GIA HOÀN TOÀN TỰ NHIÊN từ mỡ bò giúp Giảm Mụn Lưng, Dưỡng Ẩm phù hợp cả gia đình : | Cày Nát Phim AI (Full Trọn Bộ 2:50:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1134979205791099",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1134979205791099&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:50:40",
+        "thumbnail": "/api/thumbnail/1134979205791099",
+        "viewsCount": 25821,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-11150762_18037973",
+        "seriesId": "series-long-11150762_18037973",
+        "partNumber": 2,
+        "title": "Phần 24 | Thái Huyền Thai Châu Truyện ️ Áo Mưa Cánh Dơi Che Phủ Toàn Thân Chắn Nước, Chống thấm, Dày Dặn Dễ Dàng Sử Dụng Điện Thoại Dùng Cho Xe Đạp Và Xe Máy : | Ông Chú Nghiện Phim AI (Full Trọn Bộ 2:09:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1115076218037973",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1115076218037973&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:09:07",
+        "thumbnail": "/api/thumbnail/1115076218037973",
+        "viewsCount": 47942,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-18505954_42638519",
+        "seriesId": "series-long-11150762_18037973",
+        "partNumber": 3,
+        "title": "Phần 26 | Thái Huyền Thai Châu Truyện ️ [MÀU MỚI] Áo Hai Dây Nữ Ôm Body Phối Viền Màu Chất Thun Mịn Co Giãn 4 Chiều Mềm Mịn Tôn Dáng : | Cày Nát Phim AI (Full Trọn Bộ 2:24:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1850595442638519",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1850595442638519&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:24:16",
+        "thumbnail": "/api/thumbnail/1850595442638519",
+        "viewsCount": 31123,
+        "publishedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-16997689_65206497",
     "slug": "phan-4-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-6497",
     "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:17:47)",
@@ -55543,9 +55608,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-11349792_05791099",
@@ -55562,9 +55627,23 @@
         "publishedAt": "2026-11-27"
       },
       {
-        "id": "ep-long-18505954_42638519",
+        "id": "ep-long-11150762_18037973",
         "seriesId": "series-long-11349792_05791099",
         "partNumber": 2,
+        "title": "Phần 24 | Thái Huyền Thai Châu Truyện ️ Áo Mưa Cánh Dơi Che Phủ Toàn Thân Chắn Nước, Chống thấm, Dày Dặn Dễ Dàng Sử Dụng Điện Thoại Dùng Cho Xe Đạp Và Xe Máy : | Ông Chú Nghiện Phim AI (Full Trọn Bộ 2:09:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1115076218037973",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1115076218037973&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:09:07",
+        "thumbnail": "/api/thumbnail/1115076218037973",
+        "viewsCount": 47942,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-18505954_42638519",
+        "seriesId": "series-long-11349792_05791099",
+        "partNumber": 3,
         "title": "Phần 26 | Thái Huyền Thai Châu Truyện ️ [MÀU MỚI] Áo Hai Dây Nữ Ôm Body Phối Viền Màu Chất Thun Mịn Co Giãn 4 Chiều Mềm Mịn Tôn Dáng : | Cày Nát Phim AI (Full Trọn Bộ 2:24:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1850595442638519",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1850595442638519&show_text=0&autoplay=0",
@@ -115723,9 +115802,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-11349792_05791099",
@@ -115742,9 +115821,23 @@
         "publishedAt": "2026-11-27"
       },
       {
-        "id": "ep-long-18505954_42638519",
+        "id": "ep-long-11150762_18037973",
         "seriesId": "series-long-18505954_42638519",
         "partNumber": 2,
+        "title": "Phần 24 | Thái Huyền Thai Châu Truyện ️ Áo Mưa Cánh Dơi Che Phủ Toàn Thân Chắn Nước, Chống thấm, Dày Dặn Dễ Dàng Sử Dụng Điện Thoại Dùng Cho Xe Đạp Và Xe Máy : | Ông Chú Nghiện Phim AI (Full Trọn Bộ 2:09:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1115076218037973",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1115076218037973&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:09:07",
+        "thumbnail": "/api/thumbnail/1115076218037973",
+        "viewsCount": 47942,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-18505954_42638519",
+        "seriesId": "series-long-18505954_42638519",
+        "partNumber": 3,
         "title": "Phần 26 | Thái Huyền Thai Châu Truyện ️ [MÀU MỚI] Áo Hai Dây Nữ Ôm Body Phối Viền Màu Chất Thun Mịn Co Giãn 4 Chiều Mềm Mịn Tôn Dáng : | Cày Nát Phim AI (Full Trọn Bộ 2:24:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1850595442638519",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1850595442638519&show_text=0&autoplay=0",
