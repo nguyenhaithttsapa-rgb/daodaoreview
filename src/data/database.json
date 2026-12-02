@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-50560616_2648191",
+    "slug": "review-phim-dai-ty-xuat-son-tron-bo-su-ty-do-kiep-lai-khien-ca-tong-mo-8191",
+    "title": "REVIEW PHIM : ĐẠI TỶ XUẤT SƠN.TRỌN BỘ Sư tỷ độ kiếp lại khiến cả tông môn khiếp sợ thì ra thân phận thực sự của cô là. | AĐG Review (Full Trọn Bộ 1:23:38)",
+    "description": "REVIEW PHIM : ĐẠI TỶ XUẤT SƠN.TRỌN BỘ Sư tỷ độ kiếp lại khiến cả tông môn khiếp sợ thì ra thân phận thực sự của cô là.",
+    "thumbnail": "/api/thumbnail/505606162648191",
+    "coverImage": "/api/thumbnail/505606162648191",
+    "channelName": "Đô Thị Thần Y Xuất Sơn",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-50560616_2648191",
+        "seriesId": "series-long-50560616_2648191",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : ĐẠI TỶ XUẤT SƠN.TRỌN BỘ Sư tỷ độ kiếp lại khiến cả tông môn khiếp sợ thì ra thân phận thực sự của cô là. | AĐG Review (Full Trọn Bộ 1:23:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=505606162648191",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D505606162648191&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:23:38",
+        "thumbnail": "/api/thumbnail/505606162648191",
+        "viewsCount": 247000,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-25292452_62707123_3",
     "slug": "vu-dong-can-khon-phan-6-tap-6-7-ban-dep-thuyet-minh-khong-so-vo-full-t-1233",
     "title": "Vũ Động Càn Khôn (Phần 6) - Tập 6, 7 (Bản đẹp) Thuyết minh | Không Sợ Vợ (Full Trọn Bộ 40:47)",
