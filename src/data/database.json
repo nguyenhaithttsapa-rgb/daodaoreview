@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16246230_72279499",
+    "slug": "xuyen-khong-thanh-thieu-chu-giang-gia-ta-co-he-thong-van-boi-phan-hoi--9499",
+    "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Jade (Full Trọn Bộ 4:29:31)",
+    "description": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế...",
+    "thumbnail": "/api/thumbnail/1624623072279499",
+    "coverImage": "/api/thumbnail/1624623072279499",
+    "channelName": "Manhwa247",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-16246230_72279499",
+        "seriesId": "series-long-16246230_72279499",
+        "partNumber": 1,
+        "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Jade (Full Trọn Bộ 4:29:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1624623072279499",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1624623072279499&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:29:31",
+        "thumbnail": "/api/thumbnail/1624623072279499",
+        "viewsCount": 55473,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-11525262_63824075",
     "slug": "mua-15-y-nu-phong-hoa-luu-day-bac-cuong-tron-bo-khan-giay-ve-sinh-treo-4075",
     "title": "mùa 15 y nữ phong hoa lưu đày bắc cương trọn bộ Khăn giấy vệ sinh treo tường Tiểu Hạ TopGia 1000 tờ làm từ bột gỗ thiên nhiên, an toàn, 6 bịch hoặc 10 bịch | Tổng Hợp Phim Ngắn (Full Trọn Bộ 1:51:14)",
