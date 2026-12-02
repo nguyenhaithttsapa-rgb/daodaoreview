@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16337025_38305906",
+    "slug": "dau-pha-thuong-khung-tap-200-218-thuyet-minh-moi-nhat-full-4k-dau-pha--5906",
+    "title": "Đấu Phá Thương Khung Tập 200 - 218 Thuyết Minh Mới Nhất Full 4K | Đấu Phá Thương Khung - Hoạt Hình 3D (Full Trọn Bộ 5:10:51)",
+    "description": "Đấu Phá Thương Khung Tập 200 - 218 Thuyết Minh Mới Nhất Full 4K",
+    "thumbnail": "/api/thumbnail/1633702538305906",
+    "coverImage": "/api/thumbnail/1633702538305906",
+    "channelName": "Đấu Phá Thương Khung - Hoạt Hình 3D",
+    "genres": [
+      "Donghua Đấu Khí",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-16337025_38305906",
+        "seriesId": "series-long-16337025_38305906",
+        "partNumber": 1,
+        "title": "Đấu Phá Thương Khung Tập 200 - 218 Thuyết Minh Mới Nhất Full 4K | Đấu Phá Thương Khung - Hoạt Hình 3D (Full Trọn Bộ 5:10:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1633702538305906",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1633702538305906&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:10:51",
+        "thumbnail": "/api/thumbnail/1633702538305906",
+        "viewsCount": 32000,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-17770155_70457344",
     "slug": "tap-4-phim-hay-tron-bo-cuu-long-doat-dich-phim-thuyet-minh-moi-nhat-ph-7344",
     "title": "Tập 4: Phim hay trọn bộ Cửu long đoạt đích, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Cửu Hoàng Tử Thất Thế, Hệ Thống Biến Đồ Giả Thành Thật Giúp Hắn Dựng Thế Lực | Linh Linh (Full Trọn Bộ 30:00)",
