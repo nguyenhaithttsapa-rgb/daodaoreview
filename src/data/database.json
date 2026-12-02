@@ -1,5 +1,93 @@
 [
   {
+    "id": "series-long-58449881_7648490",
+    "slug": "vinh-sinh-tap-13-14-thuyet-minh-full-hd-phim-hoat-hinh-3d-hay-khong-so-8490",
+    "title": "Vĩnh Sinh - Tập 13 - 14 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 39:30)",
+    "description": "Vĩnh Sinh - Tập 13 - 14 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay",
+    "thumbnail": "/api/thumbnail/584498817648490",
+    "coverImage": "/api/thumbnail/584498817648490",
+    "channelName": "Hoạt Hình 3D Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-58449881_7648490",
+        "seriesId": "series-long-58449881_7648490",
+        "partNumber": 1,
+        "title": "Vĩnh Sinh - Tập 13 - 14 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 39:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=584498817648490",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D584498817648490&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:30",
+        "thumbnail": "/api/thumbnail/584498817648490",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-11655667_78484866",
+        "seriesId": "series-long-58449881_7648490",
+        "partNumber": 2,
+        "title": "Vĩnh Sinh - Tập 27 +28 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 31:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1165566778484866",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1165566778484866&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "31:26",
+        "thumbnail": "/api/thumbnail/1165566778484866",
+        "viewsCount": 41178,
+        "publishedAt": "2026-10-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11701709_58926968",
+    "slug": "dau-pha-thuong-khung-phan-5-6-tap-190-200-thuyet-minh-full-4k-dau-pha--6968",
+    "title": "Đấu Phá Thương Khung Phần 5-6 Tập 190 - 200 Thuyết Minh Full 4K | Đấu Phá Thương Khung (Full Trọn Bộ 2:41:58)",
+    "description": "Đấu Phá Thương Khung Phần 5-6 Tập 190 - 200 Thuyết Minh Full 4K",
+    "thumbnail": "/api/thumbnail/1170170958926968",
+    "coverImage": "/api/thumbnail/1170170958926968",
+    "channelName": "Hoạt Hình 3D Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-11701709_58926968",
+        "seriesId": "series-long-11701709_58926968",
+        "partNumber": 1,
+        "title": "Đấu Phá Thương Khung Phần 5-6 Tập 190 - 200 Thuyết Minh Full 4K | Đấu Phá Thương Khung (Full Trọn Bộ 2:41:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1170170958926968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170170958926968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:41:58",
+        "thumbnail": "/api/thumbnail/1170170958926968",
+        "viewsCount": 35342,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-89724717_42826479",
     "slug": "su-huynh-a-su-huynh-tap-13-chuong-61-65-chuan-audio-nghe-truyen-chuan--6479",
     "title": "Sư Huynh À Sư Huynh Tập 13 : Chương 61 - 65 | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 1:13:36)",
@@ -281135,14 +281223,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-03",
+    "updatedAt": "2026-12-02",
     "episodes": [
+      {
+        "id": "ep-long-58449881_7648490",
+        "seriesId": "series-long-11655667_78484866",
+        "partNumber": 1,
+        "title": "Vĩnh Sinh - Tập 13 - 14 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 39:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=584498817648490",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D584498817648490&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:30",
+        "thumbnail": "/api/thumbnail/584498817648490",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-02"
+      },
       {
         "id": "ep-long-11655667_78484866",
         "seriesId": "series-long-11655667_78484866",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Vĩnh Sinh - Tập 27 +28 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 31:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1165566778484866",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1165566778484866&show_text=0&autoplay=0",
@@ -281295,7 +281397,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-65637954_6880468",
