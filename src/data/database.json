@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-30360518_53393557",
+    "slug": "em-moi-ban-hang-moi-nguoi-ung-ho-em-1-click-nhe-full-tron-bo-black-myt-3557",
+    "title": " Em mới bán hàng mọi người ủng hộ em 1 Click nhé  Full Trọn Bộ | Black Myth Wukong - Hành Trình Hắc Ám Tây Du | Rồng Con Vietsub | Darryl (Full Trọn Bộ 1:30:13)",
+    "description": " Em mới bán hàng mọi người ủng hộ em 1 Click nhé  Full Trọn Bộ | Black Myth Wukong - Hành Trình Hắc Ám Tây Du | Rồng Con Vietsub",
+    "thumbnail": "/api/thumbnail/3036051853393557",
+    "coverImage": "/api/thumbnail/3036051853393557",
+    "channelName": "Darryl",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-30360518_53393557",
+        "seriesId": "series-long-30360518_53393557",
+        "partNumber": 1,
+        "title": " Em mới bán hàng mọi người ủng hộ em 1 Click nhé  Full Trọn Bộ | Black Myth Wukong - Hành Trình Hắc Ám Tây Du | Rồng Con Vietsub | Darryl (Full Trọn Bộ 1:30:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3036051853393557",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3036051853393557&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:30:13",
+        "thumbnail": "/api/thumbnail/3036051853393557",
+        "viewsCount": 47801,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-19276557_21533506",
     "slug": "full-tron-bo-mua-1-toi-nhin-thay-tuoi-tho-con-lai-cua-moi-nguoi-chuc-c-3506",
     "title": "《Full Trọn Bộ - Mùa 1》Tôi Nhìn Thấy Tuổi Thọ Còn Lại Của Mỗi Người Chúc cả nhà xem phim vui vẻ! | Hột Xoàn Săn Phim (Full Trọn Bộ 2:32:02)",
