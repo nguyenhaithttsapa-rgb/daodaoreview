@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11396237_25185045",
+    "slug": "phim-hay-tron-bo-canh-cua-moi-phim-thuyet-minh-moi-nhat-phim-ai-me-phi-5045",
+    "title": "Phim hay trọn bộ Cánh cửa mới , phim thuyết minh mới nhất, phim AI | Mê phim trung (Full Trọn Bộ 1:43:00)",
+    "description": "Phim hay trọn bộ Cánh cửa mới , phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/1139623725185045",
+    "coverImage": "/api/thumbnail/1139623725185045",
+    "channelName": "PHIM TRUNG VIP",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-11396237_25185045",
+        "seriesId": "series-long-11396237_25185045",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Cánh cửa mới , phim thuyết minh mới nhất, phim AI | Mê phim trung (Full Trọn Bộ 1:43:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1139623725185045",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1139623725185045&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:43:00",
+        "thumbnail": "/api/thumbnail/1139623725185045",
+        "viewsCount": 20387,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-30958680_47283334",
     "slug": "phan-5-xuyen-thanh-lao-to-gia-toc-suy-tan-xuat-quan-ta-kich-hoat-he-th-3334",
     "title": "Phần 5 | Xuyên Thành Lão Tổ Gia Tộc Suy Tàn, Xuất Quan Ta Kích Hoạt Hệ Thống Vạn Giới Đế Tộc. | Olwen (Full Trọn Bộ 3:04:58)",
