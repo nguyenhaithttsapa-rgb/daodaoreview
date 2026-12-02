@@ -1,5 +1,135 @@
 [
   {
+    "id": "series-long-45387543_13060458",
+    "slug": "ky-an-thanh-trieu-tap-8-phim-pha-an-co-trang-trung-quoc-hay-nhat-phim--0458",
+    "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Túi xách nữ đeo chéo | Top Những Thước Phim Ngôn Tình (Full Trọn Bộ 2:40:22)",
+    "description": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Túi xách nữ đeo chéo",
+    "thumbnail": "/api/thumbnail/4538754313060458",
+    "coverImage": "/api/thumbnail/4538754313060458",
+    "channelName": "Nghiện Phim Trung - Cổ Trang",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-92204781_7509294",
+        "seriesId": "series-long-45387543_13060458",
+        "partNumber": 1,
+        "title": "Kỳ Án Thanh Triều - Tập 3 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Combo nước tẩy trang | Nghiện Phim Mỗi Ngày (Full Trọn Bộ 2:42:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=922047817509294",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D922047817509294&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:42:12",
+        "thumbnail": "/api/thumbnail/922047817509294",
+        "viewsCount": 18468,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-45387543_13060458",
+        "seriesId": "series-long-45387543_13060458",
+        "partNumber": 2,
+        "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Túi xách nữ đeo chéo | Top Những Thước Phim Ngôn Tình (Full Trọn Bộ 2:40:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4538754313060458",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4538754313060458&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:40:22",
+        "thumbnail": "/api/thumbnail/4538754313060458",
+        "viewsCount": 50906,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-19142365_89552060",
+        "seriesId": "series-long-45387543_13060458",
+        "partNumber": 3,
+        "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Bộ yếm voan xinh | List phim hay cuối ngày (Full Trọn Bộ 2:40:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1914236589552060",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914236589552060&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:40:22",
+        "thumbnail": "/api/thumbnail/1914236589552060",
+        "viewsCount": 27661,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "series-long-19142365_89552060",
+    "slug": "ky-an-thanh-trieu-tap-8-phim-pha-an-co-trang-trung-quoc-hay-nhat-phim--2060",
+    "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Bộ yếm voan xinh | List phim hay cuối ngày (Full Trọn Bộ 2:40:22)",
+    "description": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Bộ yếm voan xinh",
+    "thumbnail": "/api/thumbnail/1914236589552060",
+    "coverImage": "/api/thumbnail/1914236589552060",
+    "channelName": "Nghiện Phim Trung - Cổ Trang",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-92204781_7509294",
+        "seriesId": "series-long-19142365_89552060",
+        "partNumber": 1,
+        "title": "Kỳ Án Thanh Triều - Tập 3 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Combo nước tẩy trang | Nghiện Phim Mỗi Ngày (Full Trọn Bộ 2:42:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=922047817509294",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D922047817509294&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:42:12",
+        "thumbnail": "/api/thumbnail/922047817509294",
+        "viewsCount": 18468,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-45387543_13060458",
+        "seriesId": "series-long-19142365_89552060",
+        "partNumber": 2,
+        "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Túi xách nữ đeo chéo | Top Những Thước Phim Ngôn Tình (Full Trọn Bộ 2:40:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4538754313060458",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4538754313060458&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:40:22",
+        "thumbnail": "/api/thumbnail/4538754313060458",
+        "viewsCount": 50906,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-19142365_89552060",
+        "seriesId": "series-long-19142365_89552060",
+        "partNumber": 3,
+        "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Bộ yếm voan xinh | List phim hay cuối ngày (Full Trọn Bộ 2:40:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1914236589552060",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914236589552060&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:40:22",
+        "thumbnail": "/api/thumbnail/1914236589552060",
+        "viewsCount": 27661,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-12625694_49419319",
     "slug": "tro-tan-cuu-chau-mua-32-tro-tan-cuu-chau-ta-xuyen-khong-ve-co-dai-dung-9319",
     "title": "Tro tàn cửu châu mùa 32 Tro Tàn Cửu Châu Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn | Mê phim AI (Full Trọn Bộ 2:10:18)",
@@ -123129,9 +123259,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-92204781_7509294",
@@ -123146,6 +123276,34 @@
         "thumbnail": "/api/thumbnail/922047817509294",
         "viewsCount": 18468,
         "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-45387543_13060458",
+        "seriesId": "series-long-92204781_7509294",
+        "partNumber": 2,
+        "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Túi xách nữ đeo chéo | Top Những Thước Phim Ngôn Tình (Full Trọn Bộ 2:40:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4538754313060458",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4538754313060458&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:40:22",
+        "thumbnail": "/api/thumbnail/4538754313060458",
+        "viewsCount": 50906,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-19142365_89552060",
+        "seriesId": "series-long-92204781_7509294",
+        "partNumber": 3,
+        "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Bộ yếm voan xinh | List phim hay cuối ngày (Full Trọn Bộ 2:40:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1914236589552060",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914236589552060&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:40:22",
+        "thumbnail": "/api/thumbnail/1914236589552060",
+        "viewsCount": 27661,
+        "publishedAt": "2026-12-02"
       }
     ]
   },
