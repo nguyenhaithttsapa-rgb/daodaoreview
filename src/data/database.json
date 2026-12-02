@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-41024203_53378477",
+    "slug": "review-phim-lang-nghe-suy-nghi-tron-bo-adg-review-full-tron-bo-2-08-31-8477",
+    "title": "REVIEW PHIM : LẮNG NGHE SUY NGHĨ.TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:08:31)",
+    "description": "REVIEW PHIM : LẮNG NGHE SUY NGHĨ.TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/4102420353378477",
+    "coverImage": "/api/thumbnail/4102420353378477",
+    "channelName": "Vũ Trụ 3D Hoàn Mỹ Trọn Bộ 3D #132.2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-41024203_53378477",
+        "seriesId": "series-long-41024203_53378477",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : LẮNG NGHE SUY NGHĨ.TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:08:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4102420353378477",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4102420353378477&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:08:31",
+        "thumbnail": "/api/thumbnail/4102420353378477",
+        "viewsCount": 4800,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-45387543_13060458",
     "slug": "ky-an-thanh-trieu-tap-8-phim-pha-an-co-trang-trung-quoc-hay-nhat-phim--0458",
     "title": "Kỳ Án Thanh Triều - Tập 8 Phim Phá Án Cổ Trang Trung Quốc Hay Nhất - Phim Bộ Trung Quốc Lồng Tiếng Túi xách nữ đeo chéo | Top Những Thước Phim Ngôn Tình (Full Trọn Bộ 2:40:22)",
