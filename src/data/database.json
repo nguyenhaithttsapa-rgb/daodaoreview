@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14444409_47819120",
+    "slug": "tien-nghich-tap-100-120-thuyet-minh-moi-nhat-full-4k-khong-quang-cao-t-9120",
+    "title": "Tiên Nghịch Tập 100 - 120 Thuyết Minh Mới Nhất Full 4K - Không Quảng Cáo | Tiên Nghịch - Hoạt Hình 3D Thuyết Minh 4K (Full Trọn Bộ 5:44:07)",
+    "description": "Tiên Nghịch Tập 100 - 120 Thuyết Minh Mới Nhất Full 4K - Không Quảng Cáo",
+    "thumbnail": "/api/thumbnail/1444440947819120",
+    "coverImage": "/api/thumbnail/1444440947819120",
+    "channelName": "Hoạt Hình 3D thuyết minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-14444409_47819120",
+        "seriesId": "series-long-14444409_47819120",
+        "partNumber": 1,
+        "title": "Tiên Nghịch Tập 100 - 120 Thuyết Minh Mới Nhất Full 4K - Không Quảng Cáo | Tiên Nghịch - Hoạt Hình 3D Thuyết Minh 4K (Full Trọn Bộ 5:44:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1444440947819120",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1444440947819120&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:44:07",
+        "thumbnail": "/api/thumbnail/1444440947819120",
+        "viewsCount": 64000,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-15773124_26697908",
     "slug": "ban-full-toan-cau-hoa-thu-toi-tro-thanh-nguoi-manh-nhat-dau-goi-royal--7908",
     "title": "Bản Full : Toàn Cầu Hoá Thú, Tôi Trở Thành Người Mạnh Nhất Dầu gội Royal Men ️ Mọi người cho em xin 1 click ủng hộ ạ, em cám ơn nhiều lắm | Review Phim 3D Hoạt Hình (Full Trọn Bộ 57:47)",
