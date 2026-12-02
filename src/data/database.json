@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-91706334_2629264",
+    "slug": "phim-top-viet-kenh-giai-tri-hang-dau-luon-cap-nhap-nhung-bo-phim-hay-n-9264",
+    "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:24)",
+    "description": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng,...",
+    "thumbnail": "/api/thumbnail/917063342629264",
+    "coverImage": "/api/thumbnail/917063342629264",
+    "channelName": "THTV - Truyền Hình TOP VIỆT",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-91706334_2629264",
+        "seriesId": "series-long-91706334_2629264",
+        "partNumber": 1,
+        "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=917063342629264",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D917063342629264&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:24",
+        "thumbnail": "/api/thumbnail/917063342629264",
+        "viewsCount": 24966,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-11325436_62752606",
     "slug": "phim-hay-tron-bo-ke-vo-on-phim-thuyet-minh-moi-nhat-phim-ai-hoi-quan-p-2606",
     "title": "Phim hay trọn bộ Kẻ vô ơn, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 44:50)",
