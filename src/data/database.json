@@ -1,5 +1,93 @@
 [
   {
+    "id": "series-long-97501629_5069214",
+    "slug": "phan-2-xuyen-khong-thanh-phe-vat-lot-xac-thanh-dai-tuong-quet-sach-van-9214",
+    "title": "Phần 2 | Xuyên Không Thành Phế Vật, Lột Xác Thành Đại Tướng Quét Sạch Vạn Quân | Hà Nhân Xuyên Không Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB mới Hà Nhân Xuyên Không nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 1:00:22)",
+    "description": "Phần 2 | Xuyên Không Thành Phế Vật, Lột Xác Thành Đại Tướng Quét Sạch Vạn Quân | Hà Nhân Xuyên Không Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có...",
+    "thumbnail": "/api/thumbnail/975016295069214",
+    "coverImage": "/api/thumbnail/975016295069214",
+    "channelName": "Hồ Thị Kim",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-21771115_43102923",
+        "seriesId": "series-long-97501629_5069214",
+        "partNumber": 1,
+        "title": "Phần 1 | Xuyên Không Thành Phế Vật, Lột Xác Thành Đại Tướng Quét Sạch Vạn Quân | Hà Nhân Xuyên Không Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB mới Hà Nhân Xuyên Không nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 59:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2177111543102923",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2177111543102923&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "59:37",
+        "thumbnail": "/api/thumbnail/2177111543102923",
+        "viewsCount": 10000,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-97501629_5069214",
+        "seriesId": "series-long-97501629_5069214",
+        "partNumber": 2,
+        "title": "Phần 2 | Xuyên Không Thành Phế Vật, Lột Xác Thành Đại Tướng Quét Sạch Vạn Quân | Hà Nhân Xuyên Không Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB mới Hà Nhân Xuyên Không nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 1:00:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=975016295069214",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D975016295069214&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:22",
+        "thumbnail": "/api/thumbnail/975016295069214",
+        "viewsCount": 3000,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11698571_29026667",
+    "slug": "phan-4-xuyen-khong-thanh-tap-dich-phe-vat-kich-hoat-he-thong-trau-ngua-6667",
+    "title": "PHẦN 4 | XUYÊN KHÔNG THÀNH TẠP DỊCH PHẾ VẬT, KÍCH HOẠT HỆ THỐNG TRÂU NGỰA, TỪ KẺ HẦU HẠ ĐẾN VÔ ĐỊCH ️ Máy massage mắt túi khí EYECARE, máy mát xa mắt giảm mỏi và quầng thâm có Bluetooth : | Cuồng Phim Ai (Full Trọn Bộ 1:22:45)",
+    "description": "PHẦN 4 | XUYÊN KHÔNG THÀNH TẠP DỊCH PHẾ VẬT, KÍCH HOẠT HỆ THỐNG TRÂU NGỰA, TỪ KẺ HẦU HẠ ĐẾN VÔ ĐỊCH ️ Máy massage mắt túi khí EYECARE, máy mát xa mắt giảm mỏi và quầng thâm có Bluetooth :...",
+    "thumbnail": "/api/thumbnail/1169857129026667",
+    "coverImage": "/api/thumbnail/1169857129026667",
+    "channelName": "Hồ Thị Kim",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-11698571_29026667",
+        "seriesId": "series-long-11698571_29026667",
+        "partNumber": 1,
+        "title": "PHẦN 4 | XUYÊN KHÔNG THÀNH TẠP DỊCH PHẾ VẬT, KÍCH HOẠT HỆ THỐNG TRÂU NGỰA, TỪ KẺ HẦU HẠ ĐẾN VÔ ĐỊCH ️ Máy massage mắt túi khí EYECARE, máy mát xa mắt giảm mỏi và quầng thâm có Bluetooth : | Cuồng Phim Ai (Full Trọn Bộ 1:22:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1169857129026667",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169857129026667&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:45",
+        "thumbnail": "/api/thumbnail/1169857129026667",
+        "viewsCount": 41319,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-28576794_39191207_7",
     "slug": "mua-20-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-gi-2077",
     "title": "Mùa 20 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? Giới Thiệu: Tại Man Hoang Giới, linh căn chính là thước đo của mọi quyền lực. Không có linh căn đồng nghĩa với việc cả đời phải làm phàm nhân, vô duyên với con đường tiên đạo. Hàn Phàm - đệ tử tạp dịch thấp kém nhất của Lưu Ly Kiếm Tông, mang một thân phận bi đát: không linh căn, không bối cảnh, bị khinh rẻ đến mức một bữa cơm no cũng là điều xa xỉ. Tưởng chừng cả đời này chỉ có thể sống leo lắt như loài kiến hôi trong bùn lầy, thế nhưng bước ngoặt định mệnh đã ập đến. Trong một lần lên núi chặt trúc, Hàn Phàm vô tình nhặt được \"Phù Tiên\" - một thanh tàn kiếm rỉ sét. Kể từ giây phút đó, bánh răng vận mệnh bắt đầu xoay chuyển, cuộc đời của kẻ tạp dịch phế vật chính thức được viết lại! | Trạm Tu Tiên Review (Full Trọn Bộ 2:04:42)",
@@ -118915,9 +119003,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-02",
     "episodes": [
       {
         "id": "ep-long-21771115_43102923",
@@ -118932,6 +119020,20 @@
         "thumbnail": "/api/thumbnail/2177111543102923",
         "viewsCount": 10000,
         "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-97501629_5069214",
+        "seriesId": "series-long-21771115_43102923",
+        "partNumber": 2,
+        "title": "Phần 2 | Xuyên Không Thành Phế Vật, Lột Xác Thành Đại Tướng Quét Sạch Vạn Quân | Hà Nhân Xuyên Không Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB mới Hà Nhân Xuyên Không nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 1:00:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=975016295069214",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D975016295069214&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:22",
+        "thumbnail": "/api/thumbnail/975016295069214",
+        "viewsCount": 3000,
+        "publishedAt": "2026-12-02"
       }
     ]
   },
