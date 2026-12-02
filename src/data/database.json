@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-10457450_94039319",
+    "slug": "1-6-trieu-luot-xem-24k-cam-xuc-review-phim-ke-bat-tu-tron-bo-dan-gai-x-9319",
+    "title": "1,6 triệu lượt xem · 24K cảm xúc | REVIEW PHIM : KẺ BẤT TỬ.TRỌN BỘ Đàn gái xông vào muốn hủy hôn nào ngờ người cô muốn hủy lại chính là kẻ mạnh nhất từ trước tới nay | AĐG Review (Full Trọn Bộ 2:32:26)",
+    "description": "REVIEW PHIM : KẺ BẤT TỬ.TRỌN BỘ Đàn gái xông vào muốn hủy hôn nào ngờ người cô muốn hủy lại chính là kẻ mạnh nhất từ trước tới nay",
+    "thumbnail": "/api/thumbnail/1045745094039319",
+    "coverImage": "/api/thumbnail/1045745094039319",
+    "channelName": "AĐG Review",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-10457450_94039319",
+        "seriesId": "series-long-10457450_94039319",
+        "partNumber": 1,
+        "title": "1,6 triệu lượt xem · 24K cảm xúc | REVIEW PHIM : KẺ BẤT TỬ.TRỌN BỘ Đàn gái xông vào muốn hủy hôn nào ngờ người cô muốn hủy lại chính là kẻ mạnh nhất từ trước tới nay | AĐG Review (Full Trọn Bộ 2:32:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1045745094039319",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1045745094039319&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:32:26",
+        "thumbnail": "/api/thumbnail/1045745094039319",
+        "viewsCount": 732000,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "series-long-24076956_86859674_5",
+    "slug": "review-phim-lang-nghe-bao-quan-tron-bo-adg-review-full-tron-bo-1-57-56-6745",
+    "title": "REVIEW PHIM : LẮNG NGHE BẠO QUÂN.TRỌN BỘ | AĐG Review (Full Trọn Bộ 1:57:56)",
+    "description": "REVIEW PHIM : LẮNG NGHE BẠO QUÂN.TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/24076956868596745",
+    "coverImage": "/api/thumbnail/24076956868596745",
+    "channelName": "AĐG Review",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-24076956_86859674_5",
+        "seriesId": "series-long-24076956_86859674_5",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : LẮNG NGHE BẠO QUÂN.TRỌN BỘ | AĐG Review (Full Trọn Bộ 1:57:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=24076956868596745",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D24076956868596745&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:57:56",
+        "thumbnail": "/api/thumbnail/24076956868596745",
+        "viewsCount": 1700,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-19185919_89583984",
     "slug": "xuyen-khong-thanh-thieu-chu-giang-gia-ta-co-he-thong-van-boi-phan-hoi--3984",
     "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Bridget (Full Trọn Bộ 4:29:31)",
