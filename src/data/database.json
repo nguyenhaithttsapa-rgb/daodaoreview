@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19185919_89583984",
+    "slug": "xuyen-khong-thanh-thieu-chu-giang-gia-ta-co-he-thong-van-boi-phan-hoi--3984",
+    "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Bridget (Full Trọn Bộ 4:29:31)",
+    "description": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước...",
+    "thumbnail": "/api/thumbnail/1918591989583984",
+    "coverImage": "/api/thumbnail/1918591989583984",
+    "channelName": "Lười Quá",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-19185919_89583984",
+        "seriesId": "series-long-19185919_89583984",
+        "partNumber": 1,
+        "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Bridget (Full Trọn Bộ 4:29:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1918591989583984",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1918591989583984&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:29:31",
+        "thumbnail": "/api/thumbnail/1918591989583984",
+        "viewsCount": 44040,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-11396237_25185045",
     "slug": "phim-hay-tron-bo-canh-cua-moi-phim-thuyet-minh-moi-nhat-phim-ai-me-phi-5045",
     "title": "Phim hay trọn bộ Cánh cửa mới , phim thuyết minh mới nhất, phim AI | Mê phim trung (Full Trọn Bộ 1:43:00)",
