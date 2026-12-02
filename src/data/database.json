@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15516857_02862147",
+    "slug": "review-phim-tron-bo-full-phim-tong-tai-gap-lai-moi-tinh-cu-8-nam-dut-b-2147",
+    "title": "Review phim trọn bộ (full phim) - Tổng tài gặp lại mối tình cũ 8 năm đứt bỏ nhưng trong lòng vẫn không quên được nữ bác sĩ | ASH OP (Full Trọn Bộ 2:36:11)",
+    "description": "Review phim trọn bộ (full phim) - Tổng tài gặp lại mối tình cũ 8 năm đứt bỏ nhưng trong lòng vẫn không quên được nữ bác sĩ",
+    "thumbnail": "/api/thumbnail/1551685702862147",
+    "coverImage": "/api/thumbnail/1551685702862147",
+    "channelName": "Review Màn Bạc",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-02",
+    "episodes": [
+      {
+        "id": "ep-long-15516857_02862147",
+        "seriesId": "series-long-15516857_02862147",
+        "partNumber": 1,
+        "title": "Review phim trọn bộ (full phim) - Tổng tài gặp lại mối tình cũ 8 năm đứt bỏ nhưng trong lòng vẫn không quên được nữ bác sĩ | ASH OP (Full Trọn Bộ 2:36:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1551685702862147",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1551685702862147&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:36:11",
+        "thumbnail": "/api/thumbnail/1551685702862147",
+        "viewsCount": 120000,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-22287824_01373209",
     "slug": "link-shopee-dem-nguoc-toi-tet-cung-nhung-item-cuc-chat-tu-fm-phien-liv-3209",
     "title": "Link Shopee: Đếm ngược tới Tết cùng những item cực chất từ FM! ⏳ Phiên live giới thiệu trọn bộ sưu tập Tết mới nhất, độc đáo nhất! | FM STYLE - Thời Trang Việt (Full Trọn Bộ 1:00:22)",
