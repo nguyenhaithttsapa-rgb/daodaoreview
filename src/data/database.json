@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14162564_93772276",
+    "slug": "tom-tat-100-ngay-lam-tyrannosaurus-rex-sinh-ton-sieu-kho-trong-the-isl-2276",
+    "title": "Tóm Tắt 100 Ngày Làm Tyrannosaurus Rex Sinh Tồn Siêu Khó Trong The Isle!! © Bản quyền thuộc về Kuro Gaming | Trạm Trầm Cảm The Isle - Tốp Cơm VN (Full Trọn Bộ 38:29)",
+    "description": "Tóm Tắt 100 Ngày Làm Tyrannosaurus Rex Sinh Tồn Siêu Khó Trong The Isle!! © Bản quyền thuộc về Kuro Gaming",
+    "thumbnail": "/api/thumbnail/1416256493772276",
+    "coverImage": "/api/thumbnail/1416256493772276",
+    "channelName": "Trạm Trầm Cảm The Isle - Tốp Cơm VN",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-03",
+    "episodes": [
+      {
+        "id": "ep-long-14162564_93772276",
+        "seriesId": "series-long-14162564_93772276",
+        "partNumber": 1,
+        "title": "Tóm Tắt 100 Ngày Làm Tyrannosaurus Rex Sinh Tồn Siêu Khó Trong The Isle!! © Bản quyền thuộc về Kuro Gaming | Trạm Trầm Cảm The Isle - Tốp Cơm VN (Full Trọn Bộ 38:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1416256493772276",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416256493772276&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "38:29",
+        "thumbnail": "/api/thumbnail/1416256493772276",
+        "viewsCount": 3000,
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "series-long-16018901_08622524",
     "slug": "full-tron-bo-tong-tai-bat-ngo-duoc-cau-be-thien-tai-goi-la-bo-bap-tv-f-2524",
     "title": "Full Trộn Bộ - Tổng Tài bất ngờ được cậu bé Thiên tài gọi là Bố | Bắp TV (Full Trọn Bộ 50:59)",
