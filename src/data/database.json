@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-93019786_8437992",
+    "slug": "full-tron-bo-thieu-chu-that-lac-cuoi-vui-moi-ngay-m9-full-tron-bo-1-52-7992",
+    "title": "FULL trọn bộ- THIẾU CHỦ THẤT LẠC | Cười Vui Mỗi Ngày M9 (Full Trọn Bộ 1:52:32)",
+    "description": "FULL trọn bộ- THIẾU CHỦ THẤT LẠC",
+    "thumbnail": "/api/thumbnail/930197868437992",
+    "coverImage": "/api/thumbnail/930197868437992",
+    "channelName": "Lạc Lạc Audio",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-03",
+    "episodes": [
+      {
+        "id": "ep-long-93019786_8437992",
+        "seriesId": "series-long-93019786_8437992",
+        "partNumber": 1,
+        "title": "FULL trọn bộ- THIẾU CHỦ THẤT LẠC | Cười Vui Mỗi Ngày M9 (Full Trọn Bộ 1:52:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=930197868437992",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D930197868437992&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:52:32",
+        "thumbnail": "/api/thumbnail/930197868437992",
+        "viewsCount": 51672,
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "series-long-22909530_28113186",
     "slug": "tap-2-phim-hay-tron-bo-3-nam-pha-cuc-phim-thuyet-minh-moi-nhat-phim-ai-3186",
     "title": "Tập 2: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Phim hay trọn bộ 87 (Full Trọn Bộ 31:04)",
