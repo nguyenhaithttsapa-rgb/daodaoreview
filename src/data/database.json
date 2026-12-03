@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-45268063_90900347",
+    "slug": "phim-hay-tron-bo-canh-cua-moi-phim-thuyet-minh-moi-nhat-phim-ai-thuy-l-0347",
+    "title": "Phim hay trọn bộ Cánh cửa mới , phim thuyết minh mới nhất, phim AI | Thùy Link (Full Trọn Bộ 1:43:00)",
+    "description": "Phim hay trọn bộ Cánh cửa mới , phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/4526806390900347",
+    "coverImage": "/api/thumbnail/4526806390900347",
+    "channelName": "Coi TV Review Phim",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-03",
+    "episodes": [
+      {
+        "id": "ep-long-45268063_90900347",
+        "seriesId": "series-long-45268063_90900347",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Cánh cửa mới , phim thuyết minh mới nhất, phim AI | Thùy Link (Full Trọn Bộ 1:43:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4526806390900347",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4526806390900347&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:43:00",
+        "thumbnail": "/api/thumbnail/4526806390900347",
+        "viewsCount": 57611,
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "series-long-14162564_93772276",
     "slug": "tom-tat-100-ngay-lam-tyrannosaurus-rex-sinh-ton-sieu-kho-trong-the-isl-2276",
     "title": "Tóm Tắt 100 Ngày Làm Tyrannosaurus Rex Sinh Tồn Siêu Khó Trong The Isle!! © Bản quyền thuộc về Kuro Gaming | Trạm Trầm Cảm The Isle - Tốp Cơm VN (Full Trọn Bộ 38:29)",
