@@ -1,5 +1,116 @@
 [
   {
+    "id": "series-long-15562278_44803168",
+    "slug": "phim-top-viet-kenh-giai-tri-hang-dau-luon-cap-nhap-nhung-bo-phim-hay-n-3168",
+    "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:20)",
+    "description": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng,...",
+    "thumbnail": "/api/thumbnail/1556227844803168",
+    "coverImage": "/api/thumbnail/1556227844803168",
+    "channelName": "PHIM TOP VIỆT",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-03",
+    "episodes": [
+      {
+        "id": "ep-long-15562278_44803168",
+        "seriesId": "series-long-15562278_44803168",
+        "partNumber": 1,
+        "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1556227844803168",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1556227844803168&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:20",
+        "thumbnail": "/api/thumbnail/1556227844803168",
+        "viewsCount": 50857,
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "series-long-50750190_1449454",
+    "slug": "phong-bao-vu-htv7-tap-6-tran-vy-dinh-phim-top-viet-thtv-truyen-hinh-to-9454",
+    "title": "PHONG BẠO VŨ HTV7 - TẬP 6 | TRẦN VỸ ĐÌNH | PHIM TOP VIỆT | THTV - TRUYỀN HÌNH TOP VIỆT PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 39:56)",
+    "description": "PHONG BẠO VŨ HTV7 - TẬP 6 | TRẦN VỸ ĐÌNH | PHIM TOP VIỆT | THTV - TRUYỀN HÌNH TOP VIỆT PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán...",
+    "thumbnail": "/api/thumbnail/507501901449454",
+    "coverImage": "/api/thumbnail/507501901449454",
+    "channelName": "PHIM TOP VIỆT",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-03",
+    "episodes": [
+      {
+        "id": "ep-long-50750190_1449454",
+        "seriesId": "series-long-50750190_1449454",
+        "partNumber": 1,
+        "title": "PHONG BẠO VŨ HTV7 - TẬP 6 | TRẦN VỸ ĐÌNH | PHIM TOP VIỆT | THTV - TRUYỀN HÌNH TOP VIỆT PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 39:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=507501901449454",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D507501901449454&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:56",
+        "thumbnail": "/api/thumbnail/507501901449454",
+        "viewsCount": 23081,
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "series-long-12099064_96544137",
+    "slug": "phim-top-viet-kenh-giai-tri-hang-dau-luon-cap-nhap-nhung-bo-phim-hay-n-4137",
+    "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:22)",
+    "description": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng,...",
+    "thumbnail": "/api/thumbnail/1209906496544137",
+    "coverImage": "/api/thumbnail/1209906496544137",
+    "channelName": "PHIM TOP VIỆT",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-03",
+    "episodes": [
+      {
+        "id": "ep-long-12099064_96544137",
+        "seriesId": "series-long-12099064_96544137",
+        "partNumber": 1,
+        "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1209906496544137",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1209906496544137&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:22",
+        "thumbnail": "/api/thumbnail/1209906496544137",
+        "viewsCount": 42722,
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "series-long-11446109_08184100",
     "slug": "uu-dai-hap-dan-giam-den-500-000d-cho-don-mua-3-4-den-mua-10-den-giam-d-4100",
     "title": "Ưu đãi hấp dẫn: giảm đến 500.000đ cho đơn mua 3–4 đèn, mua 10 đèn giảm đến 18%. Quà tặng ngập tràn: tặng 1 bộ dụng cụ lắp đặt khi mua từ 3 đèn, kèm 5 voucher 50.000đ cho đơn từ 1 triệu. ⏰Thời gian: ngày 23/11/2026. Ưu đãi chỉ có trong live, xem live ngay | TP Solar Việt Nam (Full Trọn Bộ 3:38:08)",
