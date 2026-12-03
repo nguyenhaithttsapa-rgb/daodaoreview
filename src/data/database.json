@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-82687326_66544219",
+    "slug": "review-phim-long-linh-cuu-tien-tron-bo-rume-review-phim-full-tron-bo-1-4219",
+    "title": "REVIEW PHIM: LONG LINH CỬU TIÊN [ TRỌN BỘ ] | Rume Review phim (Full Trọn Bộ 1:01:30)",
+    "description": "REVIEW PHIM: LONG LINH CỬU TIÊN [ TRỌN BỘ ]",
+    "thumbnail": "/api/thumbnail/8268732666544219",
+    "coverImage": "/api/thumbnail/8268732666544219",
+    "channelName": "Rume Review phim",
+    "genres": [
+      "Gia Đấu Hào Môn & Tranh Tài",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-03",
+    "episodes": [
+      {
+        "id": "ep-long-82687326_66544219",
+        "seriesId": "series-long-82687326_66544219",
+        "partNumber": 1,
+        "title": "REVIEW PHIM: LONG LINH CỬU TIÊN [ TRỌN BỘ ] | Rume Review phim (Full Trọn Bộ 1:01:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=8268732666544219",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D8268732666544219&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:01:30",
+        "thumbnail": "/api/thumbnail/8268732666544219",
+        "viewsCount": 36241,
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "series-long-14142200_10355413",
     "slug": "12-luot-chia-se-full-tron-bo-mot-doi-khong-dai-du-de-anh-yeu-em-den-ta-5413",
     "title": "12 lượt chia sẻ | [ FULL TRỌN BỘ ] - Một đời không dài, đủ để anh yêu em đến tận cùng | Vita Tomahawk (Full Trọn Bộ 2:13:14)",
