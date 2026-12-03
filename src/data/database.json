@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12628549_38680471",
+    "slug": "truyen-audio-khi-ban-trai-muon-toi-nghi-hoc-de-nuoi-anh-ta-full-tron-b-0471",
+    "title": "**Truyện Audio: Khi Bạn Trai Muốn Tôi Nghỉ Học Để Nuôi Anh Ta FULL Trọn Bộ**  | Thư Quán Audio (Full Trọn Bộ 32:28)",
+    "description": "**Truyện Audio: Khi Bạn Trai Muốn Tôi Nghỉ Học Để Nuôi Anh Ta FULL Trọn Bộ** ...",
+    "thumbnail": "/api/thumbnail/1262854938680471",
+    "coverImage": "/api/thumbnail/1262854938680471",
+    "channelName": "Quán truyện Audio",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-03",
+    "episodes": [
+      {
+        "id": "ep-long-12628549_38680471",
+        "seriesId": "series-long-12628549_38680471",
+        "partNumber": 1,
+        "title": "**Truyện Audio: Khi Bạn Trai Muốn Tôi Nghỉ Học Để Nuôi Anh Ta FULL Trọn Bộ**  | Thư Quán Audio (Full Trọn Bộ 32:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1262854938680471",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1262854938680471&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "32:28",
+        "thumbnail": "/api/thumbnail/1262854938680471",
+        "viewsCount": 24400,
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "series-long-10736598_78475775",
     "slug": "phim-hay-tron-bo-trai-tim-lac-nhip-phim-thuyet-minh-moi-nhat-phim-ai-c-5775",
     "title": "Phim hay trọn bộ Trái tim lạc nhịp, phim thuyết minh mới nhất, phim AI | Cày Phim (Full Trọn Bộ 2:02:10)",
