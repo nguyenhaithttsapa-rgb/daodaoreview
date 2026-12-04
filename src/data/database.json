@@ -1,5 +1,126 @@
 [
   {
+    "id": "series-long-17942744_27931006",
+    "slug": "phan-6-xuyen-khong-den-the-gioi-ma-quai-tro-thanh-dao-si-diet-ma-ha-nh-1006",
+    "title": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 46:47)",
+    "description": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà...",
+    "thumbnail": "/api/thumbnail/1794274427931006",
+    "coverImage": "/api/thumbnail/1794274427931006",
+    "channelName": "Tiên Đế Vô Hạn Tiền Phim Dài #125.5",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 7,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-89081080_7001327",
+        "seriesId": "series-long-17942744_27931006",
+        "partNumber": 1,
+        "title": "Phần 1 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 44:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=890810807001327",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D890810807001327&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "44:49",
+        "thumbnail": "/api/thumbnail/890810807001327",
+        "viewsCount": 41000,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-16619269_21825582",
+        "seriesId": "series-long-17942744_27931006",
+        "partNumber": 2,
+        "title": "Phần 3 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 45:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1661926921825582",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1661926921825582&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:19",
+        "thumbnail": "/api/thumbnail/1661926921825582",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-17942744_27931006",
+        "seriesId": "series-long-17942744_27931006",
+        "partNumber": 3,
+        "title": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 46:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1794274427931006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1794274427931006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:47",
+        "thumbnail": "/api/thumbnail/1794274427931006",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-12246586_63213164",
+        "seriesId": "series-long-17942744_27931006",
+        "partNumber": 4,
+        "title": "Phần 7 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 49:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1224658663213164",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1224658663213164&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "49:05",
+        "thumbnail": "/api/thumbnail/1224658663213164",
+        "viewsCount": 44867,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-15386676_87798440",
+        "seriesId": "series-long-17942744_27931006",
+        "partNumber": 5,
+        "title": "Phần 8 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1538667687798440",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538667687798440&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "43:07",
+        "thumbnail": "/api/thumbnail/1538667687798440",
+        "viewsCount": 21934,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-12138221_57612111",
+        "seriesId": "series-long-17942744_27931006",
+        "partNumber": 6,
+        "title": "Phần 9 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1213822157612111",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1213822157612111&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "43:09",
+        "thumbnail": "/api/thumbnail/1213822157612111",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-16399207_24007134",
+        "seriesId": "series-long-17942744_27931006",
+        "partNumber": 7,
+        "title": "Phần 10 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1639920724007134",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1639920724007134&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "43:17",
+        "thumbnail": "/api/thumbnail/1639920724007134",
+        "viewsCount": 29922,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-22308159_84152229",
     "slug": "phan-11-vo-linh-chung-dao-ai-bao-khong-co-linh-can-thi-khong-the-tu-ti-2229",
     "title": "PHẦN 11: VÔ LINH CHỨNG ĐẠO – AI BẢO KHÔNG CÓ LINH CĂN THÌ KHÔNG THỂ TU TIÊN? 藍 Thiên tài dựa linh căn, hắn dựa độ lì — đánh không lại thì luyện tiếp, luyện chưa đủ thì để thanh kiếm tàn “ăn buffet” thêm một vòng! Bí mật của thanh kiếm tàn dần thức tỉnh, nhân vật chính tiếp tục phá cảnh giới, đấu thiên tài và dùng thực lực trả lời câu hỏi: ai bảo không có linh căn thì không thể tu tiên? ️ Tu tiên, tiên hiệp, huyền huyễn  Kiếm đạo, cơ duyên, nghịch thiên cải mệnh  Kẻ địch đông nhưng kho vả mặt còn rộng hơn  Xem đúng thứ tự để theo dõi trọn bộ! | Rì Viu Phim (Full Trọn Bộ 2:12:27)",
@@ -17307,9 +17428,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-89081080_7001327",
@@ -17340,9 +17461,23 @@
         "publishedAt": "2026-12-02"
       },
       {
-        "id": "ep-long-12246586_63213164",
+        "id": "ep-long-17942744_27931006",
         "seriesId": "series-long-15386676_87798440",
         "partNumber": 3,
+        "title": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 46:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1794274427931006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1794274427931006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:47",
+        "thumbnail": "/api/thumbnail/1794274427931006",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-12246586_63213164",
+        "seriesId": "series-long-15386676_87798440",
+        "partNumber": 4,
         "title": "Phần 7 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 49:05)",
         "originalUrl": "https://www.facebook.com/watch/?v=1224658663213164",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1224658663213164&show_text=0&autoplay=0",
@@ -17356,7 +17491,7 @@
       {
         "id": "ep-long-15386676_87798440",
         "seriesId": "series-long-15386676_87798440",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 8 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1538667687798440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538667687798440&show_text=0&autoplay=0",
@@ -17370,7 +17505,7 @@
       {
         "id": "ep-long-12138221_57612111",
         "seriesId": "series-long-15386676_87798440",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 9 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1213822157612111",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1213822157612111&show_text=0&autoplay=0",
@@ -17384,7 +17519,7 @@
       {
         "id": "ep-long-16399207_24007134",
         "seriesId": "series-long-15386676_87798440",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 10 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:17)",
         "originalUrl": "https://www.facebook.com/watch/?v=1639920724007134",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1639920724007134&show_text=0&autoplay=0",
@@ -23388,9 +23523,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-89081080_7001327",
@@ -23421,9 +23556,23 @@
         "publishedAt": "2026-12-02"
       },
       {
-        "id": "ep-long-12246586_63213164",
+        "id": "ep-long-17942744_27931006",
         "seriesId": "series-long-89081080_7001327",
         "partNumber": 3,
+        "title": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 46:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1794274427931006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1794274427931006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:47",
+        "thumbnail": "/api/thumbnail/1794274427931006",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-12246586_63213164",
+        "seriesId": "series-long-89081080_7001327",
+        "partNumber": 4,
         "title": "Phần 7 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 49:05)",
         "originalUrl": "https://www.facebook.com/watch/?v=1224658663213164",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1224658663213164&show_text=0&autoplay=0",
@@ -23437,7 +23586,7 @@
       {
         "id": "ep-long-15386676_87798440",
         "seriesId": "series-long-89081080_7001327",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 8 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1538667687798440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538667687798440&show_text=0&autoplay=0",
@@ -23451,7 +23600,7 @@
       {
         "id": "ep-long-12138221_57612111",
         "seriesId": "series-long-89081080_7001327",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 9 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1213822157612111",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1213822157612111&show_text=0&autoplay=0",
@@ -23465,7 +23614,7 @@
       {
         "id": "ep-long-16399207_24007134",
         "seriesId": "series-long-89081080_7001327",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 10 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:17)",
         "originalUrl": "https://www.facebook.com/watch/?v=1639920724007134",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1639920724007134&show_text=0&autoplay=0",
@@ -23751,9 +23900,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-89081080_7001327",
@@ -23784,9 +23933,23 @@
         "publishedAt": "2026-12-02"
       },
       {
-        "id": "ep-long-12246586_63213164",
+        "id": "ep-long-17942744_27931006",
         "seriesId": "series-long-16619269_21825582",
         "partNumber": 3,
+        "title": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 46:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1794274427931006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1794274427931006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:47",
+        "thumbnail": "/api/thumbnail/1794274427931006",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-12246586_63213164",
+        "seriesId": "series-long-16619269_21825582",
+        "partNumber": 4,
         "title": "Phần 7 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 49:05)",
         "originalUrl": "https://www.facebook.com/watch/?v=1224658663213164",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1224658663213164&show_text=0&autoplay=0",
@@ -23800,7 +23963,7 @@
       {
         "id": "ep-long-15386676_87798440",
         "seriesId": "series-long-16619269_21825582",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 8 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1538667687798440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538667687798440&show_text=0&autoplay=0",
@@ -23814,7 +23977,7 @@
       {
         "id": "ep-long-12138221_57612111",
         "seriesId": "series-long-16619269_21825582",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 9 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1213822157612111",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1213822157612111&show_text=0&autoplay=0",
@@ -23828,7 +23991,7 @@
       {
         "id": "ep-long-16399207_24007134",
         "seriesId": "series-long-16619269_21825582",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 10 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:17)",
         "originalUrl": "https://www.facebook.com/watch/?v=1639920724007134",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1639920724007134&show_text=0&autoplay=0",
@@ -23858,9 +24021,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-89081080_7001327",
@@ -23891,9 +24054,23 @@
         "publishedAt": "2026-12-02"
       },
       {
-        "id": "ep-long-12246586_63213164",
+        "id": "ep-long-17942744_27931006",
         "seriesId": "series-long-12246586_63213164",
         "partNumber": 3,
+        "title": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 46:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1794274427931006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1794274427931006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:47",
+        "thumbnail": "/api/thumbnail/1794274427931006",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-12246586_63213164",
+        "seriesId": "series-long-12246586_63213164",
+        "partNumber": 4,
         "title": "Phần 7 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 49:05)",
         "originalUrl": "https://www.facebook.com/watch/?v=1224658663213164",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1224658663213164&show_text=0&autoplay=0",
@@ -23907,7 +24084,7 @@
       {
         "id": "ep-long-15386676_87798440",
         "seriesId": "series-long-12246586_63213164",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 8 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1538667687798440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538667687798440&show_text=0&autoplay=0",
@@ -23921,7 +24098,7 @@
       {
         "id": "ep-long-12138221_57612111",
         "seriesId": "series-long-12246586_63213164",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 9 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1213822157612111",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1213822157612111&show_text=0&autoplay=0",
@@ -23935,7 +24112,7 @@
       {
         "id": "ep-long-16399207_24007134",
         "seriesId": "series-long-12246586_63213164",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 10 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:17)",
         "originalUrl": "https://www.facebook.com/watch/?v=1639920724007134",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1639920724007134&show_text=0&autoplay=0",
@@ -23965,9 +24142,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-89081080_7001327",
@@ -23998,9 +24175,23 @@
         "publishedAt": "2026-12-02"
       },
       {
-        "id": "ep-long-12246586_63213164",
+        "id": "ep-long-17942744_27931006",
         "seriesId": "series-long-16399207_24007134",
         "partNumber": 3,
+        "title": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 46:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1794274427931006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1794274427931006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:47",
+        "thumbnail": "/api/thumbnail/1794274427931006",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-12246586_63213164",
+        "seriesId": "series-long-16399207_24007134",
+        "partNumber": 4,
         "title": "Phần 7 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 49:05)",
         "originalUrl": "https://www.facebook.com/watch/?v=1224658663213164",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1224658663213164&show_text=0&autoplay=0",
@@ -24014,7 +24205,7 @@
       {
         "id": "ep-long-15386676_87798440",
         "seriesId": "series-long-16399207_24007134",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 8 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1538667687798440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538667687798440&show_text=0&autoplay=0",
@@ -24028,7 +24219,7 @@
       {
         "id": "ep-long-12138221_57612111",
         "seriesId": "series-long-16399207_24007134",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 9 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1213822157612111",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1213822157612111&show_text=0&autoplay=0",
@@ -24042,7 +24233,7 @@
       {
         "id": "ep-long-16399207_24007134",
         "seriesId": "series-long-16399207_24007134",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 10 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:17)",
         "originalUrl": "https://www.facebook.com/watch/?v=1639920724007134",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1639920724007134&show_text=0&autoplay=0",
@@ -32439,9 +32630,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-89081080_7001327",
@@ -32472,9 +32663,23 @@
         "publishedAt": "2026-12-02"
       },
       {
-        "id": "ep-long-12246586_63213164",
+        "id": "ep-long-17942744_27931006",
         "seriesId": "series-long-12138221_57612111",
         "partNumber": 3,
+        "title": "Phần 6 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 46:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1794274427931006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1794274427931006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:47",
+        "thumbnail": "/api/thumbnail/1794274427931006",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-12246586_63213164",
+        "seriesId": "series-long-12138221_57612111",
+        "partNumber": 4,
         "title": "Phần 7 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 49:05)",
         "originalUrl": "https://www.facebook.com/watch/?v=1224658663213164",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1224658663213164&show_text=0&autoplay=0",
@@ -32488,7 +32693,7 @@
       {
         "id": "ep-long-15386676_87798440",
         "seriesId": "series-long-12138221_57612111",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 8 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1538667687798440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538667687798440&show_text=0&autoplay=0",
@@ -32502,7 +32707,7 @@
       {
         "id": "ep-long-12138221_57612111",
         "seriesId": "series-long-12138221_57612111",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 9 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1213822157612111",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1213822157612111&show_text=0&autoplay=0",
@@ -32516,7 +32721,7 @@
       {
         "id": "ep-long-16399207_24007134",
         "seriesId": "series-long-12138221_57612111",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 10 | Xuyên Không Đến Thế Giới Ma Quái - Trở Thành Đạo Sĩ Diệt Ma | Hà Nhân Vietsub Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB Hà Nhân Vietsub nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 43:17)",
         "originalUrl": "https://www.facebook.com/watch/?v=1639920724007134",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1639920724007134&show_text=0&autoplay=0",
