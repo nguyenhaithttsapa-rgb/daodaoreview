@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17346187_64522927",
+    "slug": "full-bo-ta-tu-luyen-ngan-nam-cung-chi-la-con-ran-nho-moi-nguoi-cho-em--2927",
+    "title": "(Full Bộ) TA TU LUYỆN NGÀN NĂM CŨNG CHỈ LÀ CON RẮN NHỎ  Mọi người cho em xin 1 CLICK em cám ơn nhiều lắm ạ  | Review Phim 3D Hoạt Hình (Full Trọn Bộ 47:47)",
+    "description": "(Full Bộ) TA TU LUYỆN NGÀN NĂM CŨNG CHỈ LÀ CON RẮN NHỎ  Mọi người cho em xin 1 CLICK em cám ơn nhiều lắm ạ  ...",
+    "thumbnail": "/api/thumbnail/1734618764522927",
+    "coverImage": "/api/thumbnail/1734618764522927",
+    "channelName": "Em Bưởi Review Phim Hoạt Hình 3D",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-17346187_64522927",
+        "seriesId": "series-long-17346187_64522927",
+        "partNumber": 1,
+        "title": "(Full Bộ) TA TU LUYỆN NGÀN NĂM CŨNG CHỈ LÀ CON RẮN NHỎ  Mọi người cho em xin 1 CLICK em cám ơn nhiều lắm ạ  | Review Phim 3D Hoạt Hình (Full Trọn Bộ 47:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1734618764522927",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1734618764522927&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "47:47",
+        "thumbnail": "/api/thumbnail/1734618764522927",
+        "viewsCount": 42742,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-29819843_29437304_8",
     "slug": "area-zonal-monthly-prayers-04-12-2026-cop-mckeown-temple-asokwa-kumasi-3048",
     "title": "AREA ZONAL MONTHLY PRAYERS 04.12.2026 | COP McKeown Temple Asokwa Kumasi (Full Trọn Bộ 1:59:38)",
