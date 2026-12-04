@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10273068_26349027",
+    "slug": "tien-nghich-thuyet-minh-tap-51-55-ae-like-va-theo-doi-trang-de-thong-b-9027",
+    "title": "Tiên nghịch - Thuyết minh Tập 51-55 AE like và theo dõi trang để thông báo tập phim mới nhất nhé | Phim 3D trọn bộ (Full Trọn Bộ 1:26:09)",
+    "description": "Tiên nghịch - Thuyết minh Tập 51-55 AE like và theo dõi trang để thông báo tập phim mới nhất nhé",
+    "thumbnail": "/api/thumbnail/1027306826349027",
+    "coverImage": "/api/thumbnail/1027306826349027",
+    "channelName": "Vũ Trụ 3D Tiên Nghịch Marathon #269",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-10273068_26349027",
+        "seriesId": "series-long-10273068_26349027",
+        "partNumber": 1,
+        "title": "Tiên nghịch - Thuyết minh Tập 51-55 AE like và theo dõi trang để thông báo tập phim mới nhất nhé | Phim 3D trọn bộ (Full Trọn Bộ 1:26:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1027306826349027",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1027306826349027&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:26:09",
+        "thumbnail": "/api/thumbnail/1027306826349027",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-16352467_00779339",
     "slug": "full-tron-bo-thanh-nien-xuyen-khong-lam-luc-hoang-tu-kich-hoat-he-thon-9339",
     "title": "[Full trọn bộ] Thanh niên xuyên không làm lục hoàng tử kích hoạt hệ thống | Phim Top Trending (Full Trọn Bộ 2:32:06)",
