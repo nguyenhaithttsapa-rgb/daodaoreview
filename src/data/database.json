@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12661868_68368760",
+    "slug": "review-phim-to-tien-cap-de-tron-bo-anh-chang-xuyen-thoi-gian-tro-thanh-8760",
+    "title": "REVIEW PHIM : TỔ TIÊN CẤP ĐẾ.TRỌN BỘ Anh chàng xuyên thời gian trở thành thủ lĩnh giáo phái và kích hoạt hệ thống của giáo phái Thần, anh đã triệu tập và dẫn mọi người lên đỉnh thiên đàng | AĐG Review (Full Trọn Bộ 2:52:33)",
+    "description": "REVIEW PHIM : TỔ TIÊN CẤP ĐẾ.TRỌN BỘ Anh chàng xuyên thời gian trở thành thủ lĩnh giáo phái và kích hoạt hệ thống của giáo phái Thần, anh đã triệu tập và dẫn mọi người lên đỉnh thiên đàng",
+    "thumbnail": "/api/thumbnail/1266186868368760",
+    "coverImage": "/api/thumbnail/1266186868368760",
+    "channelName": "AĐG Review 1",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-12661868_68368760",
+        "seriesId": "series-long-12661868_68368760",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : TỔ TIÊN CẤP ĐẾ.TRỌN BỘ Anh chàng xuyên thời gian trở thành thủ lĩnh giáo phái và kích hoạt hệ thống của giáo phái Thần, anh đã triệu tập và dẫn mọi người lên đỉnh thiên đàng | AĐG Review (Full Trọn Bộ 2:52:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1266186868368760",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1266186868368760&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:52:33",
+        "thumbnail": "/api/thumbnail/1266186868368760",
+        "viewsCount": 110000,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-17346187_64522927",
     "slug": "full-bo-ta-tu-luyen-ngan-nam-cung-chi-la-con-ran-nho-moi-nguoi-cho-em--2927",
     "title": "(Full Bộ) TA TU LUYỆN NGÀN NĂM CŨNG CHỈ LÀ CON RẮN NHỎ  Mọi người cho em xin 1 CLICK em cám ơn nhiều lắm ạ  | Review Phim 3D Hoạt Hình (Full Trọn Bộ 47:47)",
