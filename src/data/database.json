@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29883030_91511809",
+    "slug": "han-nhan-duoc-he-thong-phan-dien-hon-ca-phan-dien-chi-can-lam-nu-chinh-1809",
+    "title": "Hắn nhận được hệ thống phản diện hơn cả phản diện Chỉ cần làm nữ chính bẽ mặt liền vô địch /Full | Review phim trọn bộ (Full Trọn Bộ 1:04:07)",
+    "description": "Hắn nhận được hệ thống phản diện hơn cả phản diện Chỉ cần làm nữ chính bẽ mặt liền vô địch /Full",
+    "thumbnail": "/api/thumbnail/2988303091511809",
+    "coverImage": "/api/thumbnail/2988303091511809",
+    "channelName": "Cung Nữ Vô Địch Review Phim #219.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-29883030_91511809",
+        "seriesId": "series-long-29883030_91511809",
+        "partNumber": 1,
+        "title": "Hắn nhận được hệ thống phản diện hơn cả phản diện Chỉ cần làm nữ chính bẽ mặt liền vô địch /Full | Review phim trọn bộ (Full Trọn Bộ 1:04:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2988303091511809",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2988303091511809&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:04:07",
+        "thumbnail": "/api/thumbnail/2988303091511809",
+        "viewsCount": 49000,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-11158308_67478710",
     "slug": "phan-28-tro-tan-cuu-chau-ta-xuyen-khong-ve-co-dai-dung-kien-thuc-hien--8710",
     "title": "Phần 28 Tro Tàn Cửu Châu, Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn | Sóc Lục (Full Trọn Bộ 2:04:09)",
