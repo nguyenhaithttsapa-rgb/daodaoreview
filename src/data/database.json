@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16352467_00779339",
+    "slug": "full-tron-bo-thanh-nien-xuyen-khong-lam-luc-hoang-tu-kich-hoat-he-thon-9339",
+    "title": "[Full trọn bộ] Thanh niên xuyên không làm lục hoàng tử kích hoạt hệ thống | Phim Top Trending (Full Trọn Bộ 2:32:06)",
+    "description": "[Full trọn bộ] Thanh niên xuyên không làm lục hoàng tử kích hoạt hệ thống",
+    "thumbnail": "/api/thumbnail/1635246700779339",
+    "coverImage": "/api/thumbnail/1635246700779339",
+    "channelName": "Xuyên Không Hệ Thống Review #187",
+    "genres": [
+      "Xuyên Không",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-16352467_00779339",
+        "seriesId": "series-long-16352467_00779339",
+        "partNumber": 1,
+        "title": "[Full trọn bộ] Thanh niên xuyên không làm lục hoàng tử kích hoạt hệ thống | Phim Top Trending (Full Trọn Bộ 2:32:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1635246700779339",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1635246700779339&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:32:06",
+        "thumbnail": "/api/thumbnail/1635246700779339",
+        "viewsCount": 28549,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-90342726_9098442",
     "slug": "xem-tron-bo-tap-mp4-jackie-west-full-tron-bo-1-12-43-8442",
     "title": "️ Xem trọn bộ tập 藍️.mp4 | Jackie West (Full Trọn Bộ 1:12:43)",
