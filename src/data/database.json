@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-20323862_64092163",
+    "slug": "mang-danh-thieu-gia-phe-vat-nhung-thuc-chat-la-ke-tham-sau-nhat-tron-b-2163",
+    "title": "Mang Danh Thiếu Gia Phế Vật Nhưng Thực Chất Là Kẻ Thâm Sâu Nhất - Trọn Bộ Full SS10 | Chiến Thần Phim (Full Trọn Bộ 6:43:54)",
+    "description": "Mang Danh Thiếu Gia Phế Vật Nhưng Thực Chất Là Kẻ Thâm Sâu Nhất - Trọn Bộ Full SS10",
+    "thumbnail": "/api/thumbnail/2032386264092163",
+    "coverImage": "/api/thumbnail/2032386264092163",
+    "channelName": "Hẻm Phim Donghua",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-20323862_64092163",
+        "seriesId": "series-long-20323862_64092163",
+        "partNumber": 1,
+        "title": "Mang Danh Thiếu Gia Phế Vật Nhưng Thực Chất Là Kẻ Thâm Sâu Nhất - Trọn Bộ Full SS10 | Chiến Thần Phim (Full Trọn Bộ 6:43:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2032386264092163",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2032386264092163&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:43:54",
+        "thumbnail": "/api/thumbnail/2032386264092163",
+        "viewsCount": 54991,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "series-long-21415704_96448176",
+    "slug": "xuyen-khong-thanh-thanh-ky-si-ta-thuc-tinh-quang-chi-tu-suc-manh-nghic-8176",
+    "title": "XUYÊN KHÔNG THÀNH THÁNH KỴ SĨ! TA THỨC TỈNH QUANG CHI TỬ, SỨC MẠNH NGHỊCH THIÊN! | Hẻm Phim Donghua (Full Trọn Bộ 2:05:58)",
+    "description": "XUYÊN KHÔNG THÀNH THÁNH KỴ SĨ! TA THỨC TỈNH QUANG CHI TỬ, SỨC MẠNH NGHỊCH THIÊN!",
+    "thumbnail": "/api/thumbnail/2141570496448176",
+    "coverImage": "/api/thumbnail/2141570496448176",
+    "channelName": "Hẻm Phim Donghua",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-21415704_96448176",
+        "seriesId": "series-long-21415704_96448176",
+        "partNumber": 1,
+        "title": "XUYÊN KHÔNG THÀNH THÁNH KỴ SĨ! TA THỨC TỈNH QUANG CHI TỬ, SỨC MẠNH NGHỊCH THIÊN! | Hẻm Phim Donghua (Full Trọn Bộ 2:05:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2141570496448176",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141570496448176&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:58",
+        "thumbnail": "/api/thumbnail/2141570496448176",
+        "viewsCount": 42290,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-19511510_35580835",
     "slug": "tap-3-phim-hay-tron-bo-quan-huyen-tham-lam-phim-thuyet-minh-moi-nhat-p-0835",
     "title": "Tập 3 : phim hay trọn bộ Quan huyện tham lam, phim thuyết minh mới nhất, phim AI | Linh Linh (Full Trọn Bộ 32:18)",
