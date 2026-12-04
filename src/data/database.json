@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11306282_16218530",
+    "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-8530",
+    "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Bị đày đến Nam Cương nghèo đói, cửu hoàng tử cải cách đất phong xây quân đội hùng mạnh | Edward Jimenez (Full Trọn Bộ 4:10:00)",
+    "description": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Bị đày đến Nam Cương nghèo đói, cửu hoàng tử...",
+    "thumbnail": "/api/thumbnail/1130628216218530",
+    "coverImage": "/api/thumbnail/1130628216218530",
+    "channelName": "Cuồng Phim Ai",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-11306282_16218530",
+        "seriesId": "series-long-11306282_16218530",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Bị đày đến Nam Cương nghèo đói, cửu hoàng tử cải cách đất phong xây quân đội hùng mạnh | Edward Jimenez (Full Trọn Bộ 4:10:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1130628216218530",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1130628216218530&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:10:00",
+        "thumbnail": "/api/thumbnail/1130628216218530",
+        "viewsCount": 33993,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-29463796_15736103",
     "slug": "mua-5-6-tu-bao-tien-bon-tap-linh-can-moi-la-boss-that-su-tommy-pham-fu-6103",
     "title": "Mùa 5,6 | Tụ Bảo Tiên Bồn Tạp Linh Căn Mới Là Boss Thật Sự | Tommy Pham (Full Trọn Bộ 6:21:39)",
