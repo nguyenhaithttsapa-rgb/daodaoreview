@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-88109040_8189419",
+    "slug": "truyen-audio-anh-ngoc-nhung-van-biet-cach-an-sach-em-full-tron-bo-hoa--9419",
+    "title": "Truyện Audio || Anh Ngốc, Nhưng Vẫn Biết Cách Ăn Sạch Em [Full Trọn Bộ] | Hoa Ảnh Các (Full Trọn Bộ 36:24)",
+    "description": "Truyện Audio || Anh Ngốc, Nhưng Vẫn Biết Cách Ăn Sạch Em [Full Trọn Bộ]",
+    "thumbnail": "/api/thumbnail/881090408189419",
+    "coverImage": "/api/thumbnail/881090408189419",
+    "channelName": "Vạn Truyện Audio",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-88109040_8189419",
+        "seriesId": "series-long-88109040_8189419",
+        "partNumber": 1,
+        "title": "Truyện Audio || Anh Ngốc, Nhưng Vẫn Biết Cách Ăn Sạch Em [Full Trọn Bộ] | Hoa Ảnh Các (Full Trọn Bộ 36:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=881090408189419",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D881090408189419&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "36:24",
+        "thumbnail": "/api/thumbnail/881090408189419",
+        "viewsCount": 27504,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-30044071_49901070",
     "slug": "tron-bo-review-phim-ai-trong-sinh-nam-1967-anh-chang-lam-re-nha-ngheo--1070",
     "title": "(Trọn Bộ) Review Phim AI Trọng Sinh Năm 1967, Anh Chàng Làm Rể Nhà Nghèo Rồi Từng Bước Đổi Đời | Màn Ảnh (Full Trọn Bộ 2:15:22)",
