@@ -291,6 +291,8 @@ export default function VideoPlayer({
           key={cleanEmbedUrl}
           src={cleanEmbedUrl}
           title={episode.title}
+          width={isVertical ? 420 : 896}
+          height={isVertical ? 746 : 504}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowFullScreen
           className="absolute top-0 left-0 w-full h-full border-0"

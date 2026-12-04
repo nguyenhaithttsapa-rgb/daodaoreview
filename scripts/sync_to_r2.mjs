@@ -210,21 +210,80 @@ async function main() {
   });
   const compactStr = JSON.stringify(compactList);
 
-  // 3. Build sitemap-slugs.json
+function escapeXml(str) {
+  return String(str || '')
+    .replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/g, '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+function parseDurationToGoogleSeconds(durStr) {
+  if (!durStr) return 1800;
+  const parts = String(durStr).trim().split(':').map(Number);
+  if (parts.some(isNaN)) return 1800;
+  let sec = 1800;
+  if (parts.length === 3) sec = parts[0] * 3600 + parts[1] * 60 + parts[2];
+  else if (parts.length === 2) sec = parts[0] * 60 + parts[1];
+  return Math.min(28800, Math.max(1, sec));
+}
+
+function buildVideoSitemapXml(seriesList) {
+  const baseUrl = 'https://daodaoreview.com';
+  const lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">',
+  ];
+
+  for (const s of seriesList) {
+    if (!s || !s.slug || !s.episodes?.length) continue;
+    const ep = s.episodes[0];
+    if (!ep?.embedUrl) continue;
+
+    const watchUrl = `${baseUrl}/watch/${s.slug}`;
+    const thumbUrl = s.thumbnail?.startsWith('http') ? s.thumbnail : `${baseUrl}${s.thumbnail}`;
+    const rawTitle = (s.title || 'Phim Review 3D').trim().slice(0, 100);
+    const rawDesc = (s.description || s.title || 'Xem trọn bộ phim thuyết minh chất lượng cao tại Dao Dao Review.').trim().slice(0, 2000);
+    const durSec = parseDurationToGoogleSeconds(ep.duration);
+    const pubDate = (ep.publishedAt || s.updatedAt || '2026-10-01').slice(0, 10);
+
+    lines.push('<url>');
+    lines.push(`<loc>${escapeXml(watchUrl)}</loc>`);
+    lines.push('<video:video>');
+    lines.push(`<video:thumbnail_loc>${escapeXml(thumbUrl)}</video:thumbnail_loc>`);
+    lines.push(`<video:title>${escapeXml(rawTitle)}</video:title>`);
+    lines.push(`<video:description>${escapeXml(rawDesc)}</video:description>`);
+    lines.push(`<video:player_loc>${escapeXml(ep.embedUrl)}</video:player_loc>`);
+    lines.push(`<video:duration>${durSec}</video:duration>`);
+    lines.push(`<video:publication_date>${escapeXml(pubDate)}</video:publication_date>`);
+    lines.push('<video:family_friendly>yes</video:family_friendly>');
+    lines.push('</video:video>');
+    lines.push('</url>');
+  }
+
+  lines.push('</urlset>');
+  return lines.join('\n');
+}
+
+  // 3. Build sitemap-slugs.json & video-sitemap.xml
   const sitemapList = allSeries
     .filter((s) => s && s.slug)
     .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
   const sitemapStr = JSON.stringify(sitemapList);
+  const videoSitemapStr = buildVideoSitemapXml(allSeries);
 
   const metaPayloads = [
-    { key: 'data/home-ssr.json', body: homeSsrStr, hash: hashString(homeSsrStr) },
-    { key: 'data/series-compact.json', body: compactStr, hash: hashString(compactStr) },
-    { key: 'data/sitemap-slugs.json', body: sitemapStr, hash: hashString(sitemapStr) },
+    { key: 'data/home-ssr.json', body: homeSsrStr, hash: hashString(homeSsrStr), contentType: 'application/json; charset=utf-8' },
+    { key: 'data/series-compact.json', body: compactStr, hash: hashString(compactStr), contentType: 'application/json; charset=utf-8' },
+    { key: 'data/sitemap-slugs.json', body: sitemapStr, hash: hashString(sitemapStr), contentType: 'application/json; charset=utf-8' },
+    { key: 'data/video-sitemap.xml', body: videoSitemapStr, hash: hashString(videoSitemapStr), contentType: 'application/xml; charset=utf-8' },
   ];
 
   for (const item of metaPayloads) {
     if (manifest.meta[item.key] !== item.hash) {
-      await putObjectR2(item.key, item.body, 'application/json; charset=utf-8', 'public, max-age=30');
+      await putObjectR2(item.key, item.body, item.contentType, 'public, max-age=30');
       manifest.meta[item.key] = item.hash;
       console.log(`✅ Uploaded ${item.key} (${(Buffer.byteLength(item.body) / 1024).toFixed(1)} KB)`);
     } else {
