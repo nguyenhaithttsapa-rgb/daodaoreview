@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-45696380_43318980",
+    "slug": "full-phan-4-nhu-nhu-xuong-nui-van-nhu-nhu-moi-6-tuoi-da-duoc-su-phu-ph-8980",
+    "title": "FULL PHẦN 4 - NHU NHU XUỐNG NÚI Vân Nhu Nhu mới 6 tuổi đã được sư phụ phái xuống núi lịch luyện v... | Erastus (Full Trọn Bộ 2:18:46)",
+    "description": "FULL PHẦN 4 - NHU NHU XUỐNG NÚI Vân Nhu Nhu mới 6 tuổi đã được sư phụ phái xuống núi lịch luyện v...",
+    "thumbnail": "/api/thumbnail/4569638043318980",
+    "coverImage": "/api/thumbnail/4569638043318980",
+    "channelName": "Khế Ước Gia Đấu Review Hay #150.3",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-45696380_43318980",
+        "seriesId": "series-long-45696380_43318980",
+        "partNumber": 1,
+        "title": "FULL PHẦN 4 - NHU NHU XUỐNG NÚI Vân Nhu Nhu mới 6 tuổi đã được sư phụ phái xuống núi lịch luyện v... | Erastus (Full Trọn Bộ 2:18:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4569638043318980",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4569638043318980&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:46",
+        "thumbnail": "/api/thumbnail/4569638043318980",
+        "viewsCount": 27442,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-16395638_14534321",
     "slug": "full-phan-43-vo-linh-chung-dao-han-pham-xoai-da-up-full-tu-phan-1-phan-4321",
     "title": "FULL PHẦN 43 - VÔ LINH CHỨNG ĐẠO – HÀN PHÀM  Xoài đã up FULL từ PHẦN 1 → PHẦN 43 trên Telegra... | Patrick (Full Trọn Bộ 2:14:02)",
