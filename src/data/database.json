@@ -1,5 +1,462 @@
 [
   {
+    "id": "series-long-34951869_50659143",
+    "slug": "phan-7-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-9143",
+    "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+    "description": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba...",
+    "thumbnail": "/api/thumbnail/3495186950659143",
+    "coverImage": "/api/thumbnail/3495186950659143",
+    "channelName": "Kaylin",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 31,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-21111249_96492025",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 1,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Vân Mộng Ly. kỳ (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2111124996492025",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2111124996492025&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/2111124996492025",
+        "viewsCount": 26992,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-11608902_70220045",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 2,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1160890270220045",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1160890270220045&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/1160890270220045",
+        "viewsCount": 52647,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-12632752_86017452",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 3,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1263275286017452",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1263275286017452&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/1263275286017452",
+        "viewsCount": 50862,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-98323861_8170458",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 4,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=983238618170458",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D983238618170458&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/983238618170458",
+        "viewsCount": 50899,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-38036775_59779188",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 5,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Nạp Lan Khanh. khách (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3803677559779188",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3803677559779188&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/3803677559779188",
+        "viewsCount": 25733,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-29772332_10903662_7",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 6,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29772332109036627",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29772332109036627&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/29772332109036627",
+        "viewsCount": 41438,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-22805582_45822503",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 7,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2280558245822503",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2280558245822503&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/2280558245822503",
+        "viewsCount": 52316,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-10924871_43550599",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 8,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1092487143550599",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1092487143550599&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/1092487143550599",
+        "viewsCount": 37517,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-18573030_25688366",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 9,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857303025688366",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857303025688366&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/1857303025688366",
+        "viewsCount": 31403,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-17685837_80829109",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 10,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Xem full tại: | Brylee Edwards (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1768583780829109",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1768583780829109&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/1768583780829109",
+        "viewsCount": 30000,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-16997689_65206497",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 11,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1699768965206497",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1699768965206497&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1699768965206497",
+        "viewsCount": 23791,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-14209075_46341917",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 12,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1420907546341917",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1420907546341917&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1420907546341917",
+        "viewsCount": 57501,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-18313659_74713954",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 13,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Nạp Lan Khanh. khách (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1831365974713954",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1831365974713954&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1831365974713954",
+        "viewsCount": 26022,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-17893804_78997927",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 14,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Liễu Ngưng Tuyết (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1789380478997927",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1789380478997927&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1789380478997927",
+        "viewsCount": 42782,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-99827673_5944091",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 15,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Mộ Dung Tuyết. hồng (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=998276735944091",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D998276735944091&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/998276735944091",
+        "viewsCount": 18621,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-21953090_08037344",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 16,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. | Mơ Review Phim (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2195309008037344",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2195309008037344&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/2195309008037344",
+        "viewsCount": 36419,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-17060931_90471106",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 17,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1706093190471106",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1706093190471106&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1706093190471106",
+        "viewsCount": 39398,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-16410919_24243721",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 18,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Main linh căn kém. Người đời khinh. Main mở hắc động. Hắc động nuốt vạn vật. Nuốt pháp bảo. Nuốt đan dược. Sức mạnh tăng bạo. Kẻ thù kinh hãi. Kẻ thù chết. Tu tiên vô địch. Xem ngay. | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1641091924243721",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1641091924243721&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1641091924243721",
+        "viewsCount": 20000,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-25665470_50499624",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 19,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Nạp Lan Khanh. khách (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2566547050499624",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2566547050499624&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/2566547050499624",
+        "viewsCount": 22460,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-11085307_41956463",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 20,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Tô Uyển Nhi. đồng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108530741956463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108530741956463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1108530741956463",
+        "viewsCount": 31089,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-16643664_51723838",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 21,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Linh Lung. tung (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1664366451723838",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664366451723838&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1664366451723838",
+        "viewsCount": 53754,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-23321142_84026769",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 22,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Bạch Nhược Hy. vọng (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2332114284026769",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2332114284026769&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/2332114284026769",
+        "viewsCount": 19409,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-18701412_61076432",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 23,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Lạc Thanh Y. tá (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1870141261076432",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1870141261076432&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1870141261076432",
+        "viewsCount": 42611,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-11327099_35825311",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 24,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Cố Khuynh Thành. công (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1132709935825311",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1132709935825311&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1132709935825311",
+        "viewsCount": 20908,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-26084039_33008425",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 25,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Liễu Ngưng Tuyết (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2608403933008425",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2608403933008425&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/2608403933008425",
+        "viewsCount": 54768,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-19772969_52946844",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 26,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. Xem full tại: | Brylee Edwards (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1977296952946844",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1977296952946844&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1977296952946844",
+        "viewsCount": 50742,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-34951869_50659143",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 28,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/4597967213855143",
+        "viewsCount": 28119,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-23091513_76595937",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 29,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/2309151376595937",
+        "viewsCount": 54658,
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "id": "ep-long-16690421_71537298",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 30,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/1669042171537298",
+        "viewsCount": 26442,
+        "publishedAt": "2026-11-30"
+      },
+      {
+        "id": "ep-long-11705860_11982724",
+        "seriesId": "series-long-34951869_50659143",
+        "partNumber": 31,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/1170586011982724",
+        "viewsCount": 31992,
+        "publishedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-34663739_73540364",
     "slug": "tap-cuoi-phim-hay-tron-bo-noi-lai-to-duyen-phim-thuyet-minh-moi-nhat-p-0364",
     "title": "Tập cuối : Phim hay trọn bộ Nối lại tơ duyên, phim thuyết minh mới nhất, phim AI | Linh Linh (Full Trọn Bộ 31:35)",
@@ -14554,9 +15011,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -14923,9 +15380,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-16997689_65206497",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-16997689_65206497",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -14939,7 +15410,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-16997689_65206497",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -14953,7 +15424,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-16997689_65206497",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -14967,7 +15438,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-16997689_65206497",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -25005,9 +25476,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -25374,9 +25845,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-21111249_96492025",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-21111249_96492025",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -25390,7 +25875,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-21111249_96492025",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -25404,7 +25889,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-21111249_96492025",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -25418,7 +25903,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-21111249_96492025",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -25900,9 +26385,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -26269,9 +26754,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-11608902_70220045",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-11608902_70220045",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -26285,7 +26784,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-11608902_70220045",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -26299,7 +26798,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-11608902_70220045",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -26313,7 +26812,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-11608902_70220045",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -40138,9 +40637,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -40507,9 +41006,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-45979672_13855143",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-45979672_13855143",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -40523,7 +41036,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-45979672_13855143",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -40537,7 +41050,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-45979672_13855143",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -40551,7 +41064,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-45979672_13855143",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -40581,9 +41094,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -40950,9 +41463,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-12632752_86017452",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-12632752_86017452",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -40966,7 +41493,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-12632752_86017452",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -40980,7 +41507,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-12632752_86017452",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -40994,7 +41521,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-12632752_86017452",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -41024,9 +41551,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -41393,9 +41920,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-14209075_46341917",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-14209075_46341917",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -41409,7 +41950,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-14209075_46341917",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -41423,7 +41964,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-14209075_46341917",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -41437,7 +41978,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-14209075_46341917",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -41713,9 +42254,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -42082,9 +42623,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-23091513_76595937",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-23091513_76595937",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -42098,7 +42653,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-23091513_76595937",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -42112,7 +42667,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-23091513_76595937",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -42126,7 +42681,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-23091513_76595937",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -42319,9 +42874,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -42688,9 +43243,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-25665470_50499624",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-25665470_50499624",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -42704,7 +43273,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-25665470_50499624",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -42718,7 +43287,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-25665470_50499624",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -42732,7 +43301,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-25665470_50499624",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -42762,9 +43331,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -43131,9 +43700,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-98323861_8170458",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-98323861_8170458",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -43147,7 +43730,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-98323861_8170458",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -43161,7 +43744,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-98323861_8170458",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -43175,7 +43758,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-98323861_8170458",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -43205,9 +43788,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -43574,9 +44157,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-18313659_74713954",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-18313659_74713954",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -43590,7 +44187,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-18313659_74713954",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -43604,7 +44201,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-18313659_74713954",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -43618,7 +44215,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-18313659_74713954",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -48637,9 +49234,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -49006,9 +49603,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-16690421_71537298",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-16690421_71537298",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -49022,7 +49633,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-16690421_71537298",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -49036,7 +49647,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-16690421_71537298",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -49050,7 +49661,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-16690421_71537298",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -62178,9 +62789,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -62547,9 +63158,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-17893804_78997927",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-17893804_78997927",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -62563,7 +63188,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-17893804_78997927",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -62577,7 +63202,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-17893804_78997927",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -62591,7 +63216,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-17893804_78997927",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -62658,9 +63283,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -63027,9 +63652,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-11085307_41956463",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-11085307_41956463",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -63043,7 +63682,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-11085307_41956463",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -63057,7 +63696,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-11085307_41956463",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -63071,7 +63710,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-11085307_41956463",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -65084,9 +65723,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -65453,9 +66092,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-38036775_59779188",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-38036775_59779188",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -65469,7 +66122,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -65483,7 +66136,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -65497,7 +66150,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-38036775_59779188",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -85057,9 +85710,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -85426,9 +86079,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-16643664_51723838",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-16643664_51723838",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -85442,7 +86109,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -85456,7 +86123,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -85470,7 +86137,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-16643664_51723838",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -85500,9 +86167,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -85869,9 +86536,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-23321142_84026769",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-23321142_84026769",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -85885,7 +86566,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -85899,7 +86580,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -85913,7 +86594,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-23321142_84026769",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -85943,9 +86624,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -86312,9 +86993,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-29772332_10903662_7",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-29772332_10903662_7",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -86328,7 +87023,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -86342,7 +87037,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -86356,7 +87051,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-29772332_10903662_7",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -86386,9 +87081,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -86755,9 +87450,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-22805582_45822503",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-22805582_45822503",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -86771,7 +87480,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -86785,7 +87494,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -86799,7 +87508,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-22805582_45822503",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -86829,9 +87538,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -87198,9 +87907,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-10924871_43550599",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-10924871_43550599",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -87214,7 +87937,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -87228,7 +87951,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -87242,7 +87965,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-10924871_43550599",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -119510,9 +120233,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -119879,9 +120602,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-18701412_61076432",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-18701412_61076432",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -119895,7 +120632,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -119909,7 +120646,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -119923,7 +120660,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-18701412_61076432",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -119953,9 +120690,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -120322,9 +121059,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-11327099_35825311",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-11327099_35825311",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -120338,7 +121089,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -120352,7 +121103,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -120366,7 +121117,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-11327099_35825311",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -120396,9 +121147,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -120765,9 +121516,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-18573030_25688366",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-18573030_25688366",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -120781,7 +121546,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -120795,7 +121560,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -120809,7 +121574,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-18573030_25688366",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -120876,9 +121641,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -121245,9 +122010,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-99827673_5944091",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-99827673_5944091",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -121261,7 +122040,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -121275,7 +122054,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -121289,7 +122068,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-99827673_5944091",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -125113,9 +125892,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -125482,9 +126261,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-11705860_11982724",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-11705860_11982724",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -125498,7 +126291,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -125512,7 +126305,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -125526,7 +126319,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-11705860_11982724",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -154352,9 +155145,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -154721,9 +155514,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-26084039_33008425",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-26084039_33008425",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -154737,7 +155544,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -154751,7 +155558,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -154765,7 +155572,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-26084039_33008425",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -192151,9 +192958,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -192520,9 +193327,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-21953090_08037344",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-21953090_08037344",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -192536,7 +193357,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -192550,7 +193371,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -192564,7 +193385,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-21953090_08037344",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -197896,9 +198717,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -198265,9 +199086,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-17060931_90471106",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-17060931_90471106",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -198281,7 +199116,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -198295,7 +199130,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -198309,7 +199144,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-17060931_90471106",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -228984,9 +229819,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -229353,9 +230188,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-17685837_80829109",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-17685837_80829109",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -229369,7 +230218,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -229383,7 +230232,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -229397,7 +230246,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-17685837_80829109",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -229427,9 +230276,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -229796,9 +230645,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-16410919_24243721",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-16410919_24243721",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -229812,7 +230675,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -229826,7 +230689,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -229840,7 +230703,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-16410919_24243721",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
@@ -229870,9 +230733,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 30,
+    "totalEpisodes": 31,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "episodes": [
       {
         "id": "ep-long-21111249_96492025",
@@ -230239,9 +231102,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-45979672_13855143",
+        "id": "ep-long-34951869_50659143",
         "seriesId": "series-long-19772969_52946844",
         "partNumber": 27,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lục Tử Huyên. náo (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3495186950659143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3495186950659143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/3495186950659143",
+        "viewsCount": 27854,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-45979672_13855143",
+        "seriesId": "series-long-19772969_52946844",
+        "partNumber": 28,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Tô Uyển Nhi. đồng (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=4597967213855143",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4597967213855143&show_text=0&autoplay=0",
@@ -230255,7 +231132,7 @@
       {
         "id": "ep-long-23091513_76595937",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 28,
+        "partNumber": 29,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Lạc Linh Lung. tung (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2309151376595937",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2309151376595937&show_text=0&autoplay=0",
@@ -230269,7 +231146,7 @@
       {
         "id": "ep-long-16690421_71537298",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 29,
+        "partNumber": 30,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1669042171537298",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669042171537298&show_text=0&autoplay=0",
@@ -230283,7 +231160,7 @@
       {
         "id": "ep-long-11705860_11982724",
         "seriesId": "series-long-19772969_52946844",
-        "partNumber": 30,
+        "partNumber": 31,
         "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây bản to | Thẩm Nguyệt Dao. động (Full Trọn Bộ 2:16:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=1170586011982724",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1170586011982724&show_text=0&autoplay=0",
