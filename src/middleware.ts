@@ -3,7 +3,17 @@ import type { NextRequest } from 'next/server';
 
 export function middleware(req: NextRequest) {
   const url = req.nextUrl;
-  
+  const host = (req.headers.get('host') || url.hostname || '').toLowerCase();
+
+  // Chuyển hướng 301 vĩnh viễn www.daodaoreview.com -> daodaoreview.com để tránh trùng lặp SEO
+  if (host === 'www.daodaoreview.com' || host.startsWith('www.daodaoreview.com:')) {
+    const redirectUrl = new URL(req.url);
+    redirectUrl.protocol = 'https:';
+    redirectUrl.hostname = 'daodaoreview.com';
+    redirectUrl.port = '';
+    return NextResponse.redirect(redirectUrl, 301);
+  }
+
   if (
     url.pathname.startsWith('/admin') ||
     url.pathname.startsWith('/api/bot-control') ||
@@ -34,5 +44,5 @@ export function middleware(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/admin/:path*', '/api/:path*'],
+  matcher: ['/((?!_next/static|_next/image|favicon.ico).*)'],
 };
