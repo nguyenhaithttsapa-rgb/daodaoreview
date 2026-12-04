@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10524586_71006151",
+    "slug": "khuc-nay-dung-kieu-cang-xem-cang-khong-muon-dung-xem-tron-bo-xuyen-kho-6151",
+    "title": "Khúc này đúng kiểu càng xem càng không muốn dừng! Xem trọn bộ Xuyên Không Trở Thành Lão Tổ Vô Địch, Mở Bát Liền Nhận Ngay Tu Vi Đại Đế, Cứu Vớt Gia Tộc tại | Mae Spencer (Full Trọn Bộ 1:00:00)",
+    "description": "Khúc này đúng kiểu càng xem càng không muốn dừng! Xem trọn bộ Xuyên Không Trở Thành Lão Tổ Vô Địch, Mở Bát Liền Nhận Ngay Tu Vi Đại Đế, Cứu Vớt Gia Tộc tại",
+    "thumbnail": "/api/thumbnail/1052458671006151",
+    "coverImage": "/api/thumbnail/1052458671006151",
+    "channelName": "Mae Spencer",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-10524586_71006151",
+        "seriesId": "series-long-10524586_71006151",
+        "partNumber": 1,
+        "title": "Khúc này đúng kiểu càng xem càng không muốn dừng! Xem trọn bộ Xuyên Không Trở Thành Lão Tổ Vô Địch, Mở Bát Liền Nhận Ngay Tu Vi Đại Đế, Cứu Vớt Gia Tộc tại | Mae Spencer (Full Trọn Bộ 1:00:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1052458671006151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1052458671006151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:00",
+        "thumbnail": "/api/thumbnail/1052458671006151",
+        "viewsCount": 29703,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-88109040_8189419",
     "slug": "truyen-audio-anh-ngoc-nhung-van-biet-cach-an-sach-em-full-tron-bo-hoa--9419",
     "title": "Truyện Audio || Anh Ngốc, Nhưng Vẫn Biết Cách Ăn Sạch Em [Full Trọn Bộ] | Hoa Ảnh Các (Full Trọn Bộ 36:24)",
