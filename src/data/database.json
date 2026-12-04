@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-23826650_09211903",
+    "slug": "phan-1-2-su-huynh-bi-coi-la-phe-vat-su-muoi-vua-tang-cap-ta-nhan-hoan--1903",
+    "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
+    "description": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo...",
+    "thumbnail": "/api/thumbnail/2382665009211903",
+    "coverImage": "/api/thumbnail/2382665009211903",
+    "channelName": "Cao Hiền",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-23826650_09211903",
+        "seriesId": "series-long-23826650_09211903",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/2382665009211903",
+        "viewsCount": 55282,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-99743538_6322593",
+        "seriesId": "series-long-23826650_09211903",
+        "partNumber": 2,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/997435386322593",
+        "viewsCount": 55545,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-11131514_67805792",
     "slug": "25-luot-chia-se-phan-26-tro-tan-cuu-chau-tap-01-167-tap-01-167-theo-do-5792",
     "title": "25 lượt chia sẻ | Phần 26 | Tro Tàn Cửu Châu (Tập 01 - 167) (Tập 01 - 167)  Theo dõi kênh để đón xem trọn bộ phim hay mỗi ngày!  Tóm tắt: Từ Thanh Thành Phái, Tiêu Trần nhận truyền thừa nội lực vô biên từ Dật Trần Tử, kết giao sư huynh đệ cùng chưởng môn Tiêu Tương Tử, quyết tâm quét sạch Huyết Y Giáo tà ác đang hoành hành. Dưới lệnh Diệp Vô Ngân, Mạc Tri Ý cấp tốc triệu tập Thiên Địa Hội cùng Chính Phái Liên Minh, hội tụ Bạch Dương Quận, chuẩn bị một trận vây tiễu chấn động giang hồ. Đại chiến bình định sắp nổ ra, khi Tiêu Trần âm thầm chuẩn bị lí ứng ngoại hợp, còn Diệp Vô Ngân và Mạc Tri Ý song kiếm hợp bích, khai màn cuộc truy quét tà giáo long trời lở đất! | Lữ Quán Review (Full Trọn Bộ 2:00:11)",
@@ -9317,14 +9368,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
     "updatedAt": "2026-12-04",
     "episodes": [
       {
-        "id": "ep-long-99743538_6322593",
+        "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-99743538_6322593",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/2382665009211903",
+        "viewsCount": 55282,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-99743538_6322593",
+        "seriesId": "series-long-99743538_6322593",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
