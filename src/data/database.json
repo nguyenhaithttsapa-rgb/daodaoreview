@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-26162239_05556914",
+    "slug": "full-tron-bo-review-phim-tieu-tong-thi-ra-la-anh-thien-kim-nhi-tieu-th-6914",
+    "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH._____Thiên Kim Nhị Tiểu Thư Gặp T.ai. N.ạ.n Và M.ất Đi...tập 2 | Kem Review (Full Trọn Bộ 3:44:38)",
+    "description": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH._____Thiên Kim Nhị Tiểu Thư Gặp T.ai. N.ạ.n Và M.ất Đi...tập 2",
+    "thumbnail": "/api/thumbnail/2616223905556914",
+    "coverImage": "/api/thumbnail/2616223905556914",
+    "channelName": "Vashna Thiên Kim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-26162239_05556914",
+        "seriesId": "series-long-26162239_05556914",
+        "partNumber": 1,
+        "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH._____Thiên Kim Nhị Tiểu Thư Gặp T.ai. N.ạ.n Và M.ất Đi...tập 2 | Kem Review (Full Trọn Bộ 3:44:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2616223905556914",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2616223905556914&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:44:38",
+        "thumbnail": "/api/thumbnail/2616223905556914",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-22706563_47024864",
     "slug": "tap-cuoi-phim-hay-tron-bo-tu-lang-thanh-nguyet-phim-thuyet-minh-moi-nh-4864",
     "title": "Tập cuối: Phim hay trọn bộ Tử lãng thanh nguyệt, phim thuyết minh mới nhất, phim AI | Cà Phê Đắng (Full Trọn Bộ 30:00)",
