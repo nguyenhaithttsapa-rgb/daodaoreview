@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-26563771_6037536",
+    "slug": "tap-93-tien-nghich-audio-chuong-921-930-truyen-tien-hiep-thuyet-minh-3-7536",
+    "title": "[Tập 93] Tiên Nghịch Audio | Chương 921 - 930 | Truyện Tiên Hiệp | Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để ủng hộ bọn mình, cũng như không bỏ lỡ truyện mới của Chuẩn Audio nhé! Playlist : | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 1:43:44)",
+    "description": "[Tập 93] Tiên Nghịch Audio | Chương 921 - 930 | Truyện Tiên Hiệp | Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để ủng hộ bọn mình, cũng như không bỏ lỡ...",
+    "thumbnail": "/api/thumbnail/265637716037536",
+    "coverImage": "/api/thumbnail/265637716037536",
+    "channelName": "Tiên Nghịch 3D Thuyết Minh",
+    "genres": [
+      "Tu Chân Nghịch Thiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-26563771_6037536",
+        "seriesId": "series-long-26563771_6037536",
+        "partNumber": 1,
+        "title": "[Tập 93] Tiên Nghịch Audio | Chương 921 - 930 | Truyện Tiên Hiệp | Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để ủng hộ bọn mình, cũng như không bỏ lỡ truyện mới của Chuẩn Audio nhé! Playlist : | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 1:43:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=265637716037536",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D265637716037536&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:43:44",
+        "thumbnail": "/api/thumbnail/265637716037536",
+        "viewsCount": 36404,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "series-long-40690319_73393160",
+    "slug": "tien-nghich-tap-130-140-thuyet-minh-moi-nhat-full-4k-hh3d-tien-nghich--3160",
+    "title": "Tiên Nghịch Tập 130 - 140 Thuyết Minh Mới Nhất Full 4K | HH3D | Tiên Nghịch - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 2:41:56)",
+    "description": "Tiên Nghịch Tập 130 - 140 Thuyết Minh Mới Nhất Full 4K | HH3D",
+    "thumbnail": "/api/thumbnail/4069031973393160",
+    "coverImage": "/api/thumbnail/4069031973393160",
+    "channelName": "Tiên Nghịch 3D Thuyết Minh",
+    "genres": [
+      "Tu Chân Nghịch Thiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-40690319_73393160",
+        "seriesId": "series-long-40690319_73393160",
+        "partNumber": 1,
+        "title": "Tiên Nghịch Tập 130 - 140 Thuyết Minh Mới Nhất Full 4K | HH3D | Tiên Nghịch - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 2:41:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4069031973393160",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4069031973393160&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:41:56",
+        "thumbnail": "/api/thumbnail/4069031973393160",
+        "viewsCount": 19543,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-18012116_91087760",
     "slug": "dau-la-dai-luc-phan-2-tuyet-the-duong-mon-tap-156-h2x-audio-h2x-audio--7760",
     "title": "Đấu La Đại Lục Phần 2 - Tuyệt Thế Đường Môn - Tập 156 - H2X Audio | H2X Audio (Full Trọn Bộ 1:03:41)",
