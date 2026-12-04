@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-26603936_51041707",
+    "slug": "tap-1-phim-hay-tron-bo-dich-nu-pha-cuc-phim-thuyet-minh-moi-nhat-phim--1707",
+    "title": "Tập 1 : Phim hay trọn bộ Đích nữ phá cục, phim thuyết minh mới nhất, phim AI | Mèo Kể Truyện (Full Trọn Bộ 31:47)",
+    "description": "Tập 1 : Phim hay trọn bộ Đích nữ phá cục, phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/2660393651041707",
+    "coverImage": "/api/thumbnail/2660393651041707",
+    "channelName": "Audio Truyện Dịch",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-26603936_51041707",
+        "seriesId": "series-long-26603936_51041707",
+        "partNumber": 1,
+        "title": "Tập 1 : Phim hay trọn bộ Đích nữ phá cục, phim thuyết minh mới nhất, phim AI | Mèo Kể Truyện (Full Trọn Bộ 31:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2660393651041707",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2660393651041707&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "31:47",
+        "thumbnail": "/api/thumbnail/2660393651041707",
+        "viewsCount": 21078,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-12661868_68368760",
     "slug": "review-phim-to-tien-cap-de-tron-bo-anh-chang-xuyen-thoi-gian-tro-thanh-8760",
     "title": "REVIEW PHIM : TỔ TIÊN CẤP ĐẾ.TRỌN BỘ Anh chàng xuyên thời gian trở thành thủ lĩnh giáo phái và kích hoạt hệ thống của giáo phái Thần, anh đã triệu tập và dẫn mọi người lên đỉnh thiên đàng | AĐG Review (Full Trọn Bộ 2:52:33)",
