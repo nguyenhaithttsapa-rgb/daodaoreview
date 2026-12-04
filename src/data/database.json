@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14571249_18858884",
+    "slug": "1-5-trieu-luot-xem-23k-cam-xuc-review-phim-nguoi-thay-vo-song-tron-bo--8884",
+    "title": "1,5 triệu lượt xem · 23K cảm xúc | REVIEW PHIM : NGƯỜI THẦY VÔ SONG.TRỌN BỘ Thanh niên vốn đã vô địch thiên hạ, nhận dậy 2 đệ tử, nhị đồ đệ tính mềm mỏng hiền lành, đại đồ đệ thì kiêu ngạo, coi thường sư phụ và cái kết | AĐG Review (Full Trọn Bộ 1:44:44)",
+    "description": "REVIEW PHIM : NGƯỜI THẦY VÔ SONG.TRỌN BỘ Thanh niên vốn đã vô địch thiên hạ, nhận dậy 2 đệ tử, nhị đồ đệ tính mềm mỏng hiền lành, đại đồ đệ thì kiêu ngạo, coi thường sư phụ và cái kết",
+    "thumbnail": "/api/thumbnail/1457124918858884",
+    "coverImage": "/api/thumbnail/1457124918858884",
+    "channelName": "Đế Tôn Vô Địch Review Phim #159.3",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-14571249_18858884",
+        "seriesId": "series-long-14571249_18858884",
+        "partNumber": 1,
+        "title": "1,5 triệu lượt xem · 23K cảm xúc | REVIEW PHIM : NGƯỜI THẦY VÔ SONG.TRỌN BỘ Thanh niên vốn đã vô địch thiên hạ, nhận dậy 2 đệ tử, nhị đồ đệ tính mềm mỏng hiền lành, đại đồ đệ thì kiêu ngạo, coi thường sư phụ và cái kết | AĐG Review (Full Trọn Bộ 1:44:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1457124918858884",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1457124918858884&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:44:44",
+        "thumbnail": "/api/thumbnail/1457124918858884",
+        "viewsCount": 887000,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-29214271_79149578_6",
     "slug": "phim-hay-tron-bo-luu-day-doi-menh-phim-thuyet-minh-moi-nhat-phim-ai-ph-5786",
     "title": "Phim hay trọn bộ Lưu đày đổi mệnh, phim thuyết minh mới nhất, phim AI | Phim hay mỗi ngày 87 (Full Trọn Bộ 1:59:26)",
