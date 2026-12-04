@@ -107,8 +107,12 @@ export default function RootLayout({
         <div className="relative z-0 flex flex-col min-h-screen">
           <Navbar />
           <main className="flex-1">{children}</main>
-          <div style={{ margin: '20px auto', maxWidth: '720px', padding: '14px 18px', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', fontSize: '14px', lineHeight: 1.6, color: '#334155' }}>
-            🎮 <strong>Giải trí cuối tuần:</strong> Tham khảo thêm <a href="https://thuthuatviet.com/gaming-giai-tri/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 700, textDecoration: 'underline' }}>mẹo tối ưu máy tính, giả lập và thiết bị giải trí</a> tại thuthuatviet.com.
+          <div data-ttv-deeplink="v2" style={{ margin: '20px auto', maxWidth: '780px', padding: '14px 18px', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', fontSize: '14px', lineHeight: 1.65, color: '#334155' }}>
+            🎮 <strong>Giải trí &amp; Tối ưu PC Gaming:</strong> Tham khảo thêm{' '}
+            <a href="https://thuthuatviet.com/gaming-giai-tri/cach-tinh-cong-suat-nguon-psu-va-chong-nghen-co-chai-cpu-gpu/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 600, textDecoration: 'underline' }}>cách tính công suất nguồn PSU và kiểm tra nghẽn cổ chai PC</a> •{' '}
+            <a href="https://thuthuatviet.com/gaming-giai-tri/huong-dan-toi-uu-card-onboard-intel-uhd-choi-game-khong-lag/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 600, textDecoration: 'underline' }}>cách tối ưu card onboard Intel UHD tăng 20–30 FPS không lag</a> •{' '}
+            <a href="https://thuthuatviet.com/gaming-giai-tri/mot-so-meo-tang-fps-trong-khi-choi-game-tren-laptop/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 600, textDecoration: 'underline' }}>mẹo tăng FPS và giảm giật lag khi chơi game trên laptop</a> •{' '}
+            <a href="https://thuthuatviet.com/gaming-giai-tri/uu-va-nhuoc-diem-cua-viec-choi-game-tren-trinh-gia-lap/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 600, textDecoration: 'underline' }}>kinh nghiệm chọn và tối ưu trình giả lập game trên PC</a> trên <strong>Thủ Thuật Việt</strong>.
           </div>
           <footer className="border-t border-purple-900/50 bg-[#0a0514]/80 backdrop-blur py-8 text-center text-xs text-purple-300/60">
             <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">

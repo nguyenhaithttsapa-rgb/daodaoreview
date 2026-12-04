@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { getCloudflareEnv } from '@/lib/cfEnv';
 import fs from 'fs';
 import path from 'path';
 
@@ -6,14 +7,20 @@ export const dynamic = 'force-dynamic';
 export const runtime = 'nodejs';
 
 /** Detect MIME type from image magic bytes. */
-function detectImageContentType(buffer: Buffer): string {
+function detectImageContentType(buffer: Uint8Array): string {
   if (buffer.length >= 4 && buffer[0] === 0x89 && buffer[1] === 0x50 && buffer[2] === 0x4e && buffer[3] === 0x47) {
     return 'image/png';
   }
   if (
     buffer.length >= 12 &&
-    buffer.subarray(0, 4).toString('ascii') === 'RIFF' &&
-    buffer.subarray(8, 12).toString('ascii') === 'WEBP'
+    buffer[0] === 0x52 &&
+    buffer[1] === 0x49 &&
+    buffer[2] === 0x46 &&
+    buffer[3] === 0x46 &&
+    buffer[8] === 0x57 &&
+    buffer[9] === 0x45 &&
+    buffer[10] === 0x42 &&
+    buffer[11] === 0x50
   ) {
     return 'image/webp';
   }
@@ -37,23 +44,42 @@ function extractOgImageUrl(html: string): string | null {
   return null;
 }
 
-/** Serve /avatar.jpg directly from disk with short TTL to avoid localhost redirects behind proxy. */
-function serveFallbackAvatar(): NextResponse {
-  const avatarPath = path.join(process.cwd(), 'public', 'avatar.jpg');
-  if (fs.existsSync(avatarPath)) {
-    const buf = fs.readFileSync(avatarPath);
-    return new NextResponse(buf, {
-      status: 200,
-      headers: {
-        'Content-Type': 'image/jpeg',
-        'Cache-Control': 'public, max-age=300',
-      },
-    });
+/** Serve /avatar.jpg directly via ASSETS (Cloudflare) or local disk with short TTL. */
+async function serveFallbackAvatar(req: Request): Promise<Response> {
+  const { ASSETS } = getCloudflareEnv();
+  if (ASSETS) {
+    try {
+      const assetRes = await ASSETS.fetch(new Request(new URL('/avatar.jpg', req.url)));
+      if (assetRes.ok) {
+        return new Response(assetRes.body, {
+          status: 200,
+          headers: {
+            'Content-Type': 'image/jpeg',
+            'Cache-Control': 'public, max-age=300',
+          },
+        });
+      }
+    } catch {}
   }
+
+  try {
+    const avatarPath = path.join(process.cwd(), 'public', 'avatar.jpg');
+    if (fs.existsSync(avatarPath)) {
+      const buf = fs.readFileSync(avatarPath);
+      return new NextResponse(buf, {
+        status: 200,
+        headers: {
+          'Content-Type': 'image/jpeg',
+          'Cache-Control': 'public, max-age=300',
+        },
+      });
+    }
+  } catch {}
+
   return new NextResponse('Thumbnail not found', { status: 404 });
 }
 
-export async function GET(_req: Request, { params }: { params: Promise<{ id: string }> }) {
+export async function GET(req: Request, { params }: { params: Promise<{ id: string }> }) {
   try {
     const { id } = await params;
     if (!id) {
@@ -66,30 +92,47 @@ export async function GET(_req: Request, { params }: { params: Promise<{ id: str
       return new NextResponse('Missing ID', { status: 400 });
     }
 
-    const thumbDir = path.join(process.cwd(), 'public', 'thumbnails');
-    const idCandidates = compactId && compactId !== rawId ? [rawId, compactId] : [rawId];
-    const extensions = ['.jpg', '.jpeg', '.png', '.webp'];
+    const { R2_BUCKET } = getCloudflareEnv();
+    const idCandidates = compactId && compactId !== rawId ? [compactId, rawId] : [rawId];
+    const extensions = ['.jpg', '.png', '.webp', '.jpeg'];
 
-    for (const candidateId of idCandidates) {
-      for (const ext of extensions) {
-        const localFile = path.join(thumbDir, `${candidateId}${ext}`);
-        if (fs.existsSync(localFile)) {
-          const buffer = fs.readFileSync(localFile);
-          if (buffer.length > 5000) {
-            return new NextResponse(buffer, {
+    if (R2_BUCKET) {
+      for (const candidateId of idCandidates) {
+        for (const ext of extensions) {
+          const obj = await R2_BUCKET.get(`thumbnails/${candidateId}${ext}`);
+          if (obj && obj.size > 5000) {
+            return new Response(obj.body, {
+              status: 200,
               headers: {
-                'Content-Type': detectImageContentType(buffer),
+                'Content-Type': obj.httpMetadata?.contentType || 'image/jpeg',
                 'Cache-Control': 'public, max-age=31536000, immutable',
               },
             });
           }
         }
       }
+    } else {
+      const thumbDir = path.join(process.cwd(), 'public', 'thumbnails');
+      for (const candidateId of idCandidates) {
+        for (const ext of extensions) {
+          const localFile = path.join(thumbDir, `${candidateId}${ext}`);
+          if (fs.existsSync(localFile)) {
+            const buffer = fs.readFileSync(localFile);
+            if (buffer.length > 5000) {
+              return new NextResponse(buffer, {
+                headers: {
+                  'Content-Type': detectImageContentType(buffer),
+                  'Cache-Control': 'public, max-age=31536000, immutable',
+                },
+              });
+            }
+          }
+        }
+      }
     }
 
-    // Nếu chưa có file cục bộ trên đĩa và ID là số Facebook, tự động tải từ Facebook Watch hoặc Reel URL
+    // Nếu chưa có file trong R2/đĩa và ID là số Facebook, tự động tải từ Facebook Watch hoặc Reel URL
     if (/^\d{8,25}$/.test(compactId)) {
-      const targetSaveFile = path.join(thumbDir, `${compactId}.jpg`);
       const candidateUrls = [
         `https://www.facebook.com/watch/?v=${compactId}`,
         `https://www.facebook.com/reel/${compactId}/`,
@@ -115,15 +158,28 @@ export async function GET(_req: Request, { params }: { params: Promise<{ id: str
                 signal: AbortSignal.timeout(6000),
               });
               if (imgRes.ok) {
-                const buffer = Buffer.from(await imgRes.arrayBuffer());
-                if (buffer.length > 5000) {
-                  if (!fs.existsSync(thumbDir)) {
-                    fs.mkdirSync(thumbDir, { recursive: true });
+                const ab = await imgRes.arrayBuffer();
+                const bytes = new Uint8Array(ab);
+                if (bytes.length > 5000) {
+                  const contentType = detectImageContentType(bytes);
+                  if (R2_BUCKET) {
+                    await R2_BUCKET.put(`thumbnails/${compactId}.jpg`, bytes, {
+                      httpMetadata: {
+                        contentType,
+                        cacheControl: 'public, max-age=31536000, immutable',
+                      },
+                    });
+                  } else {
+                    const thumbDir = path.join(process.cwd(), 'public', 'thumbnails');
+                    if (!fs.existsSync(thumbDir)) {
+                      fs.mkdirSync(thumbDir, { recursive: true });
+                    }
+                    fs.writeFileSync(path.join(thumbDir, `${compactId}.jpg`), bytes);
                   }
-                  fs.writeFileSync(targetSaveFile, buffer);
-                  return new NextResponse(buffer, {
+                  return new Response(bytes, {
+                    status: 200,
                     headers: {
-                      'Content-Type': detectImageContentType(buffer),
+                      'Content-Type': contentType,
                       'Cache-Control': 'public, max-age=31536000, immutable',
                     },
                   });
@@ -137,8 +193,8 @@ export async function GET(_req: Request, { params }: { params: Promise<{ id: str
       }
     }
 
-    return serveFallbackAvatar();
+    return await serveFallbackAvatar(req);
   } catch {
-    return serveFallbackAvatar();
+    return await serveFallbackAvatar(req);
   }
 }

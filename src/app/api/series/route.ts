@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
-import { addSeries, updateSeries, getFullSeriesJson, getCompactSeriesJson } from '@/lib/store';
+import { addSeries, updateSeries } from '@/lib/store';
+import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { slugify } from '@/lib/parser';
 import { Series } from '@/types/video';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
@@ -7,9 +8,9 @@ import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
   const isCompact = searchParams.get('compact') === '1';
-  const json = isCompact ? getCompactSeriesJson() : getFullSeriesJson();
+  const payload = await getSeriesApiPayloadAsync(isCompact);
 
-  return new NextResponse(json, {
+  return new NextResponse(payload, {
     status: 200,
     headers: {
       'Content-Type': 'application/json; charset=utf-8',

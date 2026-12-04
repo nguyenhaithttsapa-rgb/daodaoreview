@@ -40,3 +40,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 logs/
+/dist/
+.vinext/
+.cloudflare/
+public-cf/
+src/data/r2_sync_manifest.json

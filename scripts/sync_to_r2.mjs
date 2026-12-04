@@ -1,0 +1,327 @@
+import fs from 'fs';
+import path from 'path';
+import crypto from 'crypto';
+
+const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '48777b1a8744f7681cd7e137985d181e';
+const BUCKET_NAME = process.env.CLOUDFLARE_R2_BUCKET || 'daodaoreview';
+const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
+
+const DB_PATH = path.resolve('src/data/database.json');
+const THUMB_DIR = path.resolve('public/thumbnails');
+const MANIFEST_PATH = path.resolve('src/data/r2_sync_manifest.json');
+
+const FORCE_FULL = process.argv.includes('--full');
+const SKIP_THUMBS = process.argv.includes('--data-only');
+// Rate limit safe: Cloudflare api.cloudflare.com allows ~1200 req/5min (~4 req/s)
+const CONCURRENCY = Number(process.env.R2_CONCURRENCY || 3);
+const DELAY_MS = Number(process.env.R2_DELAY_MS || 280);
+
+function hashString(str) {
+  return crypto.createHash('md5').update(str).digest('hex');
+}
+
+function getSlugShardKey(slug) {
+  let hash = 2166136261;
+  for (let i = 0; i < slug.length; i++) {
+    hash ^= slug.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  const bucket = (hash >>> 0) & 63;
+  return `data/shards/${bucket.toString(16).padStart(2, '0')}.json`;
+}
+
+function getSafeThumbnail(url, seed) {
+  if (url && typeof url === 'string') {
+    const trimmed = url.trim();
+    if (trimmed.startsWith('/api/thumbnail/')) return trimmed;
+    const thumbMatch = trimmed.match(/\/thumbnails\/([^/.?]+)\.(jpg|jpeg|png|webp)/i);
+    if (thumbMatch) return `/api/thumbnail/${thumbMatch[1]}`;
+    const vMatch = trimmed.match(/(?:\/reel\/|\/videos\/|[?&]v=)(\d{8,25})/);
+    if (vMatch) return `/api/thumbnail/${vMatch[1]}`;
+  }
+  const idMatch = String(seed || '').match(/(\d{5,}(?:_\d{5,})?)/);
+  if (idMatch) return `/api/thumbnail/${idMatch[1].replace(/_/g, '')}`;
+  return '/avatar.jpg';
+}
+
+function normalizeSeriesList(list) {
+  return list.map((s) => {
+    const seed = s.id || s.title || '';
+    const safeThumb = getSafeThumbnail(s.thumbnail || s.coverImage, seed);
+    let totalViews = 0;
+    const normalizedEpisodes = Array.isArray(s.episodes)
+      ? s.episodes.map((ep) => {
+          totalViews += ep.viewsCount || 0;
+          return {
+            ...ep,
+            thumbnail: getSafeThumbnail(ep.thumbnail || safeThumb, ep.id || ep.originalUrl || seed),
+          };
+        })
+      : [];
+
+    return {
+      ...s,
+      thumbnail: safeThumb,
+      totalViews,
+      ...(s.coverImage !== undefined ? { coverImage: safeThumb } : {}),
+      episodes: normalizedEpisodes,
+    };
+  });
+}
+
+let rateLimitPauseUntil = 0;
+
+async function putObjectR2(key, body, contentType, cacheControl) {
+  const encodedKey = key.split('/').map(encodeURIComponent).join('/');
+  const url = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/r2/buckets/${BUCKET_NAME}/objects/${encodedKey}`;
+
+  for (let attempt = 1; attempt <= 6; attempt++) {
+    const waitMs = rateLimitPauseUntil - Date.now();
+    if (waitMs > 0) {
+      await new Promise((r) => setTimeout(r, waitMs));
+    }
+
+    try {
+      const headers = {
+        Authorization: `Bearer ${API_TOKEN}`,
+        'Content-Type': contentType,
+      };
+      if (cacheControl) headers['Cache-Control'] = cacheControl;
+
+      const res = await fetch(url, {
+        method: 'PUT',
+        headers,
+        body,
+        signal: AbortSignal.timeout(30000),
+      });
+
+      if (res.ok) return true;
+
+      if (res.status === 429) {
+        const retryAfter = Number(res.headers.get('retry-after') || 30);
+        const pauseMs = (isNaN(retryAfter) ? 30 : retryAfter) * 1000 + 2000;
+        rateLimitPauseUntil = Math.max(rateLimitPauseUntil, Date.now() + pauseMs);
+        console.warn(`⏳ [R2 429] Pausing ${(pauseMs / 1000).toFixed(0)}s before retrying ${key}...`);
+        await new Promise((r) => setTimeout(r, pauseMs));
+        continue;
+      }
+
+      const errTxt = await res.text().catch(() => '');
+      if (attempt === 6) {
+        throw new Error(`HTTP ${res.status} for ${key}: ${errTxt.slice(0, 200)}`);
+      }
+    } catch (err) {
+      if (attempt === 6) throw err;
+    }
+    await new Promise((r) => setTimeout(r, 800 * attempt));
+  }
+  return false;
+}
+
+async function runPool(items, workerFn, concurrency, delayMs) {
+  let index = 0;
+  let completed = 0;
+  let failed = 0;
+
+  async function next() {
+    while (index < items.length) {
+      const i = index++;
+      try {
+        await workerFn(items[i], i);
+        completed++;
+      } catch (err) {
+        failed++;
+        console.error(`❌ [R2 SYNC ERROR]: ${err.message}`);
+      }
+      if (delayMs > 0) {
+        await new Promise((r) => setTimeout(r, delayMs));
+      }
+    }
+  }
+
+  const workers = Array.from({ length: Math.min(concurrency, Math.max(1, items.length)) }, () => next());
+  await Promise.all(workers);
+  return { completed, failed };
+}
+
+async function main() {
+  if (!API_TOKEN) {
+    console.error('❌ Missing CLOUDFLARE_API_TOKEN environment variable.');
+    process.exit(1);
+  }
+
+  const manifest = fs.existsSync(MANIFEST_PATH) && !FORCE_FULL
+    ? JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'))
+    : { thumbnails: {}, shards: {}, meta: {} };
+
+  if (!manifest.thumbnails) manifest.thumbnails = {};
+  if (!manifest.shards) manifest.shards = {};
+  if (!manifest.meta) manifest.meta = {};
+
+  console.log('📦 Reading database.json...');
+  const rawDb = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
+  const allSeries = normalizeSeriesList(rawDb);
+  const totalSeries = allSeries.length;
+  console.log(`🎬 Loaded ${totalSeries} series.`);
+
+  // 1. Build home-ssr.json
+  const initialSeries = allSeries.slice(0, 48).map((s) => ({
+    id: s.id,
+    slug: s.slug,
+    title: s.title,
+    description: s.description ? s.description.slice(0, 120) : '',
+    thumbnail: s.thumbnail,
+    channelName: s.channelName,
+    categories: s.categories || [],
+    genres: s.genres || [],
+    totalEpisodes: s.totalEpisodes || s.episodes?.length || 1,
+    totalViews: s.totalViews || 0,
+    updatedAt: s.updatedAt,
+    episodes: (s.episodes || []).slice(0, 1),
+  }));
+  const seoLinks = allSeries.slice(0, 300).map((s) => ({
+    slug: s.slug,
+    title: (s.title || '').slice(0, 90),
+  }));
+  const homeSsrStr = JSON.stringify({ initialSeries, seoLinks });
+
+  // 2. Build series-compact.json
+  const compactList = allSeries.map((s) => {
+    const eps = Array.isArray(s.episodes) ? s.episodes : [];
+    const compactEps = [];
+    if (eps[0]) compactEps.push(eps[0]);
+    for (let i = 1; i < eps.length; i++) {
+      if (eps[i].aspectRatio === '9:16') compactEps.push(eps[i]);
+    }
+    return {
+      id: s.id,
+      slug: s.slug,
+      title: s.title,
+      description: s.description ? s.description.slice(0, 140) : '',
+      thumbnail: s.thumbnail,
+      channelName: s.channelName,
+      categories: s.categories || [],
+      genres: s.genres || [],
+      totalEpisodes: s.totalEpisodes || eps.length || 1,
+      totalViews: s.totalViews || 0,
+      updatedAt: s.updatedAt,
+      episodes: compactEps,
+    };
+  });
+  const compactStr = JSON.stringify(compactList);
+
+  // 3. Build sitemap-slugs.json
+  const sitemapList = allSeries
+    .filter((s) => s && s.slug)
+    .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
+  const sitemapStr = JSON.stringify(sitemapList);
+
+  const metaPayloads = [
+    { key: 'data/home-ssr.json', body: homeSsrStr, hash: hashString(homeSsrStr) },
+    { key: 'data/series-compact.json', body: compactStr, hash: hashString(compactStr) },
+    { key: 'data/sitemap-slugs.json', body: sitemapStr, hash: hashString(sitemapStr) },
+  ];
+
+  for (const item of metaPayloads) {
+    if (manifest.meta[item.key] !== item.hash) {
+      await putObjectR2(item.key, item.body, 'application/json; charset=utf-8', 'public, max-age=30');
+      manifest.meta[item.key] = item.hash;
+      console.log(`✅ Uploaded ${item.key} (${(Buffer.byteLength(item.body) / 1024).toFixed(1)} KB)`);
+    } else {
+      console.log(`⏭️ Unchanged ${item.key}`);
+    }
+  }
+
+  // 4. Build 64 hash shards for all watch/[slug] pages (only 64 files total!)
+  const shardMaps = new Map();
+  for (let i = 0; i < totalSeries; i++) {
+    const s = allSeries[i];
+    if (!s || !s.slug) continue;
+    const prev = allSeries[(i - 1 + totalSeries) % totalSeries];
+    const next = allSeries[(i + 1) % totalSeries];
+    const shardKey = getSlugShardKey(s.slug);
+    if (!shardMaps.has(shardKey)) shardMaps.set(shardKey, {});
+    shardMaps.get(shardKey)[s.slug] = {
+      series: s,
+      prevSeries: { slug: prev.slug, title: prev.title, thumbnail: prev.thumbnail },
+      nextSeries: { slug: next.slug, title: next.title, thumbnail: next.thumbnail },
+      validIndex: i,
+      totalSeries,
+    };
+  }
+
+  const shardTasks = [];
+  for (const [shardKey, shardObj] of shardMaps.entries()) {
+    const body = JSON.stringify(shardObj);
+    const h = hashString(body);
+    if (manifest.shards[shardKey] !== h) {
+      shardTasks.push({ shardKey, body, hash: h });
+    }
+  }
+
+  console.log(`📦 Shards to upload: ${shardTasks.length}/${shardMaps.size}`);
+  if (shardTasks.length > 0) {
+    let count = 0;
+    const resShards = await runPool(
+      shardTasks,
+      async (task) => {
+        await putObjectR2(task.shardKey, task.body, 'application/json; charset=utf-8');
+        manifest.shards[task.shardKey] = task.hash;
+        count++;
+        if (count % 16 === 0 || count === shardTasks.length) {
+          fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest), 'utf8');
+          console.log(`   ↳ Shards progress: ${count}/${shardTasks.length}`);
+        }
+      },
+      CONCURRENCY,
+      DELAY_MS
+    );
+    fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest), 'utf8');
+    console.log(`✅ Shards upload finished: ok=${resShards.completed}, failed=${resShards.failed}`);
+  }
+
+  // 5. Queue new/changed thumbnails
+  if (!SKIP_THUMBS && fs.existsSync(THUMB_DIR)) {
+    const files = fs.readdirSync(THUMB_DIR);
+    const thumbTasks = [];
+    for (const file of files) {
+      const fullPath = path.join(THUMB_DIR, file);
+      const st = fs.statSync(fullPath);
+      if (!st.isFile() || st.size <= 5000) continue;
+      if (manifest.thumbnails[file] !== st.size) {
+        thumbTasks.push({ file, fullPath, size: st.size });
+      }
+    }
+
+    console.log(`🖼️ Thumbnails to upload: ${thumbTasks.length}/${files.length}`);
+    if (thumbTasks.length > 0) {
+      let tCount = 0;
+      const resThumbs = await runPool(
+        thumbTasks,
+        async (task) => {
+          const buf = fs.readFileSync(task.fullPath);
+          const ext = path.extname(task.file).toLowerCase();
+          const contentType = ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : 'image/jpeg';
+          await putObjectR2(`thumbnails/${task.file}`, buf, contentType, 'public, max-age=31536000, immutable');
+          manifest.thumbnails[task.file] = task.size;
+          tCount++;
+          if (tCount % 100 === 0 || tCount === thumbTasks.length) {
+            fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest), 'utf8');
+            console.log(`   ↳ Thumbnails progress: ${tCount}/${thumbTasks.length}`);
+          }
+        },
+        CONCURRENCY,
+        DELAY_MS
+      );
+      fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest), 'utf8');
+      console.log(`✅ Thumbnails upload finished: ok=${resThumbs.completed}, failed=${resThumbs.failed}`);
+    }
+  }
+
+  console.log('🎉 R2 sync complete!');
+}
+
+main().catch((err) => {
+  console.error('❌ Fatal R2 sync error:', err);
+  process.exit(1);
+});

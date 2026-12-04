@@ -1,7 +1,6 @@
 import HomePageClient from './HomePageClient';
 import Link from 'next/link';
-import { getAllSeries } from '@/lib/store';
-import { getSafeThumbnail } from '@/lib/thumbnailHelper';
+import { getHomeDataAsync } from '@/lib/r2Store';
 
 // Bật bộ nhớ đệm 60 giây để máy chủ phản hồi trong chớp mắt
 export const revalidate = 60;
@@ -41,41 +40,9 @@ export default async function Home() {
   let seoLinks: { slug: string; title: string }[] = [];
 
   try {
-    const all = getAllSeries();
-
-    // Tối ưu kích thước HTML trang chủ (< 250KB thay vì 2.8MB) để vượt giới hạn 2MB của Bingbot & Googlebot:
-    // SSR 48 bộ phim mới nhất cho lần tải đầu tiên, phần còn lại tự động nạp ngầm qua /api/series?compact=1
-    initialSeries = all.slice(0, 48).map((s: any) => ({
-      id: s.id,
-      slug: s.slug,
-      title: s.title,
-      description: s.description ? s.description.slice(0, 120) : '',
-      thumbnail: getSafeThumbnail(s.thumbnail || s.coverImage, s.id || s.title),
-      channelName: s.channelName,
-      categories: s.categories || [],
-      genres: s.genres || [],
-      totalEpisodes: s.totalEpisodes || s.episodes?.length || 1,
-      totalViews: s.totalViews || 0,
-      updatedAt: s.updatedAt,
-      episodes: (s.episodes || []).slice(0, 1).map((ep: any) => ({
-        id: ep.id,
-        title: ep.title,
-        partNumber: ep.partNumber,
-        aspectRatio: ep.aspectRatio,
-        duration: ep.duration,
-        viewsCount: ep.viewsCount,
-        platform: ep.platform,
-        originalUrl: ep.originalUrl,
-        embedUrl: ep.embedUrl,
-        thumbnail: getSafeThumbnail(ep.thumbnail, ep.id || ep.title)
-      }))
-    }));
-
-    // Danh sách liên kết nội bộ giúp Bingbot/Googlebot khám phá nhanh các trang /watch/[slug]
-    seoLinks = all.slice(0, 300).map((s: any) => ({
-      slug: s.slug,
-      title: (s.title || '').slice(0, 90)
-    }));
+    const homeData = await getHomeDataAsync();
+    initialSeries = homeData.initialSeries || [];
+    seoLinks = homeData.seoLinks || [];
   } catch (err) {
     console.error('Failed to read db:', err);
   }

@@ -917,11 +917,19 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
     try {
       await new Promise(r => setTimeout(r, 1000));
       execSync('node scripts/link_existing_episodes.mjs', { encoding: 'utf-8', timeout: 30000 });
+      if (process.env.CLOUDFLARE_API_TOKEN) {
+        try {
+          execSync('node scripts/sync_to_r2.mjs', { encoding: 'utf-8', timeout: 120000 });
+          log(`☁️ Đã đồng bộ tập phim mới & ảnh bìa trực tiếp lên Cloudflare R2!`);
+        } catch (r2Err) {
+          log(`⚠️ Lưu ý đồng bộ R2: ${r2Err.message}`);
+        }
+      }
       execSync('git add src/data/database.json public/thumbnails/', { encoding: 'utf-8', timeout: 30000 });
       execSync(`git commit -m "feat(episodes): crawl new episodes for existing channel ${target.name} (+${newIngested.length} eps)"`, { encoding: 'utf-8', timeout: 30000 });
       execSync('git push origin main', { encoding: 'utf-8', timeout: 60000 });
       execSync('node scripts/ping_bing_indexnow.mjs', { encoding: 'utf-8', timeout: 30000 });
-      log(`🚀 Đã tự động git push tập mới lên GitHub (VPS auto-deploy) & Ping Bing IndexNow!`);
+      log(`🚀 Đã tự động đồng bộ Cloudflare R2, git push lên GitHub & Ping Bing IndexNow!`);
     } catch (gitErr) {
       log(`⚠️ Lưu ý Git push / IndexNow: ${gitErr.message}`);
     }

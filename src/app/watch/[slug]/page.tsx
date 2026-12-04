@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import { getSeriesBySlug, getAllSeries } from '@/lib/store';
+import { getWatchPageDataAsync } from '@/lib/r2Store';
 import VideoPlayer from '@/components/VideoPlayer';
 import AdBanner from '@/components/AdBanner';
 import Link from 'next/link';
@@ -31,7 +31,8 @@ function durationToIso8601(durStr?: string): string {
 export async function generateMetadata({ params, searchParams }: WatchPageProps): Promise<Metadata> {
   const { slug } = await params;
   const { part } = await searchParams;
-  const series = getSeriesBySlug(slug);
+  const watchData = await getWatchPageDataAsync(slug);
+  const series = watchData?.series;
 
   if (!series) {
     return {
@@ -94,10 +95,13 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
   const { slug } = await params;
   const { part } = await searchParams;
 
-  const series = getSeriesBySlug(slug);
-  if (!series) {
+  const watchData = await getWatchPageDataAsync(slug);
+  if (!watchData || !watchData.series) {
     notFound();
   }
+
+  const { series, prevSeries, nextSeries, validIndex, totalSeries } = watchData;
+  const relatedSeries = watchData.relatedSeries || [];
 
   const requestedPart = part ? parseInt(part, 10) : 1;
   const currentEpisode =
@@ -107,23 +111,6 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
   const nextEpisode = series.episodes.find(
     (ep) => ep.partNumber === (currentEpisode?.partNumber || 1) + 1
   );
-  
-  // Tính toán phim trước & phim tiếp theo tuần tự theo đúng vị trí trong CSDL
-  const allSeries = getAllSeries();
-  const currentIndex = allSeries.findIndex((s) => s.slug === series.slug || s.id === series.id);
-  const validIndex = currentIndex >= 0 ? currentIndex : 0;
-  const totalSeries = allSeries.length;
-
-  const prevIndex = (validIndex - 1 + totalSeries) % totalSeries;
-  const nextIndex = (validIndex + 1) % totalSeries;
-
-  const prevSeries = allSeries[prevIndex];
-  const nextSeries = allSeries[nextIndex];
-
-  // Gợi ý 12 bộ phim liên quan để tăng liên kết nội bộ (Internal Linking SEO) & giữ chân người xem
-  const relatedSeries = allSeries
-    .filter((s) => s.slug !== series.slug)
-    .slice(0, 12);
 
   const safeThumb = getSafeThumbnail(series.thumbnail, series.id || series.title);
   const thumbFullUrl = safeThumb.startsWith('http')

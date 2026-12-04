@@ -7,24 +7,37 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "bot": "node scripts/bot_crawler.mjs"
+    "bot": "node scripts/bot_crawler.mjs",
+    "dev:vinext": "node scripts/prepare_cf_public.mjs && vite dev --port 3001",
+    "build:vinext": "node scripts/prepare_cf_public.mjs && vite build",
+    "start:vinext": "vite preview",
+    "deploy:vinext": "node scripts/prepare_cf_public.mjs && vinext-cloudflare deploy"
   },
   "dependencies": {
+    "@vinext/cloudflare": "^1.5.0",
     "lucide-react": "^1.46.0",
     "next": "16.3.5",
     "node-cron": "^4.6.0",
     "playwright": "^1.63.0",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-server-dom-webpack": "^19.3.1",
+    "vinext": "^1.4.7"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.9",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-rsc": "^0.5.41",
+    "cf": "^1.0.0-rc.7",
     "eslint": "^9",
     "eslint-config-next": "16.3.5",
     "tailwindcss": "^4",
-    "typescript": "^5"
-  }
+    "typescript": "^5",
+    "vite": "^8.3.0"
+  },
+  "type": "module"
 }
