@@ -1,6 +1,5 @@
 import { MetadataRoute } from 'next'
-import fs from 'fs'
-import path from 'path'
+import { getAllSeries } from '@/lib/store'
 
 export const dynamic = 'force-dynamic'
 export const revalidate = 600
@@ -18,9 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   try {
-    const dbPath = path.join(process.cwd(), 'src/data/database.json')
-    const rawData = fs.readFileSync(dbPath, 'utf8')
-    const db = JSON.parse(rawData)
+    const db = getAllSeries()
 
     db.forEach((series: any) => {
       if (series && series.slug) {

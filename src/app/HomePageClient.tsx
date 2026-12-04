@@ -29,8 +29,8 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
     } else {
       setLoading(true);
     }
-    // Tải ngầm toàn bộ kho phim đầy đủ từ API sau khi đã hiển thị tức thì 48 phim đầu tiên (giúp HTML SSR nhẹ < 200KB chuẩn Bingbot)
-    fetch('/api/series')
+    // Tải ngầm toàn bộ kho phim đầy đủ từ API (bản compact) sau khi đã hiển thị tức thì 48 phim đầu tiên (giúp HTML SSR nhẹ < 200KB chuẩn Bingbot)
+    fetch('/api/series?compact=1')
       .then((res) => res.json())
       .then((data) => {
         if (Array.isArray(data) && data.length > 0) {

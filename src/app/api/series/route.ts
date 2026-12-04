@@ -1,15 +1,21 @@
 import { NextResponse } from 'next/server';
-import { getAllSeries, addSeries, updateSeries } from '@/lib/store';
+import { addSeries, updateSeries, getFullSeriesJson, getCompactSeriesJson } from '@/lib/store';
 import { slugify } from '@/lib/parser';
 import { Series } from '@/types/video';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 
-export async function GET() {
-  const series = getAllSeries();
-  series.forEach((s: any) => {
-    s.totalViews = s.episodes?.reduce((sum: number, ep: any) => sum + (ep.viewsCount || 0), 0) || 0;
+export async function GET(req: Request) {
+  const { searchParams } = new URL(req.url);
+  const isCompact = searchParams.get('compact') === '1';
+  const json = isCompact ? getCompactSeriesJson() : getFullSeriesJson();
+
+  return new NextResponse(json, {
+    status: 200,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': isCompact ? 'public, max-age=30, s-maxage=60' : 'no-store',
+    },
   });
-  return NextResponse.json(series);
 }
 
 export async function POST(req: Request) {

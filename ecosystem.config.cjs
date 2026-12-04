@@ -4,6 +4,7 @@ module.exports = {
       name: 'daodaoreview-web',
       script: 'npm',
       args: 'start',
+      max_memory_restart: '900M',
       env: {
         NODE_ENV: 'production',
         PORT: 3000
