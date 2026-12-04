@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-99743538_6322593",
+    "slug": "phan-1-2-su-huynh-bi-coi-la-phe-vat-su-muoi-vua-tang-cap-ta-nhan-hoan--2593",
+    "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
+    "description": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta...",
+    "thumbnail": "/api/thumbnail/997435386322593",
+    "coverImage": "/api/thumbnail/997435386322593",
+    "channelName": "Chuẩn Audio - Nghe Truyện Chuẩn",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-04",
+    "episodes": [
+      {
+        "id": "ep-long-99743538_6322593",
+        "seriesId": "series-long-99743538_6322593",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/997435386322593",
+        "viewsCount": 55545,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-44913537_11130720",
     "slug": "phan-6-xuyen-thanh-tap-dich-dau-bep-ta-tro-thanh-de-nhat-vo-phu-ao-thu-0720",
     "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. Áo Thun Nữ Thắt Eo Ôm Body BYJANE | Bạch Nguyệt Cầm. kỳ (Full Trọn Bộ 2:04:43)",
