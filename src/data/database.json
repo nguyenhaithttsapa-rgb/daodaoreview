@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14723949_95000658",
+    "slug": "thai-huyen-thai-chau-truyen-mua-34-me-phim-ai-full-tron-bo-2-42-49-0658",
+    "title": "Thái Huyền Thai Châu Truyện mùa 34 | Mê phim AI (Full Trọn Bộ 2:42:49)",
+    "description": "Thái Huyền Thai Châu Truyện mùa 34",
+    "thumbnail": "/api/thumbnail/1472394995000658",
+    "coverImage": "/api/thumbnail/1472394995000658",
+    "channelName": "Mến Mèo Mê Phim",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-14723949_95000658",
+        "seriesId": "series-long-14723949_95000658",
+        "partNumber": 1,
+        "title": "Thái Huyền Thai Châu Truyện mùa 34 | Mê phim AI (Full Trọn Bộ 2:42:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472394995000658",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472394995000658&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:42:49",
+        "thumbnail": "/api/thumbnail/1472394995000658",
+        "viewsCount": 3400,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-13491005_10488611",
     "slug": "phan-5-xuyen-thanh-lao-to-gia-toc-suy-tan-xuat-quan-kich-hoat-he-thong-8611",
     "title": "Phần 5 | Xuyên Thành Lão Tổ Gia Tộc Suy Tàn, Xuất Quan Kích Hoạt Hệ Thống Vạn Giới Đế Tộc | Kờ Thị (Full Trọn Bộ 2:59:25)",
