@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18803003_42834547",
+    "slug": "full-phan-4-nhu-nhu-xuong-nui-van-nhu-nhu-moi-6-tuoi-da-duoc-su-phu-ph-4547",
+    "title": "FULL PHẦN 4 - NHU NHU XUỐNG NÚI Vân Nhu Nhu mới 6 tuổi đã được sư phụ phái xuống núi lịch luyện v... | Phoebe (Full Trọn Bộ 2:18:46)",
+    "description": "FULL PHẦN 4 - NHU NHU XUỐNG NÚI Vân Nhu Nhu mới 6 tuổi đã được sư phụ phái xuống núi lịch luyện v...",
+    "thumbnail": "/api/thumbnail/1880300342834547",
+    "coverImage": "/api/thumbnail/1880300342834547",
+    "channelName": "Robert Bradley",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-18803003_42834547",
+        "seriesId": "series-long-18803003_42834547",
+        "partNumber": 1,
+        "title": "FULL PHẦN 4 - NHU NHU XUỐNG NÚI Vân Nhu Nhu mới 6 tuổi đã được sư phụ phái xuống núi lịch luyện v... | Phoebe (Full Trọn Bộ 2:18:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1880300342834547",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1880300342834547&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:46",
+        "thumbnail": "/api/thumbnail/1880300342834547",
+        "viewsCount": 51110,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-23083838_39704828",
     "slug": "quyen-khuynh-giai-nhan-tap-07-thien-kim-trung-sinh-bao-thu-dung-tam-ke-4828",
     "title": "QUYỀN KHUYNH GIAI NHÂN - Tập 07 | Thiên Kim Trùng Sinh Báo Thù, Dùng Tâm Kế Khuynh Đảo Hậu Cung | Tằng Khởi (Full Trọn Bộ 42:25)",
