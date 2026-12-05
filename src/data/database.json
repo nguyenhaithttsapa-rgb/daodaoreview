@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11681848_69280569",
+    "slug": "xuyen-khong-thanh-thieu-chu-giang-gia-ta-co-he-thong-van-boi-phan-hoi--0569",
+    "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Ernesta (Full Trọn Bộ 4:29:31)",
+    "description": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên...",
+    "thumbnail": "/api/thumbnail/1168184869280569",
+    "coverImage": "/api/thumbnail/1168184869280569",
+    "channelName": "Đại Gia Vô Địch Marathon Dài #286",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-11681848_69280569",
+        "seriesId": "series-long-11681848_69280569",
+        "partNumber": 1,
+        "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Ernesta (Full Trọn Bộ 4:29:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1168184869280569",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1168184869280569&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:29:31",
+        "thumbnail": "/api/thumbnail/1168184869280569",
+        "viewsCount": 54719,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-25957283_44262551",
     "slug": "dau-la-dai-luc-phan-2-tuyet-the-duong-mon-tap-144-h2x-audio-h2x-audio--2551",
     "title": "Đấu La Đại Lục Phần 2 - Tuyệt Thế Đường Môn - Tập 144- H2X Audio | H2X Audio (Full Trọn Bộ 1:06:15)",
