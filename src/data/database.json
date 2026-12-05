@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14010076_78036069",
+    "slug": "3-trieu-luot-xem-77k-cam-xuc-review-phim-tron-bo-full-phim-tong-tai-nh-6069",
+    "title": "3 triệu lượt xem · 77K cảm xúc | Review phim trọn bộ (full phim) - Tổng tài nhân ngày vợ về nước gọi 500 anh em xe sang đón vợ và cái kết | Vita Media Review Phim Hay (Full Trọn Bộ 2:08:27)",
+    "description": "Review phim trọn bộ (full phim) - Tổng tài nhân ngày vợ về nước gọi 500 anh em xe sang đón vợ và cái kết",
+    "thumbnail": "/api/thumbnail/1401007678036069",
+    "coverImage": "/api/thumbnail/1401007678036069",
+    "channelName": "Vita Media Review Phim Hay",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-14010076_78036069",
+        "seriesId": "series-long-14010076_78036069",
+        "partNumber": 1,
+        "title": "3 triệu lượt xem · 77K cảm xúc | Review phim trọn bộ (full phim) - Tổng tài nhân ngày vợ về nước gọi 500 anh em xe sang đón vợ và cái kết | Vita Media Review Phim Hay (Full Trọn Bộ 2:08:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1401007678036069",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401007678036069&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:08:27",
+        "thumbnail": "/api/thumbnail/1401007678036069",
+        "viewsCount": 50383,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-27069570_36357947",
     "slug": "meomeo-audio-full-doi-tuong-yeu-qua-mang-la-con-trai-ban-me-follow-ken-7947",
     "title": "[MEOMEO AUDIO - FULL] Đối Tượng Yêu Qua Mạng Là Con Trai Bạn Mẹ Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 33:55)",
