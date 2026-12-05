@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-11279883_16620656",
+    "slug": "mua-1-xuyen-khong-thanh-thieu-chu-phan-dien-di-dau-tu-phe-vat-kai-viet-0656",
+    "title": "Mùa 1 | Xuyên Không Thành Thiếu Chủ Phản Diện – Đi Đầu Tư Phế Vật | Kai Vietsub Xuyên không thành thiếu chủ Đế tộc, tay cầm kịch bản tương lai và đi nhặt toàn phế vật về bồi dưỡng! ️ Từ những kẻ bị từ hôn, phế linh căn cho đến các lão gia gia trong nhẫn, tất cả đều trở thành hạt giống đỉnh cấp để quy hoạch lại cả một thời đại.  Liệu hệ thống đầu tư ngược đời này sẽ tạo ra một đế triều vô địch hay một cú lật kèo chấn động? ️ Bạn sẽ chọn đầu tư vào thiên tài vạn dặm hay một kẻ phế vật đang dưới đáy vực sâu?#Truyentienhiep | Kai Vietsub - Chính (Full Trọn Bộ 1:07:42)",
+    "description": "Mùa 1 | Xuyên Không Thành Thiếu Chủ Phản Diện – Đi Đầu Tư Phế Vật | Kai Vietsub Xuyên không thành thiếu chủ Đế tộc, tay cầm kịch bản tương lai và đi nhặt toàn phế vật về bồi dưỡng! ️ Từ những kẻ bị...",
+    "thumbnail": "/api/thumbnail/1127988316620656",
+    "coverImage": "/api/thumbnail/1127988316620656",
+    "channelName": "Kai Vietsub",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-11279883_16620656",
+        "seriesId": "series-long-11279883_16620656",
+        "partNumber": 1,
+        "title": "Mùa 1 | Xuyên Không Thành Thiếu Chủ Phản Diện – Đi Đầu Tư Phế Vật | Kai Vietsub Xuyên không thành thiếu chủ Đế tộc, tay cầm kịch bản tương lai và đi nhặt toàn phế vật về bồi dưỡng! ️ Từ những kẻ bị từ hôn, phế linh căn cho đến các lão gia gia trong nhẫn, tất cả đều trở thành hạt giống đỉnh cấp để quy hoạch lại cả một thời đại.  Liệu hệ thống đầu tư ngược đời này sẽ tạo ra một đế triều vô địch hay một cú lật kèo chấn động? ️ Bạn sẽ chọn đầu tư vào thiên tài vạn dặm hay một kẻ phế vật đang dưới đáy vực sâu?#Truyentienhiep | Kai Vietsub - Chính (Full Trọn Bộ 1:07:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1127988316620656",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1127988316620656&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:07:42",
+        "thumbnail": "/api/thumbnail/1127988316620656",
+        "viewsCount": 48290,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-46920585_24404852",
+        "seriesId": "series-long-11279883_16620656",
+        "partNumber": 2,
+        "title": "Mùa 1 | Xuyên Không Thành Thiếu Chủ Phản Diện – Đi Đầu Tư Phế Vật | Kai Vietsub Xuyên không thành thiếu chủ Đế tộc, tay cầm kịch bản tương lai và đi nhặt toàn phế vật về bồi dưỡng! ️ Từ những kẻ bị từ hôn, phế linh căn cho đến các lão gia gia trong nhẫn, tất cả đều trở thành hạt giống đỉnh cấp để quy hoạch lại cả một thời đại.  Liệu hệ thống đầu tư ngược đời này sẽ tạo ra một đế triều vô địch hay một cú lật kèo chấn động? ️ Bạn sẽ chọn đầu tư vào thiên tài vạn dặm hay một kẻ phế vật đang dưới đáy vực sâu?#Truyentienhiep | Kai Vietsub (Full Trọn Bộ 1:07:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4692058524404852",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4692058524404852&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:07:42",
+        "thumbnail": "/api/thumbnail/4692058524404852",
+        "viewsCount": 25000,
+        "publishedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-30123138_32477058",
     "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-7058",
     "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. Áo Thun Nữ Thắt Eo Ôm Body BYJANE | Lục Tử Huyên. náo (Full Trọn Bộ 2:20:36)",
@@ -30335,14 +30386,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-05",
     "episodes": [
+      {
+        "id": "ep-long-11279883_16620656",
+        "seriesId": "series-long-46920585_24404852",
+        "partNumber": 1,
+        "title": "Mùa 1 | Xuyên Không Thành Thiếu Chủ Phản Diện – Đi Đầu Tư Phế Vật | Kai Vietsub Xuyên không thành thiếu chủ Đế tộc, tay cầm kịch bản tương lai và đi nhặt toàn phế vật về bồi dưỡng! ️ Từ những kẻ bị từ hôn, phế linh căn cho đến các lão gia gia trong nhẫn, tất cả đều trở thành hạt giống đỉnh cấp để quy hoạch lại cả một thời đại.  Liệu hệ thống đầu tư ngược đời này sẽ tạo ra một đế triều vô địch hay một cú lật kèo chấn động? ️ Bạn sẽ chọn đầu tư vào thiên tài vạn dặm hay một kẻ phế vật đang dưới đáy vực sâu?#Truyentienhiep | Kai Vietsub - Chính (Full Trọn Bộ 1:07:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1127988316620656",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1127988316620656&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:07:42",
+        "thumbnail": "/api/thumbnail/1127988316620656",
+        "viewsCount": 48290,
+        "publishedAt": "2026-12-05"
+      },
       {
         "id": "ep-long-46920585_24404852",
         "seriesId": "series-long-46920585_24404852",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Mùa 1 | Xuyên Không Thành Thiếu Chủ Phản Diện – Đi Đầu Tư Phế Vật | Kai Vietsub Xuyên không thành thiếu chủ Đế tộc, tay cầm kịch bản tương lai và đi nhặt toàn phế vật về bồi dưỡng! ️ Từ những kẻ bị từ hôn, phế linh căn cho đến các lão gia gia trong nhẫn, tất cả đều trở thành hạt giống đỉnh cấp để quy hoạch lại cả một thời đại.  Liệu hệ thống đầu tư ngược đời này sẽ tạo ra một đế triều vô địch hay một cú lật kèo chấn động? ️ Bạn sẽ chọn đầu tư vào thiên tài vạn dặm hay một kẻ phế vật đang dưới đáy vực sâu?#Truyentienhiep | Kai Vietsub (Full Trọn Bộ 1:07:42)",
         "originalUrl": "https://www.facebook.com/watch/?v=4692058524404852",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4692058524404852&show_text=0&autoplay=0",
