@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-16716019_27622916",
+    "slug": "tu-bao-tien-bon-tap-linh-can-moi-la-trum-thuc-su-phan-17-tieu-cuong-re-2916",
+    "title": "Tụ Bảo Tiên Bồn – Tạp Linh Căn Mới Là Trùm Thực Sự! | Phần 17 | Tiểu Cường Review (Full Trọn Bộ 5:12:19)",
+    "description": "Tụ Bảo Tiên Bồn – Tạp Linh Căn Mới Là Trùm Thực Sự! | Phần 17",
+    "thumbnail": "/api/thumbnail/1671601927622916",
+    "coverImage": "/api/thumbnail/1671601927622916",
+    "channelName": "Phim Hay Sướng Nhá",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-16716019_27622916",
+        "seriesId": "series-long-16716019_27622916",
+        "partNumber": 1,
+        "title": "Tụ Bảo Tiên Bồn – Tạp Linh Căn Mới Là Trùm Thực Sự! | Phần 17 | Tiểu Cường Review (Full Trọn Bộ 5:12:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1671601927622916",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1671601927622916&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:19",
+        "thumbnail": "/api/thumbnail/1671601927622916",
+        "viewsCount": 33227,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "series-long-95754662_0017451",
+    "slug": "phan-6-tu-bao-tien-bon-tien-gioi-thien-ngu-hanh-linh-can-ta-co-tien-bo-7451",
+    "title": "Phần 6 Tụ Bảo Tiên Bồn Tiên Giới Thiên Ngũ Hành Linh Căn, Ta Có Tiên Bồn Phi Thăng Tiên Giới. | Cá Rô Phi (Full Trọn Bộ 5:02:53)",
+    "description": "Phần 6 Tụ Bảo Tiên Bồn Tiên Giới Thiên Ngũ Hành Linh Căn, Ta Có Tiên Bồn Phi Thăng Tiên Giới.",
+    "thumbnail": "/api/thumbnail/957546620017451",
+    "coverImage": "/api/thumbnail/957546620017451",
+    "channelName": "Phim Hay Sướng Nhá",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-95754662_0017451",
+        "seriesId": "series-long-95754662_0017451",
+        "partNumber": 1,
+        "title": "Phần 6 Tụ Bảo Tiên Bồn Tiên Giới Thiên Ngũ Hành Linh Căn, Ta Có Tiên Bồn Phi Thăng Tiên Giới. | Cá Rô Phi (Full Trọn Bộ 5:02:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=957546620017451",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D957546620017451&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:02:53",
+        "thumbnail": "/api/thumbnail/957546620017451",
+        "viewsCount": 54524,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-10829402_07833608",
     "slug": "luyen-khi-3-van-tang-phan-2-phim-ngan-moi-ngay-full-tron-bo-2-13-54-3608",
     "title": "Luyện khí 3 vạn tầng phần 2 | Phim Ngắn Mỗi Ngày (Full Trọn Bộ 2:13:54)",
@@ -124887,7 +124961,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-17949409_91693082",
@@ -243907,7 +243981,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-17949409_91693082",
@@ -264185,7 +264259,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-17949409_91693082",
