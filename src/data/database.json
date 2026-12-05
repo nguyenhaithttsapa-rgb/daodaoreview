@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-31383897_36360702",
+    "slug": "phim-hay-tron-bo-vo-y-thanh-hau-phim-thuyet-minh-moi-nhat-phim-ai-happ-0702",
+    "title": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI | Happy Green (Full Trọn Bộ 2:11:45)",
+    "description": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/3138389736360702",
+    "coverImage": "/api/thumbnail/3138389736360702",
+    "channelName": "Happy Green",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-31383897_36360702",
+        "seriesId": "series-long-31383897_36360702",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI | Happy Green (Full Trọn Bộ 2:11:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3138389736360702",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3138389736360702&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:11:45",
+        "thumbnail": "/api/thumbnail/3138389736360702",
+        "viewsCount": 31404,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-14697458_81246379",
     "slug": "live-nay-danh-cho-cac-me-sang-nay-co-viec-ban-chua-kip-toi-the-gioi-su-6379",
     "title": "LIVE này dành cho các mẹ sáng nay có việc bận, chưa kịp tới Thế Giới Sữa Tứ Trưng săn deal khai trương | Thế Giới Sữa - Thegioisua.com Miền Bắc (Full Trọn Bộ 1:18:34)",
