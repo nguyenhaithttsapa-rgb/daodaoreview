@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18723215_44045144",
+    "slug": "phan-1-4-xuyen-khong-thanh-tap-dich-nha-bep-ta-tro-thanh-de-nhat-vo-ph-5144",
+    "title": "Phần 1-4 | Xuyên Không Thành Tạp Dịch Nhà Bếp, Ta Trở Thành Đệ Nhất Võ Phu. | Bạch Nguyệt Cầm. kỳ (Full Trọn Bộ 5:42:58)",
+    "description": "Phần 1-4 | Xuyên Không Thành Tạp Dịch Nhà Bếp, Ta Trở Thành Đệ Nhất Võ Phu.",
+    "thumbnail": "/api/thumbnail/1872321544045144",
+    "coverImage": "/api/thumbnail/1872321544045144",
+    "channelName": "Bạch Nguyệt Cầm. kỳ",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-18723215_44045144",
+        "seriesId": "series-long-18723215_44045144",
+        "partNumber": 1,
+        "title": "Phần 1-4 | Xuyên Không Thành Tạp Dịch Nhà Bếp, Ta Trở Thành Đệ Nhất Võ Phu. | Bạch Nguyệt Cầm. kỳ (Full Trọn Bộ 5:42:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1872321544045144",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1872321544045144&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:42:58",
+        "thumbnail": "/api/thumbnail/1872321544045144",
+        "viewsCount": 8100,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-41544697_04850088",
     "slug": "phan-1-2-su-huynh-bi-coi-la-phe-vat-su-muoi-vua-tang-cap-ta-nhan-hoan--0088",
     "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
