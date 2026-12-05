@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13517119_09929599",
+    "slug": "xem-tiep-tai-nhat-kiem-truong-sinh-tu-ten-tap-dich-khong-linh-can-ta-d-9599",
+    "title": "Xem Tiếp tại Nhất Kiếm Trường Sinh | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh P12-Tập 4 | Phim Hot 24h (Full Trọn Bộ 33:42)",
+    "description": "Xem Tiếp tại Nhất Kiếm Trường Sinh | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh P12-Tập 4 ...",
+    "thumbnail": "/api/thumbnail/1351711909929599",
+    "coverImage": "/api/thumbnail/1351711909929599",
+    "channelName": "Sherwin",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-13517119_09929599",
+        "seriesId": "series-long-13517119_09929599",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại Nhất Kiếm Trường Sinh | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh P12-Tập 4 | Phim Hot 24h (Full Trọn Bộ 33:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1351711909929599",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1351711909929599&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "33:42",
+        "thumbnail": "/api/thumbnail/1351711909929599",
+        "viewsCount": 40488,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-11695847_82332651",
     "slug": "quyen-khuynh-giai-nhan-tap-06-thien-kim-trung-sinh-bao-thu-dung-tam-ke-2651",
     "title": "QUYỀN KHUYNH GIAI NHÂN - Tập 06 | Thiên Kim Trùng Sinh Báo Thù, Dùng Tâm Kế Khuynh Đảo Hậu Cung | Irene (Full Trọn Bộ 43:09)",
@@ -53795,7 +53832,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -66544,7 +66581,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -90596,7 +90633,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -109459,7 +109496,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -148734,7 +148771,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -162324,7 +162361,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -168279,7 +168316,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -178443,7 +178480,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -178769,7 +178806,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -179058,7 +179095,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -179347,7 +179384,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -179636,7 +179673,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -179962,7 +179999,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -189279,7 +189316,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -189568,7 +189605,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -191821,7 +191858,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -192184,7 +192221,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -204386,7 +204423,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -244391,7 +244428,7 @@
     ],
     "totalEpisodes": 19,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
