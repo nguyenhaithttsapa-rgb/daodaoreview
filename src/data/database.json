@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24601823_54720911",
+    "slug": "thap-nien-70-xuyen-thanh-nu-phu-phao-hoi-trong-truyen-cam-ly-phan-3-bo-0911",
+    "title": "Thập Niên 70: Xuyên Thành Nữ Phụ Pháo Hôi Trong Truyện Cẩm Lý (Phần 3) Bộ này mới có tổng cộng 3 phần, tớ đã lên đủ cả ba phần rồi nha, nhưng vẫn chưa full đâu, khi nào có phần mới tớ sẽ lên thêm trong post này, mọi người lưu post lại nha: | Ô Long Cam Đào (Full Trọn Bộ 3:33:56)",
+    "description": "Thập Niên 70: Xuyên Thành Nữ Phụ Pháo Hôi Trong Truyện Cẩm Lý (Phần 3) Bộ này mới có tổng cộng 3 phần, tớ đã lên đủ cả ba phần rồi nha, nhưng vẫn chưa full đâu, khi nào có phần mới tớ sẽ lên thêm...",
+    "thumbnail": "/api/thumbnail/2460182354720911",
+    "coverImage": "/api/thumbnail/2460182354720911",
+    "channelName": "Tiểu Tổ Tông Hệ Thống Bắt Ép Triệu View #82.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-24601823_54720911",
+        "seriesId": "series-long-24601823_54720911",
+        "partNumber": 1,
+        "title": "Thập Niên 70: Xuyên Thành Nữ Phụ Pháo Hôi Trong Truyện Cẩm Lý (Phần 3) Bộ này mới có tổng cộng 3 phần, tớ đã lên đủ cả ba phần rồi nha, nhưng vẫn chưa full đâu, khi nào có phần mới tớ sẽ lên thêm trong post này, mọi người lưu post lại nha: | Ô Long Cam Đào (Full Trọn Bộ 3:33:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2460182354720911",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2460182354720911&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:33:56",
+        "thumbnail": "/api/thumbnail/2460182354720911",
+        "viewsCount": 15000,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-13491531_23054208",
     "slug": "review-phim-cau-ca-the-gioi-tron-bo-adg-review-full-tron-bo-1-45-37-4208",
     "title": "REVIEW PHIM : CÂU CẢ THỂ GIỚI.TRỌN BỘ | AĐG Review (Full Trọn Bộ 1:45:37)",
