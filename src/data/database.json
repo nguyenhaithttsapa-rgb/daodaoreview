@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-44116102_02421974",
+    "slug": "tap-2-phim-hay-tron-bo-3-nam-pha-cuc-phim-thuyet-minh-moi-nhat-phim-ai-1974",
+    "title": "Tập 2: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Phim hay này (Full Trọn Bộ 31:04)",
+    "description": "Tập 2: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/4411610202421974",
+    "coverImage": "/api/thumbnail/4411610202421974",
+    "channelName": "Tiểu Thư Độc Nhất Cực Hay #184.3",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-44116102_02421974",
+        "seriesId": "series-long-44116102_02421974",
+        "partNumber": 1,
+        "title": "Tập 2: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Phim hay này (Full Trọn Bộ 31:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4411610202421974",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4411610202421974&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "31:04",
+        "thumbnail": "/api/thumbnail/4411610202421974",
+        "viewsCount": 23361,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-66475915_3046452",
     "slug": "full-bi-ham-hai-suyt-mat-mang-trong-ngay-cuoi-3-nam-sau-chu-re-tro-ve--6452",
     "title": "Full bị hãm hại suýt mất mạng trong ngày cưới, 3 năm sau chú rễ trở về với thân phận Thiếu soái | Banda Review Phim (Full Trọn Bộ 2:01:47)",
