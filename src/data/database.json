@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-27069570_36357947",
+    "slug": "meomeo-audio-full-doi-tuong-yeu-qua-mang-la-con-trai-ban-me-follow-ken-7947",
+    "title": "[MEOMEO AUDIO - FULL] Đối Tượng Yêu Qua Mạng Là Con Trai Bạn Mẹ Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 33:55)",
+    "description": "[MEOMEO AUDIO - FULL] Đối Tượng Yêu Qua Mạng Là Con Trai Bạn Mẹ Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! ...",
+    "thumbnail": "/api/thumbnail/2706957036357947",
+    "coverImage": "/api/thumbnail/2706957036357947",
+    "channelName": "MeoMeo thích nghe truyện",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-27069570_36357947",
+        "seriesId": "series-long-27069570_36357947",
+        "partNumber": 1,
+        "title": "[MEOMEO AUDIO - FULL] Đối Tượng Yêu Qua Mạng Là Con Trai Bạn Mẹ Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 33:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2706957036357947",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2706957036357947&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "33:55",
+        "thumbnail": "/api/thumbnail/2706957036357947",
+        "viewsCount": 364000,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "series-long-10011420_86246554",
+    "slug": "meomeo-audio-full-truyen-tinh-ki-quac-voi-ban-cung-ban-follow-kenh-de--6554",
+    "title": "[MEOMEO AUDIO - FULL] Truyện Tình Kì Quặc Với Bạn Cùng Bàn Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 30:12)",
+    "description": "[MEOMEO AUDIO - FULL] Truyện Tình Kì Quặc Với Bạn Cùng Bàn Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! ...",
+    "thumbnail": "/api/thumbnail/1001142086246554",
+    "coverImage": "/api/thumbnail/1001142086246554",
+    "channelName": "MeoMeo thích nghe truyện",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-10011420_86246554",
+        "seriesId": "series-long-10011420_86246554",
+        "partNumber": 1,
+        "title": "[MEOMEO AUDIO - FULL] Truyện Tình Kì Quặc Với Bạn Cùng Bàn Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 30:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1001142086246554",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1001142086246554&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "30:12",
+        "thumbnail": "/api/thumbnail/1001142086246554",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-23862569_18974400",
     "slug": "phan-1-2-xuyen-khong-da-truong-sinh-he-thong-tang-vo-han-tho-nguyen-na-4400",
     "title": "Phần 1-2 | Xuyên Không Đã Trường Sinh, Hệ Thống Tăng Vô Hạn Thọ Nguyên, Nằm im Cũng Thành Vô Địch! | Benedict (Full Trọn Bộ 7:50:26)",
