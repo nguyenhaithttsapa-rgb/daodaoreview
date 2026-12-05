@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20735343_70093859",
+    "slug": "tho-thi-hay-that-day-chi-tiec-la-doc-den-dau-thieu-den-do-phim-hay-tro-3859",
+    "title": "Thơ thì hay thật đấy, chỉ tiếc là đọc đến đâu… thiếu đến đó_Phim hay trọn bộ Tam công chúa cưới chưa | Phim hay mỗi ngày 87 (Full Trọn Bộ 1:24:09)",
+    "description": "Thơ thì hay thật đấy, chỉ tiếc là đọc đến đâu… thiếu đến đó_Phim hay trọn bộ Tam công chúa cưới chưa ...",
+    "thumbnail": "/api/thumbnail/2073534370093859",
+    "coverImage": "/api/thumbnail/2073534370093859",
+    "channelName": "List phim hay cuối ngày",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-20735343_70093859",
+        "seriesId": "series-long-20735343_70093859",
+        "partNumber": 1,
+        "title": "Thơ thì hay thật đấy, chỉ tiếc là đọc đến đâu… thiếu đến đó_Phim hay trọn bộ Tam công chúa cưới chưa | Phim hay mỗi ngày 87 (Full Trọn Bộ 1:24:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2073534370093859",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2073534370093859&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:24:09",
+        "thumbnail": "/api/thumbnail/2073534370093859",
+        "viewsCount": 56079,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-17910473_55314561",
     "slug": "xuyen-khong-thanh-tu-si-ta-tim-bug-lam-loan-tong-mon-phelim-full-tron--4561",
     "title": "Xuyên không thành tu sĩ, Ta Tìm Bug làm loạn tông môn | Phelim (Full Trọn Bộ 1:10:28)",
