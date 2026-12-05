@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-30224784_44619843",
+    "slug": "2-6-trieu-luot-xem-37k-cam-xuc-review-phim-ky-tai-7-tuoi-ruoi-tron-bo--9843",
+    "title": "2,6 triệu lượt xem · 37K cảm xúc | REVIEW PHIM : KỲ TÀI 7 TUỔI RƯỠI.TRỌN BỘ Chàng trai sở hữu đao pháp vô địch vô tình có va quệt với công chúa và cái kết sinh ra đứa bé thần lực vô song | AĐG Review (Full Trọn Bộ 1:36:42)",
+    "description": "REVIEW PHIM : KỲ TÀI 7 TUỔI RƯỠI.TRỌN BỘ Chàng trai sở hữu đao pháp vô địch vô tình có va quệt với công chúa và cái kết sinh ra đứa bé thần lực vô song",
+    "thumbnail": "/api/thumbnail/3022478444619843",
+    "coverImage": "/api/thumbnail/3022478444619843",
+    "channelName": "Cung Nữ Vô Địch Review Phim #219.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-30224784_44619843",
+        "seriesId": "series-long-30224784_44619843",
+        "partNumber": 1,
+        "title": "2,6 triệu lượt xem · 37K cảm xúc | REVIEW PHIM : KỲ TÀI 7 TUỔI RƯỠI.TRỌN BỘ Chàng trai sở hữu đao pháp vô địch vô tình có va quệt với công chúa và cái kết sinh ra đứa bé thần lực vô song | AĐG Review (Full Trọn Bộ 1:36:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3022478444619843",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3022478444619843&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:36:42",
+        "thumbnail": "/api/thumbnail/3022478444619843",
+        "viewsCount": 49011,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-11681848_69280569",
     "slug": "xuyen-khong-thanh-thieu-chu-giang-gia-ta-co-he-thong-van-boi-phan-hoi--0569",
     "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Ernesta (Full Trọn Bộ 4:29:31)",
