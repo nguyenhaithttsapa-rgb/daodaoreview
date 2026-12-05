@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21434317_76288100",
+    "slug": "truc-tiep-cd-me-vo-nhiem-hai-giap-vs-cd-gioi-tre-teresa-nha-tho-giao-x-8100",
+    "title": " TRỰC TIẾP: CĐ MẸ VÔ NHIỄM HAI GIÁP vs CĐ GIỚI TRẺ TERESA | Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê (Full Trọn Bộ 47:58)",
+    "description": " TRỰC TIẾP: CĐ MẸ VÔ NHIỄM HAI GIÁP vs CĐ GIỚI TRẺ TERESA",
+    "thumbnail": "/api/thumbnail/2143431776288100",
+    "coverImage": "/api/thumbnail/2143431776288100",
+    "channelName": "Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-21434317_76288100",
+        "seriesId": "series-long-21434317_76288100",
+        "partNumber": 1,
+        "title": " TRỰC TIẾP: CĐ MẸ VÔ NHIỄM HAI GIÁP vs CĐ GIỚI TRẺ TERESA | Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê (Full Trọn Bộ 47:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2143431776288100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2143431776288100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "47:58",
+        "thumbnail": "/api/thumbnail/2143431776288100",
+        "viewsCount": 3200,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-15136586_16351089",
     "slug": "review-phim-em-gai-mieu-cuong-tron-bo-riviewphimne-full-tron-bo-2-00-4-1089",
     "title": "REVIEW PHIM : EM GÁI MIÊU CƯƠNG.TRỌN BỘ | RiviewPhimne (Full Trọn Bộ 2:00:42)",
