@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13491531_23054208",
+    "slug": "review-phim-cau-ca-the-gioi-tron-bo-adg-review-full-tron-bo-1-45-37-4208",
+    "title": "REVIEW PHIM : CÂU CẢ THỂ GIỚI.TRỌN BỘ | AĐG Review (Full Trọn Bộ 1:45:37)",
+    "description": "REVIEW PHIM : CÂU CẢ THỂ GIỚI.TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/1349153123054208",
+    "coverImage": "/api/thumbnail/1349153123054208",
+    "channelName": "Vạn Giới Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-13491531_23054208",
+        "seriesId": "series-long-13491531_23054208",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : CÂU CẢ THỂ GIỚI.TRỌN BỘ | AĐG Review (Full Trọn Bộ 1:45:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1349153123054208",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1349153123054208&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:45:37",
+        "thumbnail": "/api/thumbnail/1349153123054208",
+        "viewsCount": 14000,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-18677677_84197304",
     "slug": "full-review-xuyen-thanh-hoang-tu-phe-vat-chi-can-moi-ngay-nam-choi-cun-7304",
     "title": "[Full Review] Xuyên Thành Hoàng Tử Phế Vật, Chỉ Cần Mỗi Ngày Nằm Chơi Cũng Mạnh Lên | Góc Điện Ảnh (Full Trọn Bộ 2:02:23)",
