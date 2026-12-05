@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11344342_49216856",
+    "slug": "live-luyen-vo-truoc-them-giai-dau-dinh-phong-dai-hoi-qua-phe-vi-tan-th-6856",
+    "title": "[Live] Luyện Võ Trước Thềm Giải Đấu - ĐỈNH PHONG ĐẠI HỘI | Quá Phê vì Tân Thiên Long 3D (Full Trọn Bộ 1:25:24)",
+    "description": "[Live] Luyện Võ Trước Thềm Giải Đấu - ĐỈNH PHONG ĐẠI HỘI",
+    "thumbnail": "/api/thumbnail/1134434249216856",
+    "coverImage": "/api/thumbnail/1134434249216856",
+    "channelName": "Đỉnh Phong 3D Hoàn Mỹ Marathon #253.2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-11344342_49216856",
+        "seriesId": "series-long-11344342_49216856",
+        "partNumber": 1,
+        "title": "[Live] Luyện Võ Trước Thềm Giải Đấu - ĐỈNH PHONG ĐẠI HỘI | Quá Phê vì Tân Thiên Long 3D (Full Trọn Bộ 1:25:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1134434249216856",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1134434249216856&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:25:24",
+        "thumbnail": "/api/thumbnail/1134434249216856",
+        "viewsCount": 17000,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-26757503_26189418",
     "slug": "xuyen-khong-thanh-lao-to-ta-nam-trong-mo-van-nuoi-ca-gia-toc-full-tap--9418",
     "title": "Xuyên Không Thành Lão Tổ, Ta Nằm Trong Mộ Vẫn Nuôi Cả Gia Tộc (FULL TẬP 1-180) Cây Lau Nhà Tự Vắt 45cm - Cây Lau Sàn Tiện Lợi Bông Lau San Hô Sợi Microfiber Siêu Thấm Hút | Hạ Tử Yên. tĩnh (Full Trọn Bộ 3:54:34)",
