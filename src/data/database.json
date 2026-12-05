@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10829402_07833608",
+    "slug": "luyen-khi-3-van-tang-phan-2-phim-ngan-moi-ngay-full-tron-bo-2-13-54-3608",
+    "title": "Luyện khí 3 vạn tầng phần 2 | Phim Ngắn Mỗi Ngày (Full Trọn Bộ 2:13:54)",
+    "description": "Luyện khí 3 vạn tầng phần 2",
+    "thumbnail": "/api/thumbnail/1082940207833608",
+    "coverImage": "/api/thumbnail/1082940207833608",
+    "channelName": "Không Sợ Vợ",
+    "genres": [
+      "Hoạt Hình 3D Hot",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-10829402_07833608",
+        "seriesId": "series-long-10829402_07833608",
+        "partNumber": 1,
+        "title": "Luyện khí 3 vạn tầng phần 2 | Phim Ngắn Mỗi Ngày (Full Trọn Bộ 2:13:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1082940207833608",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082940207833608&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:13:54",
+        "thumbnail": "/api/thumbnail/1082940207833608",
+        "viewsCount": 211000,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-16673282_41680320",
     "slug": "phan-9-luan-hoi-bach-the-thu-moi-mot-kiep-luan-hoi-chuyen-the-ta-tich--0320",
     "title": "Phần 9 | LUÂN HỒI BÁCH THẾ THƯ | Mỗi Một Kiếp Luân Hồi Chuyển Thế Ta Tích Lũy Một Thân Tu Vi. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 3:06:49)",
