@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15136586_16351089",
+    "slug": "review-phim-em-gai-mieu-cuong-tron-bo-riviewphimne-full-tron-bo-2-00-4-1089",
+    "title": "REVIEW PHIM : EM GÁI MIÊU CƯƠNG.TRỌN BỘ | RiviewPhimne (Full Trọn Bộ 2:00:42)",
+    "description": "REVIEW PHIM : EM GÁI MIÊU CƯƠNG.TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/1513658616351089",
+    "coverImage": "/api/thumbnail/1513658616351089",
+    "channelName": "RiviewPhimne",
+    "genres": [
+      "Tu Tiên 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-05",
+    "episodes": [
+      {
+        "id": "ep-long-15136586_16351089",
+        "seriesId": "series-long-15136586_16351089",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : EM GÁI MIÊU CƯƠNG.TRỌN BỘ | RiviewPhimne (Full Trọn Bộ 2:00:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1513658616351089",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1513658616351089&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:00:42",
+        "thumbnail": "/api/thumbnail/1513658616351089",
+        "viewsCount": 47994,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-26111770_79323597",
     "slug": "worship-with-us-this-and-every-sunday-c-o-p-asokwa-mckeown-english-ass-3597",
     "title": "worship with us this and every Sunday | C.O.P Asokwa McKeown English Assembly (Full Trọn Bộ 40:14)",
