@@ -30,6 +30,11 @@ const JUNK_KEYWORDS = [
   'bảo hành chính hãng',
   'chào mừng đến với',
   'trực tiếp bóng đá',
+  'giải clan',
+  'lịch thi đấu',
+  'caster:',
+  'ban/pick',
+  'blv ',
 ];
 
 function parseDurationSeconds(dur = '') {
