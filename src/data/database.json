@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10817627_94849672",
+    "slug": "muc-than-ky-tap-40-60-thuyet-minh-full-4k-hh3d-tien-nghich-va-muc-than-9672",
+    "title": "Mục Thần Ký Tập 40 - 60 Thuyết Minh Full 4K | HH3D | Tiên Nghịch và Mục Thần Ký Thuyết Minh (Full Trọn Bộ 5:10:59)",
+    "description": "Mục Thần Ký Tập 40 - 60 Thuyết Minh Full 4K | HH3D",
+    "thumbnail": "/api/thumbnail/1081762794849672",
+    "coverImage": "/api/thumbnail/1081762794849672",
+    "channelName": "Tiên Nghịch và Mục Thần Ký Thuyết Minh",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-10817627_94849672",
+        "seriesId": "series-long-10817627_94849672",
+        "partNumber": 1,
+        "title": "Mục Thần Ký Tập 40 - 60 Thuyết Minh Full 4K | HH3D | Tiên Nghịch và Mục Thần Ký Thuyết Minh (Full Trọn Bộ 5:10:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1081762794849672",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1081762794849672&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:10:59",
+        "thumbnail": "/api/thumbnail/1081762794849672",
+        "viewsCount": 21000,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-21890277_25046538",
     "slug": "full-phim-hay-tron-bo-de-nhat-tong-mon-s1-phim-thuyet-minh-moi-nhat-ph-6538",
     "title": "FULL: Phim hay trọn bộ Đệ nhất tông môn S1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Chưởng Môn Tông Môn Hạng Bét, Hệ Thống Giúp Tu Vi Đột Phá Đại Đế, Thu Nhận Thiên Kiêu, Trấn Áp Vạn Tiên! | Hội Quán Phim Trung Quốc (Full Trọn Bộ 2:59:55)",
