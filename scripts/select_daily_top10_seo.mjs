@@ -105,6 +105,10 @@ function main() {
     score += Math.max(0, 260 - idx) * 0.12; // ưu tiên phim mới đăng
     if ((s.totalEpisodes || 1) > 1) score += 12;
     if (/trọn bộ|full/i.test(cleanTitle)) score += 10;
+    // Ưu tiên cao cho các bộ Tu Tiên / Huyền Huyễn dài kỳ có tên riêng & số mùa/phần (nhóm kéo 90%+ click từ Google Search & AI Overviews)
+    if (/(?:mùa|phần|ss)\s*\d+/i.test(cleanTitle) && /tu tiên|linh căn|tông môn|cửu châu|thiên đạo|chứng đạo|kiếm|tiên|thánh|đế|huyền/i.test(fullText)) {
+      score += 28;
+    }
 
     const motif = classifyMotif(fullText);
     const tokens = normalizeTitleTokens(cleanTitle);

@@ -29,6 +29,55 @@ function durationToIso8601(durStr?: string): string {
   return 'PT45M';
 }
 
+function cleanDisplayTitle(raw?: string): string {
+  if (!raw) return '';
+  return raw
+    .replace(/[\uE000-\uF8FF]/g, '')
+    .replace(/\*\*|__/g, '')
+    .replace(/^\s*\[\d+\+\]\s*/g, '')
+    .replace(/\(Nội dung giải trí hư cấu[^)]*\)/gi, '')
+    .replace(/^\d[\d.,KMBkmb]*\s*lượt\s*(?:xem|chia sẻ)[^|]*\|\s*/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function buildSeoPageTitle(
+  rawSeriesTitle: string,
+  seoHeadline?: string,
+  requestedPart: number = 1,
+  totalEpisodes: number = 1
+): string {
+  const partPrefix = totalEpisodes > 1 && requestedPart > 1 ? `Tập ${requestedPart}: ` : '';
+
+  if (seoHeadline) {
+    const cleanHead = cleanDisplayTitle(seoHeadline);
+    return `${partPrefix}${cleanHead} | Đao Đao Review`;
+  }
+
+  let core = cleanDisplayTitle(rawSeriesTitle);
+  // Tách bỏ phần đuôi kênh sau dấu | cuối cùng nếu phần trước đã đủ rõ tên phim
+  const pipeIdx = core.lastIndexOf(' | ');
+  if (pipeIdx >= 22) {
+    core = core.slice(0, pipeIdx).trim();
+  }
+
+  // Nếu tiêu đề bị dính cả đoạn văn mô tả dài phía sau câu đầu tiên thì cắt gọn ở dấu câu đầu
+  if (core.length > 76) {
+    const sentenceBreak = core.slice(24).search(/[.!?]\s+/);
+    if (sentenceBreak > 0 && 24 + sentenceBreak <= 78) {
+      core = core.slice(0, 24 + sentenceBreak).trim();
+    }
+  }
+
+  if (core.length > 74) {
+    const cut = core.slice(0, 74);
+    const lastSpace = cut.lastIndexOf(' ');
+    core = (lastSpace >= 45 ? cut.slice(0, lastSpace) : cut).replace(/[,:;–—-]+$/, '').trim();
+  }
+
+  return `${partPrefix}${core} | Đao Đao Review`;
+}
+
 export async function generateMetadata({ params, searchParams }: WatchPageProps): Promise<Metadata> {
   const { slug } = await params;
   const { part } = await searchParams;
@@ -37,7 +86,7 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
 
   if (!series) {
     return {
-      title: 'Không tìm thấy phim | Dao Dao Review',
+      title: 'Không tìm thấy phim | Đao Đao Review',
     };
   }
 
@@ -46,16 +95,19 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
     series.episodes.find((ep) => ep.partNumber === requestedPart) ||
     series.episodes[0];
 
-  const pageTitle = series.episodes.length > 1 && requestedPart > 1
-    ? `Tập ${requestedPart}: ${series.title} | Dao Dao Review`
-    : `${series.title} | Dao Dao Review`;
+  const pageTitle = buildSeoPageTitle(
+    series.title,
+    watchData?.seoArticle?.headline,
+    requestedPart,
+    series.episodes.length
+  );
 
-  const rawDesc = (series.description || '').trim();
+  const rawDesc = cleanDisplayTitle(series.description || '');
   const enrichedDesc = watchData?.seoArticle?.metaDescription
     ? watchData.seoArticle.metaDescription
     : rawDesc.length >= 110
       ? rawDesc
-      : `${rawDesc || series.title} - Xem trọn bộ thuyết minh chất lượng cao (${currentEpisode?.duration || 'Full'}) kênh ${series.channelName} hoàn toàn không quảng cáo tại Dao Dao Review.`;
+      : `${rawDesc || cleanDisplayTitle(series.title)} - Xem trọn bộ thuyết minh chất lượng cao (${currentEpisode?.duration || 'Full'}) kênh ${series.channelName} hoàn toàn không quảng cáo tại Đao Đao Review.`;
   const pageDesc = enrichedDesc.slice(0, 158);
   const canonicalUrl = `https://daodaoreview.com/watch/${series.slug}`;
   const safeThumb = getSafeThumbnail(series.thumbnail, series.id || series.title);
@@ -291,10 +343,10 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
                 <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-                  {currentEpisode.title}
+                  {cleanDisplayTitle(currentEpisode.title)}
                 </h1>
                 <p className="text-sm text-slate-400 mt-2">
-                  Thuộc bộ: <span className="text-slate-200 font-medium">{series.title}</span> • Đăng ngày {currentEpisode.publishedAt}
+                  Thuộc bộ: <span className="text-slate-200 font-medium">{cleanDisplayTitle(series.title)}</span> • Đăng ngày {currentEpisode.publishedAt}
                 </p>
               <div className="mt-4"><UserInteractions series={series} currentPart={currentEpisode.partNumber} /></div>
 </div>
