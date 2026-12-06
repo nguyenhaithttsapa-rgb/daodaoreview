@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-72074985_3671280",
+    "slug": "review-phim-gia-toc-sieu-cap-tron-bo-dang-sau-anh-hao-quang-cua-quyen--1280",
+    "title": "REVIEW PHIM : GIA TỘC SIÊU CẤP.TRỌN BỘ Đằng sau ánh hào quang của quyền lực, là bí mật chỉ truyền cho người mang huyết mạch thật sự | AĐG Review (Full Trọn Bộ 2:08:15)",
+    "description": "REVIEW PHIM : GIA TỘC SIÊU CẤP.TRỌN BỘ Đằng sau ánh hào quang của quyền lực, là bí mật chỉ truyền cho người mang huyết mạch thật sự",
+    "thumbnail": "/api/thumbnail/720749853671280",
+    "coverImage": "/api/thumbnail/720749853671280",
+    "channelName": "Vương Giả Thần Bí Review Phim #143.5",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-72074985_3671280",
+        "seriesId": "series-long-72074985_3671280",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : GIA TỘC SIÊU CẤP.TRỌN BỘ Đằng sau ánh hào quang của quyền lực, là bí mật chỉ truyền cho người mang huyết mạch thật sự | AĐG Review (Full Trọn Bộ 2:08:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=720749853671280",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D720749853671280&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:08:15",
+        "thumbnail": "/api/thumbnail/720749853671280",
+        "viewsCount": 43000,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "series-long-98418300_6727838",
+    "slug": "5-8-trieu-luot-xem-88k-cam-xuc-review-phim-tron-bo-full-phim-co-gai-vo-7838",
+    "title": "5,8 triệu lượt xem · 88K cảm xúc | Review phim trọn bộ (full phim) - Cô gái vô tình hôn ông chủ của mình trước sự chứng kiến của mọi người | Vita Media Review Phim Hay (Full Trọn Bộ 1:37:07)",
+    "description": "Review phim trọn bộ (full phim) - Cô gái vô tình hôn ông chủ của mình trước sự chứng kiến của mọi người",
+    "thumbnail": "/api/thumbnail/984183006727838",
+    "coverImage": "/api/thumbnail/984183006727838",
+    "channelName": "Vương Giả Thần Bí Review Phim #143.5",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-98418300_6727838",
+        "seriesId": "series-long-98418300_6727838",
+        "partNumber": 1,
+        "title": "5,8 triệu lượt xem · 88K cảm xúc | Review phim trọn bộ (full phim) - Cô gái vô tình hôn ông chủ của mình trước sự chứng kiến của mọi người | Vita Media Review Phim Hay (Full Trọn Bộ 1:37:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=984183006727838",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D984183006727838&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:37:07",
+        "thumbnail": "/api/thumbnail/984183006727838",
+        "viewsCount": 55354,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-26128865_42488174",
     "slug": "full-tron-bo-review-phim-anh-tai-xe-ho-dai-tieu-thu-lai-di-ket-hon-voi-8174",
     "title": "Full trọn bộ - Review Phim_ ANH TÀI XẾ HỜ_____Đại tiểu thư lại đi kết hôn với anh tài.... | Phim Hay Phải Biết (Full Trọn Bộ 4:01:00)",
