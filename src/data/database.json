@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16310267_84836004",
+    "slug": "truyen-audio-full-em-gai-muon-di-cat-mi-like-video-comment-cam-nhan-cu-6004",
+    "title": "[TRUYỆN AUDIO - FULL] EM GÁI MUỐN ĐI CẮT MÍ - LIKE video , COMMENT  cảm nhận của bạn, FOLLOW kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng COLTON MAXWELL Audio ! | Colton Maxwell (Full Trọn Bộ 30:45)",
+    "description": "[TRUYỆN AUDIO - FULL] EM GÁI MUỐN ĐI CẮT MÍ - LIKE video , COMMENT  cảm nhận của bạn, FOLLOW kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng COLTON MAXWELL Audio !...",
+    "thumbnail": "/api/thumbnail/1631026784836004",
+    "coverImage": "/api/thumbnail/1631026784836004",
+    "channelName": "Colton Maxwell",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-16310267_84836004",
+        "seriesId": "series-long-16310267_84836004",
+        "partNumber": 1,
+        "title": "[TRUYỆN AUDIO - FULL] EM GÁI MUỐN ĐI CẮT MÍ - LIKE video , COMMENT  cảm nhận của bạn, FOLLOW kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng COLTON MAXWELL Audio ! | Colton Maxwell (Full Trọn Bộ 30:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1631026784836004",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1631026784836004&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "30:45",
+        "thumbnail": "/api/thumbnail/1631026784836004",
+        "viewsCount": 43408,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-16756188_37477703",
     "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-7703",
     "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Hệ Thống Nghịch Thiên, Diệp Lăng Tiêu Luyện Hóa Vạn Vật Một Đường Đột Phá Thiên Linh Căn | Alexander Edward Morgan (Full Trọn Bộ 2:10:43)",
