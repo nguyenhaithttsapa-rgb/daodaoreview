@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15050488_77285407",
+    "slug": "vietsub-full-live-weibo-vay-la-sau-kha-kha-ngay-tui-da-hoan-thien-viec-5407",
+    "title": "[VIETSUB FULL| LIVE WEIBO] Vậy là sau kha khá ngày tui đã hoàn thiện việc dịch live weibo ngày 09/10 của đoàn phim Nhất Tiếu Tuỳ Ca. Bản dịch có lẽ vẫn còn sai sót và chắc có đôi chỗ dịch hơi đơ tí, nếu thấy mọi người thông cảm và góp ý nhẹ nhàng nha. Trong này có vài chỗ ừm tui chưa dịch được và vài chỗ dịch khá xa về mặt chữ mà dịch ý là nhiều. Mấy anh chị em nhà gồm: Lý Thấm, Trần Triết Viễn, Hạ Mộng, Trần Hạc Nhất. À nói chung tui cũng để về xưng hô nữa, Lý Thấm (= MC)> Trần Triết Viễn > Trần Hạc Nhất > Hạ Mộng, còn anh MC thì tui đoán ảnh tầm tuổi Lý Thấm ha Chúc mọi người coi live vui vẻ nha, trong live ai cũng đáng yêu hết á 殺 | Vui vẻ hoan ca (Full Trọn Bộ 58:14)",
+    "description": "[VIETSUB FULL| LIVE WEIBO] Vậy là sau kha khá ngày tui đã hoàn thiện việc dịch live weibo ngày 09/10 của đoàn phim Nhất Tiếu Tuỳ Ca. Bản dịch có lẽ vẫn còn sai sót và chắc có đôi chỗ dịch hơi đơ...",
+    "thumbnail": "/api/thumbnail/1505048877285407",
+    "coverImage": "/api/thumbnail/1505048877285407",
+    "channelName": "Tiểu Hồ Vietsub",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-15050488_77285407",
+        "seriesId": "series-long-15050488_77285407",
+        "partNumber": 1,
+        "title": "[VIETSUB FULL| LIVE WEIBO] Vậy là sau kha khá ngày tui đã hoàn thiện việc dịch live weibo ngày 09/10 của đoàn phim Nhất Tiếu Tuỳ Ca. Bản dịch có lẽ vẫn còn sai sót và chắc có đôi chỗ dịch hơi đơ tí, nếu thấy mọi người thông cảm và góp ý nhẹ nhàng nha. Trong này có vài chỗ ừm tui chưa dịch được và vài chỗ dịch khá xa về mặt chữ mà dịch ý là nhiều. Mấy anh chị em nhà gồm: Lý Thấm, Trần Triết Viễn, Hạ Mộng, Trần Hạc Nhất. À nói chung tui cũng để về xưng hô nữa, Lý Thấm (= MC)> Trần Triết Viễn > Trần Hạc Nhất > Hạ Mộng, còn anh MC thì tui đoán ảnh tầm tuổi Lý Thấm ha Chúc mọi người coi live vui vẻ nha, trong live ai cũng đáng yêu hết á 殺 | Vui vẻ hoan ca (Full Trọn Bộ 58:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1505048877285407",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1505048877285407&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:14",
+        "thumbnail": "/api/thumbnail/1505048877285407",
+        "viewsCount": 20000,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-16691658_74891903",
     "slug": "p3-lich-chieu-phim-hh3d-anime-full-tron-bo-3-02-59-1903",
     "title": "P3 | Lịch Chiếu Phim HH3D & Anime (Full Trọn Bộ 3:02:59)",
