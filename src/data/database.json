@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18268709_61770358",
+    "slug": "full-tron-bo-thien-giang-manh-bao-ca-nha-deu-doc-duoc-tam-goc-nho-cua--0358",
+    "title": "️ 《FULL TRỌN BỘ》 《THIÊN GIÁNG MANH BẢO: CẢ NHÀ ĐỀU ĐỌC ĐƯỢC TÂM》 | Góc Nhỏ Của Mẹ Và Bé (Full Trọn Bộ 2:31:54)",
+    "description": "️ 《FULL TRỌN BỘ》 《THIÊN GIÁNG MANH BẢO: CẢ NHÀ ĐỀU ĐỌC ĐƯỢC TÂM》",
+    "thumbnail": "/api/thumbnail/1826870961770358",
+    "coverImage": "/api/thumbnail/1826870961770358",
+    "channelName": "Tiểu Ma Vương",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-18268709_61770358",
+        "seriesId": "series-long-18268709_61770358",
+        "partNumber": 1,
+        "title": "️ 《FULL TRỌN BỘ》 《THIÊN GIÁNG MANH BẢO: CẢ NHÀ ĐỀU ĐỌC ĐƯỢC TÂM》 | Góc Nhỏ Của Mẹ Và Bé (Full Trọn Bộ 2:31:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1826870961770358",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1826870961770358&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:31:54",
+        "thumbnail": "/api/thumbnail/1826870961770358",
+        "viewsCount": 60000,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-77877263_1222797",
     "slug": "full-tron-bo-review-phim-hay-sau-khi-hon-xuyen-vao-phe-vat-phu-nhan-du-2797",
     "title": "FULL TRỌN BỘ - REVIEW PHIM HAY - SAU KHI HỒN XUYÊN VÀO PHẾ VẬT, PHU NHÂN ĐƯỢC CẢ NHÀ SỦNG LÊN TRỜI   ️ | Cày Phim Xuyên Đêm (Full Trọn Bộ 2:51:25)",
