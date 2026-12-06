@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23717695_30234947",
+    "slug": "tron-bo-xem-tai-day-tran-binh-huyet-chien-bong-lai-tien-canh-edward-ji-4947",
+    "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Trần Bình Huyết Chiến Bồng Lai Tiên Cảnh | Edward Jimenez (Full Trọn Bộ 2:17:39)",
+    "description": "[TRỌN BỘ] XEM TẠI ĐÂY: Trần Bình Huyết Chiến Bồng Lai Tiên Cảnh",
+    "thumbnail": "/api/thumbnail/2371769530234947",
+    "coverImage": "/api/thumbnail/2371769530234947",
+    "channelName": "Edward Jimenez",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-23717695_30234947",
+        "seriesId": "series-long-23717695_30234947",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Trần Bình Huyết Chiến Bồng Lai Tiên Cảnh | Edward Jimenez (Full Trọn Bộ 2:17:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2371769530234947",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2371769530234947&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:39",
+        "thumbnail": "/api/thumbnail/2371769530234947",
+        "viewsCount": 34905,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-16029078_01856310",
     "slug": "muc-than-ky-tap-101-109-thuyet-minh-moi-nhat-full-4k-muc-than-ky-full--6310",
     "title": "Mục Thần Ký Tập 101 - 109 Thuyết Minh Mới Nhất Full 4K | Mục Thần Ký (Full Trọn Bộ 1:47:44)",
