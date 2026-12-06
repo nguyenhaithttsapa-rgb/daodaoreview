@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10821012_94939282",
+    "slug": "tron-bo-mua-5-vua-ve-kinh-da-bi-doi-lay-dau-ta-loi-muoi-tinh-voi-guong-9282",
+    "title": "[TRỌN BỘ - MÙA 5] Vừa Về Kinh Đã Bị Đòi Lấy Đầu, Ta Lôi Muối Tinh Với Gương Lừa Cả Triều Đình Hốt Bạc Tỷ Rồi Lật Mặt Đạo Sĩ Cứu Hoàng Đế | Ỉn Nghiện Phim (Full Trọn Bộ 1:54:42)",
+    "description": "[TRỌN BỘ - MÙA 5] Vừa Về Kinh Đã Bị Đòi Lấy Đầu, Ta Lôi Muối Tinh Với Gương Lừa Cả Triều Đình Hốt Bạc Tỷ Rồi Lật Mặt Đạo Sĩ Cứu Hoàng Đế",
+    "thumbnail": "/api/thumbnail/1082101294939282",
+    "coverImage": "/api/thumbnail/1082101294939282",
+    "channelName": "Hoàng Tử Khuấy Đảo Triều Đình Siêu Hot #267.2",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-10821012_94939282",
+        "seriesId": "series-long-10821012_94939282",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ - MÙA 5] Vừa Về Kinh Đã Bị Đòi Lấy Đầu, Ta Lôi Muối Tinh Với Gương Lừa Cả Triều Đình Hốt Bạc Tỷ Rồi Lật Mặt Đạo Sĩ Cứu Hoàng Đế | Ỉn Nghiện Phim (Full Trọn Bộ 1:54:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1082101294939282",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082101294939282&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:54:42",
+        "thumbnail": "/api/thumbnail/1082101294939282",
+        "viewsCount": 3600,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-72074985_3671280",
     "slug": "review-phim-gia-toc-sieu-cap-tron-bo-dang-sau-anh-hao-quang-cua-quyen--1280",
     "title": "REVIEW PHIM : GIA TỘC SIÊU CẤP.TRỌN BỘ Đằng sau ánh hào quang của quyền lực, là bí mật chỉ truyền cho người mang huyết mạch thật sự | AĐG Review (Full Trọn Bộ 2:08:15)",
