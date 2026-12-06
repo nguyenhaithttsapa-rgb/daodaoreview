@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13470003_14213091",
+    "slug": "p1-quan-an-moi-dem-tu-xuyen-khong-co-dung-do-an-hien-dai-doi-co-vat-cu-3091",
+    "title": "P1: Quán Ăn Mỗi Đêm Tự Xuyên Không, Cô Dùng Đồ Ăn Hiện Đại Đổi Cổ Vật Cứu Tướng Quân.  Theo dõi page để đón xem phim mới hằng ngày trên Phim Hay Trọn Bộ nhé | Phim Hay Trọn Bộ (Full Trọn Bộ 2:36:41)",
+    "description": "P1: Quán Ăn Mỗi Đêm Tự Xuyên Không, Cô Dùng Đồ Ăn Hiện Đại Đổi Cổ Vật Cứu Tướng Quân.  Theo dõi page để đón xem phim mới hằng ngày trên Phim Hay Trọn Bộ nhé ...",
+    "thumbnail": "/api/thumbnail/1347000314213091",
+    "coverImage": "/api/thumbnail/1347000314213091",
+    "channelName": "Phim Hay Mỗi Đêm",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-13470003_14213091",
+        "seriesId": "series-long-13470003_14213091",
+        "partNumber": 1,
+        "title": "P1: Quán Ăn Mỗi Đêm Tự Xuyên Không, Cô Dùng Đồ Ăn Hiện Đại Đổi Cổ Vật Cứu Tướng Quân.  Theo dõi page để đón xem phim mới hằng ngày trên Phim Hay Trọn Bộ nhé | Phim Hay Trọn Bộ (Full Trọn Bộ 2:36:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1347000314213091",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1347000314213091&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:36:41",
+        "thumbnail": "/api/thumbnail/1347000314213091",
+        "viewsCount": 91000,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-10821012_94939282",
     "slug": "tron-bo-mua-5-vua-ve-kinh-da-bi-doi-lay-dau-ta-loi-muoi-tinh-voi-guong-9282",
     "title": "[TRỌN BỘ - MÙA 5] Vừa Về Kinh Đã Bị Đòi Lấy Đầu, Ta Lôi Muối Tinh Với Gương Lừa Cả Triều Đình Hốt Bạc Tỷ Rồi Lật Mặt Đạo Sĩ Cứu Hoàng Đế | Ỉn Nghiện Phim (Full Trọn Bộ 1:54:42)",
