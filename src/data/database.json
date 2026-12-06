@@ -1,5 +1,116 @@
 [
   {
+    "id": "series-long-21556858_71530807",
+    "slug": "review-phim-ong-noi-la-anh-hung-tron-bo-goc-nho-full-tron-bo-2-12-31-0807",
+    "title": "REVIEW PHIM : ÔNG NỘI LÀ ANH HÙNG.TRỌN BỘ | Góc Nhỏ (Full Trọn Bộ 2:12:31)",
+    "description": "REVIEW PHIM : ÔNG NỘI LÀ ANH HÙNG.TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/2155685871530807",
+    "coverImage": "/api/thumbnail/2155685871530807",
+    "channelName": "Con Ong Review Phim",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-21556858_71530807",
+        "seriesId": "series-long-21556858_71530807",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : ÔNG NỘI LÀ ANH HÙNG.TRỌN BỘ | Góc Nhỏ (Full Trọn Bộ 2:12:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2155685871530807",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2155685871530807&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:12:31",
+        "thumbnail": "/api/thumbnail/2155685871530807",
+        "viewsCount": 2300,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14195692_19205558",
+    "slug": "review-phim-than-cau-ca-tron-bo-adg-review-full-tron-bo-1-08-29-5558",
+    "title": "REVIEW PHIM : THẦN CÂU CÁ.TRỌN BỘ | AĐG Review (Full Trọn Bộ 1:08:29)",
+    "description": "REVIEW PHIM : THẦN CÂU CÁ.TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/1419569219205558",
+    "coverImage": "/api/thumbnail/1419569219205558",
+    "channelName": "Con Ong Review Phim",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-14195692_19205558",
+        "seriesId": "series-long-14195692_19205558",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : THẦN CÂU CÁ.TRỌN BỘ | AĐG Review (Full Trọn Bộ 1:08:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1419569219205558",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1419569219205558&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:08:29",
+        "thumbnail": "/api/thumbnail/1419569219205558",
+        "viewsCount": 2300,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "series-long-74356532_8762817",
+    "slug": "nam-tong-khong-ngo-rang-nguoi-vo-ma-ong-vua-thuc-hien-ket-hon-chop-nho-2817",
+    "title": "Nam Tổng không ngờ rằng người vợ mà ông vừa thực hiện kết hôn chớp nhoáng lại có một đứa con 5 tuổi của mình | Mê Phim Hay (Full Trọn Bộ 2:21:26)",
+    "description": "Nam Tổng không ngờ rằng người vợ mà ông vừa thực hiện kết hôn chớp nhoáng lại có một đứa con 5 tuổi của mình",
+    "thumbnail": "/api/thumbnail/743565328762817",
+    "coverImage": "/api/thumbnail/743565328762817",
+    "channelName": "Con Ong Review Phim",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-74356532_8762817",
+        "seriesId": "series-long-74356532_8762817",
+        "partNumber": 1,
+        "title": "Nam Tổng không ngờ rằng người vợ mà ông vừa thực hiện kết hôn chớp nhoáng lại có một đứa con 5 tuổi của mình | Mê Phim Hay (Full Trọn Bộ 2:21:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=743565328762817",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D743565328762817&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:21:26",
+        "thumbnail": "/api/thumbnail/743565328762817",
+        "viewsCount": 43897,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-23717695_30234947",
     "slug": "tron-bo-xem-tai-day-tran-binh-huyet-chien-bong-lai-tien-canh-edward-ji-4947",
     "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Trần Bình Huyết Chiến Bồng Lai Tiên Cảnh | Edward Jimenez (Full Trọn Bộ 2:17:39)",
