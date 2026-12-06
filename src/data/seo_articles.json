@@ -32,9 +32,18 @@
           "Bộ phim đặc biệt phù hợp với khán giả yêu thích đề tài kinh doanh xuyên không, tiếp tế quân nhu và cứu nguy lịch sử với tiết tấu gãy gọn, không ngược tâm bi lụy."
         ],
         "infoTable": [
-          { "label": "Đề tài chính", "value": "Quán ăn thông hai giới, tiếp tế cổ đại, sưu tầm cổ vật" },
-          { "label": "Thời lượng bản gộp", "value": "2 giờ 36 phút 41 giây (Thuyết minh trọn bộ)" },
-          { "label": "Nhịp độ kịch bản", "value": "Nhanh, thực tế, tập trung giải quyết khủng hoảng quân lương" }
+          {
+            "label": "Đề tài chính",
+            "value": "Quán ăn thông hai giới, tiếp tế cổ đại, sưu tầm cổ vật"
+          },
+          {
+            "label": "Thời lượng bản gộp",
+            "value": "2 giờ 36 phút 41 giây (Thuyết minh trọn bộ)"
+          },
+          {
+            "label": "Nhịp độ kịch bản",
+            "value": "Nhanh, thực tế, tập trung giải quyết khủng hoảng quân lương"
+          }
         ]
       }
     ],
@@ -81,10 +90,22 @@
           "So với nhiều bộ phim xuyên không cổ trang thường sa vào lối kể khoa trương, tác phẩm này giữ được sự duyên dáng vừa đủ trong đối thoại hài hước đời thường nhưng vẫn sắc bén ở các phân cảnh đối chất nơi công đường và bàn tiệc hoàng gia."
         ],
         "infoTable": [
-          { "label": "Bối cảnh vương triều", "value": "Triều đình Đại Chu" },
-          { "label": "Dàn diễn viên chính", "value": "Chu Lạc Y, Lệ Gia Binh, Giang Lộ Kỳ" },
-          { "label": "Thời lượng bản Full", "value": "2 giờ 01 phút 51 giây" },
-          { "label": "Yếu tố cốt lõi", "value": "Tinh chế muối sạch, đường trắng, thương chiến & mưu lược hoàng gia" }
+          {
+            "label": "Bối cảnh vương triều",
+            "value": "Triều đình Đại Chu"
+          },
+          {
+            "label": "Dàn diễn viên chính",
+            "value": "Chu Lạc Y, Lệ Gia Binh, Giang Lộ Kỳ"
+          },
+          {
+            "label": "Thời lượng bản Full",
+            "value": "2 giờ 01 phút 51 giây"
+          },
+          {
+            "label": "Yếu tố cốt lõi",
+            "value": "Tinh chế muối sạch, đường trắng, thương chiến & mưu lược hoàng gia"
+          }
         ]
       }
     ],
@@ -125,10 +146,22 @@
           "Trải nghiệm xem marathon 2 giờ 56 phút không đứt mạch: Với những đại trận kéo dài qua nhiều tập phim, việc thưởng thức bản gộp liên hoàn giúp người xem giữ trọn cảm xúc bi tráng thay vì bị ngắt quãng chờ đợi từng tuần."
         ],
         "infoTable": [
-          { "label": "Nguyên tác tiểu thuyết", "value": "Tiên Nghịch – Tác giả Nhĩ Căn" },
-          { "label": "Nhân vật trung tâm", "value": "Vương Lâm (Hóa danh: Tăng Ngưu, Ma Đầu Thanh Mộc)" },
-          { "label": "Hệ thống cảnh giới bước một", "value": "Ngưng Khí → Trúc Cơ → Kết Đan → Nguyên Anh → Hóa Thần → Anh Biến → Vấn Đỉnh" },
-          { "label": "Phiên bản phát sóng", "value": "Gộp Tập 120 – 130 Thuyết Minh Mới Nhất Full 4K (2:56:45)" }
+          {
+            "label": "Nguyên tác tiểu thuyết",
+            "value": "Tiên Nghịch – Tác giả Nhĩ Căn"
+          },
+          {
+            "label": "Nhân vật trung tâm",
+            "value": "Vương Lâm (Hóa danh: Tăng Ngưu, Ma Đầu Thanh Mộc)"
+          },
+          {
+            "label": "Hệ thống cảnh giới bước một",
+            "value": "Ngưng Khí → Trúc Cơ → Kết Đan → Nguyên Anh → Hóa Thần → Anh Biến → Vấn Đỉnh"
+          },
+          {
+            "label": "Phiên bản phát sóng",
+            "value": "Gộp Tập 120 – 130 Thuyết Minh Mới Nhất Full 4K (2:56:45)"
+          }
         ]
       },
       {
@@ -175,10 +208,22 @@
           "Thú triều hung hãn và kỷ băng hà trên biển: Khi mùa đông cực hàn ập xuống đóng băng mặt đại dương, sự phối hợp chiến thuật giữa Tần Xuyên và người đồng hành Diệp Thanh Uyển tạo nên những trận thủ đảo vô cùng kịch tính."
         ],
         "infoTable": [
-          { "label": "Nhân vật chính & Đồng hành", "value": "Tần Xuyên & Diệp Thanh Uyển" },
-          { "label": "Chiến thú độc nhất", "value": "Nam Phương Cự Thú Long (Kỷ Phấn Trắng – Cấp SSS)" },
-          { "label": "Vật phẩm thăng cấp cốt lõi", "value": "Nhẫn Tiến Hóa, Nhẫn Dung Hợp, Nhẫn Thần" },
-          { "label": "Thời lượng bản Full", "value": "2 giờ 31 phút 37 giây" }
+          {
+            "label": "Nhân vật chính & Đồng hành",
+            "value": "Tần Xuyên & Diệp Thanh Uyển"
+          },
+          {
+            "label": "Chiến thú độc nhất",
+            "value": "Nam Phương Cự Thú Long (Kỷ Phấn Trắng – Cấp SSS)"
+          },
+          {
+            "label": "Vật phẩm thăng cấp cốt lõi",
+            "value": "Nhẫn Tiến Hóa, Nhẫn Dung Hợp, Nhẫn Thần"
+          },
+          {
+            "label": "Thời lượng bản Full",
+            "value": "2 giờ 31 phút 37 giây"
+          }
         ]
       },
       {
@@ -221,10 +266,22 @@
           "Chi tiết đời thường đắt giá: Hình ảnh vị Bách hộ uy nghiêm trước ba quân nhưng mỗi tối về nhà lại ôm chặt vợ thủ thỉ 'Nương tử, cho ta thêm hai mươi cái bánh bao nữa' vừa tạo tiếng cười nhẹ nhàng, vừa khắc họa chân thực cái đói và niềm hạnh phúc giản dị thời chiến."
         ],
         "infoTable": [
-          { "label": "Bối cảnh lịch sử giả tưởng", "value": "Biên ải Liêu Đông – Vương triều Đại Tĩnh (giữa nạn hạn hán 2 năm)" },
-          { "label": "Cặp đôi nhân vật chính", "value": "Tô Hòa (Nhân viên hậu cần mạt thế) & Tiêu Chinh (Bách hộ biên quân)" },
-          { "label": "Quy mô phát sóng trên web", "value": "12 phần video dài (Tổng hợp đầy đủ 48 tập gốc)" },
-          { "label": "Phong cách chủ đạo", "value": "Điền văn khai hoang, làm giàu nuôi quân, sủng thê chữa lành" }
+          {
+            "label": "Bối cảnh lịch sử giả tưởng",
+            "value": "Biên ải Liêu Đông – Vương triều Đại Tĩnh (giữa nạn hạn hán 2 năm)"
+          },
+          {
+            "label": "Cặp đôi nhân vật chính",
+            "value": "Tô Hòa (Nhân viên hậu cần mạt thế) & Tiêu Chinh (Bách hộ biên quân)"
+          },
+          {
+            "label": "Quy mô phát sóng trên web",
+            "value": "12 phần video dài (Tổng hợp đầy đủ 48 tập gốc)"
+          },
+          {
+            "label": "Phong cách chủ đạo",
+            "value": "Điền văn khai hoang, làm giàu nuôi quân, sủng thê chữa lành"
+          }
         ]
       },
       {
@@ -242,6 +299,494 @@
       {
         "question": "Nội dung phim có nhiều cảnh bi kịch ngược tâm giữa nam nữ chính không?",
         "answer": "Hoàn toàn không có hiểu lầm máu chó giữa hai vợ chồng; thử thách chủ yếu đến từ thiên tai hạn hán vùng Liêu Đông và giặc ngoại xâm, còn tuyến tình cảm giữa Tô Hòa và Tiêu Chinh rất ấm áp, đồng lòng từ đầu đến cuối."
+      }
+    ]
+  },
+  "he-thong-tu-tien-10-gio-xuyen-khong-18-nam-moi-mo-he-thong-ta-dung-mo--7810": {
+    "slug": "he-thong-tu-tien-10-gio-xuyen-khong-18-nam-moi-mo-he-thong-ta-dung-mo--7810",
+    "headline": "Phân Tích Hệ Thống Tu Tiên 10 Giờ: 18 Năm Phàm Nhân & Nghịch Lý Cải Mệnh Bằng Mô Phỏng Nhân Sinh",
+    "metaDescription": "Review trọn bộ Hệ Thống Tu Tiên 10 Giờ (Full 10h15p thuyết minh): 18 năm làm phàm nhân chờ ngày lìa đời mới thức tỉnh Hệ Thống Mô Phỏng rút thần thông nghịch thiên cải mệnh.",
+    "genreLabel": "Tu Tiên Mô Phỏng • Marathon Siêu Dài 10 Giờ",
+    "angleLabel": "Cơ chế thử sai vạn kiếp trong tâm thức để tìm tuyến đường sống duy nhất",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Mười tám năm chờ đợi bên bờ sinh tử trước khi bàn tay vàng thức tỉnh",
+        "paragraphs": [
+          "Đa số tác phẩm xuyên không tu tiên đều trao ngay linh bảo hoặc thiên phú tối thượng cho nhân vật chính ở tuổi thiếu niên, nhưng bộ phim này lại chọn một điểm rơi tâm lý nặng nề hơn nhiều: suốt mười tám năm ròng rã sau khi xuyên qua dị giới, nhân vật chính vẫn chỉ là một phàm nhân đúng nghĩa, cảm nhận rõ cơ thể già yếu và sinh cơ cạn dần từng ngày. Chỉ đến khoảnh khắc cận kề cái chết, Hệ Thống Mô Phỏng Tu Tiên mới chính thức khởi động.",
+          "Sự chậm trễ suốt gần hai thập kỷ đó tạo nên tính cách cực kỳ điềm tĩnh và trân trọng sinh mạng của nam chính. Mỗi lượt mô phỏng nhân sinh không phải trò tiêu khiển, mà là một bàn cờ giả lập nơi anh chấp nhận trải nghiệm hàng chục cái chết giả trong dòng thời gian ảo để đổi lấy thông tin tình báo, công pháp ẩn giấu và kế thừa trực tiếp cảnh giới tu vi về thực tại."
+        ]
+      },
+      {
+        "heading": "Sức hấp dẫn của lối đánh 'biết trước vạn biến' trong bản Full 10 giờ 15 phút",
+        "paragraphs": [
+          "Với thời lượng gộp kỷ lục lên tới hơn 10 tiếng đồng hồ âm thanh sạch liền mạch, kịch bản khai thác triệt để chiều sâu chiến thuật của dòng phim Mô Phỏng Lưu (Simulator Cultivation):"
+        ],
+        "numberedItems": [
+          "Phá giải tử cục bằng thông tin tương lai: Mỗi bí cảnh cổ xưa hay âm mưu của các đại tông môn đều được nhân vật chính chạy thử hàng chục nhánh lựa chọn trong trình mô phỏng, từ đó tránh sạch cạm bẫy đoạt xá mà các thiên kiêu khác không thể lường trước.",
+          "Cộng dồn phần thưởng qua từng vòng đời giả lập: Sau mỗi lần kết thúc mô phỏng, anh được chọn giữ lại một trong ba thành quả gồm cảnh giới tu vi, ký ức ngộ đạo hoặc thần thông bản mệnh, tạo nên tốc độ thăng tiến vững chắc không để lại tì vết căn cơ.",
+          "Nhịp cày xuyên đêm liền mạch: Cấu trúc 10 giờ 15 phút loại bỏ hoàn toàn nhạc dạo lặp lại giữa các tập lẻ, giúp quá trình đi từ phàm nhân Luyện Khí lên hàng đại năng diễn ra trọn vẹn trong một luồng mạch duy nhất."
+        ],
+        "infoTable": [
+          {
+            "label": "Nhánh đề tài",
+            "value": "Mô phỏng nhân sinh (Life Simulator) kết hợp Tu chân cổ điển"
+          },
+          {
+            "label": "Bước ngoặt mở màn",
+            "value": "18 năm làm phàm nhân mới kích hoạt hệ thống lúc sắp lâm chung"
+          },
+          {
+            "label": "Thời lượng phát sóng",
+            "value": "10 giờ 15 phút 03 giây (Bản Full liền mạch)"
+          },
+          {
+            "label": "Điểm mạnh nổi bật",
+            "value": "Đấu trí cẩn trọng, không hành động lỗ mãng, âm thanh thuyết minh rõ"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bản Hệ Thống Tu Tiên 10 giờ 15 phút có bị cắt ghép đứt đoạn không?",
+        "answer": "Đây là bản dựng gộp xuyên suốt hơn 10.3 tiếng đã được lọc sạch tạp âm, nối liền các chặng mô phỏng từ lúc nam chính còn là phàm nhân cho tới khi thành tựu đỉnh phong."
+      }
+    ]
+  },
+  "neu-khong-tu-hanh-nhin-ta-chang-khac-nao-ech-ngoi-day-gieng-ngam-trang-2084": {
+    "slug": "neu-khong-tu-hanh-nhin-ta-chang-khac-nao-ech-ngoi-day-gieng-ngam-trang-2084",
+    "headline": "Thử Thượng Vô Nhân, Vạn Cổ Vô Địch (Full Mùa 1–5): Triết Lý 'Phù Du Ngước Nhìn Trời Xanh' Bản 12 Giờ",
+    "metaDescription": "Phân tích trọn bộ Thử Thượng Vô Nhân, Vạn Cổ Vô Địch (Full Mùa 1–5 dài 12h23p): giải mã câu nói kinh điển ếch ngồi đáy giếng ngắm trăng và con phù du ngước nhìn trời xanh.",
+    "genreLabel": "Huyền Huyễn Vô Địch Lưu • Đại Hợp Tuyển Mùa 1–5",
+    "angleLabel": "Khoảng cách nhận thức giữa phàm nhân, tu sĩ và bậc chí tôn đứng ngoài tuế nguyệt",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Giải mã hai câu đối lập mở màn gây chấn động cộng đồng yêu thích tiên hiệp",
+        "paragraphs": [
+          "Ngay từ lời dẫn nhập, Thử Thượng Vô Nhân, Vạn Cổ Vô Địch đã định hình khí chất riêng bằng hai tầng ẩn dụ sắc lạnh: khi chưa bước chân vào con đường tu hành, kẻ phàm tục nhìn bậc chí tôn chỉ như ếch ngồi đáy giếng ngước nhìn vầng trăng sáng mà ngỡ mình đã thấy hết độ cao của bầu trời; thế nhưng một khi đã bước lên con đường tu đạo, càng tu luyện lên cao mới càng kinh hãi nhận ra bản thân chỉ như kiếp phù du sớm nở tối tàn trước vòm trời xanh thăm thẳm không đáy.",
+          "Khác với mô-típ thăng cấp từng bậc nhỏ, bộ phim thuộc trường phái Vô Địch Lưu (Invincible Archetype) — nơi nhân vật trung tâm đã đứng sẵn trên đỉnh cao nhất của vạn cổ chư thiên, lặng lẽ quan sát sự hưng suy của các kỷ nguyên tông môn và chỉ ra tay khi trật tự thiên địa chạm tới giới hạn."
+        ]
+      },
+      {
+        "heading": "Vì sao bản gộp Full Mùa 1 đến Mùa 5 (12 giờ 23 phút) lại cuốn hút người xem?",
+        "paragraphs": [
+          "Thông thường dòng phim nhân vật chính vô địch rất dễ hụt hơi nếu thiếu hệ thống nhân vật phụ có chiều sâu. Bản tổng hợp trọn vẹn 5 mùa dài hơn 12 tiếng giải quyết bài toán đó bằng cách chuyển góc nhìn linh hoạt:"
+        ],
+        "bullets": [
+          "Khắc họa thế giới quan qua con mắt các bậc thiên kiêu đương thời: Những đại đế, thánh chủ vốn xưng hùng một phương khi vô tình chạm trán đạo vận của nhân vật chính đều trải qua cú sốc nhận thức sâu sắc.",
+          "Không câu giờ bằng những trận đánh ngang sức giả tạo: Mọi ân oán kéo dài nhiều thế hệ được giải quyết dứt khoát, làm bật lên khí thái siêu nhiên đứng trên đỉnh tuế nguyệt.",
+          "Quy mô 5 mùa trọn vẹn trong một video duy nhất: Khán giả có thể theo dõi xuyên suốt toàn bộ hành trình từ Mùa 1 tới hết Mùa 5 với tổng thời lượng 12 giờ 23 phút mà không phải tìm kiếm từng phần rời rạc."
+        ],
+        "infoTable": [
+          {
+            "label": "Tên bộ phim",
+            "value": "Thử Thượng Vô Nhân, Vạn Cổ Vô Địch (Full Mùa 1 – 5)"
+          },
+          {
+            "label": "Trường phái kịch bản",
+            "value": "Vô Địch Lưu – Đại năng ẩn thế quan sát vạn giới"
+          },
+          {
+            "label": "Tổng thời lượng",
+            "value": "12 giờ 23 phút 16 giây"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Thử Thượng Vô Nhân, Vạn Cổ Vô Địch phù hợp với gu xem phim như thế nào?",
+        "answer": "Bộ phim rất hợp với khán giả thích phong thái nhân vật chính điềm nhiên, áp đảo tuyệt đối giống Đế Bá hay Ta Ở Nhân Gian Luyện Kiếm, không thích cảnh nhân vật chính bị chèn ép kéo dài."
+      }
+    ]
+  },
+  "phan-1-bien-rac-thanh-bau-vat-cac-anh-trai-dai-lao-tranh-nhau-di-nhat--8651": {
+    "slug": "phan-1-bien-rac-thanh-bau-vat-cac-anh-trai-dai-lao-tranh-nhau-di-nhat--8651",
+    "headline": "Biến Rác Thành Báu Vật: Thẩm Vụ Kiều & 4 Anh Trai Đại Lão Dựng Đế Chế Thương Mại Giữa Phế Tích Tận Thế",
+    "metaDescription": "Phân tích bộ phim Biến Rác Thành Báu Vật (4 phần thuyết minh): hành trình Thẩm Vụ Kiều cùng 4 người anh trai đại lão tái thiết trung tâm thương mại sầm uất sau 10 năm tận thế.",
+    "genreLabel": "Mạt Thế Kinh Doanh • Đoàn Sủng Gia Đình",
+    "angleLabel": "Sự kết hợp mới lạ giữa kinh tế tái chế phế tích và tình thân hậu tận thế",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Mười năm sau thảm họa độc tố: Khi nghề nhặt phế liệu nắm giữ mạch sống căn cứ",
+        "paragraphs": [
+          "Lấy mốc thời gian tròn mười năm sau khi tận thế bùng phát, thế giới trong Biến Rác Thành Báu Vật không còn ở giai đoạn hỗn loạn ban đầu mà đã phân hóa thành các khu căn cứ thiếu thốn vật tư trầm trọng do đất đai và phế tích đều nhiễm độc năng lượng. Giữa bối cảnh u ám đó, nữ chính Thẩm Vụ Kiều xuất hiện với hai lợi thế độc nhất vô nhị: cơ thể thuần khiết hoàn toàn miễn nhiễm độc tố mạt thế và hệ thống chuyển hóa 'Biến rác thành bảo vật'.",
+          "Mỗi món đồ phế thải hoen gỉ, linh kiện gãy nát hay vỏ hộp bỏ đi giữa vùng hoang tàn qua tay hệ thống của Thẩm Vụ Kiều đều được thanh tẩy và nhân bội thành lương thực sạch, nước tinh khiết, thuốc kháng độc cùng vật phẩm phòng ngự cấp cao. Nhờ vậy, từ một quầy tạp hóa nhỏ bé nơi góc đổ nát, cô từng bước mở rộng thành cả một trung tâm thương mại sầm uất giữa lòng phế thổ."
+        ]
+      },
+      {
+        "heading": "Màn 'quay xe' hài hước của 4 ông anh trai đại lão từng hắc hóa",
+        "paragraphs": [
+          "Điểm tạo nên sức hút giải trí tươi sáng cho suốt 4 phần phim chính là sự xuất hiện của bốn người anh trai quyền lực từng lục tung khắp các căn cứ suốt mười năm để tìm em gái thất lạc:"
+        ],
+        "bullets": [
+          "Sự tương phản tính cách cực mạnh: Trước mặt các thế lực căn cứ và đàn xác sống cấp S, cả bốn người anh đều là những kẻ đứng đầu lạnh lùng, sát phạt đến mức hắc hóa vì nỗi ám ảnh lạc mất em gái.",
+          "Phân công tác chiến độc nhất mạt thế: Ngay khi đoàn tụ với Thẩm Vụ Kiều, bốn vị đại lão lập tức hóa thành đội bảo vệ chuyên nghiệp — các anh phụ trách dọn sạch quái vật mở đường, còn cô em út ung dung đi sau thu gom chiến lợi phẩm và... nhặt ve chai đổi thưởng.",
+          "Xây dựng trật tự mới thay vì chỉ trốn chạy: Phim không dừng ở sinh tồn cá nhân mà khắc họa quá trình khôi phục giao thương, ánh đèn và hy vọng sống giữa đống tro tàn."
+        ],
+        "infoTable": [
+          {
+            "label": "Nữ chính trung tâm",
+            "value": "Thẩm Vụ Kiều (Thể chất thuần khiết miễn độc + Hệ thống Tái chế)"
+          },
+          {
+            "label": "Tuyến nhân vật đồng hành",
+            "value": "4 người anh trai đại lão đứng đầu các nhánh thế lực tận thế"
+          },
+          {
+            "label": "Cấu trúc trên web",
+            "value": "Trọn bộ chia làm 4 phần dài (Phần mở đầu dài 2:48:38)"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Phim Biến Rác Thành Báu Vật mang không khí kinh dị nặng nề hay giải trí sảng khoái?",
+        "answer": "Dù lấy bối cảnh xác sống cấp S và phế tích mạt thế, mạch phim thiên về kinh doanh nâng cấp cửa hàng, đoàn sủng gia đình ấm áp và nhiều tình huống hài hước khi các anh trai đại lão tranh nhau đi nhặt phế liệu cùng em gái."
+      }
+    ]
+  },
+  "full-ss1-thoi-dai-ngu-thu-noi-dung-giai-tri-hu-cau-ho-tro-boi-ai-phu-h-9159": {
+    "slug": "full-ss1-thoi-dai-ngu-thu-noi-dung-giai-tri-hu-cau-ho-tro-boi-ai-phu-h-9159",
+    "headline": "Thời Đại Ngự Thú (Full SS1 – 220 Tập): Dương Dương Triệu Hồi Sơn Hải Kinh Vực Dậy Đại Hạ",
+    "metaDescription": "Review trọn bộ Thời Đại Ngự Thú Full Season 1 (4h32p gộp 220 tập): khi Đại Hạ đứt gãy văn minh cổ, Dương Dương gọi tên Hình Thiên, Chúc Long, Long Quy quét ngang đấu trường toàn cầu.",
+    "genreLabel": "Đô Thị Dị Năng • Thần Thoại Sơn Hải Kinh",
+    "angleLabel": "Khôi phục ký ức thần thoại cổ đại làm chìa khóa triệu hồi chiến thú tối thượng",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Bi kịch đứt gãy văn hóa khiến cả một quốc gia trắng tay trên bàn cờ Ngự Thú",
+        "paragraphs": [
+          "Thời Đại Ngự Thú xây dựng một tiền đề thế giới song song giàu kịch tính: mọi quốc gia trên địa cầu đều bước vào kỷ nguyên triệu hồi thần thú bản địa dựa trên kho tàng truyền thuyết cổ xưa của dân tộc mình. Thế nhưng riêng tại Đại Hạ, lịch sử thượng cổ lại rơi vào khoảng trống đứt gãy hoàn toàn — không ai còn biết tới danh tính hay chân hình của các loài hung thú, thần thú viễn cổ, dẫn tới việc các ngự thú sư bản địa liên tiếp thất bại trên đấu trường quốc tế.",
+          "Sự xuất hiện của người xuyên không Dương Dương đã lấp đầy mảnh ghép quan trọng nhất ấy. Khi tất cả xung quanh đều đinh ninh tế đàn cổ chỉ là phế tích vô tri, một mình anh nắm giữ trọn vẹn pho cổ tịch Sơn Hải Kinh trong ký ức để xướng đúng chân danh những thực thể thượng cổ ngủ say."
+        ]
+      },
+      {
+        "heading": "Dàn thần thú Sơn Hải Kinh xuất trận xuyên suốt 220 tập Mùa 1 (Bản gộp 4 giờ 32 phút)",
+        "paragraphs": [
+          "Sức nóng của bản Full Season 1 nằm ở nhịp độ triệu hồi và đối kháng dồn dập từ sàn đấu học viện tới giải đấu liên quốc gia:"
+        ],
+        "numberedItems": [
+          "Hình Thiên bất khuất chấp can thích: Chiến thần không đầu lấy rốn làm miệng, tay vung búa rìu và khiên mở màn cho chuỗi chấn động tâm lý đối thủ ngoại quốc.",
+          "Chúc Long chưởng quản ngày đêm: Thần thú thân rồng đỏ rực nhắm mắt thành đêm tối, mở mắt hóa ban ngày, áp chế hoàn toàn các dòng dị thú hệ nguyên tố thông thường.",
+          "Long Quy trấn thủ bất bại: Sự kết hợp công thủ toàn diện giúp Dương Dương đi từ kẻ bị đánh giá thấp thành Chúa Tể Dị Thú dẫn dắt thế hệ ngự thú sư Đại Hạ quật khởi."
+        ],
+        "infoTable": [
+          {
+            "label": "Nhân vật chính",
+            "value": "Dương Dương"
+          },
+          {
+            "label": "Hệ thống triệu hồi cốt lõi",
+            "value": "Thần thoại Sơn Hải Kinh (Hình Thiên, Chúc Long, Long Quy...)"
+          },
+          {
+            "label": "Quy mô bản Full SS1",
+            "value": "Gộp trọn 220 tập Mùa 1 trong 4 giờ 32 phút 24 giây"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bản Full SS1 dài 4 giờ 32 phút đã bao gồm toàn bộ Mùa 1 chưa?",
+        "answer": "Đã gộp đầy đủ liền mạch từ tập 1 tới tập 220 của Season 1, giúp người xem thưởng thức trọn vẹn giải đấu toàn cầu mà không cần chuyển tập."
+      }
+    ]
+  },
+  "full-3-mua-chuyen-the-lam-tho-con-yeu-duoi-nhung-lai-la-dai-nang-van-n-9362": {
+    "slug": "full-3-mua-chuyen-the-lam-tho-con-yeu-duoi-nhung-lai-la-dai-nang-van-n-9362",
+    "headline": "Chuyển Thế Làm Thỏ Con Đại Năng Vạn Năm (Full 3 Mùa – 8 Giờ): Hành Trình Ôn Nhuyễn Bảo Vệ Mẹ Ôn Ngự",
+    "metaDescription": "Phân tích bộ phim Chuyển Thế Làm Thỏ Con Yếu Đuối Nhưng Lại Là Đại Năng Vạn Năm (Full 3 Mùa dài 8h13p): chuyện tình mẫu tử cảm động và màn lật án oan 15 năm tại Yêu giới.",
+    "genreLabel": "Huyền Huyễn Yêu Tộc • Tình Mẫu Tử & Phản Kích",
+    "angleLabel": "Sự đối lập giữa ngoại hình thỏ tai cụp non nớt và tu vi đại năng vạn năm",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Khi bậc đại năng mấy vạn năm đầu thai làm chú thỏ tai cụp huyết mạch tạp nham",
+        "paragraphs": [
+          "Không đi theo hướng tranh bá đẫm máu khô khan hay chuyện tình nam nữ quen thuộc, tác phẩm đặt trọng tâm cảm xúc vào tình mẫu tử thiêng liêng nơi Yêu giới. Một vị đại năng tu đạo hàng vạn năm sau biến cố chuyển thế đã tỉnh dậy trong hình hài Ôn Nhuyễn — một bé thỏ tai cụp nhỏ xíu bị tộc nhân khinh miệt là kẻ mang huyết mạch tạp nham yếu ớt.",
+          "Thế nhưng thứ chạm tới trái tim vị đại năng từng quen cảnh cô độc ấy lại là tình thương vô điều kiện của người mẹ Ôn Ngự. Vì bảo vệ đứa con bé bỏng và gánh chịu oan khuất suốt mười lăm năm ròng, Ôn Ngự trúng cấm chế thâm độc khiến sinh cơ hao mòn từng ngày nhưng vẫn nhẫn nhịn che chở cho con trước mọi lời gièm pha của gia tộc."
+        ]
+      },
+      {
+        "heading": "Vừa làm nũng chữa lành, vừa âm thầm lật tung bàn cờ Yêu Giới suốt 3 mùa phim",
+        "paragraphs": [
+          "Với tổng thời lượng hơn 8 giờ 13 phút gom trọn cả 3 mùa, nhịp phim đan xen khéo léo giữa sự đáng yêu đời thường và những màn trừng trị kẻ ác cực kỳ dứt khoát:"
+        ],
+        "bullets": [
+          "Hai bộ mặt đối lập của Ôn Nhuyễn: Trước mặt mẹ Ôn Ngự, cô bé là chú thỏ con ngoan ngoãn, mềm mại luôn tìm cách đút linh dược ngụy trang thành đồ ăn thường để âm thầm giải trừ cấm chế cho mẹ; sau lưng mẹ, bất kỳ kẻ nào dám động tới một sợi tóc của Ôn Ngự đều lập tức nếm trải uy áp thượng cổ.",
+          "Hành trình rửa sạch nỗi oan 15 năm trước: Từng lớp bí mật về kẻ phản bội hãm hại Ôn Ngự năm xưa được bóc tách lớp lang qua từng mùa phim.",
+          "Đưa mẹ bước lên ngôi vị Yêu Thánh: Thay vì tự mình chiếm hết hào quang, mục tiêu lớn nhất của Ôn Nhuyễn là khôi phục thiên phú vốn có cho mẹ, để Ôn Ngự đường hoàng đứng trên đỉnh cao Yêu tộc."
+        ],
+        "infoTable": [
+          {
+            "label": "Hai nhân vật trung tâm",
+            "value": "Con gái Ôn Nhuyễn (Thỏ tai cụp / Đại năng) & Mẹ Ôn Ngự"
+          },
+          {
+            "label": "Mâu thuẫn cốt lõi",
+            "value": "Giải cấm chế cứu mẹ, lật lại kỳ án oan khuất 15 năm trước"
+          },
+          {
+            "label": "Thời lượng phát sóng",
+            "value": "8 giờ 13 phút 23 giây (Trọn bộ Full 3 Mùa)"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bộ phim Thỏ Con Đại Năng Vạn Năm thiên về tình cảm gia đình hay tu luyện chiến đấu?",
+        "answer": "Phim dung hòa trọn vẹn cả hai: tuyến tình mẫu tử giữa Ôn Nhuyễn và Ôn Ngự mang màu sắc ấm áp, cảm động, trong khi các phân cảnh đấu pháp và vạch mặt kẻ thù trong Yêu tộc lại cực kỳ sảng khoái."
+      }
+    ]
+  },
+  "phan-2-pham-nhan-khong-the-tu-tien-nhan-binh-dong-than-bi-mot-ke-bi-co-9758": {
+    "slug": "phan-2-pham-nhan-khong-the-tu-tien-nhan-binh-dong-than-bi-mot-ke-bi-co-9758",
+    "headline": "Phàm Nhân Không Thể Tu Tiên – Nhận Bình Đồng Thần Bí (Bản 7 Giờ): Tinh Hoa Trường Phái Tu Chân Thực Chiến",
+    "metaDescription": "Đánh giá và phân tích phim Phàm Nhân Không Thể Tu Tiên: Nhận Bình Đồng Thần Bí (Full 7h07p thuyết minh): hành trình kẻ phế vật dùng bình đồng cổ thúc chín linh dược bước lên Chân Tiên.",
+    "genreLabel": "Tu Tiên Phàm Nhân Lưu • Cổ Bảo Bí Ẩn",
+    "angleLabel": "Bài toán tích lũy tài nguyên âm thầm của kẻ không có thiên phú linh căn",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Sức sống bền bỉ của mô-típ 'Chí bảo bình nhỏ' trong dòng phim Phàm Nhân Lưu",
+        "paragraphs": [
+          "Trong thế giới tu chân nơi linh căn quyết định 99% tiền đồ của một tu sĩ, việc bị phán định là phàm nhân không thể tu tiên đồng nghĩa với án tử cho mọi ước vọng trường sinh. Tác phẩm Phàm Nhân Không Thể Tu Tiên: Nhận Bình Đồng Thần Bí quay trở lại giá trị nguyên bản nhất của dòng Phàm Nhân Lưu: nhân vật chính không được hệ thống ban tặng sức mạnh tức thì, mà chỉ vô tình nhặt được một chiếc bình đồng cổ xưa có khả năng hấp thu tinh hoa nhật nguyệt để ngưng tụ dịch lỏng thần bí.",
+          "Chính giới hạn công năng rõ ràng của chiếc bình đồng buộc nam chính phải vận dụng tối đa sự cẩn trọng, tính toán từng gốc linh thảo, từng lò đan dược và tuyệt đối giữ kín bí mật bảo vật trước con mắt tham lam của giới tu chân."
+        ]
+      },
+      {
+        "heading": "Những cột mốc vượt khảo nghiệm đáng nhớ suốt hơn 7 giờ phim",
+        "paragraphs": [
+          "Bản phim dài 7 giờ 07 phút dẫn dắt khán giả đi qua hành trình tích tiểu thành đại đầy thuyết phục:"
+        ],
+        "numberedItems": [
+          "Đổi tài nguyên bù đắp tư chất: Nhờ khả năng rút ngắn hàng trăm năm tuổi thọ dược thảo của bình đồng, nhân vật chính âm thầm luyện chế đan dược thượng phẩm để từng bước đả thông kinh mạch khô cằn.",
+          "Nguyên tắc sinh tồn 'tài bất lộ bạch': Mỗi lần giao dịch tại phường thị hay tham gia thám hiểm di tích, anh đều chuẩn bị sẵn đường lui, phù lục phòng thân và ngụy trang tu vi thực sự.",
+          "Bản lĩnh đối mặt thiên kiếp và lòng người: Càng lên cảnh giới cao, kẻ thù không chỉ là yêu thú mà còn là những trưởng lão tông môn lão luyện, đòi hỏi trí mưu sắc bén hơn cả sức mạnh thuần túy."
+        ],
+        "infoTable": [
+          {
+            "label": "Phong cách tu tiên",
+            "value": "Phàm Nhân Lưu cổ điển (Cẩn trọng, luyện đan, tích lũy tài nguyên)"
+          },
+          {
+            "label": "Bảo vật trung tâm",
+            "value": "Bình đồng thần bí ngưng tụ linh dịch"
+          },
+          {
+            "label": "Thời lượng bản dài",
+            "value": "7 giờ 07 phút 04 giây"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nhịp phim của Phàm Nhân Không Thể Tu Tiên có bị quá chậm không?",
+        "answer": "Nhờ được biên tập thành bản tóm tắt thuyết minh liền mạch hơn 7 tiếng, các đoạn tu luyện bế quan rườm rà đã được cô đọng, chỉ giữ lại những bước đột phá cảnh giới, giao dịch hiểm hóc và đấu pháp sinh tử."
+      }
+    ]
+  },
+  "xuyen-khong-tam-quoc-lam-dau-bep-ta-tro-thanh-quan-su-so-mot-cua-tao-t-5589": {
+    "slug": "xuyen-khong-tam-quoc-lam-dau-bep-ta-tro-thanh-quan-su-so-mot-cua-tao-t-5589",
+    "headline": "Xuyên Không Tam Quốc Làm Đầu Bếp: Con Đường Từ Hỏa Đầu Quân Trở Thành Quân Sư Tối Thượng Của Tào Tháo",
+    "metaDescription": "Phân tích bộ phim Xuyên Không Tam Quốc Làm Đầu Bếp, Ta Trở Thành Quân Sư Số Một Của Tào Tháo (Full 3h21p): dùng mỹ thực hiện đại và tầm nhìn lịch sử xoay chuyển cục diện Tam Quốc.",
+    "genreLabel": "Dã Sử Tam Quốc • Mỹ Thực & Mưu Lược Quân Sự",
+    "angleLabel": "Tiếp cận bậc gian hùng đa nghi nhất lịch sử thông qua căn bếp doanh trại",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Vì sao một đầu bếp lại tiếp cận được Tào Tháo dễ hơn cả danh sĩ mưu thần?",
+        "paragraphs": [
+          "Giữa vô số tác phẩm xuyên không Tam Quốc thường cho nhân vật chính hóa thân thành mãnh tướng vung kích chém Lữ Bố hoặc mưu sĩ vỗ quạt bàn thiên hạ ngay từ đầu, bộ phim này chọn một lối rẽ cực kỳ thông minh: bắt đầu từ thân phận hỏa đầu quân (lính nấu ăn) trong doanh trại quân Tào. Lịch sử ghi nhận Tào Mạnh Đức vốn là bậc hùng chủ đa nghi bậc nhất thiên hạ, lại quanh năm hành quân chịu đựng chứng đau đầu kinh niên và những bữa quân lương khô khốc thời Hán mạt.",
+          "Một kẻ tự xưng biết trước thiên cơ chắc chắn sẽ bị Tào Tháo chém đầu vì tội yêu ngôn hoặc giả, nhưng một đầu bếp dùng kỹ thuật xào nấu bằng chảo sắt, gia vị tinh chế và dược thiện hiện đại làm dịu cơn đau đầu của Thừa tướng lại dễ dàng bước qua hàng rào cảnh giác khắt khe nhất."
+        ]
+      },
+      {
+        "heading": "Từ mâm cơm doanh trại đến những hiến kế làm thay đổi bản đồ Tam Quốc",
+        "paragraphs": [
+          "Xuyên suốt 3 giờ 21 phút, sự thăng tiến của nhân vật chính diễn ra tự nhiên qua những cuộc trò chuyện bên bàn ăn mỗi đêm sau giờ nghị sự:"
+        ],
+        "bullets": [
+          "Giải quyết bài toán hậu cần hành quân xa: Những phương pháp chế biến lương khô giàu năng lượng, muối dưa chống bệnh thiếu chất và đun nước sôi giảm dịch bệnh giúp sức chiến đấu của quân Tào tăng vọt trước các chiến dịch lớn.",
+          "Hiến kế buông lơi mà trúng đích: Thay vì tranh công với Tuân Úc hay Quách Gia, chàng đầu bếp thường mượn chuyện nguyên liệu nấu ăn để gợi mở thế chân vạc Bắc – Nam, giúp Tào Tháo tránh được những thất bại chí mạng như bẫy hỏa công hay nạn dịch bệnh thủy quân.",
+          "Thu phục lòng mãnh tướng bằng mỹ thực: Từ Hứa Chử, Điển Vi tới Trương Liêu đều bị khuất phục bởi tay nghề nấu nướng thượng thừa trước khi nể phục tài mưu lược của vị quân sư đặc biệt này."
+        ],
+        "infoTable": [
+          {
+            "label": "Bối cảnh lịch sử",
+            "value": "Thời kỳ Hán mạt – Tam Quốc phân tranh (Phe Tào Ngụy)"
+          },
+          {
+            "label": "Nhân vật lịch sử đối trọng",
+            "value": "Tào Tháo cùng dàn mưu thần, võ tướng dưới trướng"
+          },
+          {
+            "label": "Thời lượng bản Full",
+            "value": "3 giờ 21 phút 51 giây"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Người không rành lịch sử Tam Quốc có theo dõi được mạch mưu kế trong phim không?",
+        "answer": "Rất dễ theo dõi vì mọi chiến dịch và nhân vật đều được dẫn dắt qua góc nhìn đời thường hài hước từ căn bếp quân doanh, giải thích rõ nguyên nhân – kết quả từng trận đánh."
+      }
+    ]
+  },
+  "tong-tai-tram-trieu-gia-ngheo-di-hoi-cuoi-nha-gai-che-an-may-day-co-ch-7274": {
+    "slug": "tong-tai-tram-trieu-gia-ngheo-di-hoi-cuoi-nha-gai-che-an-may-day-co-ch-7274",
+    "headline": "Tổng Tài Giả Nghèo Cưới Cô Gái Bị Ghét Bỏ: Sức Nặng Của Chiếc Bánh 38 Tệ & Màn Đáp Trả Nhà Họ Lâm",
+    "metaDescription": "Review trọn bộ 80 tập Tổng Tài Giả Nghèo, Cưới Cô Gái Bị Ghét Bỏ (3h16p lồng tiếng): chuyện tình cưới trước yêu sau ấm áp giữa Cố Thành Xuyên và cô chị cả Lâm Tiểu Mãn.",
+    "genreLabel": "Đô Thị Ngôn Tình • Cưới Trước Yêu Sau Chữa Lành",
+    "angleLabel": "Chi tiết nhỏ chạm cảm xúc thật giữa dòng phim hào môn thế gả",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Màn thử lòng hôn ước phơi bày trọn vẹn hai thái cực nhân cách nhà họ Lâm",
+        "paragraphs": [
+          "Mô-típ tổng tài che giấu thân phận vốn không mới trong dòng phim ngắn đô thị, nhưng bộ phim trọn bộ 80 tập (dài 3 giờ 16 phút) này vẫn giữ chân người xem nhờ cách xây dựng nhân vật nữ chính Lâm Tiểu Mãn đầy thiện lương và tự trọng. Để hoàn thành di nguyện hôn ước của ông nội mà không muốn lấy phải người ham vật chất, Cố Thành Xuyên — người nắm giữ khối tài sản hàng trăm triệu — cố tình mặc đồ cũ sờn, đi tay không về quê hỏi cưới với hy vọng nhà họ Lâm sẽ chủ động từ hôn.",
+          "Đúng như dự đoán, cô em gái thứ Lâm Tuyết Tình đang làm nhân viên ngân hàng vừa nhìn thấy dáng vẻ nghèo túng đã buông lời miệt thị anh là kẻ ăn mày. Thế nhưng để giữ sĩ diện bề ngoài không mang tiếng bội tín, người cha thực dụng Lâm Quốc Phú lập tức đẩy cô chị cả Lâm Tiểu Mãn — người con gái quanh năm lầm lũi làm việc nhà không ai đoái hoài — ra gả thay để tống khứ gánh nặng."
+        ]
+      },
+      {
+        "heading": "Ba chi tiết đời thường đắt giá làm nên sức hút của cặp đôi Cố Thành Xuyên – Lâm Tiểu Mãn",
+        "paragraphs": [
+          "Thay vì kéo dài bằng những âm mưu độc ác quá đà, kịch bản chinh phục khán giả qua những khoảnh khắc tinh tế giữa hai con người xa lạ bước vào hôn nhân:"
+        ],
+        "numberedItems": [
+          "Câu hỏi tôn trọng đầu tiên trong đời Tiểu Mãn: Giữa lúc cả gia đình ruột thịt chỉ coi cô như món hàng đẩy đi cho khuất mắt, duy nhất Cố Thành Xuyên nghiêm túc nhìn thẳng vào mắt cô và hỏi xem bản thân cô có thực sự bằng lòng hay không.",
+          "Chiếc vòng kỷ vật của mẹ trước khoản nợ giả 800 nghìn: Khi nghe chồng mới cưới nói mình đang mang nợ lớn, trong lúc nhà họ Lâm hả hê cười nhạo thì Tiểu Mãn lặng lẽ tháo chiếc vòng duy nhất mẹ quá cố để lại đưa cho anh xoay xở — khoảnh khắc khiến Cố Thành Xuyên quyết tâm dùng cả đời bảo vệ cô.",
+          "Chiếc bánh kem nhỏ 38 tệ ngày sinh nhật tuổi 26: Hai mươi sáu năm sống trong nhà họ Lâm chưa từng được tổ chức sinh nhật, món quà giản dị khắc đúng tên Tiểu Mãn đã sưởi ấm trái tim cô trước cả khi thân phận thật của chồng hé lộ."
+        ],
+        "infoTable": [
+          {
+            "label": "Cặp đôi nhân vật chính",
+            "value": "Cố Thành Xuyên & Lâm Tiểu Mãn"
+          },
+          {
+            "label": "Tuyến phản diện đối lập",
+            "value": "Lâm Quốc Phú (bố) & Lâm Tuyết Tình (em gái)"
+          },
+          {
+            "label": "Quy mô & Thời lượng",
+            "value": "Trọn bộ 80 tập gộp liền mạch (3 giờ 16 phút 23 giây – Lồng tiếng Việt)"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Thân phận thật của Cố Thành Xuyên có bị giấu quá lâu gây ức chế không?",
+        "answer": "Nhịp phim xử lý rất vừa vặn: Cố Thành Xuyên luôn âm thầm ra tay bảo vệ vợ ngay lập tức trong mọi tình huống như buổi thử váy cưới hay tiệc gia đình, không để Lâm Tiểu Mãn phải chịu thiệt thòi ấm ức kéo dài."
+      }
+    ]
+  },
+  "16-mua-7-p4-ep189-238-tien-nhan-noi-dung-giai-tri-hu-cau-ho-tro-boi-ai-1799": {
+    "slug": "16-mua-7-p4-ep189-238-tien-nhan-noi-dung-giai-tri-hu-cau-ho-tro-boi-ai-1799",
+    "headline": "Tiên Nhãn (Hàn Tẫn / A Sửu): Bi Kịch Đêm Giao Thừa & Con Đường Trường Sinh Quỷ Dị Ngàn Năm Cô Độc",
+    "metaDescription": "Phân tích bộ phim Tiên Nhãn (Hàn Tẫn – A Sửu, Mễ Lạc Review thuyết minh): từ đứa con bị đuổi khỏi nhà đêm giao thừa giữa bão tuyết đến hành trình trường sinh tiên phàm cách biệt.",
+    "genreLabel": "Huyền Huyễn Hắc Ám • Trường Sinh Quỷ Dị",
+    "angleLabel": "Nỗi cô liêu của kẻ trường sinh khi ngoảnh đầu nhìn lại bể dâu nhân thế",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Đêm giao thừa bão tuyết và sự ra đời của một kẻ bước đi ngoài nhân gian",
+        "paragraphs": [
+          "Khác hoàn toàn với màu sắc rực rỡ hào nhoáng của dòng tu tiên truyền thống, Tiên Nhãn mang tông màu trầm lạnh, liêu trai và thấm đẫm nỗi buồn nhân sinh ngay từ tập mở đầu. Hàn Tẫn vốn mang tên gọi rẻ rúng là A Sửu — kẻ từ thuở lọt lòng đã chịu trọn sự ghẻ lạnh của người đời vì dung mạo và số phận hẩm hiu. Đỉnh điểm của bi kịch diễn ra đúng vào đêm giao thừa đoàn viên, khi chính cha mẹ ruột nhẫn tâm đuổi hắn ra khỏi cửa giữa trời băng tuyết cắt da.",
+          "Ngay khoảnh khắc sinh mệnh phàm trần sắp tắt lịm dưới lớp tuyết trắng, sự dung hợp tình cờ với Tiên Nhãn đã kéo Hàn Tẫn trở về từ cõi chết, đồng thời đẩy hắn bước sang một thế giới tu hành đầy quỷ dị, biến ảo khôn lường nơi ranh giới giữa thần thông và tai ương mỏng như sợi chỉ."
+        ]
+      },
+      {
+        "heading": "Chiều sâu triết lý 'tiên phàm cách biệt' giữ chân khán giả suốt 7 mùa phim",
+        "paragraphs": [
+          "Tiên Nhãn là một trong số ít những series dài hơi đi tới tận Mùa 7 (vượt mốc hơn 230 tập) nhờ sức nặng tâm lý hiếm có:"
+        ],
+        "bullets": [
+          "Hệ thống tu luyện mang màu sắc kỳ bí: Quyền năng của Tiên Nhãn cho phép Hàn Tẫn nhìn thấu nhân quả, khí vận và những tồn tại tà dị ẩn dưới bề mặt thế gian, nhưng mỗi lần vận dụng đều đòi hỏi tâm tính vững như bàn thạch.",
+          "Cảm thức thời gian tàn nhẫn của sự bất tử: Kẻ thù năm xưa, người thân từng ruồng bỏ hay những cố nhân lướt qua đời hắn đều lần lượt già nua rồi hóa thành cát bụi theo dòng chảy trăm năm.",
+          "Dư âm hai tiếng 'A Sửu': Chi tiết đắt giá nhất của tác phẩm nằm ở khoảnh khắc nhiều thế kỷ sau, khi Hàn Tẫn ngoảnh đầu nhìn lại chốn cũ, âm thanh gọi tên 'A Sửu' thuở hàn vi dường như vẫn văng vẳng bên tai nhưng thế gian chẳng còn một ai nhớ mặt gọi tên hắn nữa."
+        ],
+        "infoTable": [
+          {
+            "label": "Nhân vật chính",
+            "value": "Hàn Tẫn (Tên thuở nhỏ: A Sửu)"
+          },
+          {
+            "label": "Cơ duyên khởi nguồn",
+            "value": "Dung hợp Tiên Nhãn trong đêm giao thừa bão tuyết"
+          },
+          {
+            "label": "Quy mô phát sóng",
+            "value": "Series dài kỳ tới Mùa 7 (Gồm 4 phần lớn trên trang xem)"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao Tiên Nhãn được gắn nhãn phù hợp khán giả từ 16 tuổi trở lên?",
+        "answer": "Do thế giới tu hành trong Tiên Nhãn mang màu sắc u tối, quỷ dị với nhiều biến cố sinh tử khốc liệt và chiều sâu tâm lý nặng nề hơn các bộ hoạt hình giải trí thông thường."
+      }
+    ]
+  },
+  "16-mua-3-xuong-den-phe-tho-bat-dau-tu-che-tao-dan-cap-mot-to-mac-bat-n-1152": {
+    "slug": "16-mua-3-xuong-den-phe-tho-bat-dau-tu-che-tao-dan-cap-mot-to-mac-bat-n-1152",
+    "headline": "Xưởng Đen Phế Thổ: Hành Trình Tô Mặc Xây Đế Chế Vũ Khí Giữa Siêu Kiến Trúc Thương Khư Phương Chu",
+    "metaDescription": "Phân tích bộ phim Xưởng Đen Phế Thổ: Bắt Đầu Từ Chế Tạo Đạn Cấp Một (Tô Mặc & A Ngư): khởi nghiệp cơ khí, đầu cơ vỏ đạn sinh tồn tại tầng đáy Thương Khư Phương Chu trên Hắc Hải.",
+    "genreLabel": "Phế Thổ Cơ Khí (Steampunk Wasteland) • Kinh Tế Sinh Tồn",
+    "angleLabel": "Góc nhìn công nghiệp chế tạo vũ khí & đầu cơ nguyên liệu nơi đáy xã hội tàu Ark",
+    "updatedAt": "2026-12-06",
+    "blocks": [
+      {
+        "heading": "Tầng đáy Thương Khư Phương Chu trên Hắc Hải: Bối cảnh phế thổ độc đáo bậc nhất",
+        "paragraphs": [
+          "Tách biệt hoàn toàn khỏi bối cảnh cổ trang hay đô thị hiện đại, Xưởng Đen Phế Thổ đưa người xem tới một thế giới hậu thảm họa mang đậm hơi thở cơ khí công nghiệp nặng: siêu kiến trúc khổng lồ mang tên Thương Khư Phương Chu trôi nổi bất định trên mặt Hắc Hải đầy quái vật. Xã hội bên trong con tàu phân tầng khắc nghiệt, nơi những cư dân tầng đáy không đủ điểm cống hiến hay tiền thuê chỗ ở sẽ lập tức bị trục xuất thẳng xuống biển đen.",
+          "Tô Mặc xuyên không đúng vào khu dân du mục tầng đáy ấy với hai bàn tay trắng và hạn chót trục xuất đang đếm ngược. Không có phép thuật hô mưa gọi gió, thứ duy nhất cứu mạng hắn là thiên phú 'Chuyên Chú Đến Cùng' — khả năng tập trung tuyệt đối giúp đôi tay người thợ đạt độ chính xác cơ khí hoàn hảo khi gò hàn và nhồi thuốc phóng."
+        ]
+      },
+      {
+        "heading": "Từ thợ nhồi đạn thủ công đến ông chủ Đội Nhặt Rác Số 5 thao túng thị trường vật tư",
+        "paragraphs": [
+          "Điều làm nên đẳng cấp riêng của bộ phim là tư duy công nghiệp hóa và tài chính sắc bén của Tô Mặc giữa môi trường luật rừng tầng đáy:"
+        ],
+        "numberedItems": [
+          "Tích lũy vốn gốc từ kỹ nghệ nhồi lại vỏ đạn cấp một: Nhờ độ chính xác của thiên phú Chuyên Chú, từng viên đạn tái chế từ xưởng nhỏ của Tô Mặc có tỷ lệ nổ xịt gần như bằng không, nhanh chóng tạo dựng chữ tín với các thợ săn phế thổ.",
+          "Cách mạng năng suất và thương vụ bán khống vỏ đạn kinh điển: Sau khi tự tay phục hồi chiếc máy dập phế liệu cũ để nhân bội sản lượng, Tô Mặc nhạy bén đọc trước cơn sốt đạn dược trước mùa chiến dịch, tung chiêu bán khống vỏ đạn và gom sạch nguồn nguyên liệu đầu vào để thu về hũ vàng đầu tiên.",
+          "Chính quy hóa thế lực cùng chứng chỉ Cơ giới sư Trung cấp: Không dừng lại ở một xưởng chui dễ bị băng đảng chèn ép, Tô Mặc thi lấy bằng Cơ giới sư chính thức, đăng ký thành lập Đội Nhặt Rác Số 5 và thu nhận cô bé A Ngư để mở rộng chuỗi sản xuất vũ khí hợp pháp trên Phương Chu."
+        ],
+        "infoTable": [
+          {
+            "label": "Không gian thế giới",
+            "value": "Siêu kiến trúc nổi Thương Khư Phương Chu trên Hắc Hải"
+          },
+          {
+            "label": "Nhân vật chính & Đồng đội",
+            "value": "Tô Mặc (Cơ giới sư Trung cấp) & thiếu nữ A Ngư"
+          },
+          {
+            "label": "Thiên phú cốt lõi",
+            "value": "Chuyên Chú Đến Cùng (Tối ưu chế tạo cơ khí & đạn dược)"
+          },
+          {
+            "label": "Quy mô trên web",
+            "value": "Trọn bộ gộp 2 phần lớn xuyên suốt tới Mùa 3 (Tổng hơn 6 giờ)"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Điểm cuốn hút nhất của Xưởng Đen Phế Thổ so với các phim mạt thế khác là gì?",
+        "answer": "Thay vì tích trữ đồ ăn từ siêu thị sẵn có, bộ phim đi sâu vào dây chuyền sản xuất cơ khí, sửa máy dập công nghiệp, đầu cơ nguyên liệu đạn dược và leo bậc danh phận kỹ sư trong một xã hội tàu Ark khép kín giống phong cách Snowpiercer kết hợp Fallout."
       }
     ]
   }
