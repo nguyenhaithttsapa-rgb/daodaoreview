@@ -2,7 +2,10 @@ import { cache } from 'react';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { getAllSeries, getCompactSeriesJson, getFullSeriesJson, getSeriesBySlug } from '@/lib/store';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
-import { Series } from '@/types/video';
+import { SeoArticle, Series } from '@/types/video';
+import bundledSeoArticles from '@/data/seo_articles.json';
+
+const LOCAL_SEO_ARTICLES = bundledSeoArticles as Record<string, SeoArticle>;
 
 export interface HomeSsrPayload {
   initialSeries: Series[];
@@ -16,6 +19,7 @@ export interface WatchSeriesPayload {
   validIndex: number;
   totalSeries: number;
   relatedSeries?: Series[];
+  seoArticle?: SeoArticle | null;
 }
 
 export interface SitemapSlugItem {
@@ -106,9 +110,10 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
   if (R2_BUCKET) {
     try {
       const shardKey = getSlugShardKey(slug);
-      const [shardObj, homeObj] = await Promise.all([
+      const [shardObj, homeObj, articleObj] = await Promise.all([
         R2_BUCKET.get(shardKey),
         R2_BUCKET.get('data/home-ssr.json'),
+        R2_BUCKET.get(`articles/${slug}.json`).catch(() => null),
       ]);
 
       let detail: WatchSeriesPayload | null = null;
@@ -124,6 +129,13 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
       }
       if (!detail) return null;
 
+      let seoArticle: SeoArticle | null = LOCAL_SEO_ARTICLES[slug] || null;
+      if (articleObj) {
+        try {
+          seoArticle = await articleObj.json<SeoArticle>();
+        } catch {}
+      }
+
       const home = homeObj ? await homeObj.json<HomeSsrPayload>() : { initialSeries: [] };
       const relatedSeries = (home.initialSeries || [])
         .filter((s: Series) => s.slug !== slug)
@@ -132,6 +144,7 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
       return {
         ...detail,
         relatedSeries,
+        seoArticle,
       };
     } catch (err) {
       console.error('R2 getWatchPageDataAsync error:', err);
@@ -166,6 +179,7 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
     validIndex,
     totalSeries,
     relatedSeries,
+    seoArticle: LOCAL_SEO_ARTICLES[slug] || null,
   };
 });
 

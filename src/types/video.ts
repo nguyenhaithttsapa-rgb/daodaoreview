@@ -30,3 +30,27 @@ export interface Series {
   updatedAt: string;
   episodes: Episode[];
 }
+
+export interface SeoArticleBlock {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+  numberedItems?: string[];
+  infoTable?: { label: string; value: string }[];
+}
+
+export interface SeoArticleFaq {
+  question: string;
+  answer: string;
+}
+
+export interface SeoArticle {
+  slug: string;
+  headline: string;
+  metaDescription: string;
+  genreLabel: string;
+  angleLabel: string;
+  updatedAt: string;
+  blocks: SeoArticleBlock[];
+  faqs?: SeoArticleFaq[];
+}

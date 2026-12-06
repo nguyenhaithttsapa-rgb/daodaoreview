@@ -5,6 +5,7 @@ import AdBanner from '@/components/AdBanner';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import UserInteractions from '@/components/UserInteractions';
+import SeoArticleView from '@/components/SeoArticleView';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { Play, Share2, ThumbsUp, ChevronRight, ChevronLeft, CheckCircle2, Bookmark, Sparkles } from 'lucide-react';
 
@@ -50,9 +51,11 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
     : `${series.title} | Dao Dao Review`;
 
   const rawDesc = (series.description || '').trim();
-  const enrichedDesc = rawDesc.length >= 110
-    ? rawDesc
-    : `${rawDesc || series.title} - Xem trọn bộ thuyết minh chất lượng cao (${currentEpisode?.duration || 'Full'}) kênh ${series.channelName} hoàn toàn không quảng cáo tại Dao Dao Review.`;
+  const enrichedDesc = watchData?.seoArticle?.metaDescription
+    ? watchData.seoArticle.metaDescription
+    : rawDesc.length >= 110
+      ? rawDesc
+      : `${rawDesc || series.title} - Xem trọn bộ thuyết minh chất lượng cao (${currentEpisode?.duration || 'Full'}) kênh ${series.channelName} hoàn toàn không quảng cáo tại Dao Dao Review.`;
   const pageDesc = enrichedDesc.slice(0, 158);
   const canonicalUrl = `https://daodaoreview.com/watch/${series.slug}`;
   const safeThumb = getSafeThumbnail(series.thumbnail, series.id || series.title);
@@ -102,6 +105,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
 
   const { series, prevSeries, nextSeries, validIndex, totalSeries } = watchData;
   const relatedSeries = watchData.relatedSeries || [];
+  const seoArticle = watchData.seoArticle || null;
 
   const requestedPart = part ? parseInt(part, 10) : 1;
   const currentEpisode =
@@ -117,41 +121,81 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
     ? safeThumb
     : `https://daodaoreview.com${safeThumb}`;
 
-  const videoJsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'VideoObject',
-        name: currentEpisode?.title || series.title,
-        description: series.description || series.title,
-        thumbnailUrl: [thumbFullUrl],
-        uploadDate: `${currentEpisode?.publishedAt || series.updatedAt || '2026-10-01'}T00:00:00+07:00`,
-        duration: durationToIso8601(currentEpisode?.duration),
-        embedUrl: currentEpisode?.embedUrl,
-        interactionStatistic: {
-          '@type': 'InteractionCounter',
-          interactionType: { '@type': 'WatchAction' },
-          userInteractionCount: currentEpisode?.viewsCount || 25000,
+  const schemaGraph: Record<string, unknown>[] = [
+    {
+      '@type': 'VideoObject',
+      name: currentEpisode?.title || series.title,
+      description: seoArticle?.metaDescription || series.description || series.title,
+      thumbnailUrl: [thumbFullUrl],
+      uploadDate: `${currentEpisode?.publishedAt || series.updatedAt || '2026-10-01'}T00:00:00+07:00`,
+      duration: durationToIso8601(currentEpisode?.duration),
+      embedUrl: currentEpisode?.embedUrl,
+      interactionStatistic: {
+        '@type': 'InteractionCounter',
+        interactionType: { '@type': 'WatchAction' },
+        userInteractionCount: currentEpisode?.viewsCount || 25000,
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Trang chủ',
+          item: 'https://daodaoreview.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: series.title,
+          item: `https://daodaoreview.com/watch/${series.slug}`,
+        },
+      ],
+    },
+  ];
+
+  if (seoArticle) {
+    schemaGraph.push({
+      '@type': 'Article',
+      headline: seoArticle.headline,
+      description: seoArticle.metaDescription,
+      image: [thumbFullUrl],
+      dateModified: `${seoArticle.updatedAt}T00:00:00+07:00`,
+      author: {
+        '@type': 'Organization',
+        name: 'Đao Đao Review',
+        url: 'https://daodaoreview.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Đao Đao Review',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://daodaoreview.com/avatar.jpg',
         },
       },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Trang chủ',
-            item: 'https://daodaoreview.com/',
+      mainEntityOfPage: `https://daodaoreview.com/watch/${series.slug}`,
+    });
+
+    if (seoArticle.faqs && seoArticle.faqs.length > 0) {
+      schemaGraph.push({
+        '@type': 'FAQPage',
+        mainEntity: seoArticle.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: f.answer,
           },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: series.title,
-            item: `https://daodaoreview.com/watch/${series.slug}`,
-          },
-        ],
-      },
-    ],
+        })),
+      });
+    }
+  }
+
+  const videoJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': schemaGraph,
   };
 
   return (
@@ -314,6 +358,9 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
                 ))}
               </div>
             </div>
+
+            {/* Bài phân tích chuyên sâu chuẩn SEO (chỉ hiển thị với các bộ phim đã có bài độc bản) */}
+            {seoArticle && <SeoArticleView article={seoArticle} />}
 
           </div>
         </div>
