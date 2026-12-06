@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11000620_86341125",
+    "slug": "phan-1-full-review-full-tron-bo-phim-gia-nh-lai-v-o-ye-u-tra-da-duong--1125",
+    "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Trà Đá Đường (Full Trọn Bộ 3:58:45)",
+    "description": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u",
+    "thumbnail": "/api/thumbnail/1100062086341125",
+    "coverImage": "/api/thumbnail/1100062086341125",
+    "channelName": "Trùm Review",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-11000620_86341125",
+        "seriesId": "series-long-11000620_86341125",
+        "partNumber": 1,
+        "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Trà Đá Đường (Full Trọn Bộ 3:58:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1100062086341125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1100062086341125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:58:45",
+        "thumbnail": "/api/thumbnail/1100062086341125",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-87091459_8653323",
     "slug": "review-phim-tron-bo-full-phim-co-chi-bi-ca-nha-ep-len-xe-cuoi-cua-ten--3323",
     "title": "Review phim trọn bộ (full phim) - Cô chị bị cả nhà ép lên xe cưới của tên tổng tài tàn nhẫn và cái kết | Cool Show (Full Trọn Bộ 1:43:03)",
