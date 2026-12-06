@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25955138_17609758",
+    "slug": "phan-2-pham-nhan-khong-the-tu-tien-nhan-binh-dong-than-bi-mot-ke-bi-co-9758",
+    "title": "Phần 2 - PHÀM NHÂN KHÔNG THỂ TU TIÊN: NHẬN BÌNH ĐỒNG THẦN BÍ! Một kẻ bị coi là phế vật vô dụng tình cờ nhặt được bình đồng thần bí, từ đó bước chân vào con đường tu chân nghịch thiên. Liệu hắn có thể vượt qua mọi khảo nghiệm để trở thành chân tiên tối cường? | Henrystv (Full Trọn Bộ 7:07:04)",
+    "description": "Phần 2 - PHÀM NHÂN KHÔNG THỂ TU TIÊN: NHẬN BÌNH ĐỒNG THẦN BÍ! Một kẻ bị coi là phế vật vô dụng tình cờ nhặt được bình đồng thần bí, từ đó bước chân vào con đường tu chân nghịch thiên. Liệu hắn có thể...",
+    "thumbnail": "/api/thumbnail/2595513817609758",
+    "coverImage": "/api/thumbnail/2595513817609758",
+    "channelName": "Henrystv",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-25955138_17609758",
+        "seriesId": "series-long-25955138_17609758",
+        "partNumber": 1,
+        "title": "Phần 2 - PHÀM NHÂN KHÔNG THỂ TU TIÊN: NHẬN BÌNH ĐỒNG THẦN BÍ! Một kẻ bị coi là phế vật vô dụng tình cờ nhặt được bình đồng thần bí, từ đó bước chân vào con đường tu chân nghịch thiên. Liệu hắn có thể vượt qua mọi khảo nghiệm để trở thành chân tiên tối cường? | Henrystv (Full Trọn Bộ 7:07:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2595513817609758",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2595513817609758&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:07:04",
+        "thumbnail": "/api/thumbnail/2595513817609758",
+        "viewsCount": 19801,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-11000620_86341125",
     "slug": "phan-1-full-review-full-tron-bo-phim-gia-nh-lai-v-o-ye-u-tra-da-duong--1125",
     "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Trà Đá Đường (Full Trọn Bộ 3:58:45)",
