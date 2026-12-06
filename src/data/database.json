@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11286934_26113933",
+    "slug": "review-phim-tinh-vuong-luu-lac-tron-bo-giua-luu-lac-va-kho-nan-thu-duy-3933",
+    "title": "REVIEW PHIM : TÌNH VƯƠNG LƯU LẠC.TRỌN BỘ Giữa lưu lạc và khổ nạn, thứ duy nhất họ giữ lại được… chính là tình yêu | AĐG Review (Full Trọn Bộ 1:49:53)",
+    "description": "REVIEW PHIM : TÌNH VƯƠNG LƯU LẠC.TRỌN BỘ Giữa lưu lạc và khổ nạn, thứ duy nhất họ giữ lại được… chính là tình yêu",
+    "thumbnail": "/api/thumbnail/1128693426113933",
+    "coverImage": "/api/thumbnail/1128693426113933",
+    "channelName": "Lạc Lạc Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-06",
+    "episodes": [
+      {
+        "id": "ep-long-11286934_26113933",
+        "seriesId": "series-long-11286934_26113933",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : TÌNH VƯƠNG LƯU LẠC.TRỌN BỘ Giữa lưu lạc và khổ nạn, thứ duy nhất họ giữ lại được… chính là tình yêu | AĐG Review (Full Trọn Bộ 1:49:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1128693426113933",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1128693426113933&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:49:53",
+        "thumbnail": "/api/thumbnail/1128693426113933",
+        "viewsCount": 117000,
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "series-long-13797770_83371659",
     "slug": "review-phim-chien-than-bi-hai-tro-thanh-nguoi-thuc-vat-bi-khinh-thuong-1659",
     "title": "REVIEW PHIM : Chiến Thần bị hại trở thành người thực vật bị khinh thường, nào ngờ tỉnh dậy báo thù và cái kết.FULL TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:02:23)",
