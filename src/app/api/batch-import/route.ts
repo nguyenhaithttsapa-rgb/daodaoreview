@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
-import { getAllSeries, addSeries, addEpisodeToSeries } from '@/lib/store';
+import { adminAddEpisodeAsync, adminCreateSeriesAsync } from '@/lib/r2Admin';
+import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { parseBatchReels } from '@/lib/smartParser';
 import { parseVideoUrl, slugify } from '@/lib/parser';
 import { Series, Episode } from '@/types/video';
@@ -14,9 +15,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Nội dung dán vào không được để trống' }, { status: 400 });
     }
 
-    // 1. Phân tích văn bản bóc tách danh sách các Reel
     const extractedList = parseBatchReels(rawText);
-
     if (extractedList.length === 0) {
       return NextResponse.json(
         { error: 'Không tìm thấy link Facebook Reel hoặc YouTube nào trong văn bản' },
@@ -24,15 +23,15 @@ export async function POST(req: Request) {
       );
     }
 
-    const currentSeriesList = getAllSeries();
+    const payload = await getSeriesApiPayloadAsync(true);
+    const currentSeriesList: Series[] =
+      typeof payload === 'string' ? JSON.parse(payload) : await new Response(payload).json();
+
     let newlyCreatedSeriesCount = 0;
     let newlyAddedEpisodesCount = 0;
-
     let blockedCount = 0;
 
-    // 2. Gom nhóm và thêm vào CSDL
     for (const item of extractedList) {
-      // Kiểm tra quyền nhúng trước khi import
       const canEmbed = await isReelEmbeddable(item.originalUrl);
       if (!canEmbed) {
         blockedCount++;
@@ -40,15 +39,12 @@ export async function POST(req: Request) {
       }
 
       const parsedVideo = parseVideoUrl(item.originalUrl);
-
-      // Tìm bộ phim tương ứng dựa trên tên tương đồng
       let matchedSeries = currentSeriesList.find((s) => {
         const sClean = s.title.toLowerCase().trim();
         const itemClean = item.seriesTitle.toLowerCase().trim();
         return sClean.includes(itemClean) || itemClean.includes(sClean);
       });
 
-      // Nếu chưa có bộ phim này trong DB -> Tự động tạo bộ mới
       if (!matchedSeries) {
         const newSeries: Series = {
           id: 'series-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
@@ -64,12 +60,12 @@ export async function POST(req: Request) {
           episodes: [],
         };
 
-        matchedSeries = addSeries(newSeries);
+        matchedSeries = await adminCreateSeriesAsync(newSeries);
+        currentSeriesList.unshift(matchedSeries);
         newlyCreatedSeriesCount++;
       }
 
-      // Kiểm tra xem tập này đã tồn tại trong bộ phim chưa (tránh trùng lặp URL hoặc Part)
-      const existingEp = matchedSeries.episodes.find(
+      const existingEp = (matchedSeries.episodes || []).find(
         (ep) => ep.partNumber === item.partNumber || ep.originalUrl === item.originalUrl
       );
 
@@ -78,17 +74,26 @@ export async function POST(req: Request) {
           id: 'ep-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
           seriesId: matchedSeries.id,
           partNumber: item.partNumber,
-          title: item.rawCaption ? item.rawCaption.replace(/(?:tập|tap|part|ep|hồi)\s*\d+/gi, '').replace(/#\d+/g, '').replace(/\s*-\s*$/, '').replace(/\s+/g, ' ').trim().slice(0, 80) : matchedSeries.title,
+          title: item.rawCaption
+            ? item.rawCaption
+                .replace(/(?:tập|tap|part|ep|hồi)\s*\d+/gi, '')
+                .replace(/#\d+/g, '')
+                .replace(/\s*-\s*$/, '')
+                .replace(/\s+/g, ' ')
+                .trim()
+                .slice(0, 80)
+            : matchedSeries.title,
           originalUrl: item.originalUrl,
           embedUrl: parsedVideo.embedUrl,
           platform: parsedVideo.platform,
           aspectRatio: parsedVideo.aspectRatio,
-          duration: '01:30',
+          duration: '30:00',
           viewsCount: Math.floor(Math.random() * 15000) + 1200,
           publishedAt: new Date().toISOString().split('T')[0],
         };
 
-        addEpisodeToSeries(matchedSeries.id, newEp);
+        await adminAddEpisodeAsync(matchedSeries.id, newEp);
+        matchedSeries.episodes.push(newEp);
         newlyAddedEpisodesCount++;
       }
     }
@@ -101,8 +106,8 @@ export async function POST(req: Request) {
       addedEpisodesCount: newlyAddedEpisodesCount,
       items: extractedList,
     });
-  } catch (error) {
+  } catch (error: any) {
     console.error('Batch import error:', error);
-    return NextResponse.json({ error: 'Lỗi máy chủ khi xử lý dữ liệu hàng loạt' }, { status: 500 });
+    return NextResponse.json({ error: 'Lỗi máy chủ khi xử lý dữ liệu hàng loạt: ' + (error?.message || '') }, { status: 500 });
   }
 }

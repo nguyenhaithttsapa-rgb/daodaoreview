@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
+import { adminDeleteSeriesAsync } from '@/lib/r2Admin';
 
 export async function POST(request: Request) {
   try {
@@ -8,24 +7,16 @@ export async function POST(request: Request) {
     const { seriesId } = body;
 
     if (!seriesId) {
-      return NextResponse.json({ error: 'Missing seriesId' }, { status: 400 });
+      return NextResponse.json({ error: 'Thiếu seriesId' }, { status: 400 });
     }
 
-    const dbPath = path.join(process.cwd(), 'src/data/database.json');
-    const rawData = fs.readFileSync(dbPath, 'utf8');
-    let db = JSON.parse(rawData);
-
-    const initialLength = db.length;
-    db = db.filter((s: any) => s.id !== seriesId);
-
-    if (db.length === initialLength) {
-      return NextResponse.json({ error: 'Series not found' }, { status: 404 });
+    const deleted = await adminDeleteSeriesAsync(seriesId);
+    if (!deleted) {
+      return NextResponse.json({ error: 'Không tìm thấy bộ phim để xóa' }, { status: 404 });
     }
 
-    fs.writeFileSync(dbPath, JSON.stringify(db, null, 2));
-
-    return NextResponse.json({ success: true, message: 'Deleted successfully' });
+    return NextResponse.json({ success: true, message: 'Đã xóa bộ phim thành công!' });
   } catch (error: any) {
-    return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({ error: error?.message || 'Lỗi khi xóa phim' }, { status: 500 });
   }
 }

@@ -1,11 +1,9 @@
 import { NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
+import { adminCreateSeriesAsync } from '@/lib/r2Admin';
+import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { slugify } from '@/lib/parser';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
-
-
-const DB_PATH = path.join(process.cwd(), 'src/data/database.json');
+import { Series } from '@/types/video';
 
 export async function POST(req: Request) {
   try {
@@ -15,18 +13,21 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Không có video nào được chọn để duyệt' }, { status: 400 });
     }
 
-    const fileData = fs.readFileSync(DB_PATH, 'utf-8');
-    let db = JSON.parse(fileData);
+    const payload = await getSeriesApiPayloadAsync(true);
+    const db: Series[] =
+      typeof payload === 'string' ? JSON.parse(payload) : await new Response(payload).json();
+
     let addedCount = 0;
     const effectiveChannelName = channelName?.trim() || 'Đại Đạo Review';
 
     for (const item of items) {
       const cleanId = item.id || Date.now().toString().slice(-6);
-      
-      // Kiểm tra trùng lặp URL
-      const exists = db.some((s: any) => s.episodes?.some((ep: any) => 
-        (ep.originalUrl && (ep.originalUrl === item.url || ep.originalUrl.includes(cleanId)))
-      ));
+
+      const exists = db.some((s) =>
+        s.episodes?.some(
+          (ep) => ep.originalUrl && (ep.originalUrl === item.url || ep.originalUrl.includes(cleanId))
+        )
+      );
       if (exists) continue;
 
       const cat = item.category || 'Tu Tiên';
@@ -34,15 +35,13 @@ export async function POST(req: Request) {
       const slug = slugify(title) + '-' + cleanId.slice(-4);
       const posterImg = getSafeThumbnail(item.poster, cleanId || title);
 
-      const newFilm = {
+      const newFilm: Series = {
         id: 'series-2am-' + cleanId,
         slug,
         title,
         description: `Tổng hợp trọn bộ review phim tóm tắt ${title} full thuyết minh mới nhất.`,
         thumbnail: posterImg,
-        coverImage: posterImg,
         channelName: effectiveChannelName,
-        genres: [cat, 'Hoạt Hình 3D', 'Reels', 'Review Tóm Tắt', 'Full Thuyết Minh'],
         categories: [cat, 'Hoạt Hình 3D', 'Reels'],
         totalEpisodes: 1,
         featured: false,
@@ -54,31 +53,34 @@ export async function POST(req: Request) {
             partNumber: 1,
             title,
             originalUrl: item.url,
-            embedUrl: item.embedUrl || (item.url.includes('youtube.com') || item.url.includes('youtu.be')
-              ? `https://www.youtube.com/embed/${cleanId}`
-              : 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(item.url) + '&show_text=0&autoplay=0'),
-            platform: item.platform || (item.url.includes('youtube.com') || item.url.includes('youtu.be') ? 'youtube' : 'facebook'),
-            aspectRatio: (item.url.includes('youtube.com') || item.url.includes('youtu.be')) ? '16:9' : '9:16',
-            duration: '01:30',
+            embedUrl:
+              item.embedUrl ||
+              (item.url.includes('youtube.com') || item.url.includes('youtu.be')
+                ? `https://www.youtube.com/embed/${cleanId}?rel=0&iv_load_policy=3&modestbranding=1`
+                : 'https://www.facebook.com/plugins/video.php?href=' +
+                  encodeURIComponent(item.url) +
+                  '&show_text=0&autoplay=0'),
+            platform:
+              item.platform ||
+              (item.url.includes('youtube.com') || item.url.includes('youtu.be') ? 'youtube' : 'facebook'),
+            aspectRatio: item.url.includes('youtube.com') || item.url.includes('youtu.be') ? '16:9' : '9:16',
+            duration: '30:00',
             thumbnail: posterImg,
             viewsCount: 15000 + Math.floor(Math.random() * 85000),
-            publishedAt: new Date().toISOString().split('T')[0]
-          }
-        ]
+            publishedAt: new Date().toISOString().split('T')[0],
+          },
+        ],
       };
 
+      await adminCreateSeriesAsync(newFilm);
       db.unshift(newFilm);
       addedCount++;
-    }
-
-    if (addedCount > 0) {
-      fs.writeFileSync(DB_PATH, JSON.stringify(db, null, 2), 'utf-8');
     }
 
     return NextResponse.json({
       success: true,
       addedCount,
-      message: `🎉 Đã duyệt và đưa thành công ${addedCount} video lên trang chính website!`
+      message: `🎉 Đã duyệt và đưa thành công ${addedCount} video lên trang chính website!`,
     });
   } catch (error: any) {
     console.error('Lỗi khi duyệt video:', error);

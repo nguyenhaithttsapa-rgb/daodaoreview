@@ -1,0 +1,379 @@
+import { getCloudflareEnv, R2Bucket } from '@/lib/cfEnv';
+import { getSlugShardKey, HomeSsrPayload, SitemapSlugItem, WatchSeriesPayload } from '@/lib/r2Store';
+import {
+  addEpisodeToSeries,
+  addSeries,
+  deleteSeries,
+  getAllSeries,
+  getSeriesBySlug,
+  updateAllSeries,
+  updateSeries,
+} from '@/lib/store';
+import { getSafeThumbnail } from '@/lib/thumbnailHelper';
+import { Episode, Series } from '@/types/video';
+
+function compactSeriesItem(s: Series): Series {
+  const eps = Array.isArray(s.episodes) ? s.episodes : [];
+  const compactEps: Episode[] = [];
+  if (eps[0]) compactEps.push(eps[0]);
+  for (let i = 1; i < eps.length; i++) {
+    if (eps[i].aspectRatio === '9:16') compactEps.push(eps[i]);
+  }
+  const totalViews =
+    s.totalViews || eps.reduce((sum, ep) => sum + (ep.viewsCount || 0), 0);
+
+  return {
+    id: s.id,
+    slug: s.slug,
+    title: s.title,
+    description: s.description ? s.description.slice(0, 140) : '',
+    thumbnail: getSafeThumbnail(s.thumbnail, s.id || s.title),
+    channelName: s.channelName,
+    categories: s.categories || [],
+    ...(Array.isArray((s as any).genres) ? { genres: (s as any).genres } : {}),
+    totalEpisodes: s.totalEpisodes || eps.length || 1,
+    totalViews,
+    featured: s.featured,
+    updatedAt: s.updatedAt,
+    episodes: compactEps,
+  } as Series;
+}
+
+function buildHomeSsrFromCompact(compactList: Series[]): HomeSsrPayload {
+  const initialSeries = compactList.slice(0, 48).map((s) => ({
+    ...s,
+    description: s.description ? s.description.slice(0, 120) : '',
+    episodes: (s.episodes || []).slice(0, 1),
+  }));
+  const seoLinks = compactList.slice(0, 300).map((s) => ({
+    slug: s.slug,
+    title: (s.title || '').slice(0, 90),
+  }));
+  return { initialSeries, seoLinks };
+}
+
+function buildSitemapSlugsFromCompact(compactList: Series[]): SitemapSlugItem[] {
+  return compactList
+    .filter((s) => s && s.slug)
+    .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
+}
+
+async function readR2Json<T>(r2: R2Bucket, key: string, fallback: T): Promise<T> {
+  try {
+    const obj = await r2.get(key);
+    if (obj) return await obj.json<T>();
+  } catch (err) {
+    console.error(`R2 read error (${key}):`, err);
+  }
+  return fallback;
+}
+
+async function writeR2Json(r2: R2Bucket, key: string, data: unknown, cacheControl?: string) {
+  await r2.put(key, JSON.stringify(data), {
+    httpMetadata: {
+      contentType: 'application/json; charset=utf-8',
+      ...(cacheControl ? { cacheControl } : {}),
+    },
+  });
+}
+
+async function syncCompactHomeSitemap(r2: R2Bucket, compactList: Series[]) {
+  await Promise.all([
+    writeR2Json(r2, 'data/series-compact.json', compactList, 'public, max-age=30'),
+    writeR2Json(r2, 'data/home-ssr.json', buildHomeSsrFromCompact(compactList), 'public, max-age=30'),
+    writeR2Json(r2, 'data/sitemap-slugs.json', buildSitemapSlugsFromCompact(compactList), 'public, max-age=30'),
+  ]);
+}
+
+export async function adminGetSeriesDetailAsync(slug: string): Promise<Series | null> {
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (!R2_BUCKET) {
+    return getSeriesBySlug(slug) || null;
+  }
+
+  const shardKey = getSlugShardKey(slug);
+  const shardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, shardKey, {});
+  return shardMap[slug]?.series || null;
+}
+
+export async function adminCreateSeriesAsync(newSeries: Series): Promise<Series> {
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (!R2_BUCKET) {
+    return addSeries(newSeries);
+  }
+
+  const compactList = await readR2Json<Series[]>(R2_BUCKET, 'data/series-compact.json', []);
+  const prev = compactList[compactList.length - 1] || newSeries;
+  const next = compactList[0] || newSeries;
+
+  const updatedCompact = [compactSeriesItem(newSeries), ...compactList];
+  const shardKey = getSlugShardKey(newSeries.slug);
+  const shardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, shardKey, {});
+
+  shardMap[newSeries.slug] = {
+    series: newSeries,
+    prevSeries: { slug: prev.slug, title: prev.title, thumbnail: prev.thumbnail },
+    nextSeries: { slug: next.slug, title: next.title, thumbnail: next.thumbnail },
+    validIndex: 0,
+    totalSeries: updatedCompact.length,
+  };
+
+  await Promise.all([
+    syncCompactHomeSitemap(R2_BUCKET, updatedCompact),
+    writeR2Json(R2_BUCKET, shardKey, shardMap),
+  ]);
+
+  return newSeries;
+}
+
+export async function adminUpdateSeriesAsync(
+  seriesId: string,
+  updates: { title: string; slug: string; categories?: string[]; description?: string }
+): Promise<Series | null> {
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (!R2_BUCKET) {
+    return updateSeries(seriesId, updates);
+  }
+
+  const compactList = await readR2Json<Series[]>(R2_BUCKET, 'data/series-compact.json', []);
+  const idx = compactList.findIndex((s) => s.id === seriesId);
+  if (idx === -1) return null;
+
+  const oldCompact = compactList[idx];
+  const oldSlug = oldCompact.slug;
+  const oldShardKey = getSlugShardKey(oldSlug);
+  const newShardKey = getSlugShardKey(updates.slug);
+
+  const oldShardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, oldShardKey, {});
+  const existingEntry = oldShardMap[oldSlug];
+  const baseSeries: Series = existingEntry?.series || oldCompact;
+
+  const updatedSeries: Series = {
+    ...baseSeries,
+    title: updates.title,
+    slug: updates.slug,
+    ...(updates.categories ? { categories: updates.categories } : {}),
+    ...(updates.description !== undefined ? { description: updates.description } : {}),
+    updatedAt: new Date().toISOString().split('T')[0],
+    episodes: (baseSeries.episodes || []).map((ep) => ({
+      ...ep,
+      title: updates.title,
+    })),
+  };
+
+  compactList[idx] = compactSeriesItem(updatedSeries);
+
+  const writes: Promise<unknown>[] = [syncCompactHomeSitemap(R2_BUCKET, compactList)];
+
+  if (oldShardKey === newShardKey) {
+    if (oldSlug !== updates.slug) delete oldShardMap[oldSlug];
+    oldShardMap[updates.slug] = {
+      ...(existingEntry || {
+        prevSeries: { slug: updates.slug, title: updates.title, thumbnail: updatedSeries.thumbnail },
+        nextSeries: { slug: updates.slug, title: updates.title, thumbnail: updatedSeries.thumbnail },
+        validIndex: idx,
+        totalSeries: compactList.length,
+      }),
+      series: updatedSeries,
+    };
+    writes.push(writeR2Json(R2_BUCKET, oldShardKey, oldShardMap));
+  } else {
+    delete oldShardMap[oldSlug];
+    const newShardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, newShardKey, {});
+    newShardMap[updates.slug] = {
+      ...(existingEntry || {
+        prevSeries: { slug: updates.slug, title: updates.title, thumbnail: updatedSeries.thumbnail },
+        nextSeries: { slug: updates.slug, title: updates.title, thumbnail: updatedSeries.thumbnail },
+        validIndex: idx,
+        totalSeries: compactList.length,
+      }),
+      series: updatedSeries,
+    };
+    writes.push(writeR2Json(R2_BUCKET, oldShardKey, oldShardMap));
+    writes.push(writeR2Json(R2_BUCKET, newShardKey, newShardMap));
+  }
+
+  await Promise.all(writes);
+  return updatedSeries;
+}
+
+export async function adminDeleteSeriesAsync(seriesId: string): Promise<boolean> {
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (!R2_BUCKET) {
+    return deleteSeries(seriesId);
+  }
+
+  const compactList = await readR2Json<Series[]>(R2_BUCKET, 'data/series-compact.json', []);
+  const target = compactList.find((s) => s.id === seriesId);
+  if (!target) return false;
+
+  const updatedCompact = compactList.filter((s) => s.id !== seriesId);
+  const shardKey = getSlugShardKey(target.slug);
+  const shardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, shardKey, {});
+  delete shardMap[target.slug];
+
+  await Promise.all([
+    syncCompactHomeSitemap(R2_BUCKET, updatedCompact),
+    writeR2Json(R2_BUCKET, shardKey, shardMap),
+  ]);
+  return true;
+}
+
+export async function adminAddEpisodeAsync(seriesId: string, episode: Episode): Promise<boolean> {
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (!R2_BUCKET) {
+    return addEpisodeToSeries(seriesId, episode);
+  }
+
+  const compactList = await readR2Json<Series[]>(R2_BUCKET, 'data/series-compact.json', []);
+  const idx = compactList.findIndex((s) => s.id === seriesId);
+  if (idx === -1) return false;
+
+  const target = compactList[idx];
+  const shardKey = getSlugShardKey(target.slug);
+  const shardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, shardKey, {});
+  const entry = shardMap[target.slug];
+  const fullSeries: Series = entry?.series || target;
+
+  const episodes = [...(fullSeries.episodes || []), episode];
+  episodes.sort((a, b) => a.partNumber - b.partNumber);
+
+  const updatedSeries: Series = {
+    ...fullSeries,
+    episodes,
+    totalEpisodes: episodes.length,
+    updatedAt: new Date().toISOString().split('T')[0],
+  };
+
+  compactList[idx] = compactSeriesItem(updatedSeries);
+  shardMap[target.slug] = {
+    ...(entry || {
+      prevSeries: { slug: target.slug, title: target.title, thumbnail: target.thumbnail },
+      nextSeries: { slug: target.slug, title: target.title, thumbnail: target.thumbnail },
+      validIndex: idx,
+      totalSeries: compactList.length,
+    }),
+    series: updatedSeries,
+  };
+
+  await Promise.all([
+    syncCompactHomeSitemap(R2_BUCKET, compactList),
+    writeR2Json(R2_BUCKET, shardKey, shardMap),
+  ]);
+  return true;
+}
+
+export async function adminDeleteEpisodeAsync(
+  seriesId: string,
+  episodeId: string
+): Promise<'ok' | 'series_not_found' | 'episode_not_found'> {
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (!R2_BUCKET) {
+    const all = getAllSeries();
+    const s = all.find((x) => x.id === seriesId);
+    if (!s) return 'series_not_found';
+    const prevLen = (s.episodes || []).length;
+    s.episodes = (s.episodes || []).filter((ep) => ep.id !== episodeId);
+    if (s.episodes.length === prevLen) return 'episode_not_found';
+    s.totalEpisodes = s.episodes.length;
+    updateAllSeries(all);
+    return 'ok';
+  }
+
+  const compactList = await readR2Json<Series[]>(R2_BUCKET, 'data/series-compact.json', []);
+  const idx = compactList.findIndex((s) => s.id === seriesId);
+  if (idx === -1) return 'series_not_found';
+
+  const target = compactList[idx];
+  const shardKey = getSlugShardKey(target.slug);
+  const shardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, shardKey, {});
+  const entry = shardMap[target.slug];
+  const fullSeries: Series = entry?.series || target;
+
+  const eps = fullSeries.episodes || [];
+  const filteredEps = eps.filter((e) => e.id !== episodeId);
+  if (filteredEps.length === eps.length) {
+    return 'episode_not_found';
+  }
+
+  const updatedSeries: Series = {
+    ...fullSeries,
+    episodes: filteredEps,
+    totalEpisodes: filteredEps.length,
+  };
+
+  compactList[idx] = compactSeriesItem(updatedSeries);
+  if (entry) {
+    shardMap[target.slug] = { ...entry, series: updatedSeries };
+  }
+
+  await Promise.all([
+    syncCompactHomeSitemap(R2_BUCKET, compactList),
+    writeR2Json(R2_BUCKET, shardKey, shardMap),
+  ]);
+  return 'ok';
+}
+
+export async function adminCleanCatalogAsync() {
+  const { R2_BUCKET } = getCloudflareEnv();
+  const sourceList = R2_BUCKET
+    ? await readR2Json<Series[]>(R2_BUCKET, 'data/series-compact.json', [])
+    : getAllSeries();
+
+  const seenUrls = new Set<string>();
+  let removedEmptyEmbeds = 0;
+  let removedDuplicates = 0;
+  let emptySeriesRemoved = 0;
+  const cleanedSeries: Series[] = [];
+
+  for (const s of sourceList) {
+    const validEpisodes: Episode[] = [];
+    for (const ep of s.episodes || []) {
+      const anyEp = ep as any;
+      const rawUrl = (anyEp.originalUrl || anyEp.videoUrl || '').trim();
+      const embedUrl = (anyEp.embedUrl || '').trim();
+
+      if (!embedUrl || !rawUrl || embedUrl.includes('about:blank')) {
+        removedEmptyEmbeds++;
+        continue;
+      }
+
+      const normalizedUrl = rawUrl.split('?')[0].replace(/\/$/, '');
+      if (seenUrls.has(normalizedUrl)) {
+        removedDuplicates++;
+        continue;
+      }
+
+      seenUrls.add(normalizedUrl);
+      validEpisodes.push(ep);
+    }
+
+    if (validEpisodes.length > 0) {
+      cleanedSeries.push({
+        ...s,
+        episodes: validEpisodes,
+        totalEpisodes: validEpisodes.length,
+      });
+    } else {
+      emptySeriesRemoved++;
+    }
+  }
+
+  if (cleanedSeries.length > 0 && !cleanedSeries.some((s) => s.featured)) {
+    cleanedSeries[0].featured = true;
+  }
+
+  if (R2_BUCKET) {
+    await syncCompactHomeSitemap(R2_BUCKET, cleanedSeries);
+  } else {
+    updateAllSeries(cleanedSeries);
+  }
+
+  return {
+    totalRemainingSeries: cleanedSeries.length,
+    totalRemainingEpisodes: seenUrls.size,
+    removedDuplicates,
+    removedEmptyEmbeds,
+    emptySeriesRemoved,
+  };
+}

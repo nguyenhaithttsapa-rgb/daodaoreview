@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server';
-import { addEpisodeToSeries, getAllSeries } from '@/lib/store';
+import { adminAddEpisodeAsync, adminGetSeriesDetailAsync } from '@/lib/r2Admin';
+import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { parseVideoUrl } from '@/lib/parser';
-import { Episode } from '@/types/video';
+import { Episode, Series } from '@/types/video';
 
 export async function POST(req: Request) {
   try {
@@ -12,15 +13,18 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Thiếu seriesId hoặc originalUrl' }, { status: 400 });
     }
 
-    const seriesList = getAllSeries();
-    const targetSeries = seriesList.find((s) => s.id === seriesId);
-    if (!targetSeries) {
+    const payload = await getSeriesApiPayloadAsync(true);
+    const seriesList: Series[] =
+      typeof payload === 'string' ? JSON.parse(payload) : await new Response(payload).json();
+
+    const compactTarget = seriesList.find((s) => s.id === seriesId);
+    if (!compactTarget) {
       return NextResponse.json({ error: 'Không tìm thấy bộ phim' }, { status: 404 });
     }
 
-    // Tự động phân tích link (Facebook, YouTube, TikTok...)
+    const detail = (await adminGetSeriesDetailAsync(compactTarget.slug)) || compactTarget;
     const parsed = parseVideoUrl(originalUrl);
-    const calculatedPart = partNumber ? Number(partNumber) : targetSeries.episodes.length + 1;
+    const calculatedPart = partNumber ? Number(partNumber) : (detail.episodes?.length || 0) + 1;
 
     const newEpisode: Episode = {
       id: 'ep-' + Date.now(),
@@ -31,18 +35,18 @@ export async function POST(req: Request) {
       embedUrl: parsed.embedUrl,
       platform: parsed.platform,
       aspectRatio: parsed.aspectRatio,
-      duration: duration || '02:00',
+      duration: duration || '30:00',
       viewsCount: 0,
       publishedAt: new Date().toISOString().split('T')[0],
     };
 
-    const success = addEpisodeToSeries(seriesId, newEpisode);
+    const success = await adminAddEpisodeAsync(seriesId, newEpisode);
     if (!success) {
-      return NextResponse.json({ error: 'Không thể thêm tập' }, { status: 500 });
+      return NextResponse.json({ error: 'Lỗi khi lưu tập mới' }, { status: 500 });
     }
 
     return NextResponse.json(newEpisode, { status: 201 });
-  } catch (error) {
-    return NextResponse.json({ error: 'Lỗi server khi thêm tập video' }, { status: 500 });
+  } catch (error: any) {
+    return NextResponse.json({ error: 'Lỗi server: ' + (error?.message || '') }, { status: 500 });
   }
 }

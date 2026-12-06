@@ -1,13 +1,17 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { Series } from '@/types/video';
 import { parseVideoUrl } from '@/lib/parser';
-import { PlusCircle, Link as LinkIcon, Film, CheckCircle2, AlertCircle, PlaySquare, Layers, Search, Bot, Trash2, ShieldCheck, Sparkles, Video, Upload, Image as ImageIcon, Eye, Play } from 'lucide-react';
+import { getSafeThumbnail } from '@/lib/thumbnailHelper';
+import { PlusCircle, Link as LinkIcon, Film, CheckCircle2, AlertCircle, PlaySquare, Layers, Search, Bot, Trash2, ShieldCheck, Sparkles, Video, Upload, Image as ImageIcon, Eye, Play, ExternalLink } from 'lucide-react';
 
 export default function AdminPage() {
   const [seriesList, setSeriesList] = useState<Series[]>([]);
   const [loading, setLoading] = useState(true);
+  const [adminSearch, setAdminSearch] = useState('');
+  const [selectedDetail, setSelectedDetail] = useState<Series | null>(null);
+  const [detailLoading, setDetailLoading] = useState(false);
 
   // Form Thêm Tập Phim
   const [selectedSeriesId, setSelectedSeriesId] = useState('');
@@ -169,13 +173,58 @@ export default function AdminPage() {
     fetchSeries();
   }, []);
 
+  const filteredAdminSeries = useMemo(() => {
+    const q = adminSearch.trim().toLowerCase();
+    if (!q) return seriesList;
+    return seriesList.filter(
+      (s) =>
+        s.title?.toLowerCase().includes(q) ||
+        s.channelName?.toLowerCase().includes(q) ||
+        s.slug?.toLowerCase().includes(q) ||
+        s.id?.toLowerCase().includes(q)
+    );
+  }, [seriesList, adminSearch]);
+
+  const selectedCompactSeries = useMemo(
+    () => seriesList.find((s) => s.id === selectedSeriesId) || null,
+    [seriesList, selectedSeriesId]
+  );
+
+  useEffect(() => {
+    if (!selectedCompactSeries?.slug) {
+      setSelectedDetail(null);
+      return;
+    }
+    let cancelled = false;
+    setDetailLoading(true);
+    fetch(`/api/series?slug=${encodeURIComponent(selectedCompactSeries.slug)}`, { cache: 'no-store' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled) {
+          setSelectedDetail(data || selectedCompactSeries);
+          setDetailLoading(false);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setSelectedDetail(selectedCompactSeries);
+          setDetailLoading(false);
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedCompactSeries]);
+
   async function fetchSeries() {
     try {
-      const res = await fetch('/api/series');
+      const res = await fetch('/api/series?compact=1&admin=1', { cache: 'no-store' });
       const data = await res.json();
-      setSeriesList(data);
-      if (data.length > 0 && !selectedSeriesId) {
-        setSelectedSeriesId(data[0].id);
+      if (Array.isArray(data)) {
+        setSeriesList(data);
+        if (data.length > 0 && !selectedSeriesId) {
+          setSelectedSeriesId(data[0].id);
+        }
       }
     } catch (err) {
       console.error(err);
@@ -260,16 +309,23 @@ export default function AdminPage() {
     if (!confirm('Bạn có chắc chắn muốn xóa nguyên bộ phim này không?')) return;
     setDeleteStatus('Đang xóa...');
     try {
-      const res = await fetch('/api/delete-series', { method: 'POST', body: JSON.stringify({ seriesId: selectedSeriesId }) });
+      const res = await fetch('/api/delete-series', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ seriesId: selectedSeriesId }),
+      });
+      const data = await res.json().catch(() => ({}));
       if (res.ok) {
-        setDeleteStatus('Đã xóa thành công!');
-        setSeriesList(seriesList.filter(s => s.id !== selectedSeriesId));
-        setSelectedSeriesId('');
+        setDeleteStatus('Đã xóa thành công khỏi Cloudflare R2!');
+        const remaining = seriesList.filter((s) => s.id !== selectedSeriesId);
+        setSeriesList(remaining);
+        setSelectedSeriesId(remaining[0]?.id || '');
+        setSelectedDetail(null);
       } else {
-        setDeleteStatus('Lỗi khi xóa');
+        setDeleteStatus('Lỗi khi xóa: ' + (data.error || `HTTP ${res.status}`));
       }
-    } catch (err) {
-      setDeleteStatus('Lỗi kết nối');
+    } catch (err: any) {
+      setDeleteStatus('Lỗi kết nối: ' + (err?.message || ''));
     }
   };
 
@@ -278,21 +334,28 @@ export default function AdminPage() {
     if (!confirm('Bạn có chắc chắn muốn xóa tập này?')) return;
     setEpDelStatus('Đang xóa tập...');
     try {
-      const res = await fetch('/api/delete-episode', { method: 'POST', body: JSON.stringify({ seriesId: selectedSeriesId, episodeId: epId }) });
+      const res = await fetch('/api/delete-episode', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ seriesId: selectedSeriesId, episodeId: epId }),
+      });
+      const data = await res.json().catch(() => ({}));
       if (res.ok) {
         setEpDelStatus('Xóa tập thành công!');
-        const updatedList = seriesList.map(s => {
-          if (s.id === selectedSeriesId) {
-            return { ...s, episodes: s.episodes.filter(e => e.id !== epId) };
-          }
-          return s;
-        });
-        setSeriesList(updatedList);
+        const filterEps = (eps: any[]) => (eps || []).filter((e) => e.id !== epId);
+        setSeriesList((prev) =>
+          prev.map((s) => (s.id === selectedSeriesId ? { ...s, episodes: filterEps(s.episodes) } : s))
+        );
+        setSelectedDetail((prev) =>
+          prev && prev.id === selectedSeriesId
+            ? { ...prev, episodes: filterEps(prev.episodes), totalEpisodes: filterEps(prev.episodes).length }
+            : prev
+        );
       } else {
-        setEpDelStatus('Lỗi khi xóa tập');
+        setEpDelStatus('Lỗi khi xóa tập: ' + (data.error || `HTTP ${res.status}`));
       }
-    } catch (err) {
-      setEpDelStatus('Lỗi kết nối');
+    } catch (err: any) {
+      setEpDelStatus('Lỗi kết nối: ' + (err?.message || ''));
     }
   };
 
@@ -373,8 +436,11 @@ export default function AdminPage() {
             Bảng Quản Trị Nhúng Video (CMS)
           </h1>
           <p className="text-sm text-slate-400 mt-1">
-            Ra lệnh cho Bot tự tìm link và cào, hoặc lọc sạch toàn bộ video trùng lặp và lỗi nhúng trên toàn hệ thống.
+            Quản lý kho phim trực tiếp trên Cloudflare R2: tìm kiếm, sửa tên, xóa phim/tập, nhập hàng loạt và dọn dẹp dữ liệu.
           </p>
+        </div>
+        <div className="px-4 py-2 rounded-2xl bg-cyan-950/60 border border-cyan-500/40 text-cyan-300 text-xs font-bold">
+          {loading ? '⏳ Đang tải kho phim...' : `🎬 ${seriesList.length.toLocaleString()} bộ phim (Cloudflare R2)`}
         </div>
       </div>
 
@@ -779,21 +845,77 @@ export default function AdminPage() {
           </div>
 
           <form onSubmit={handleAddEpisode} className="space-y-4 text-sm">
-            <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
-                Chọn Bộ Phim / Tác Phẩm
-              </label>
+            <div className="space-y-2.5">
+              <div className="flex items-center justify-between">
+                <label className="block text-xs font-semibold text-slate-300">
+                  Tìm &amp; Chọn Bộ Phim / Tác Phẩm
+                </label>
+                <span className="text-[11px] text-slate-400">
+                  Khớp: <strong className="text-cyan-300">{filteredAdminSeries.length.toLocaleString()}</strong> / {seriesList.length.toLocaleString()}
+                </span>
+              </div>
+
+              <div className="relative">
+                <input
+                  type="text"
+                  value={adminSearch}
+                  onChange={(e) => {
+                    const val = e.target.value;
+                    setAdminSearch(val);
+                    const q = val.trim().toLowerCase();
+                    if (q) {
+                      const first = seriesList.find(
+                        (s) =>
+                          s.title?.toLowerCase().includes(q) ||
+                          s.channelName?.toLowerCase().includes(q) ||
+                          s.slug?.toLowerCase().includes(q)
+                      );
+                      if (first) setSelectedSeriesId(first.id);
+                    }
+                  }}
+                  placeholder="Gõ tên phim, kênh hoặc slug để lọc nhanh..."
+                  className="w-full bg-slate-950 border border-cyan-500/40 rounded-xl pl-9 pr-3 py-2 text-slate-200 focus:outline-none focus:border-cyan-400 placeholder-slate-500 text-xs"
+                />
+                <Search className="w-4 h-4 text-cyan-400 absolute left-3 top-2.5" />
+              </div>
+
               <select
                 value={selectedSeriesId}
                 onChange={(e) => setSelectedSeriesId(e.target.value)}
                 className="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2.5 text-slate-200 focus:outline-none focus:border-rose-500"
               >
-                {seriesList.map((s) => (
+                {filteredAdminSeries.slice(0, 250).map((s) => (
                   <option key={s.id} value={s.id}>
-                    {s.title} ({s.episodes.length} tập)
+                    {s.title} ({s.totalEpisodes || s.episodes?.length || 1} tập)
                   </option>
                 ))}
               </select>
+
+              {selectedCompactSeries && (
+                <div className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-950/70 border border-slate-800">
+                  <img
+                    src={getSafeThumbnail(selectedCompactSeries.thumbnail, selectedCompactSeries.id)}
+                    alt={selectedCompactSeries.title}
+                    className="w-16 h-10 object-cover rounded-lg border border-slate-700 shrink-0"
+                  />
+                  <div className="min-w-0 flex-1">
+                    <p className="text-xs font-semibold text-white truncate">{selectedCompactSeries.title}</p>
+                    <p className="text-[11px] text-slate-400 truncate">
+                      Kênh: {selectedCompactSeries.channelName} • {selectedDetail?.episodes?.length || selectedCompactSeries.totalEpisodes || 1} tập
+                    </p>
+                  </div>
+                  <a
+                    href={`/watch/${selectedCompactSeries.slug}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-cyan-950/60 border border-cyan-500/40 text-cyan-300 hover:bg-cyan-900/60 text-[11px] font-bold shrink-0"
+                  >
+                    <span>Xem</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                </div>
+              )}
+
             {deleteStatus && <p className="text-xs text-cyan-400 mt-1">{deleteStatus}</p>}
             <div className="flex gap-2 mt-2">
               <button
@@ -812,14 +934,18 @@ export default function AdminPage() {
               </button>
             </div>
             
-<div className="mt-6 border-t border-slate-700/50 pt-4">
-  <label className="block text-xs font-semibold text-slate-300 mb-2">Quản lý các tập phim (Xóa từng tập)</label>
+<div className="mt-4 border-t border-slate-700/50 pt-4">
+  <label className="block text-xs font-semibold text-slate-300 mb-2">
+    Quản lý các tập phim (Xóa từng tập){detailLoading ? ' — Đang tải đủ danh sách tập...' : ''}
+  </label>
   {epDelStatus && <p className="text-xs text-rose-500 mb-2">{epDelStatus}</p>}
   <div className="max-h-48 overflow-y-auto space-y-2 pr-1 custom-scrollbar">
-    {seriesList.find(s => s.id === selectedSeriesId)?.episodes?.map(ep => (
+    {(selectedDetail?.episodes || selectedCompactSeries?.episodes)?.map((ep) => (
       <div key={ep.id} className="flex justify-between items-center bg-slate-950/50 p-2 rounded-lg border border-slate-800">
-        <span className="text-xs text-slate-300 truncate pr-2 flex-1">{ep.title}</span>
-        <button type="button" onClick={() => handleDeleteEpisode(ep.id)} className="text-xs bg-rose-500/20 text-rose-400 hover:bg-rose-500 hover:text-white px-2 py-1 rounded transition whitespace-nowrap">Xóa tập</button>
+        <span className="text-xs text-slate-300 truncate pr-2 flex-1">
+          Tập {ep.partNumber}: {ep.title}
+        </span>
+        <button type="button" onClick={() => handleDeleteEpisode(ep.id)} className="text-xs bg-rose-500/20 text-rose-400 hover:bg-rose-500 hover:text-white px-2 py-1 rounded transition whitespace-nowrap cursor-pointer">Xóa tập</button>
       </div>
     )) || <p className="text-xs text-slate-500 italic">Không có tập nào</p>}
   </div>
@@ -961,12 +1087,65 @@ export default function AdminPage() {
 
             <button
               type="submit"
-              className="w-full bg-slate-800 hover:bg-slate-700 border border-slate-700 text-purple-400 font-bold py-2.5 rounded-xl transition"
+              className="w-full bg-slate-800 hover:bg-slate-700 border border-slate-700 text-purple-400 font-bold py-2.5 rounded-xl transition cursor-pointer"
             >
               Tạo Bộ Phim
             </button>
           </form>
         </div>
+      </div>
+
+      {/* SECTION NHẬP HÀNG LOẠT LINK PHIM (BATCH IMPORTER) */}
+      <div className="bg-slate-900 border border-cyan-500/40 rounded-3xl p-6 sm:p-8 shadow-xl space-y-4">
+        <div className="flex items-center gap-3 pb-3 border-b border-slate-800">
+          <div className="p-2.5 rounded-xl bg-cyan-600/20 border border-cyan-500/40 text-cyan-400">
+            <PlusCircle className="w-5 h-5" />
+          </div>
+          <div>
+            <h2 className="text-lg font-bold text-white">Nhập Hàng Loạt Link Facebook / YouTube (Batch Importer)</h2>
+            <p className="text-xs text-slate-400">
+              Dán danh sách link kèm tiêu đề tập (kiểm tra quyền nhúng tự động và lưu thẳng vào Cloudflare R2).
+            </p>
+          </div>
+        </div>
+
+        <form onSubmit={handleBatchImport} className="space-y-4 text-sm">
+          <div>
+            <label className="block text-xs font-semibold text-slate-300 mb-1.5">Tên Kênh Hiển Thị</label>
+            <input
+              type="text"
+              value={batchChannelName}
+              onChange={(e) => setBatchChannelName(e.target.value)}
+              className="w-full max-w-md bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-slate-200 focus:outline-none focus:border-cyan-400"
+            />
+          </div>
+
+          <div>
+            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              Danh sách Link + Tiêu đề
+            </label>
+            <textarea
+              rows={5}
+              value={batchRawText}
+              onChange={(e) => setBatchRawText(e.target.value)}
+              placeholder={"https://www.facebook.com/watch/?v=...\nTên Phim - Tập 1"}
+              className="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-slate-200 focus:outline-none focus:border-cyan-400 placeholder-slate-500 text-xs"
+            />
+          </div>
+
+          {batchStatus && (
+            <div className="p-3 rounded-xl bg-cyan-950/50 border border-cyan-500/40 text-cyan-300 text-xs font-medium">
+              {batchStatus}
+            </div>
+          )}
+
+          <button
+            type="submit"
+            className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-bold text-sm shadow-lg transition cursor-pointer"
+          >
+            ⚡ Bóc Tách &amp; Nhập Hàng Loạt
+          </button>
+        </form>
       </div>
     </div>
   );

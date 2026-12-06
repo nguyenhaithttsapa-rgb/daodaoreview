@@ -90,7 +90,7 @@ export async function getSeriesApiPayloadAsync(isCompact: boolean): Promise<Body
   return isCompact ? getCompactSeriesJson() : getFullSeriesJson();
 }
 
-function getSlugShardKey(slug: string): string {
+export function getSlugShardKey(slug: string): string {
   let hash = 2166136261;
   for (let i = 0; i < slug.length; i++) {
     hash ^= slug.charCodeAt(i);

@@ -1,6 +1,18 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
+const PROTECTED_API_PREFIXES = [
+  '/api/bot-control',
+  '/api/batch-import',
+  '/api/cleaner-bot',
+  '/api/reel-crawler',
+  '/api/auto-search-crawl',
+  '/api/delete-series',
+  '/api/delete-episode',
+  '/api/approve-reels',
+  '/api/episodes',
+];
+
 export function middleware(req: NextRequest) {
   const url = req.nextUrl;
   const host = (req.headers.get('host') || url.hostname || '').toLowerCase();
@@ -14,12 +26,13 @@ export function middleware(req: NextRequest) {
     return NextResponse.redirect(redirectUrl, 301);
   }
 
+  const isAdminWriteOnSeries =
+    url.pathname.startsWith('/api/series') && req.method !== 'GET';
+
   if (
     url.pathname.startsWith('/admin') ||
-    url.pathname.startsWith('/api/bot-control') ||
-    url.pathname.startsWith('/api/batch-import') ||
-    url.pathname.startsWith('/api/cleaner-bot') ||
-    url.pathname.startsWith('/api/reel-crawler')
+    isAdminWriteOnSeries ||
+    PROTECTED_API_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))
   ) {
     const basicAuth = req.headers.get('authorization');
 
