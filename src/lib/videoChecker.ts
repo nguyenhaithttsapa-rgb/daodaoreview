@@ -27,21 +27,38 @@ export async function isReelEmbeddable(url: string, timeoutMs: number = 6000): P
     }
 
     const html = await res.text();
+    if (html.length < 30000) {
+      return false;
+    }
 
-    const errorKeywords = [
-      'Video Unavailable',
+    // Kiểm tra thông báo lỗi nhúng trực tiếp và nội dung hiển thị (loại bỏ <script>/<style> để tránh dính từ điển i18n)
+    const rawBlockPhrases = [
+      'Video này không nhúng được do có thể chứa',
+      'This video cannot be embedded because it may contain content',
+    ];
+    if (rawBlockPhrases.some((phrase) => html.includes(phrase))) {
+      return false;
+    }
+
+    const visibleText = html
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .toLowerCase();
+
+    // Lưu ý: KHÔNG lọc 'không thể phát' hay '_3i0p' vì Facebook luôn nhúng sẵn chuỗi fallback ẩn trong mọi video hợp lệ
+    const visibleErrorKeywords = [
       'video unavailable',
-      'không khả dụng',
-      'Không khả dụng',
+      'video không khả dụng',
+      'nội dung này hiện không khả dụng',
       'may no longer exist',
+      "isn't available",
       'isn&#039;t available',
-      'isn\'t available',
       'chưa sẵn sàng',
       'đã bị gỡ',
-      'nội dung này hiện không khả dụng'
     ];
 
-    const hasError = errorKeywords.some(keyword => html.includes(keyword));
+    const hasError = visibleErrorKeywords.some((keyword) => visibleText.includes(keyword));
     return !hasError;
   } catch {
     // Nếu timeout hoặc rớt mạng nhẹ, tạm cho qua để tránh bỏ sót

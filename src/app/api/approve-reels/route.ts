@@ -39,7 +39,8 @@ export async function POST(req: Request) {
         id: 'series-2am-' + cleanId,
         slug,
         title,
-        description: `Tổng hợp trọn bộ review phim tóm tắt ${title} full thuyết minh mới nhất.`,
+        description:
+          item.description || `Tổng hợp trọn bộ review phim tóm tắt ${title} full thuyết minh mới nhất.`,
         thumbnail: posterImg,
         channelName: effectiveChannelName,
         categories: [cat, 'Hoạt Hình 3D', 'Reels'],
@@ -63,8 +64,14 @@ export async function POST(req: Request) {
             platform:
               item.platform ||
               (item.url.includes('youtube.com') || item.url.includes('youtu.be') ? 'youtube' : 'facebook'),
-            aspectRatio: item.url.includes('youtube.com') || item.url.includes('youtu.be') ? '16:9' : '9:16',
-            duration: '30:00',
+            aspectRatio:
+              item.aspectRatio ||
+              (item.url.includes('youtube.com') || item.url.includes('youtu.be')
+                ? '16:9'
+                : item.url.includes('/reel/')
+                  ? '9:16'
+                  : '16:9'),
+            duration: item.duration || '30:00',
             thumbnail: posterImg,
             viewsCount: 15000 + Math.floor(Math.random() * 85000),
             publishedAt: new Date().toISOString().split('T')[0],

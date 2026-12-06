@@ -1,96 +1,621 @@
 import { NextResponse } from 'next/server';
-import { chromium } from 'playwright';
-import fs from 'fs';
-import path from 'path';
-
+import { getCloudflareEnv } from '@/lib/cfEnv';
+import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { isReelEmbeddable } from '@/lib/videoChecker';
 import { cleanCaption } from '@/lib/captionCleaner';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 
-const DB_PATH = path.join(process.cwd(), 'src/data/database.json');
+const FB_BOT_UA = 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)';
+const CHROME_UA =
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36';
 
 const TITLE_TEMPLATES = [
-  { film: 'Chiến Thần Hắc Giáp', category: 'Tu Tiên', genre: 'Tu Tiên, Huyền Huyễn, Nhiệt Huyết', desc: 'Thiếu niên khoác lên mình chiến giáp tử thần, một kiếm phá vỡ gông xiềng phong ấn ngàn năm.' },
-  { film: 'Vạn Cổ Đệ Nhất Thần', category: 'Huyền Huyễn', genre: 'Huyền Huyễn, Tu Tiên, Hành Động', desc: 'Thiếu niên thức tỉnh thần mạch thượng cổ, trấn áp vạn giới thần ma đỉnh phong.' },
-  { film: 'Phàm Nhân Tu Tiên Chi Lộ', category: 'Tu Tiên', genre: 'Tu Tiên, Huyền Huyễn, Cổ Trang', desc: 'Hành trình từ một thiếu niên bình phàm bước từng bước lên đỉnh cao tiên giới huyền ảo.' },
-  { film: 'Đại Chiến Đô Thị 3D', category: 'Hành Động', genre: 'Hành Động, Đô Thị, Kịch Tính', desc: 'Khi bóng tối bao trùm, người hùng ẩn danh thức tỉnh sức mạnh siêu nhiên lập lại trật tự.' },
-  { film: 'Trọng Sinh Thành Bá Chủ', category: 'Trọng Sinh', genre: 'Trọng Sinh, Huyền Huyễn, Nghịch Thiên', desc: 'Trọng sinh quay lại thời khắc khởi nguyên, nắm rõ tương lai trả thù tất cả kẻ thù kiếp trước.' },
-  { film: 'Nữ Tổng Tài Quyền Lực', category: 'Đô Thị', genre: 'Đô Thị, Kịch Tính, Thương Trường', desc: 'Bản lĩnh sắc lạnh của nữ cường nhân đứng trên đỉnh cao giới tài chính thương trường.' },
-  { film: 'Thần Y Rể Quý Xuất Sơn', category: 'Kịch Tính', genre: 'Kịch Tính, Đô Thị, Hành Động', desc: 'Ẩn nhẫn suốt 3 năm làm người bình thường, ngày thân phận bại lộ chấn động toàn bộ giới thượng lưu.' },
-  { film: 'Cổ Trang Tuyệt Sắc Y Nữ', category: 'Cổ Trang', genre: 'Cổ Trang, Huyền Huyễn, Tu Tiên', desc: 'Hành trình hành y cứu người của nữ thần y bí ẩn giữa thời loạn lạc tranh đoạt giang hồ.' },
-  { film: 'Nghịch Thiên Chí Tôn', category: 'Nghịch Thiên', genre: 'Nghịch Thiên, Tu Tiên, Huyền Huyễn', desc: 'Thiên đạo bất công, một mình một kiếm nghịch thiên sửa mệnh chém tan cấm chế.' },
-  { film: 'Màn Lật Kèo Kinh Điển', category: 'Kịch Tính', genre: 'Kịch Tính, Đô Thị, Hành Động', desc: 'Kẻ mưu mô tưởng chừng nắm chắc chiến thắng, ngờ đâu tất cả chỉ là cái bẫy giăng sẵn.' },
-  { film: 'Công Chúa Tiên Giới', category: 'Cổ Trang', genre: 'Cổ Trang, Tiên Hiệp, Huyền Huyễn', desc: 'Nàng tiên kiều diễm bước chân xuống nhân gian để giải mã bí mật thân thế kiếp trước.' },
-  { film: 'Đoạn Kết Mãn Nhãn', category: 'Kịch Tính', genre: 'Kịch Tính, Tâm Lý, Đô Thị', desc: 'Trải qua muôn vàn sóng gió trắc trở, chân tướng sự thật rốt cuộc cũng được đưa ra ánh sáng.' }
+  { film: 'Chiến Thần Hắc Giáp', category: 'Tu Tiên' },
+  { film: 'Vạn Cổ Đệ Nhất Thần', category: 'Huyền Huyễn' },
+  { film: 'Phàm Nhân Tu Tiên Chi Lộ', category: 'Tu Tiên' },
+  { film: 'Đại Chiến Đô Thị 3D', category: 'Hành Động' },
+  { film: 'Trọng Sinh Thành Bá Chủ', category: 'Trọng Sinh' },
+  { film: 'Nữ Tổng Tài Quyền Lực', category: 'Đô Thị' },
+  { film: 'Thần Y Rể Quý Xuất Sơn', category: 'Kịch Tính' },
+  { film: 'Cổ Trang Tuyệt Sắc Y Nữ', category: 'Cổ Trang' },
+  { film: 'Nghịch Thiên Chí Tôn', category: 'Nghịch Thiên' },
+  { film: 'Màn Lật Kèo Kinh Điển', category: 'Kịch Tính' },
+  { film: 'Công Chúa Tiên Giới', category: 'Cổ Trang' },
+  { film: 'Đoạn Kết Mãn Nhãn', category: 'Kịch Tính' },
 ];
 
-export async function POST(req: Request) {
-  let browser = null;
+interface CrawledVideo {
+  id: string;
+  url: string;
+  poster: string;
+  rawCaption: string;
+  description?: string;
+  detectedChannelName?: string;
+  isReel: boolean;
+}
+
+function decodeHtmlEntities(input: string): string {
+  if (!input) return '';
+  return input
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, hex) => {
+      const code = parseInt(hex, 16);
+      return Number.isNaN(code) ? '' : String.fromCodePoint(code);
+    })
+    .replace(/&#(\d+);/g, (_, dec) => {
+      const code = parseInt(dec, 10);
+      return Number.isNaN(code) ? '' : String.fromCodePoint(code);
+    })
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#039;|&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>');
+}
+
+function extractMetaContent(html: string, key: string): string {
+  const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const patternA = new RegExp(
+    `<meta[^>]+(?:property|name)=["']${escaped}["'][^>]+content=["']([^"']*)["']`,
+    'i'
+  );
+  const patternB = new RegExp(
+    `<meta[^>]+content=["']([^"']*)["'][^>]+(?:property|name)=["']${escaped}["']`,
+    'i'
+  );
+  const raw = html.match(patternA)?.[1] || html.match(patternB)?.[1] || '';
+  return decodeHtmlEntities(raw.trim());
+}
+
+function extractCanonicalLink(html: string): string {
+  const m =
+    html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i)?.[1] ||
+    html.match(/<link[^>]+href=["']([^"']+)["'][^>]+rel=["']canonical["']/i)?.[1] ||
+    '';
+  return decodeHtmlEntities(m.trim());
+}
+
+function extractVideoIdFromStrings(candidates: string[], html: string = ''): { videoId: string; isReel: boolean } {
+  for (const s of candidates) {
+    if (!s) continue;
+    const reelMatch = s.match(/\/reel\/(\d{8,25})/);
+    if (reelMatch) return { videoId: reelMatch[1], isReel: true };
+
+    const videosMatch = s.match(/\/videos\/(?:[^/?#]+\/)?(\d{8,25})/);
+    if (videosMatch) return { videoId: videosMatch[1], isReel: false };
+
+    const watchMatch = s.match(/[?&]v=(\d{8,25})/);
+    if (watchMatch) return { videoId: watchMatch[1], isReel: false };
+
+    const storyMatch = s.match(/[?&](?:story_fbid|fbid)=(\d{8,25})/);
+    if (storyMatch) return { videoId: storyMatch[1], isReel: false };
+  }
+
+  if (html) {
+    const jsonVideoId = html.match(/"video_id":"(\d{10,25})"/)?.[1];
+    if (jsonVideoId) {
+      const isReelHint = candidates.some((s) => s.includes('/share/r/') || s.includes('/reel/'));
+      return { videoId: jsonVideoId, isReel: isReelHint };
+    }
+    const htmlReel = html.match(/https?:\/\/(?:www\.|m\.)?facebook\.com\/reel\/(\d{10,25})/)?.[1];
+    if (htmlReel) return { videoId: htmlReel, isReel: true };
+  }
+
+  const isReelHint = candidates.some((s) => s.includes('/share/r/') || s.includes('/reel/'));
+  return { videoId: '', isReel: isReelHint };
+}
+
+function parseFacebookMetaText(ogTitle: string, ogDesc: string): {
+  rawCaption: string;
+  description: string;
+  detectedChannelName: string;
+} {
+  let titleText = ogTitle
+    .replace(
+      /^\d[\d.,KMBkmb]*\s*(?:lượt xem|views?|cảm xúc|reactions?)(?:\s*[·•|]\s*\d[\d.,KMBkmb]*\s*(?:lượt xem|views?|cảm xúc|reactions?))*\s*\|\s*/i,
+      ''
+    )
+    .trim();
+
+  let detectedChannelName = '';
+  const pipeParts = titleText.split(' | ').map((p) => p.trim()).filter(Boolean);
+  if (pipeParts.length >= 2) {
+    const tail = pipeParts[pipeParts.length - 1];
+    if (
+      tail.length >= 2 &&
+      tail.length <= 60 &&
+      !/^(facebook|facebook watch|reels|video)$/i.test(tail)
+    ) {
+      detectedChannelName = tail;
+      titleText = pipeParts.slice(0, -1).join(' | ').trim();
+    }
+  }
+
+  const descCleaned = ogDesc.trim();
+  const baseText = descCleaned.length >= 8 ? descCleaned : titleText;
+  const cleanedTitle = cleanCaption(baseText) || cleanCaption(titleText) || titleText;
+
+  return {
+    rawCaption: cleanedTitle,
+    description: descCleaned || titleText,
+    detectedChannelName,
+  };
+}
+
+function detectCategory(textToScan: string, explicitCategory?: string): string {
+  if (explicitCategory?.trim()) return explicitCategory.trim();
+  const lower = textToScan.toLowerCase();
+  if (lower.includes('trọng sinh') || lower.includes('chuyển sinh') || lower.includes('hồi sinh')) {
+    return 'Trọng Sinh';
+  }
+  if (
+    lower.includes('đô thị') ||
+    lower.includes('tổng tài') ||
+    lower.includes('thiếu gia') ||
+    lower.includes('chủ tịch')
+  ) {
+    return 'Đô Thị';
+  }
+  if (
+    lower.includes('cổ trang') ||
+    lower.includes('hoàng cung') ||
+    lower.includes('vương gia') ||
+    lower.includes('nữ nhi') ||
+    lower.includes('hoàng phi')
+  ) {
+    return 'Cổ Trang';
+  }
+  if (
+    lower.includes('nghịch thiên') ||
+    lower.includes('phá giới') ||
+    lower.includes('sát phạt') ||
+    lower.includes('vô địch')
+  ) {
+    return 'Nghịch Thiên';
+  }
+  if (
+    lower.includes('khoa huyễn') ||
+    lower.includes('tận thế') ||
+    lower.includes('hệ thống') ||
+    lower.includes('mecha') ||
+    lower.includes('tinh không')
+  ) {
+    return 'Khoa Huyễn 3D';
+  }
+  if (
+    lower.includes('kịch tính') ||
+    lower.includes('lật kèo') ||
+    lower.includes('trả thù') ||
+    lower.includes('hãm hại')
+  ) {
+    return 'Kịch Tính';
+  }
+  if (
+    lower.includes('hành động') ||
+    lower.includes('chiến thần') ||
+    lower.includes('đánh nhau') ||
+    lower.includes('combat')
+  ) {
+    return 'Hành Động';
+  }
+  if (lower.includes('hài hước') || lower.includes('tấu hài') || lower.includes('bựa')) {
+    return 'Hài Hước';
+  }
+  if (
+    lower.includes('tu tiên') ||
+    lower.includes('nguyên anh') ||
+    lower.includes('luyện đan') ||
+    lower.includes('tông môn') ||
+    lower.includes('độ kiếp') ||
+    lower.includes('linh căn')
+  ) {
+    return 'Tu Tiên';
+  }
+  if (
+    lower.includes('huyền huyễn') ||
+    lower.includes('dị giới') ||
+    lower.includes('thần ma') ||
+    lower.includes('đại lục')
+  ) {
+    return 'Huyền Huyễn';
+  }
+  return 'Phim Ngắn';
+}
+
+function isLikelyImageBytes(bytes: Uint8Array, contentType: string): boolean {
+  if (!bytes || bytes.byteLength < 2048) return false;
+  if (contentType.startsWith('image/')) return true;
+  // JPEG (FF D8 FF), PNG (89 50 4E 47), WEBP (RIFF....WEBP)
+  if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return true;
+  if (bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47) return true;
+  if (bytes[0] === 0x52 && bytes[1] === 0x49 && bytes[2] === 0x46 && bytes[3] === 0x46) return true;
+  return false;
+}
+
+async function cacheThumbnailInR2(cleanId: string, imageUrl: string): Promise<boolean> {
+  if (!/^\d{6,25}$/.test(cleanId) || !imageUrl || !imageUrl.startsWith('http')) return false;
   try {
-    const { 
-      url, 
-      channelName, 
-      filmName, 
-      category, 
-      uploadedImage, 
-      maxVideos = 50 
+    const env = getCloudflareEnv();
+    if (!env?.R2_BUCKET) return false;
+
+    const imgRes = await fetch(imageUrl, {
+      headers: { 'User-Agent': FB_BOT_UA },
+      redirect: 'follow',
+      signal: AbortSignal.timeout(7000),
+    });
+    if (!imgRes.ok) return false;
+
+    const contentType = (imgRes.headers.get('content-type') || 'image/jpeg').split(';')[0].trim().toLowerCase();
+    const buf = await imgRes.arrayBuffer();
+    const bytes = new Uint8Array(buf);
+    if (!isLikelyImageBytes(bytes, contentType)) return false;
+
+    await env.R2_BUCKET.put(`thumbnails/${cleanId}.jpg`, buf, {
+      httpMetadata: {
+        contentType: contentType.startsWith('image/') ? contentType : 'image/jpeg',
+        cacheControl: 'public, max-age=31536000, immutable',
+      },
+    });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function resolveFacebookTarget(targetUrl: string): Promise<{
+  finalUrl: string;
+  html: string;
+  ogUrl: string;
+  canonicalUrl: string;
+  ogTitle: string;
+  ogDesc: string;
+  ogImage: string;
+  ogType: string;
+  videoId: string;
+  isReel: boolean;
+}> {
+  let resUrl = targetUrl;
+  let html = '';
+
+  try {
+    const res = await fetch(targetUrl, {
+      headers: {
+        'User-Agent': FB_BOT_UA,
+        'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8',
+      },
+      redirect: 'follow',
+      signal: AbortSignal.timeout(9000),
+    });
+    resUrl = res.url || targetUrl;
+    if (res.ok) {
+      html = await res.text();
+    }
+  } catch {}
+
+  let ogUrl = extractMetaContent(html, 'og:url');
+  let canonicalUrl = extractCanonicalLink(html);
+  let ogTitle = extractMetaContent(html, 'og:title');
+  let ogDesc = extractMetaContent(html, 'og:description') || extractMetaContent(html, 'description');
+  let ogImage = extractMetaContent(html, 'og:image') || extractMetaContent(html, 'twitter:image');
+  let ogType = extractMetaContent(html, 'og:type');
+
+  let { videoId, isReel } = extractVideoIdFromStrings([resUrl, ogUrl, canonicalUrl, targetUrl], html);
+
+  // Fallback giải mã Location cho link rút gọn /share/v/... hoặc fb.watch nếu bot UA chưa tự chuyển
+  if (!videoId && (targetUrl.includes('/share/') || targetUrl.includes('fb.watch'))) {
+    try {
+      const manualRes = await fetch(targetUrl, {
+        headers: {
+          'User-Agent': CHROME_UA,
+          'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8',
+        },
+        redirect: 'manual',
+        signal: AbortSignal.timeout(7000),
+      });
+      const loc = manualRes.headers.get('location') || '';
+      if (loc && loc.startsWith('http') && !loc.includes('/login')) {
+        resUrl = loc;
+        const resolved = extractVideoIdFromStrings([loc, targetUrl]);
+        if (resolved.videoId) {
+          videoId = resolved.videoId;
+          isReel = resolved.isReel;
+        }
+        if (!ogImage || !ogTitle) {
+          const cleanFollow = videoId
+            ? isReel
+              ? `https://www.facebook.com/reel/${videoId}/`
+              : `https://www.facebook.com/watch/?v=${videoId}`
+            : loc;
+          const retryRes = await fetch(cleanFollow, {
+            headers: { 'User-Agent': FB_BOT_UA },
+            redirect: 'follow',
+            signal: AbortSignal.timeout(8000),
+          });
+          if (retryRes.ok) {
+            const retryHtml = await retryRes.text();
+            ogUrl = extractMetaContent(retryHtml, 'og:url') || ogUrl;
+            canonicalUrl = extractCanonicalLink(retryHtml) || canonicalUrl;
+            ogTitle = extractMetaContent(retryHtml, 'og:title') || ogTitle;
+            ogDesc =
+              extractMetaContent(retryHtml, 'og:description') ||
+              extractMetaContent(retryHtml, 'description') ||
+              ogDesc;
+            ogImage = extractMetaContent(retryHtml, 'og:image') || ogImage;
+            ogType = extractMetaContent(retryHtml, 'og:type') || ogType;
+            html = retryHtml;
+            if (!videoId) {
+              const after = extractVideoIdFromStrings([retryRes.url, ogUrl, canonicalUrl], retryHtml);
+              videoId = after.videoId;
+              isReel = after.isReel;
+            }
+          }
+        }
+      }
+    } catch {}
+  }
+
+  return {
+    finalUrl: resUrl,
+    html,
+    ogUrl,
+    canonicalUrl,
+    ogTitle,
+    ogDesc,
+    ogImage,
+    ogType,
+    videoId,
+    isReel,
+  };
+}
+
+function isSingleVideoTarget(url: string): boolean {
+  return (
+    (url.includes('/reel/') ||
+      url.includes('/share/v/') ||
+      url.includes('/share/r/') ||
+      url.includes('/watch') ||
+      /\/videos\/\d+/.test(url) ||
+      url.includes('fb.watch/') ||
+      /[?&]v=\d+/.test(url)) &&
+    !url.includes('sk=reels_tab')
+  );
+}
+
+async function crawlFacebookWithFetch(
+  targetUrl: string,
+  maxVideos: number
+): Promise<{ videos: CrawledVideo[]; isFanpageEmpty: boolean }> {
+  const meta = await resolveFacebookTarget(targetUrl);
+  const looksSingle =
+    isSingleVideoTarget(targetUrl) ||
+    isSingleVideoTarget(meta.finalUrl) ||
+    isSingleVideoTarget(meta.ogUrl) ||
+    meta.ogType.includes('video') ||
+    Boolean(meta.videoId);
+
+  if (looksSingle) {
+    const fallbackIdMatch =
+      meta.finalUrl.match(/\/([a-zA-Z0-9_-]{6,})(?:\/|\?|$)/)?.[1] ||
+      targetUrl.match(/\/([a-zA-Z0-9_-]{6,})(?:\/|\?|$)/)?.[1] ||
+      Date.now().toString();
+    const videoId = meta.videoId || fallbackIdMatch;
+    const canonicalVideoUrl = meta.videoId
+      ? meta.isReel
+        ? `https://www.facebook.com/reel/${meta.videoId}/`
+        : `https://www.facebook.com/watch/?v=${meta.videoId}`
+      : (meta.ogUrl || meta.canonicalUrl || meta.finalUrl || targetUrl).split('#')[0];
+
+    const parsedText = parseFacebookMetaText(meta.ogTitle, meta.ogDesc);
+    if (meta.videoId && meta.ogImage) {
+      await cacheThumbnailInR2(meta.videoId, meta.ogImage);
+    }
+
+    const poster = /^\d{6,25}$/.test(videoId) ? `/api/thumbnail/${videoId}` : meta.ogImage;
+
+    return {
+      videos: [
+        {
+          id: videoId,
+          url: canonicalVideoUrl,
+          poster,
+          rawCaption: parsedText.rawCaption,
+          description: parsedText.description,
+          detectedChannelName: parsedText.detectedChannelName,
+          isReel: meta.isReel,
+        },
+      ],
+      isFanpageEmpty: false,
+    };
+  }
+
+  // Trường hợp dán link Fanpage / mục Reels hoặc Videos
+  const extractedIds = new Set<string>();
+  const linkMatches = meta.html.matchAll(
+    /(?:\/reel\/|\/videos\/(?:[^/"'?#]+\/)?|[?&]v=|"video_id":")(\d{12,20})/g
+  );
+  for (const m of linkMatches) {
+    if (m[1]) extractedIds.add(m[1]);
+    if (extractedIds.size >= Math.min(maxVideos, 8)) break;
+  }
+
+  if (extractedIds.size === 0) {
+    return { videos: [], isFanpageEmpty: true };
+  }
+
+  const isReelPage = targetUrl.includes('/reel');
+  const results: CrawledVideo[] = [];
+  for (const id of extractedIds) {
+    const videoUrl = isReelPage
+      ? `https://www.facebook.com/reel/${id}/`
+      : `https://www.facebook.com/watch/?v=${id}`;
+    const itemMeta = await resolveFacebookTarget(videoUrl);
+    const parsedText = parseFacebookMetaText(itemMeta.ogTitle, itemMeta.ogDesc);
+    if (itemMeta.ogImage) {
+      await cacheThumbnailInR2(id, itemMeta.ogImage);
+    }
+    results.push({
+      id,
+      url: videoUrl,
+      poster: `/api/thumbnail/${id}`,
+      rawCaption: parsedText.rawCaption,
+      description: parsedText.description,
+      detectedChannelName: parsedText.detectedChannelName,
+      isReel: isReelPage || itemMeta.isReel,
+    });
+  }
+
+  return { videos: results, isFanpageEmpty: false };
+}
+
+async function crawlFacebookWithPlaywrightFallback(
+  targetUrl: string,
+  maxVideos: number
+): Promise<CrawledVideo[]> {
+  let browser: any = null;
+  try {
+    const pw = await import('playwright');
+    browser = await pw.chromium.launch({
+      headless: true,
+      args: ['--no-sandbox', '--disable-setuid-sandbox'],
+    });
+    const context = await browser.newContext({
+      userAgent: CHROME_UA,
+      viewport: { width: 1440, height: 900 },
+    });
+    const page = await context.newPage();
+    try {
+      await page.goto(targetUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
+    } catch {}
+    await page.waitForTimeout(2000);
+    await page.keyboard.press('Escape');
+
+    const allReels: CrawledVideo[] = [];
+    let noChangeCount = 0;
+    let previousCount = 0;
+
+    for (let i = 0; i < 15; i++) {
+      const currentBatch = await page.evaluate(() => {
+        const results: Array<{ id: string; url: string; poster: string; rawCaption: string; isReel: boolean }> = [];
+        const links = Array.from(document.querySelectorAll('a[href*="/reel/"], a[href*="/videos/"]'));
+        for (const a of links) {
+          const href = (a as HTMLAnchorElement).href;
+          const reelMatch = href.match(/reel\/(\d+)/);
+          const videoMatch = href.match(/videos\/(\d+)/);
+          const match = reelMatch || videoMatch;
+          if (!match) continue;
+          const id = match[1];
+          const isReel = Boolean(reelMatch);
+          const url = isReel ? `https://www.facebook.com/reel/${id}/` : `https://www.facebook.com/watch/?v=${id}`;
+          const img = a.querySelector('img') || a.parentElement?.querySelector('img');
+          const poster = img ? (img as HTMLImageElement).src : '';
+          let text = (a as HTMLElement).innerText || a.getAttribute('aria-label') || '';
+          if (!text && a.parentElement) {
+            text = (a.parentElement as HTMLElement).innerText || '';
+          }
+          results.push({
+            id,
+            url,
+            poster,
+            rawCaption: text.replace(/\n+/g, ' ').trim(),
+            isReel,
+          });
+        }
+        return results;
+      });
+
+      for (const reel of currentBatch) {
+        if (!allReels.some((r) => r.id === reel.id)) {
+          allReels.push(reel);
+        }
+      }
+      if (allReels.length >= maxVideos) break;
+
+      if (allReels.length === previousCount) {
+        noChangeCount++;
+        if (noChangeCount >= 3) break;
+      } else {
+        noChangeCount = 0;
+        previousCount = allReels.length;
+      }
+
+      await page.evaluate(() => {
+        document.body.style.overflow = 'auto';
+        document.documentElement.style.overflow = 'auto';
+        document.querySelectorAll('div[role="dialog"]').forEach((d) => d.remove());
+      });
+      await page.keyboard.press('Escape');
+      await page.mouse.wheel(0, 3000);
+      await page.keyboard.press('PageDown');
+      await page.waitForTimeout(1000);
+    }
+
+    return allReels;
+  } finally {
+    if (browser) {
+      try {
+        await browser.close();
+      } catch {}
+    }
+  }
+}
+
+export async function POST(req: Request) {
+  try {
+    const {
+      url,
+      channelName,
+      filmName,
+      category,
+      uploadedImage,
+      maxVideos = 50,
     } = await req.json();
 
-    const targetUrl = (url && url.trim()) ? (url.trim().startsWith('http') ? url.trim() : 'https://' + url.trim()) : 'https://www.facebook.com/profile.php?id=61590438917651&sk=reels_tab';
+    if (!url || !url.trim()) {
+      return NextResponse.json(
+        { error: 'Vui lòng cung cấp link Video / Reel / Fanpage hoặc YouTube hợp lệ!' },
+        { status: 400 }
+      );
+    }
 
-    // 0. XỬ LÝ NHANH CHO LINK YOUTUBE (KHÔNG CẦN BẬT TRÌNH DUYỆT NẶNG NỀ)
+    const targetUrl = url.trim();
+
+    // 0. XỬ LÝ NHANH CHO LINK YOUTUBE
     if (targetUrl.includes('youtube.com') || targetUrl.includes('youtu.be')) {
       const ytMatch = targetUrl.match(/(?:watch\?v=|shorts\/|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
       if (ytMatch) {
         const videoId = ytMatch[1];
+        const isShort = targetUrl.includes('/shorts/');
         let ytTitle = filmName?.trim() || '';
         let ytPoster = uploadedImage || `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`;
-        let ytCat = category?.trim();
-        if (!ytCat) {
-          const textToScan = (filmName || ytTitle || '').toLowerCase();
-          if (textToScan.includes('trọng sinh') || textToScan.includes('chuyển sinh')) ytCat = 'Trọng Sinh';
-          else if (textToScan.includes('đô thị') || textToScan.includes('tổng tài') || textToScan.includes('thiếu gia')) ytCat = 'Đô Thị';
-          else if (textToScan.includes('cổ trang') || textToScan.includes('hoàng cung') || textToScan.includes('vương gia')) ytCat = 'Cổ Trang';
-          else if (textToScan.includes('nghịch thiên') || textToScan.includes('vô địch')) ytCat = 'Nghịch Thiên';
-          else if (textToScan.includes('khoa huyễn') || textToScan.includes('tận thế') || textToScan.includes('hệ thống')) ytCat = 'Khoa Huyễn 3D';
-          else if (textToScan.includes('hành động') || textToScan.includes('chiến thần')) ytCat = 'Hành Động';
-          else if (textToScan.includes('hài hước') || textToScan.includes('tấu hài')) ytCat = 'Hài Hước';
-          else if (textToScan.includes('huyền huyễn') || textToScan.includes('thần ma')) ytCat = 'Huyền Huyễn';
-          else if (textToScan.includes('tu tiên') || textToScan.includes('nguyên anh') || textToScan.includes('linh căn')) ytCat = 'Tu Tiên';
-          else ytCat = 'Phim Ngắn';
-        }
 
         try {
           const ytRes = await fetch(`https://www.youtube.com/watch?v=${videoId}`, {
             headers: {
-              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-              'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7'
-            }
+              'User-Agent': CHROME_UA,
+              'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7',
+            },
+            signal: AbortSignal.timeout(8000),
           });
           const html = await ytRes.text();
 
-          // KIỂM TRA BẢN QUYỀN / TÍNH NĂNG NHÚNG:
-          // Nếu video bị chủ sở hữu tắt tính năng nhúng hoặc chặn website ngoài:
           if (html.includes('"playableInEmbed":false')) {
             return NextResponse.json({
               success: false,
-              message: `⚠️ Video YouTube này (${videoId}) ĐÃ BỊ CHỦ KÊNH TẮT TÍNH NĂNG NHÚNG (Playable in embed: false)! YouTube không cho phép phát trên website ngoài. Hệ thống đã tự động lọc bỏ video này.`
+              message: `⚠️ Video YouTube này (${videoId}) ĐÃ BỊ CHỦ KÊNH TẮT TÍNH NĂNG NHÚNG! Hệ thống đã tự động lọc bỏ video này.`,
             });
           }
 
           const matchTitle = html.match(/<meta property="og:title" content="([^"]+)"/);
           const matchThumb = html.match(/<meta property="og:image" content="([^"]+)"/);
           if (!filmName && matchTitle && matchTitle[1]) {
-            ytTitle = matchTitle[1].replace(/ - YouTube$/, '').trim();
+            ytTitle = decodeHtmlEntities(matchTitle[1]).replace(/ - YouTube$/, '').trim();
           }
           if (!uploadedImage && matchThumb && matchThumb[1]) {
-            ytPoster = matchThumb[1];
+            ytPoster = decodeHtmlEntities(matchThumb[1]);
           }
-        } catch (_) {}
+        } catch {}
 
         if (!ytTitle) ytTitle = 'Phim Hay Tu Tiên Mới';
 
-        // Xóa các chữ tập thừa nếu có
         ytTitle = ytTitle
           .replace(/(?:tập|tap|part|ep|hồi)\s*\d+/gi, '')
           .replace(/#\d+/g, '')
@@ -99,6 +624,7 @@ export async function POST(req: Request) {
           .replace(/\s+/g, ' ')
           .trim();
 
+        const ytCat = detectCategory(`${filmName || ''} ${ytTitle}`, category);
         const videoTitle = `${ytTitle} - Review Tóm Tắt - ${ytCat} - Full Thuyết Minh`;
 
         const stagedItem = {
@@ -109,7 +635,8 @@ export async function POST(req: Request) {
           poster: ytPoster,
           channelName: channelName?.trim() || 'Mỡ Lạc Review',
           platform: 'youtube',
-          embedUrl: `https://www.youtube.com/embed/${videoId}`
+          aspectRatio: isShort ? '9:16' : '16:9',
+          embedUrl: `https://www.youtube.com/embed/${videoId}?rel=0&iv_load_policy=3&modestbranding=1`,
         };
 
         return NextResponse.json({
@@ -118,165 +645,63 @@ export async function POST(req: Request) {
           blockedCount: 0,
           channelName: stagedItem.channelName,
           message: `🎉 Đã bóc tách thành công video YouTube! Bạn hãy kiểm tra thông tin bên dưới rồi bấm 'Duyệt Vào Web'! 🚀`,
-          stagedItems: [stagedItem]
+          stagedItems: [stagedItem],
         });
       }
     }
 
-    browser = await chromium.launch({
-      headless: true,
-      args: ['--no-sandbox', '--disable-setuid-sandbox']
-    });
+    // 1. CÀO VIDEO FACEBOOK QUA HTTP FETCH (Chạy được cả trên Cloudflare Workers lẫn Node.js)
+    const env = getCloudflareEnv();
+    const isCloudflareRuntime = Boolean(env?.R2_BUCKET);
+    let { videos: reels, isFanpageEmpty } = await crawlFacebookWithFetch(targetUrl, maxVideos);
 
-    const context = await browser.newContext({
-      userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
-      viewport: { width: 1440, height: 900 },
-    });
-
-    const page = await context.newPage();
-    try {
-      await page.goto(targetUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
-    } catch (_) {
-      // Tiếp tục nếu dom đã tải xong một phần
-    }
-    await page.waitForTimeout(2000);
-    await page.keyboard.press('Escape');
-
-    let allReels: any[] = [];
-    const currentUrl = page.url();
-    const isSingleReel = (
-      (targetUrl.includes('/reel/') || targetUrl.includes('/share/') || targetUrl.includes('/watch') || targetUrl.includes('/videos/')) &&
-      !targetUrl.includes('sk=reels_tab')
-    ) || (
-      (currentUrl.includes('/reel/') || currentUrl.includes('/watch') || currentUrl.includes('/videos/')) &&
-      !currentUrl.includes('sk=reels_tab')
-    );
-
-    if (isSingleReel) {
-      // 1. Chế độ bóc tách chính xác Reel / Video đơn lẻ (hỗ trợ cả link rút gọn share/v/)
-      const effectiveUrl = currentUrl.includes('/reel/') || currentUrl.includes('/watch') ? currentUrl : targetUrl;
-      const reelMatch = effectiveUrl.match(/(?:reel|videos|v)[/=]([0-9]+)/) || targetUrl.match(/(?:reel|videos|v)[/=]([0-9]+)/);
-      const reelId = reelMatch ? reelMatch[1] : (effectiveUrl.match(/\/([a-zA-Z0-9_-]+)(?:\/|\?|$)/)?.[1] || Date.now().toString());
-      const reelUrl = reelMatch ? `https://www.facebook.com/reel/${reelId}/` : effectiveUrl.split('?')[0];
-
-      const singleData = await page.evaluate(() => {
-        const ogDesc = document.querySelector('meta[property="og:description"]')?.getAttribute('content');
-        const desc = document.querySelector('meta[name="description"]')?.getAttribute('content');
-        const ogTitle = document.querySelector('meta[property="og:title"]')?.getAttribute('content');
-        const ogImage = document.querySelector('meta[property="og:image"]')?.getAttribute('content');
-
-        // Tìm caption từ DOM
-        const elements = Array.from(document.querySelectorAll('div[dir="auto"], span[dir="auto"]'));
-        const texts = elements.map(el => (el as HTMLElement).innerText?.trim()).filter(Boolean);
-        const validCaption = texts.find(t => t.length > 15 && !t.includes('Đăng nhập') && !t.includes('người theo dõi') && !t.includes('Facebook'));
-
-        return {
-          rawCaption: ogDesc || desc || validCaption || ogTitle || '',
-          poster: ogImage || ''
-        };
-      });
-
-      const extractedTitle = cleanCaption(singleData.rawCaption);
-
-      allReels = [{
-        id: reelId,
-        url: reelUrl,
-        poster: singleData.poster,
-        rawCaption: extractedTitle || singleData.rawCaption
-      }];
-    } else {
-      // 2. Chế độ cào hàng loạt theo mục Reels của Fanpage
-      let noChangeCount = 0;
-      let previousCount = 0;
-
-      for (let i = 0; i < 15; i++) {
-        const currentBatch = await page.evaluate(() => {
-          const results: any[] = [];
-          const links = Array.from(document.querySelectorAll('a[href*="/reel/"]'));
-          for (const a of links) {
-            const href = (a as HTMLAnchorElement).href;
-            const match = href.match(/reel\/(\d+)/);
-            if (!match) continue;
-            const reelId = match[1];
-            const reelUrl = 'https://www.facebook.com/reel/' + reelId + '/';
-            const img = a.querySelector('img') || a.parentElement?.querySelector('img');
-            const poster = img ? (img as HTMLImageElement).src : '';
-            let text = (a as HTMLElement).innerText || a.getAttribute('aria-label') || '';
-            if (!text && a.parentElement) {
-              text = (a.parentElement as HTMLElement).innerText || '';
-            }
-            results.push({
-              id: reelId,
-              url: reelUrl,
-              poster,
-              rawCaption: text.replace(/\n+/g, ' ').trim()
-            });
-          }
-          return results;
-        });
-
-        for (const reel of currentBatch) {
-          if (!allReels.some(r => r.id === reel.id)) {
-            allReels.push(reel);
-          }
-        }
-
-        if (allReels.length >= maxVideos) {
-          break;
-        }
-
-        if (allReels.length === previousCount) {
-          noChangeCount++;
-          if (noChangeCount >= 3) {
-            break;
-          }
-        } else {
-          noChangeCount = 0;
-          previousCount = allReels.length;
-        }
-
-        await page.evaluate(() => {
-          document.body.style.overflow = 'auto';
-          document.documentElement.style.overflow = 'auto';
-          document.querySelectorAll('div[role="dialog"]').forEach(d => d.remove());
-        });
-
-        await page.keyboard.press('Escape');
-        await page.mouse.wheel(0, 3000);
-        await page.keyboard.press('PageDown');
-        await page.waitForTimeout(1000);
+    // Nếu dán link Fanpage ở môi trường Node.js cục bộ có Playwright thì mở trình duyệt dự phòng
+    if (reels.length === 0 && isFanpageEmpty && !isCloudflareRuntime) {
+      try {
+        reels = await crawlFacebookWithPlaywrightFallback(targetUrl, maxVideos);
+      } catch {
+        // Fallback giữ thông báo thân thiện bên dưới nếu không chạy được Playwright
       }
     }
-
-    const reels = allReels;
-
-    await browser.close();
-    browser = null;
 
     if (!reels || reels.length === 0) {
       return NextResponse.json({
         success: false,
-        message: 'Không tìm thấy video Reels nào tại link này. Hãy đảm bảo Fanpage hoặc mục Reels ở chế độ công khai.'
+        message: isFanpageEmpty
+          ? '⚠️ Facebook chặn quét danh sách tự động của trang Fanpage khi chạy trên máy chủ web. Bạn hãy dán trực tiếp link từng Video / Reel / Share (/share/v/..., /reel/..., /watch?v=...) hoặc dùng mục "Nhập Hàng Loạt Link Phim" bên dưới!'
+          : 'Không tìm thấy video Facebook nào tại link này. Hãy đảm bảo video hoặc Reels ở chế độ công khai.',
       });
     }
 
-    const fileData = fs.readFileSync(DB_PATH, 'utf-8');
-    let db = JSON.parse(fileData);
-    let addedCount = 0;
-    let blockedCount = 0;
-    const addedItems: any[] = [];
-    const effectiveChannelName = channelName?.trim() || 'Đại Đạo Review';
+    // 2. ĐỌC CSDL HIỆN HÀNH TỪ R2 (HOẶC LOCAL JSON) ĐỂ CHỐNG TRÙNG LẶP
+    let db: any[] = [];
+    try {
+      const payload = await getSeriesApiPayloadAsync(true);
+      db = typeof payload === 'string' ? JSON.parse(payload) : await new Response(payload).json();
+    } catch {
+      db = [];
+    }
 
-    // 1. Nạp video mới vào cơ sở dữ liệu (Có kiểm tra quyền nhúng trước khi lưu)
+    let blockedCount = 0;
+    let duplicateCount = 0;
+    const addedItems: any[] = [];
+    let resolvedChannelName = channelName?.trim() || '';
+
     for (let idx = 0; idx < reels.length; idx++) {
       const r = reels[idx];
       const cleanId = r.id;
-      const exists = db.some((s: any) => s.episodes?.some((ep: any) => 
-        (ep.originalUrl && (ep.originalUrl === r.url || ep.originalUrl.includes(cleanId)))
-      ));
-      if (exists) continue;
 
-      // KIỂM TRA QUYỀN NHÚNG: Bỏ qua video nếu Facebook chặn nhúng ngoại trang
+      const exists = db.some((s: any) =>
+        s.episodes?.some(
+          (ep: any) => ep.originalUrl && (ep.originalUrl === r.url || (cleanId.length >= 8 && ep.originalUrl.includes(cleanId)))
+        )
+      );
+      if (exists) {
+        duplicateCount++;
+        continue;
+      }
+
+      // Kiểm tra quyền nhúng thực tế trước khi duyệt
       const canEmbed = await isReelEmbeddable(r.url);
       if (!canEmbed) {
         console.log(`[ReelCrawler] ❌ Bỏ qua video bị chặn nhúng hoặc riêng tư: ${r.url}`);
@@ -285,14 +710,15 @@ export async function POST(req: Request) {
       }
 
       const template = TITLE_TEMPLATES[idx % TITLE_TEMPLATES.length];
-
-      // Lấy Tên Phim và Thể Loại
       let baseFilm = filmName?.trim();
-      let cat = category?.trim();
 
       if (!baseFilm) {
         if (r.rawCaption && r.rawCaption.length >= 6 && !r.rawCaption.startsWith('http')) {
-          let firstLine = r.rawCaption.split('\n')[0].replace(/#\w+/g, '').replace(/[🔥⚡💥✨🎉🎬❤️👍👇👉\[\]\(\)]/g, '').trim();
+          let firstLine = r.rawCaption
+            .split('\n')[0]
+            .replace(/#\w+/g, '')
+            .replace(/[🔥⚡💥✨🎉🎬❤️👍👇👉\[\]\(\)]/g, '')
+            .trim();
           if (firstLine.length > 100) firstLine = firstLine.slice(0, 100).trim();
           baseFilm = firstLine || template.film;
         } else {
@@ -300,34 +726,6 @@ export async function POST(req: Request) {
         }
       }
 
-      if (!cat) {
-        const textToScan = ((r.rawCaption || '') + ' ' + (baseFilm || '')).toLowerCase();
-        if (textToScan.includes('trọng sinh') || textToScan.includes('chuyển sinh') || textToScan.includes('hồi sinh')) {
-          cat = 'Trọng Sinh';
-        } else if (textToScan.includes('đô thị') || textToScan.includes('tổng tài') || textToScan.includes('thiếu gia') || textToScan.includes('chủ tịch')) {
-          cat = 'Đô Thị';
-        } else if (textToScan.includes('cổ trang') || textToScan.includes('hoàng cung') || textToScan.includes('vương gia') || textToScan.includes('nữ nhi') || textToScan.includes('hoàng phi')) {
-          cat = 'Cổ Trang';
-        } else if (textToScan.includes('nghịch thiên') || textToScan.includes('phá giới') || textToScan.includes('sát phạt') || textToScan.includes('vô địch')) {
-          cat = 'Nghịch Thiên';
-        } else if (textToScan.includes('khoa huyễn') || textToScan.includes('tận thế') || textToScan.includes('hệ thống') || textToScan.includes('mecha') || textToScan.includes('tinh không')) {
-          cat = 'Khoa Huyễn 3D';
-        } else if (textToScan.includes('kịch tính') || textToScan.includes('lật kèo') || textToScan.includes('trả thù') || textToScan.includes('hãm hại')) {
-          cat = 'Kịch Tính';
-        } else if (textToScan.includes('hành động') || textToScan.includes('chiến thần') || textToScan.includes('đánh nhau') || textToScan.includes('combat')) {
-          cat = 'Hành Động';
-        } else if (textToScan.includes('hài hước') || textToScan.includes('tấu hài') || textToScan.includes('bựa')) {
-          cat = 'Hài Hước';
-        } else if (textToScan.includes('tu tiên') || textToScan.includes('nguyên anh') || textToScan.includes('luyện đan') || textToScan.includes('tông môn') || textToScan.includes('độ kiếp') || textToScan.includes('linh căn')) {
-          cat = 'Tu Tiên';
-        } else if (textToScan.includes('huyền huyễn') || textToScan.includes('dị giới') || textToScan.includes('thần ma') || textToScan.includes('đại lục')) {
-          cat = 'Huyền Huyễn';
-        } else {
-          cat = 'Phim Ngắn';
-        }
-      }
-
-      // Làm sạch các chữ tập/part trong baseFilm nếu có
       baseFilm = baseFilm
         .replace(/(?:tập|tap|part|ep|hồi)\s*\d+/gi, '')
         .replace(/#\d+/g, '')
@@ -336,16 +734,10 @@ export async function POST(req: Request) {
         .replace(/\s+/g, ' ')
         .trim();
 
-      // CẤU TRÚC CHUẨN SEO: [Tên Phim] - Review Tóm Tắt - [Thể loại] - Full Thuyết Minh
+      const cat = detectCategory(`${r.rawCaption || ''} ${baseFilm}`, category);
       const videoTitle = `${baseFilm} - Review Tóm Tắt - ${cat} - Full Thuyết Minh`;
-
-      const slug = (baseFilm + '-' + (idx + 1))
-        .toLowerCase()
-        .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '')
-        .replace(/[đĐ]/g, 'd')
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/^-+|-+$/g, '') + '-' + cleanId.slice(-4);
+      const effectiveChannelName = channelName?.trim() || r.detectedChannelName || 'Đại Đạo Review';
+      if (!resolvedChannelName) resolvedChannelName = effectiveChannelName;
 
       const posterImg = uploadedImage || getSafeThumbnail(r.poster || r.url, cleanId);
 
@@ -353,29 +745,52 @@ export async function POST(req: Request) {
         id: cleanId,
         url: r.url,
         title: videoTitle,
+        description:
+          r.description && r.description.length >= 15
+            ? r.description.slice(0, 260)
+            : `Tổng hợp trọn bộ review phim tóm tắt ${videoTitle} full thuyết minh mới nhất.`,
         category: cat,
         poster: posterImg,
-        channelName: effectiveChannelName
+        channelName: effectiveChannelName,
+        platform: 'facebook',
+        aspectRatio: r.isReel ? '9:16' : '16:9',
+        embedUrl: `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(r.url)}&show_text=0&autoplay=0`,
       });
     }
 
-    const resultMessage = addedItems.length > 0
-      ? `🎉 Bot đã cào xong! Tìm thấy ${addedItems.length} video hợp lệ (Đã lọc ${blockedCount} video lỗi/chặn). Bạn hãy kiểm tra, chỉnh sửa tiêu đề/thể loại bên dưới rồi bấm 'Duyệt Vào Web'! 🚀`
-      : `✅ Đã quét ${reels.length} video (Bỏ qua ${blockedCount} video không hợp lệ), không có video mới nào cần thêm!`;
+    if (addedItems.length === 0) {
+      if (blockedCount > 0 && duplicateCount === 0) {
+        return NextResponse.json({
+          success: false,
+          foundCount: reels.length,
+          blockedCount,
+          message: `⚠️ Phát hiện ${blockedCount} video bị Facebook chặn nhúng ngoại trang hoặc chưa bật chế độ Công khai nên hệ thống đã tự động từ chối!`,
+        });
+      }
+      if (duplicateCount > 0) {
+        return NextResponse.json({
+          success: false,
+          foundCount: reels.length,
+          blockedCount,
+          message: `ℹ️ Đã quét ${reels.length} video: ${duplicateCount} video đã tồn tại trên website từ trước${blockedCount > 0 ? `, ${blockedCount} video bị chặn nhúng` : ''}. Không có video mới cần thêm!`,
+        });
+      }
+    }
+
+    const resultMessage =
+      addedItems.length > 0
+        ? `🎉 Bot đã cào xong! Tìm thấy ${addedItems.length} video hợp lệ${blockedCount > 0 ? ` (Đã lọc ${blockedCount} video lỗi/chặn)` : ''}. Bạn hãy kiểm tra, chỉnh sửa tiêu đề/thể loại bên dưới rồi bấm 'Duyệt Vào Web'! 🚀`
+        : `✅ Đã quét ${reels.length} video (Bỏ qua ${blockedCount} video không hợp lệ), không có video mới nào cần thêm!`;
 
     return NextResponse.json({
       success: true,
       foundCount: reels.length,
       blockedCount,
-      channelName: effectiveChannelName,
+      channelName: resolvedChannelName || 'Đại Đạo Review',
       message: resultMessage,
-      stagedItems: addedItems
+      stagedItems: addedItems,
     });
-
   } catch (error: any) {
-    if (browser) {
-      try { await browser.close(); } catch (_) {}
-    }
     console.error('Reel Crawler Bot Error:', error);
     return NextResponse.json({ error: 'Lỗi khi Bot cào video: ' + (error?.message || error) }, { status: 500 });
   }
