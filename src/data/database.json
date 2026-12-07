@@ -1,5 +1,238 @@
 [
   {
+    "id": "series-long-16388218_37456718",
+    "slug": "phan-1-2-su-huynh-bi-coi-la-phe-vat-su-muoi-vua-tang-cap-ta-nhan-hoan--6718",
+    "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+    "description": "Phần 1-2 | Sư Huynh Bị Coi Là...",
+    "thumbnail": "/api/thumbnail/1638821837456718",
+    "coverImage": "/api/thumbnail/1638821837456718",
+    "channelName": "Duane",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 15,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-16388218_37456718",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 2,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1146740264457892",
+        "viewsCount": 34135,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-99219197_3225900",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 3,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/992191973225900",
+        "viewsCount": 48597,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-17711421_14115319",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 4,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1771142114115319",
+        "viewsCount": 47747,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-41544697_04850088",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 5,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/4154469704850088",
+        "viewsCount": 19315,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-46270163_90918568",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 6,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/4627016390918568",
+        "viewsCount": 41426,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-17305744_22402275",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 7,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1730574422402275",
+        "viewsCount": 36685,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11501635_24025736",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 8,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1150163524025736",
+        "viewsCount": 52390,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-41420405_82762289",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 9,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/4142040582762289",
+        "viewsCount": 37645,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-15942816_68674195",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 10,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1594281668674195",
+        "viewsCount": 37264,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-19845143_48886003",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 11,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1984514348886003",
+        "viewsCount": 34109,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11599625_46735748",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 12,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1159962546735748",
+        "viewsCount": 53998,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11777726_51254481",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 13,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1177772651254481",
+        "viewsCount": 25265,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-23826650_09211903",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 14,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/2382665009211903",
+        "viewsCount": 55282,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-99743538_6322593",
+        "seriesId": "series-long-16388218_37456718",
+        "partNumber": 15,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/997435386322593",
+        "viewsCount": 55545,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-18409537_23911709",
     "slug": "16-mua-8-nhat-mong-thanh-huyen-tieu-su-muoi-doan-sung-nhat-kiem-pha-cu-1709",
     "title": "[16+] Mùa 8 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi) Tôi là Diệp Linh Lang, một mai xuyên sách bỗng trở thành nữ phụ pháo hôi chịu cảnh vạn kiếm xuyên tâm trong truyện tu tiên! Để thay đổi kết cục, tôi quyết đoán đá bay nữ chính thiên mệnh, bái nhập vào Thanh Huyền tông tàn tạ nhất tu chân giới. Vốn định \"nằm thẳng\" sống qua ngày, ai ngờ sư huynh sư tỷ vậy mà toàn là những đại lão phản diện trong tương lai, lại còn sủng tiểu sư muội tôi đây lên tận trời! Pháp bảo cực phẩm nhét cho tùy ý, lúc gặp nguy hay đánh nhau đều được bảo kê tận răng. Để sư môn thần tiên này không lâm vào cảnh \"đoàn diệt\" thê thảm, tôi đành phải dẫn dắt mọi người điên cuồng \"nội quyển\" (cày cuốc bạt mạng)! Thu thần kiếm, hàng quỷ vương, khế ước hung thú, nhân tiện đại sát tứ phương tại võ hội đỉnh cao. Hãy cùng xem tôi làm thế nào để đưa sư môn phản diện nghịch thiên cải mệnh, một kiếm kinh động Cửu Châu! | Review phim hay nhất (Full Trọn Bộ 3:23:12)",
@@ -3925,14 +4158,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-11467402_64457892",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-11467402_64457892",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -3946,7 +4193,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -3960,7 +4207,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -3974,7 +4221,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -3988,7 +4235,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -4002,7 +4249,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -4016,7 +4263,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -4030,7 +4277,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -4044,7 +4291,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -4058,7 +4305,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -4072,7 +4319,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -4086,7 +4333,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -4100,7 +4347,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -4114,7 +4361,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-11467402_64457892",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -4144,14 +4391,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-99219197_3225900",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-99219197_3225900",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -4165,7 +4426,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -4179,7 +4440,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -4193,7 +4454,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -4207,7 +4468,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -4221,7 +4482,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -4235,7 +4496,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -4249,7 +4510,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -4263,7 +4524,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -4277,7 +4538,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -4291,7 +4552,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -4305,7 +4566,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -4319,7 +4580,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -4333,7 +4594,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-99219197_3225900",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -4363,14 +4624,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-17711421_14115319",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-17711421_14115319",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -4384,7 +4659,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -4398,7 +4673,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -4412,7 +4687,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -4426,7 +4701,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -4440,7 +4715,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -4454,7 +4729,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -4468,7 +4743,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -4482,7 +4757,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -4496,7 +4771,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -4510,7 +4785,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -4524,7 +4799,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -4538,7 +4813,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -4552,7 +4827,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-17711421_14115319",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -17548,14 +17823,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-41544697_04850088",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-41544697_04850088",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -17569,7 +17858,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -17583,7 +17872,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -17597,7 +17886,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -17611,7 +17900,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -17625,7 +17914,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -17639,7 +17928,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -17653,7 +17942,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -17667,7 +17956,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -17681,7 +17970,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -17695,7 +17984,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -17709,7 +17998,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -17723,7 +18012,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -17737,7 +18026,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-41544697_04850088",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -17767,14 +18056,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-46270163_90918568",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-46270163_90918568",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -17788,7 +18091,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -17802,7 +18105,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -17816,7 +18119,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -17830,7 +18133,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -17844,7 +18147,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -17858,7 +18161,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -17872,7 +18175,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -17886,7 +18189,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -17900,7 +18203,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -17914,7 +18217,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -17928,7 +18231,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -17942,7 +18245,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -17956,7 +18259,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-46270163_90918568",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -17986,14 +18289,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-17305744_22402275",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-17305744_22402275",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -18007,7 +18324,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -18021,7 +18338,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -18035,7 +18352,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -18049,7 +18366,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -18063,7 +18380,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -18077,7 +18394,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -18091,7 +18408,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -18105,7 +18422,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -18119,7 +18436,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -18133,7 +18450,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -18147,7 +18464,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -18161,7 +18478,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -18175,7 +18492,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-17305744_22402275",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -18205,14 +18522,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-11501635_24025736",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-11501635_24025736",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -18226,7 +18557,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -18240,7 +18571,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -18254,7 +18585,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -18268,7 +18599,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -18282,7 +18613,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -18296,7 +18627,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -18310,7 +18641,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -18324,7 +18655,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -18338,7 +18669,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -18352,7 +18683,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -18366,7 +18697,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -18380,7 +18711,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -18394,7 +18725,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-11501635_24025736",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -18424,14 +18755,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-41420405_82762289",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-41420405_82762289",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -18445,7 +18790,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -18459,7 +18804,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -18473,7 +18818,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -18487,7 +18832,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -18501,7 +18846,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -18515,7 +18860,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -18529,7 +18874,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -18543,7 +18888,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -18557,7 +18902,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -18571,7 +18916,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -18585,7 +18930,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -18599,7 +18944,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -18613,7 +18958,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-41420405_82762289",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -18643,14 +18988,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-15942816_68674195",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-15942816_68674195",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -18664,7 +19023,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -18678,7 +19037,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -18692,7 +19051,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -18706,7 +19065,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -18720,7 +19079,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -18734,7 +19093,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -18748,7 +19107,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -18762,7 +19121,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -18776,7 +19135,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -18790,7 +19149,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -18804,7 +19163,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -18818,7 +19177,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -18832,7 +19191,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-15942816_68674195",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -18862,14 +19221,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-19845143_48886003",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-19845143_48886003",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -18883,7 +19256,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -18897,7 +19270,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -18911,7 +19284,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -18925,7 +19298,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -18939,7 +19312,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -18953,7 +19326,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -18967,7 +19340,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -18981,7 +19354,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -18995,7 +19368,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -19009,7 +19382,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -19023,7 +19396,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -19037,7 +19410,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -19051,7 +19424,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-19845143_48886003",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -19081,14 +19454,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-11599625_46735748",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-11599625_46735748",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -19102,7 +19489,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -19116,7 +19503,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -19130,7 +19517,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -19144,7 +19531,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -19158,7 +19545,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -19172,7 +19559,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -19186,7 +19573,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -19200,7 +19587,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -19214,7 +19601,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -19228,7 +19615,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -19242,7 +19629,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -19256,7 +19643,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -19270,7 +19657,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-11599625_46735748",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -31715,14 +32102,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-11777726_51254481",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-11777726_51254481",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -31736,7 +32137,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -31750,7 +32151,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -31764,7 +32165,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -31778,7 +32179,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -31792,7 +32193,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -31806,7 +32207,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -31820,7 +32221,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -31834,7 +32235,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -31848,7 +32249,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -31862,7 +32263,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -31876,7 +32277,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -31890,7 +32291,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -31904,7 +32305,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-11777726_51254481",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -37243,14 +37644,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-23826650_09211903",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-23826650_09211903",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -37264,7 +37679,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -37278,7 +37693,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -37292,7 +37707,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -37306,7 +37721,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -37320,7 +37735,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -37334,7 +37749,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -37348,7 +37763,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -37362,7 +37777,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -37376,7 +37791,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -37390,7 +37805,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -37404,7 +37819,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -37418,7 +37833,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -37432,7 +37847,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-23826650_09211903",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
@@ -47869,14 +48284,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 14,
+    "totalEpisodes": 15,
     "featured": true,
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-long-11467402_64457892",
+        "id": "ep-long-16388218_37456718",
         "seriesId": "series-long-99743538_6322593",
         "partNumber": 1,
+        "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | William (Full Trọn Bộ 4:53:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1638821837456718",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1638821837456718&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:56",
+        "thumbnail": "/api/thumbnail/1638821837456718",
+        "viewsCount": 39414,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-11467402_64457892",
+        "seriesId": "series-long-99743538_6322593",
+        "partNumber": 2,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Agatha (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1146740264457892",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146740264457892&show_text=0&autoplay=0",
@@ -47890,7 +48319,7 @@
       {
         "id": "ep-long-99219197_3225900",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Khánh Thị Trúc (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=992191973225900",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D992191973225900&show_text=0&autoplay=0",
@@ -47904,7 +48333,7 @@
       {
         "id": "ep-long-17711421_14115319",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dermot (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1771142114115319",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1771142114115319&show_text=0&autoplay=0",
@@ -47918,7 +48347,7 @@
       {
         "id": "ep-long-41544697_04850088",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Eirian Arian (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4154469704850088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4154469704850088&show_text=0&autoplay=0",
@@ -47932,7 +48361,7 @@
       {
         "id": "ep-long-46270163_90918568",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Andrea (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4627016390918568",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627016390918568&show_text=0&autoplay=0",
@@ -47946,7 +48375,7 @@
       {
         "id": "ep-long-17305744_22402275",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Enoch (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1730574422402275",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730574422402275&show_text=0&autoplay=0",
@@ -47960,7 +48389,7 @@
       {
         "id": "ep-long-11501635_24025736",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Duane (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1150163524025736",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1150163524025736&show_text=0&autoplay=0",
@@ -47974,7 +48403,7 @@
       {
         "id": "ep-long-41420405_82762289",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Neil (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4142040582762289",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142040582762289&show_text=0&autoplay=0",
@@ -47988,7 +48417,7 @@
       {
         "id": "ep-long-15942816_68674195",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Daisy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1594281668674195",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1594281668674195&show_text=0&autoplay=0",
@@ -48002,7 +48431,7 @@
       {
         "id": "ep-long-19845143_48886003",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Edna (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1984514348886003",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984514348886003&show_text=0&autoplay=0",
@@ -48016,7 +48445,7 @@
       {
         "id": "ep-long-11599625_46735748",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Meliora (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1159962546735748",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159962546735748&show_text=0&autoplay=0",
@@ -48030,7 +48459,7 @@
       {
         "id": "ep-long-11777726_51254481",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 12,
+        "partNumber": 13,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Kennetherce (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1177772651254481",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177772651254481&show_text=0&autoplay=0",
@@ -48044,7 +48473,7 @@
       {
         "id": "ep-long-23826650_09211903",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 13,
+        "partNumber": 14,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Dorothy (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2382665009211903",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2382665009211903&show_text=0&autoplay=0",
@@ -48058,7 +48487,7 @@
       {
         "id": "ep-long-99743538_6322593",
         "seriesId": "series-long-99743538_6322593",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 1-2 | Sư Huynh Bị Coi Là Phế Vật: Sư Muội Vừa Tăng Cấp, Ta Nhận Hoàn Trả Bạo Kích 100 Lần | Cao Hiền (Full Trọn Bộ 4:53:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=997435386322593",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997435386322593&show_text=0&autoplay=0",
