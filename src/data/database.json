@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17479742_79146168",
+    "slug": "review-phim-bat-kha-chien-bai-tron-bo-chang-trai-du-hanh-thoi-gia-tro--6168",
+    "title": "REVIEW PHIM : BẤT KHẢ CHIẾN BẠI.TRỌN BỘ Chàng trai du hành thời gia, trở thành đệ tử nổi bậc nhất tông môn, nhờ hệ thống anh đã thành công sắp xếp ba cõi và tìm ra lối thoát tông môn | AĐG Review (Full Trọn Bộ 2:29:18)",
+    "description": "REVIEW PHIM : BẤT KHẢ CHIẾN BẠI.TRỌN BỘ Chàng trai du hành thời gia, trở thành đệ tử nổi bậc nhất tông môn, nhờ hệ thống anh đã thành công sắp xếp ba cõi và tìm ra lối thoát tông môn",
+    "thumbnail": "/api/thumbnail/1747974279146168",
+    "coverImage": "/api/thumbnail/1747974279146168",
+    "channelName": "AĐG Review 1",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-17479742_79146168",
+        "seriesId": "series-long-17479742_79146168",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : BẤT KHẢ CHIẾN BẠI.TRỌN BỘ Chàng trai du hành thời gia, trở thành đệ tử nổi bậc nhất tông môn, nhờ hệ thống anh đã thành công sắp xếp ba cõi và tìm ra lối thoát tông môn | AĐG Review (Full Trọn Bộ 2:29:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1747974279146168",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1747974279146168&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:29:18",
+        "thumbnail": "/api/thumbnail/1747974279146168",
+        "viewsCount": 297000,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-17790340_09831561",
     "slug": "tap-2-phim-hay-tron-bo-cuu-long-doat-dich-phim-thuyet-minh-moi-nhat-ph-1561",
     "title": "Tập 2: Phim hay trọn bộ Cửu long đoạt đích, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Cửu Hoàng Tử Thất Thế, Hệ Thống Biến Đồ Giả Thành Thật Giúp Hắn Dựng Thế Lực | Vitamin Sách 1988 (Full Trọn Bộ 30:00)",
