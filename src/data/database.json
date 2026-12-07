@@ -1,5 +1,116 @@
 [
   {
+    "id": "series-long-53744163_2019711",
+    "slug": "tap-001-luoc-giang-ve-phap-uyen-chau-lam-chu-giang-tt-thich-dao-thinh--9711",
+    "title": "Tập 001, Lược Giảng về Pháp Uyển Châu Lâm, Chủ giảng TT.Thích Đạo Thịnh | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 1:19:04)",
+    "description": "Tập 001, Lược Giảng về Pháp Uyển Châu Lâm, Chủ giảng TT.Thích Đạo Thịnh",
+    "thumbnail": "/api/thumbnail/537441632019711",
+    "coverImage": "/api/thumbnail/537441632019711",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-53744163_2019711",
+        "seriesId": "series-long-53744163_2019711",
+        "partNumber": 1,
+        "title": "Tập 001, Lược Giảng về Pháp Uyển Châu Lâm, Chủ giảng TT.Thích Đạo Thịnh | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 1:19:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=537441632019711",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D537441632019711&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:19:04",
+        "thumbnail": "/api/thumbnail/537441632019711",
+        "viewsCount": 36323,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11291798_86084222",
+    "slug": "van-dap-phat-phap-ky-158-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chie-4222",
+    "title": "Vấn Đáp Phật Pháp Kỳ 158, TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:13:09)",
+    "description": "Vấn Đáp Phật Pháp Kỳ 158, TT. Thích Đạo Thịnh - CKN",
+    "thumbnail": "/api/thumbnail/1129179886084222",
+    "coverImage": "/api/thumbnail/1129179886084222",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-11291798_86084222",
+        "seriesId": "series-long-11291798_86084222",
+        "partNumber": 1,
+        "title": "Vấn Đáp Phật Pháp Kỳ 158, TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:13:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1129179886084222",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1129179886084222&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:09",
+        "thumbnail": "/api/thumbnail/1129179886084222",
+        "viewsCount": 52591,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-13084775_01281167",
+    "slug": "tap-101-van-dap-phat-phap-tt-thich-dao-thinh-ckn-phap-thoai-thuong-chi-1167",
+    "title": "Tập 101 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:39:32)",
+    "description": "Tập 101 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN",
+    "thumbnail": "/api/thumbnail/1308477501281167",
+    "coverImage": "/api/thumbnail/1308477501281167",
+    "channelName": "Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-13084775_01281167",
+        "seriesId": "series-long-13084775_01281167",
+        "partNumber": 1,
+        "title": "Tập 101 Vấn Đáp Phật Pháp TT. Thích Đạo Thịnh - CKN | Pháp Thoại Thường Chiếu - TT. Thích Đạo Thịnh (Full Trọn Bộ 2:39:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1308477501281167",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1308477501281167&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:39:32",
+        "thumbnail": "/api/thumbnail/1308477501281167",
+        "viewsCount": 35205,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-11023050_05136446",
     "slug": "review-phim-lam-lai-cuoc-song-moi-tron-bo-adg-review-full-tron-bo-2-23-6446",
     "title": "REVIEW PHIM : LÀM LẠI CUỘC SỐNG MỚI.TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:23:33)",
