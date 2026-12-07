@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-35217484_01373623",
+    "slug": "tap-98-tien-nghich-audio-chuong-971-980-truyen-tien-hiep-thuyet-minh-3-3623",
+    "title": "[Tập 98] Tiên Nghịch Audio | Chương 971 - 980 | Truyện Tiên Hiệp | Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để ủng hộ bọn mình, cũng như không bỏ lỡ truyện mới của Chuẩn Audio nhé! Playlist : | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 2:16:05)",
+    "description": "[Tập 98] Tiên Nghịch Audio | Chương 971 - 980 | Truyện Tiên Hiệp | Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để ủng hộ bọn mình, cũng như không bỏ lỡ...",
+    "thumbnail": "/api/thumbnail/3521748401373623",
+    "coverImage": "/api/thumbnail/3521748401373623",
+    "channelName": "Tiên Nghịch 3D Thuyết Minh",
+    "genres": [
+      "Tu Chân Nghịch Thiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-35217484_01373623",
+        "seriesId": "series-long-35217484_01373623",
+        "partNumber": 1,
+        "title": "[Tập 98] Tiên Nghịch Audio | Chương 971 - 980 | Truyện Tiên Hiệp | Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để ủng hộ bọn mình, cũng như không bỏ lỡ truyện mới của Chuẩn Audio nhé! Playlist : | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 2:16:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3521748401373623",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3521748401373623&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:05",
+        "thumbnail": "/api/thumbnail/3521748401373623",
+        "viewsCount": 19788,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-22481392_92460745",
     "slug": "xuyen-khong-thua-ke-xuong-sap-pha-san-chang-trai-nhan-he-thong-cong-ng-0745",
     "title": "Xuyên Không Thừa Kế Xưởng Sắp Phá Sản, Chàng Trai Nhận Hệ Thống Công Nghệ Tạo Đế Chế Tỷ Đô | Movie Xàm (Full Trọn Bộ 2:00:42)",
@@ -208764,7 +208801,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -273827,7 +273864,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -274529,7 +274566,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -274720,7 +274757,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -275664,7 +275701,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -275855,7 +275892,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -276046,7 +276083,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -276237,7 +276274,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -319723,7 +319760,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -319951,7 +319988,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -320179,7 +320216,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
@@ -376122,7 +376159,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-13875867_75141457",
