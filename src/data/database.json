@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-76708241_4938512",
+    "slug": "20240210-vietsub-20230902-cay-khong-la-luu-tieu-dinh-x-truong-cuu-thai-8512",
+    "title": "[20240210] [Vietsub | 20230902] Cây không lá - Lưu Tiểu Đình x Trương Cửu Thái | Ở đây có một củ khoai tây và một chiếc đùi gà đáng yêu (Full Trọn Bộ 42:11)",
+    "description": "Cây không lá là một bộ phim donghua 3D Tóm Tắt kể về cuộc sống tình cảm của Lưu Tiểu Đình và Trương Cửu Thái. Câu chuyện bắt đầu khi hai nhân vật này gặp nhau và phát hiện ra rằng họ có một mối quan hệ đặc biệt. Lưu Tiểu Đình là một cô gái trẻ, xinh đẹp và năng động, trong khi Trương Cửu Thái là một chàng trai trẻ, mạnh mẽ và kiên cường. Họ sống trong một thế giới đầy màu sắc và thú vị, nơi mà mọi thứ đều có thể xảy ra. Khi họ bắt đầu yêu nhau, họ phải đối mặt với nhiều khó khăn và thách thức. Họ phải vượt qua sự phản đối của gia đình và bạn bè, cũng như những nguy hiểm tiềm ẩn trong cuộc sống của họ. Nhưng họ không bao giờ bỏ cuộc, và cuối cùng, họ đã tìm thấy hạnh phúc và tình yêu đích thực. Cây không lá là một bộ phim đầy cảm xúc và thú vị, mang lại cho người xem một trải nghiệm xem phim tuyệt vời.",
+    "thumbnail": "/api/thumbnail/767082414938512",
+    "coverImage": "/api/thumbnail/767082414938512",
+    "channelName": "Gà Rừng Vietsub",
+    "genres": [
+      "Donghua 3D Tóm Tắt",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-76708241_4938512",
+        "seriesId": "series-long-76708241_4938512",
+        "partNumber": 1,
+        "title": "[20240210] [Vietsub | 20230902] Cây không lá - Lưu Tiểu Đình x Trương Cửu Thái | Ở đây có một củ khoai tây và một chiếc đùi gà đáng yêu (Full Trọn Bộ 42:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=767082414938512",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D767082414938512&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "42:11",
+        "thumbnail": "/api/thumbnail/767082414938512",
+        "viewsCount": 43132,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-12879590_69383779",
     "slug": "review-phim-tron-bo-full-phim-moi-nguoi-khong-ngo-nguoi-phu-nu-an-mac--3779",
     "title": "Review phim trọn bộ (full phim) - Mọi người không ngờ người phụ nữ ăn mặc xuề xòa lại là phú bà giàu có ©️ Nội dung được sản xuất bởi Vita Media | Bạch Lệ Chi (Full Trọn Bộ 1:01:12)",
