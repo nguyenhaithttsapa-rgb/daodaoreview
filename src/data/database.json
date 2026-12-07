@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15094914_89844089",
+    "slug": "review-phim-thap-tran-quan-tron-bo-adg-review-full-tron-bo-2-54-52-4089",
+    "title": "REVIEW PHIM : THÁP TRẤN QUÂN.TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:54:52)",
+    "description": "REVIEW PHIM : THÁP TRẤN QUÂN.TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/1509491489844089",
+    "coverImage": "/api/thumbnail/1509491489844089",
+    "channelName": "Y Tiên Truyền Thừa Phim Dài Full #153",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-15094914_89844089",
+        "seriesId": "series-long-15094914_89844089",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : THÁP TRẤN QUÂN.TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:54:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1509491489844089",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1509491489844089&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:54:52",
+        "thumbnail": "/api/thumbnail/1509491489844089",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-46523990_98316135",
     "slug": "phim-hay-tron-bo-noi-lai-to-duyen-phim-thuyet-minh-moi-nhat-phim-ai-ca-6135",
     "title": "Phim hay trọn bộ Nối lại tơ duyên, phim thuyết minh mới nhất, phim AI | Cày Phim (Full Trọn Bộ 56:41)",
