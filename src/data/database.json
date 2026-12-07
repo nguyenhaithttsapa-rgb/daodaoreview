@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11089151_61914499",
+    "slug": "dau-pha-thuong-khung-tap-170-198-thuyet-minh-full-4k-khong-quang-cao-d-4499",
+    "title": "Đấu Phá Thương Khung Tập 170 - 198 Thuyết Minh Full 4K | Không Quảng Cáo | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 5:36:44)",
+    "description": "Đấu Phá Thương Khung Tập 170 - 198 Thuyết Minh Full 4K | Không Quảng Cáo",
+    "thumbnail": "/api/thumbnail/1108915161914499",
+    "coverImage": "/api/thumbnail/1108915161914499",
+    "channelName": "Hoạt Hình 3D Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-11089151_61914499",
+        "seriesId": "series-long-11089151_61914499",
+        "partNumber": 1,
+        "title": "Đấu Phá Thương Khung Tập 170 - 198 Thuyết Minh Full 4K | Không Quảng Cáo | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 5:36:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108915161914499",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108915161914499&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:36:44",
+        "thumbnail": "/api/thumbnail/1108915161914499",
+        "viewsCount": 21000,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-14349565_15507326",
     "slug": "hoa-tinh-van-dao-tap-06-tiep-tuc-hanh-trinh-tu-tien-day-chuyen-do-khoc-7326",
     "title": "HỌA TINH VẤN ĐẠO — Tập 06 Tiếp tục hành trình tu tiên đầy chuyện dở khóc dở cười của Mặc Trần. Mời quý vị đón nghe tập 06 trên TALEVIQUE và để lại cảm nhận về câu chuyện. ▶ Tập 05:  Xem trọn bộ: Theo dõi TALEVIQUE để đón các tập tiếp theo. Truyện hư cấu; hình ảnh minh họa và giọng đọc có sử dụng AI. | Talevique (Full Trọn Bộ 55:42)",
@@ -363840,7 +363877,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-65637954_6880468",
