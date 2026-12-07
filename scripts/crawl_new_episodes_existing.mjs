@@ -69,9 +69,23 @@ function safeWriteJson(filePath, data, maxRetries = 5, retryDelay = 300) {
   return false;
 }
 
+function stripCosmeticAndShopeeSpam(text) {
+  if (!text) return '';
+  return text
+    .replace(/^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ)[\s\S]*?(?=Mùa\s*\d+\s*:|Phần\s*\d+\s*:|Tập\s*\d+\s*:|Full\s*:|Xuyên\s+(?:Về|Không|Sách)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về)/i, '')
+    .replace(/Ủng hộ\s*\d*\s*lượt click Shopee[^|(\n]*/gi, ' ')
+    .replace(/Link\s*Shopee\s*:?\s*https?:\/\/\S+/gi, ' ');
+}
+
 function cleanAffiliateSpam(str) {
   if (!str) return '';
-  return str
+  // Lọc theo dòng trước khi gộp dòng để loại dòng sản phẩm affiliate Shopee ở đầu bài
+  const filteredLines = str
+    .split(/\r?\n/)
+    .map(l => l.trim())
+    .filter(l => l && !/^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ|Ủng hộ\s*\d*\s*lượt click Shopee)\b/i.test(l));
+  const joined = stripCosmeticAndShopeeSpam(filteredLines.length > 0 ? filteredLines.join(' ') : str.replace(/\r?\n/g, ' '));
+  return joined
     .replace(/\r?\n/g, ' ')
     .replace(/--+[\s\S]*?(?=\||\(Full|$)/gi, ' ')
     .replace(/Đây có thể không phải sản phẩm bạn cần[\s\S]*?(?=\||\(Full|$)/gi, ' ')
@@ -92,6 +106,7 @@ function cleanAffiliateSpam(str) {
     .replace(/Kệ Để Đồ Nhà Bếp\s*/gi, '')
     .replace(/^.*?Xem Full Tại Đây\s*:\s*/gi, '')
     .replace(/Quý vị đi ngang cho em xin 1 lượt click Shopee.*?(?=\||\(Full|$)/gi, ' ')
+    .replace(/Ủng hộ\s*\d*\s*lượt click Shopee.*?(?=\||\(Full|$)/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -129,7 +144,8 @@ function isMusicOrTrash(text) {
     'thánh tăng', 'arahant', 'tam tạng', 'chú giải pāḷi', 'chú giải pali', 'aniccā', 'pháp hữu',
     'bài giảng kinh', 'đức phật', 'nibbāna', 'hòa thượng', 'thuyết giảng', 'pháp duyên khởi',
     'kinh mahāsatipaṭṭhāna', 'thiền sư', 'giáo pháp', 'phật giáo', 'tụng kinh', 'phóng sinh', 'cúng dường',
-    'chùa ba vàng', 'thuyết pháp', 'giảng pháp', 'kinh phật', 'đạo phật', 'niết bàn'
+    'chùa ba vàng', 'thuyết pháp', 'giảng pháp', 'kinh phật', 'đạo phật', 'niết bàn',
+    'pháp thoại', 'vấn đáp phật pháp', 'lược giảng về pháp', 'chủ giảng tt.'
   ];
   return trashKeywords.some(kw => lower.includes(kw));
 }

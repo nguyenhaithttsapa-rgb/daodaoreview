@@ -37,6 +37,8 @@ function cleanDisplayTitle(raw?: string): string {
     .replace(/^\s*\[\d+\+\]\s*/g, '')
     .replace(/\(Nội dung giải trí hư cấu[^)]*\)/gi, '')
     .replace(/^\d[\d.,KMBkmb]*\s*lượt\s*(?:xem|chia sẻ)[^|]*\|\s*/i, '')
+    .replace(/^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ)[\s\S]*?(?=Mùa\s*\d+\s*:|Phần\s*\d+\s*:|Tập\s*\d+\s*:|Full\s*:|Xuyên\s+(?:Về|Không|Sách)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về)/i, '')
+    .replace(/Ủng hộ\s*\d*\s*lượt click Shopee[^|(\n]*/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
