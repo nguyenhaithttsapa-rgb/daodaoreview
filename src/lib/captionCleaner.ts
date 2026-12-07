@@ -3,17 +3,27 @@ export function cleanCaption(raw: string): string {
   // Tách các dòng
   const lines = raw.split('\n').map(l => l.trim()).filter(Boolean);
   
-  // Lọc bỏ dòng chứa link Shopee / tiếp thị liên kết / mua ngay
-  const cleanLines = lines.filter(l => 
-    !l.includes('http') && 
-    !l.includes('shopee') && 
-    !l.includes('lazada') && 
-    !l.includes('Mua ngay') &&
-    !l.includes('Khẩu trang') &&
-    !l.includes('giỏ hàng') &&
-    !l.includes('Thùng') &&
-    !l.includes('chiếc')
-  );
+  // Lọc bỏ dòng chứa link Shopee / tiếp thị liên kết / mỹ phẩm / mua ngay
+  const cleanLines = lines.filter((l) => {
+    const low = l.toLowerCase();
+    return (
+      !low.includes('http') &&
+      !low.includes('shopee') &&
+      !low.includes('lazada') &&
+      !low.includes('mua ngay') &&
+      !low.includes('khẩu trang') &&
+      !low.includes('giỏ hàng') &&
+      !low.includes('bảng phấn mắt') &&
+      !low.includes('phấn má hồng') &&
+      !low.includes('sữa rửa mặt') &&
+      !low.includes('kem đánh răng') &&
+      !low.includes('kem chống nắng') &&
+      !low.includes('serum hỗ trợ') &&
+      !low.includes('gel giữ nếp') &&
+      !l.includes('Thùng') &&
+      !l.includes('chiếc')
+    );
+  });
 
   let title = cleanLines.length > 0 ? cleanLines[0] : lines[0] || '';
   

@@ -104,6 +104,95 @@ export function getSlugShardKey(slug: string): string {
   return `data/shards/${bucket.toString(16).padStart(2, '0')}.json`;
 }
 
+const STOPWORDS = new Set([
+  'phim', 'full', 'tron', 'bo', 'review', 'tom', 'tat', 'thuyet', 'minh',
+  'moi', 'nhat', 'hay', 'tap', 'phan', 'mua', 'hoat', 'hinh', 'trung',
+  'quoc', 'ngan', 'long', 'tieng', 'dai', 'theo', 'doi', 'xem', 'ngay',
+]);
+
+function extractFranchiseTokens(rawTitle: string): { prefixKey: string; tokens: string[] } {
+  const cleaned = (rawTitle || '')
+    .replace(/[\uE000-\uF8FF]/g, ' ')
+    .replace(/\*\*|__/g, ' ')
+    .replace(/\(Full Trọn Bộ[^)]*\)/gi, ' ')
+    .replace(/\(Nội dung giải trí[^)]*\)/gi, ' ')
+    .replace(/\|[^|]+$/g, ' ')
+    .replace(/\b(?:mùa|mua|phần|phan|tập|tap|part|ep|ss)\s*\d+(?:\.\d+)?(?:\s*[-–]\s*\d+)?/gi, ' ')
+    .replace(/\bP\.?\d+\b/gi, ' ')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[đĐ]/g, 'd')
+    .replace(/[^a-z0-9\s]/g, ' ');
+
+  const tokens = cleaned
+    .split(/\s+/)
+    .filter((w) => w.length >= 2 && !/^\d+$/.test(w) && !STOPWORDS.has(w));
+
+  return {
+    prefixKey: tokens.slice(0, 4).join(' '),
+    tokens: tokens.slice(0, 12),
+  };
+}
+
+function isSameFranchiseMatch(
+  base: { prefixKey: string; tokens: string[] },
+  cand: { prefixKey: string; tokens: string[] }
+): boolean {
+  if (!base.tokens.length || !cand.tokens.length) return false;
+  if (base.tokens.length >= 3 && cand.tokens.length >= 3) {
+    const p3A = base.tokens.slice(0, 3).join(' ');
+    const p3B = cand.tokens.slice(0, 3).join(' ');
+    if (p3A.length >= 9 && p3A === p3B) return true;
+  }
+  if (base.prefixKey.length >= 11 && base.prefixKey === cand.prefixKey) return true;
+
+  const setA = new Set(base.tokens);
+  const setB = new Set(cand.tokens);
+  let shared = 0;
+  for (const w of setA) if (setB.has(w)) shared++;
+  if (shared < 3) return false;
+  const jaccard = shared / (setA.size + setB.size - shared);
+  return jaccard >= 0.5;
+}
+
+function buildSmartRelatedSeries(
+  current: Series,
+  shardPrecomputed: Series[] | undefined,
+  candidatesPool: Series[]
+): Series[] {
+  const baseInfo = extractFranchiseTokens(current.title);
+  const baseChannel = (current.channelName || '').replace(/\s*#\d+(\.\d+)?$/, '').trim().toLowerCase();
+
+  const seenSlugs = new Set<string>([current.slug]);
+  const sameMovieList: Series[] = [];
+  const sameChannelList: Series[] = [];
+  const fallbackHotList: Series[] = [];
+
+  const combinedInput: Series[] = [...(shardPrecomputed || []), ...candidatesPool];
+  for (const item of combinedInput) {
+    if (!item || !item.slug || seenSlugs.has(item.slug)) continue;
+    seenSlugs.add(item.slug);
+
+    const matchedSame =
+      item.isSameMovie === true || isSameFranchiseMatch(baseInfo, extractFranchiseTokens(item.title));
+
+    if (matchedSame) {
+      sameMovieList.push({ ...item, isSameMovie: true });
+      continue;
+    }
+
+    const itemChannel = (item.channelName || '').replace(/\s*#\d+(\.\d+)?$/, '').trim().toLowerCase();
+    if (baseChannel && itemChannel === baseChannel) {
+      sameChannelList.push({ ...item, isSameMovie: false });
+    } else {
+      fallbackHotList.push({ ...item, isSameMovie: false });
+    }
+  }
+
+  return [...sameMovieList.slice(0, 8), ...sameChannelList.slice(0, 6), ...fallbackHotList].slice(0, 12);
+}
+
 export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSeriesPayload | null> => {
   const { R2_BUCKET } = getCloudflareEnv();
 
@@ -137,9 +226,11 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
       }
 
       const home = homeObj ? await homeObj.json<HomeSsrPayload>() : { initialSeries: [] };
-      const relatedSeries = (home.initialSeries || [])
-        .filter((s: Series) => s.slug !== slug)
-        .slice(0, 12);
+      const relatedSeries = buildSmartRelatedSeries(
+        detail.series,
+        detail.relatedSeries,
+        home.initialSeries || []
+      );
 
       return {
         ...detail,
@@ -162,7 +253,7 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
 
   const prevSeries = allSeries[(validIndex - 1 + totalSeries) % totalSeries];
   const nextSeries = allSeries[(validIndex + 1) % totalSeries];
-  const relatedSeries = allSeries.filter((s) => s.slug !== series.slug).slice(0, 12);
+  const relatedSeries = buildSmartRelatedSeries(series, undefined, allSeries);
 
   return {
     series,

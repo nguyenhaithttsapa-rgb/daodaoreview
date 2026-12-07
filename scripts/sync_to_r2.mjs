@@ -340,7 +340,80 @@ function buildVideoSitemapXml(seriesList) {
     }
   }
 
-  // 4. Build 64 hash shards for all watch/[slug] pages (only 64 files total!)
+  // 4. Precompute same-movie episodes/seasons & same-channel index across ALL series, then build 64 hash shards
+  const REL_STOPWORDS = new Set([
+    'phim', 'full', 'tron', 'bo', 'review', 'tom', 'tat', 'thuyet', 'minh',
+    'moi', 'nhat', 'hay', 'tap', 'phan', 'mua', 'hoat', 'hinh', 'trung',
+    'quoc', 'ngan', 'long', 'tieng', 'dai', 'theo', 'doi', 'xem', 'ngay',
+  ]);
+
+  function getSeriesTokens(rawTitle) {
+    const cleaned = String(rawTitle || '')
+      .replace(/[\uE000-\uF8FF]/g, ' ')
+      .replace(/\*\*|__/g, ' ')
+      .replace(/\(Full Trọn Bộ[^)]*\)/gi, ' ')
+      .replace(/\(Nội dung giải trí[^)]*\)/gi, ' ')
+      .replace(/\|[^|]+$/g, ' ')
+      .replace(/\b(?:mùa|mua|phần|phan|tập|tap|part|ep|ss)\s*\d+(?:\.\d+)?(?:\s*[-–]\s*\d+)?/gi, ' ')
+      .replace(/\bP\.?\d+\b/gi, ' ')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[đĐ]/g, 'd')
+      .replace(/[^a-z0-9\s]/g, ' ');
+
+    const tokens = cleaned
+      .split(/\s+/)
+      .filter((w) => w.length >= 2 && !/^\d+$/.test(w) && !REL_STOPWORDS.has(w))
+      .slice(0, 12);
+
+    const p3 = tokens.length >= 3 ? tokens.slice(0, 3).join(' ') : '';
+    const bigrams = [];
+    for (let k = 0; k < Math.min(tokens.length - 1, 6); k++) {
+      bigrams.push(`${tokens[k]}_${tokens[k + 1]}`);
+    }
+    return { tokens, tokenSet: new Set(tokens), p3, bigrams };
+  }
+
+  const parsedMeta = new Array(totalSeries);
+  const p3Buckets = new Map();
+  const bigramBuckets = new Map();
+  const channelBuckets = new Map();
+
+  for (let i = 0; i < totalSeries; i++) {
+    const s = allSeries[i];
+    if (!s || !s.slug) continue;
+    const info = getSeriesTokens(s.title);
+    const chKey = String(s.channelName || '').replace(/\s*#\d+(\.\d+)?$/, '').trim().toLowerCase();
+    parsedMeta[i] = { ...info, chKey };
+
+    if (info.p3 && info.p3.length >= 9) {
+      if (!p3Buckets.has(info.p3)) p3Buckets.set(info.p3, []);
+      p3Buckets.get(info.p3).push(i);
+    }
+    for (const bg of info.bigrams) {
+      if (!bigramBuckets.has(bg)) bigramBuckets.set(bg, []);
+      const arr = bigramBuckets.get(bg);
+      if (arr.length < 120) arr.push(i);
+    }
+    if (chKey) {
+      if (!channelBuckets.has(chKey)) channelBuckets.set(chKey, []);
+      const chArr = channelBuckets.get(chKey);
+      if (chArr.length < 30) chArr.push(i);
+    }
+  }
+
+  function toLiteCard(item, isSameMovie) {
+    return {
+      id: item.id,
+      slug: item.slug,
+      title: String(item.title || '').slice(0, 130),
+      thumbnail: item.thumbnail,
+      channelName: item.channelName,
+      isSameMovie,
+    };
+  }
+
   const shardMaps = new Map();
   for (let i = 0; i < totalSeries; i++) {
     const s = allSeries[i];
@@ -349,12 +422,58 @@ function buildVideoSitemapXml(seriesList) {
     const next = allSeries[(i + 1) % totalSeries];
     const shardKey = getSlugShardKey(s.slug);
     if (!shardMaps.has(shardKey)) shardMaps.set(shardKey, {});
+
+    const cur = parsedMeta[i];
+    const candidateIdxSet = new Set();
+    if (cur.p3 && p3Buckets.has(cur.p3)) {
+      for (const idx of p3Buckets.get(cur.p3)) if (idx !== i) candidateIdxSet.add(idx);
+    }
+    for (const bg of cur.bigrams) {
+      const bArr = bigramBuckets.get(bg);
+      if (bArr) for (const idx of bArr) if (idx !== i) candidateIdxSet.add(idx);
+    }
+
+    const sameMovieMatches = [];
+    for (const candIdx of candidateIdxSet) {
+      const candMeta = parsedMeta[candIdx];
+      if (!candMeta) continue;
+      let isSame = Boolean(cur.p3 && cur.p3.length >= 9 && cur.p3 === candMeta.p3);
+      if (!isSame && cur.tokenSet.size >= 3 && candMeta.tokenSet.size >= 3) {
+        let shared = 0;
+        for (const w of cur.tokenSet) if (candMeta.tokenSet.has(w)) shared++;
+        if (shared >= 3) {
+          const jac = shared / (cur.tokenSet.size + candMeta.tokenSet.size - shared);
+          if (jac >= 0.5) isSame = true;
+        }
+      }
+      if (isSame) {
+        sameMovieMatches.push(toLiteCard(allSeries[candIdx], true));
+        if (sameMovieMatches.length >= 8) break;
+      }
+    }
+
+    const usedSlugs = new Set([s.slug, ...sameMovieMatches.map((m) => m.slug)]);
+    const sameChannelMatches = [];
+    if (cur.chKey && channelBuckets.has(cur.chKey)) {
+      for (const chIdx of channelBuckets.get(cur.chKey)) {
+        const chItem = allSeries[chIdx];
+        if (chItem && !usedSlugs.has(chItem.slug)) {
+          usedSlugs.add(chItem.slug);
+          sameChannelMatches.push(toLiteCard(chItem, false));
+          if (sameChannelMatches.length >= 6) break;
+        }
+      }
+    }
+
+    const precomputedRelated = [...sameMovieMatches, ...sameChannelMatches].slice(0, 10);
+
     shardMaps.get(shardKey)[s.slug] = {
       series: s,
       prevSeries: { slug: prev.slug, title: prev.title, thumbnail: prev.thumbnail },
       nextSeries: { slug: next.slug, title: next.title, thumbnail: next.thumbnail },
       validIndex: i,
       totalSeries,
+      relatedSeries: precomputedRelated,
     };
   }
 

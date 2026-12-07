@@ -474,41 +474,81 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         </div>
       </div>
 
-      {/* Khu vực Phim Đề Xuất Liên Quan (Tăng sức mạnh Internal Linking SEO cho Googlebot & Bingbot) */}
-      {relatedSeries.length > 0 && (
-        <section className="mt-10 pt-8 border-t border-purple-900/40">
-          <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
-            <Sparkles className="w-5 h-5 text-cyan-400" />
-            <span>Phim Đề Xuất Đang Hot</span>
-          </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
-            {relatedSeries.map((rel) => (
-              <Link
-                key={rel.id}
-                href={`/watch/${rel.slug}`}
-                className="group rounded-xl overflow-hidden bg-[#0a0514]/80 border border-purple-900/40 hover:border-cyan-500/50 transition flex flex-col"
-              >
-                <div className="aspect-video w-full overflow-hidden bg-slate-900 relative">
-                  <img
-                    src={getSafeThumbnail(rel.thumbnail, rel.id || rel.title)}
-                    alt={rel.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
-                  />
-                </div>
-                <div className="p-2.5 flex-1 flex flex-col justify-between">
-                  <h3 className="text-xs font-semibold text-slate-200 group-hover:text-cyan-300 line-clamp-2">
-                    {rel.title}
-                  </h3>
-                  <span className="text-[11px] text-slate-400 mt-1 truncate">
-                    {rel.channelName}
-                  </span>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
+      {/* Khu vực Phim Đề Xuất Liên Quan & Các Tập Cùng Bộ Phim */}
+      {(() => {
+        const siblingEpisodes =
+          series.episodes.length > 1
+            ? series.episodes
+                .filter((ep) => ep.partNumber !== currentEpisode.partNumber)
+                .slice(0, 6)
+                .map((ep) => ({
+                  key: `sib-${ep.id}-${ep.partNumber}`,
+                  href: `/watch/${series.slug}?part=${ep.partNumber}`,
+                  title: `Tập ${ep.partNumber}: ${cleanDisplayTitle(ep.title || series.title)}`,
+                  thumbnail: getSafeThumbnail(ep.thumbnail || series.thumbnail, ep.id || series.id),
+                  channelName: series.channelName,
+                  badge: `Tập ${ep.partNumber} • Cùng Phim`,
+                }))
+            : [];
+
+        const externalCards = relatedSeries.map((rel) => ({
+          key: `rel-${rel.id}-${rel.slug}`,
+          href: `/watch/${rel.slug}`,
+          title: cleanDisplayTitle(rel.title),
+          thumbnail: getSafeThumbnail(rel.thumbnail, rel.id || rel.title),
+          channelName: rel.channelName,
+          badge: rel.isSameMovie ? 'Cùng Bộ Phim' : '',
+        }));
+
+        const combinedCards = [...siblingEpisodes, ...externalCards].slice(0, 12);
+        if (combinedCards.length === 0) return null;
+
+        const hasSameMovie = combinedCards.some((c) => Boolean(c.badge));
+
+        return (
+          <section className="mt-10 pt-8 border-t border-purple-900/40">
+            <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
+              <Sparkles className="w-5 h-5 text-cyan-400" />
+              <span>{hasSameMovie ? 'Các Tập Cùng Phim & Đề Xuất Đang Hot' : 'Phim Đề Xuất Đang Hot'}</span>
+            </h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+              {combinedCards.map((card) => (
+                <Link
+                  key={card.key}
+                  href={card.href}
+                  className={`group rounded-xl overflow-hidden bg-[#0a0514]/80 border transition flex flex-col ${
+                    card.badge
+                      ? 'border-cyan-500/50 hover:border-cyan-400 shadow-[0_0_14px_rgba(6,182,212,0.15)]'
+                      : 'border-purple-900/40 hover:border-cyan-500/50'
+                  }`}
+                >
+                  <div className="aspect-video w-full overflow-hidden bg-slate-900 relative">
+                    <img
+                      src={card.thumbnail}
+                      alt={card.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                    />
+                    {card.badge && (
+                      <span className="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-md bg-gradient-to-r from-cyan-600/95 to-purple-600/95 text-[10px] font-bold text-white shadow-md">
+                        {card.badge}
+                      </span>
+                    )}
+                  </div>
+                  <div className="p-2.5 flex-1 flex flex-col justify-between">
+                    <h3 className="text-xs font-semibold text-slate-200 group-hover:text-cyan-300 line-clamp-2">
+                      {card.title}
+                    </h3>
+                    <span className="text-[11px] text-slate-400 mt-1 truncate">
+                      {card.channelName}
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </section>
+        );
+      })()}
     </div>
   );
 }

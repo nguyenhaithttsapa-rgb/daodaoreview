@@ -29,6 +29,7 @@ export interface Series {
   featured?: boolean;
   updatedAt: string;
   episodes: Episode[];
+  isSameMovie?: boolean;
 }
 
 export interface SeoArticleBlock {
