@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22182654_98908740",
+    "slug": "phan-2-xuyen-khong-thanh-tap-dich-thap-kem-ha-nhan-lot-xac-mot-dao-che-8740",
+    "title": "Phần 2 | Xuyên Không Thành Tạp Dịch Thấp Kém, Hà Nhân Lột Xác Một Đao Chém Cả Thiên Hạ | Hà Nhân Xuyên Không Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB mới Hà Nhân Xuyên Không nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 53:45)",
+    "description": "Phần 2 | Xuyên Không Thành Tạp Dịch Thấp Kém, Hà Nhân Lột Xác Một Đao Chém Cả Thiên Hạ | Hà Nhân Xuyên Không Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full...",
+    "thumbnail": "/api/thumbnail/2218265498908740",
+    "coverImage": "/api/thumbnail/2218265498908740",
+    "channelName": "Bạch Nguyệt Cầm. kỳ",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-22182654_98908740",
+        "seriesId": "series-long-22182654_98908740",
+        "partNumber": 1,
+        "title": "Phần 2 | Xuyên Không Thành Tạp Dịch Thấp Kém, Hà Nhân Lột Xác Một Đao Chém Cả Thiên Hạ | Hà Nhân Xuyên Không Mọi người nếu thấy Video hay thì đừng tiếc 1 like và share để ủng hộ Hà Nhân nhé ! Full dài sẽ có trên YTB mới Hà Nhân Xuyên Không nha cả nhà | Hà Nhân Vietsub (Full Trọn Bộ 53:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2218265498908740",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2218265498908740&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "53:45",
+        "thumbnail": "/api/thumbnail/2218265498908740",
+        "viewsCount": 2300,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-27975100_24885294_5",
     "slug": "full-tron-bo-hoa-cuc-no-khap-nui-phong-lao-thi-phai-theo-lao-hot-xoan--2945",
     "title": "《Full Trọn Bộ》Hoa Cúc Nở Khắp Núi, Phóng Lao Thì Phải Theo Lao | Hột Xoàn Săn Phim (Full Trọn Bộ 2:02:35)",
