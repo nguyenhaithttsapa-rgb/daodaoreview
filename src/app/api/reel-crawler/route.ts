@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { isReelEmbeddable } from '@/lib/videoChecker';
+import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { cleanCaption } from '@/lib/captionCleaner';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 
@@ -32,6 +33,15 @@ interface CrawledVideo {
   description?: string;
   detectedChannelName?: string;
   isReel: boolean;
+  ogMeta?: {
+    videoId?: string;
+    ogImage?: string;
+    ogType?: string;
+    ogTitle?: string;
+    resStatus?: number;
+    finalUrl?: string;
+    htmlLen?: number;
+  };
 }
 
 function decodeHtmlEntities(input: string): string {
@@ -75,33 +85,50 @@ function extractCanonicalLink(html: string): string {
 }
 
 function extractVideoIdFromStrings(candidates: string[], html: string = ''): { videoId: string; isReel: boolean } {
-  for (const s of candidates) {
-    if (!s) continue;
-    const reelMatch = s.match(/\/reel\/(\d{8,25})/);
-    if (reelMatch) return { videoId: reelMatch[1], isReel: true };
+  const inputTarget = candidates[candidates.length - 1] || '';
+  const explicitReel =
+    inputTarget.includes('/share/r/') || inputTarget.includes('/reel/') || inputTarget.includes('/reels/');
+  const explicitWatchVideo =
+    inputTarget.includes('/share/v/') ||
+    inputTarget.includes('/watch') ||
+    inputTarget.includes('/videos/') ||
+    candidates.some((c) => c && c.includes('/videos/'));
+
+  for (const raw of candidates) {
+    if (!raw) continue;
+    let s = raw;
+    if (s.includes('/login') && s.includes('next=')) {
+      try {
+        const nextParam = new URL(s, 'https://www.facebook.com').searchParams.get('next');
+        if (nextParam) s = decodeURIComponent(nextParam);
+      } catch {}
+    }
+
+    const reelMatch = s.match(/\/reels?\/(\d{8,25})/);
+    if (reelMatch) {
+      return { videoId: reelMatch[1], isReel: explicitReel || !explicitWatchVideo };
+    }
 
     const videosMatch = s.match(/\/videos\/(?:[^/?#]+\/)?(\d{8,25})/);
-    if (videosMatch) return { videoId: videosMatch[1], isReel: false };
+    if (videosMatch) return { videoId: videosMatch[1], isReel: explicitReel };
 
     const watchMatch = s.match(/[?&]v=(\d{8,25})/);
-    if (watchMatch) return { videoId: watchMatch[1], isReel: false };
+    if (watchMatch) return { videoId: watchMatch[1], isReel: explicitReel };
 
     const storyMatch = s.match(/[?&](?:story_fbid|fbid)=(\d{8,25})/);
-    if (storyMatch) return { videoId: storyMatch[1], isReel: false };
+    if (storyMatch) return { videoId: storyMatch[1], isReel: explicitReel };
   }
 
   if (html) {
     const jsonVideoId = html.match(/"video_id":"(\d{10,25})"/)?.[1];
     if (jsonVideoId) {
-      const isReelHint = candidates.some((s) => s.includes('/share/r/') || s.includes('/reel/'));
-      return { videoId: jsonVideoId, isReel: isReelHint };
+      return { videoId: jsonVideoId, isReel: explicitReel };
     }
     const htmlReel = html.match(/https?:\/\/(?:www\.|m\.)?facebook\.com\/reel\/(\d{10,25})/)?.[1];
-    if (htmlReel) return { videoId: htmlReel, isReel: true };
+    if (htmlReel) return { videoId: htmlReel, isReel: explicitReel || !explicitWatchVideo };
   }
 
-  const isReelHint = candidates.some((s) => s.includes('/share/r/') || s.includes('/reel/'));
-  return { videoId: '', isReel: isReelHint };
+  return { videoId: '', isReel: explicitReel };
 }
 
 function parseFacebookMetaText(ogTitle: string, ogDesc: string): {
@@ -262,6 +289,7 @@ async function cacheThumbnailInR2(cleanId: string, imageUrl: string): Promise<bo
 }
 
 async function resolveFacebookTarget(targetUrl: string): Promise<{
+  resStatus: number;
   finalUrl: string;
   html: string;
   ogUrl: string;
@@ -273,98 +301,7 @@ async function resolveFacebookTarget(targetUrl: string): Promise<{
   videoId: string;
   isReel: boolean;
 }> {
-  let resUrl = targetUrl;
-  let html = '';
-
-  try {
-    const res = await fetch(targetUrl, {
-      headers: {
-        'User-Agent': FB_BOT_UA,
-        'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8',
-      },
-      redirect: 'follow',
-      signal: AbortSignal.timeout(9000),
-    });
-    resUrl = res.url || targetUrl;
-    if (res.ok) {
-      html = await res.text();
-    }
-  } catch {}
-
-  let ogUrl = extractMetaContent(html, 'og:url');
-  let canonicalUrl = extractCanonicalLink(html);
-  let ogTitle = extractMetaContent(html, 'og:title');
-  let ogDesc = extractMetaContent(html, 'og:description') || extractMetaContent(html, 'description');
-  let ogImage = extractMetaContent(html, 'og:image') || extractMetaContent(html, 'twitter:image');
-  let ogType = extractMetaContent(html, 'og:type');
-
-  let { videoId, isReel } = extractVideoIdFromStrings([resUrl, ogUrl, canonicalUrl, targetUrl], html);
-
-  // Fallback giải mã Location cho link rút gọn /share/v/... hoặc fb.watch nếu bot UA chưa tự chuyển
-  if (!videoId && (targetUrl.includes('/share/') || targetUrl.includes('fb.watch'))) {
-    try {
-      const manualRes = await fetch(targetUrl, {
-        headers: {
-          'User-Agent': CHROME_UA,
-          'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8',
-        },
-        redirect: 'manual',
-        signal: AbortSignal.timeout(7000),
-      });
-      const loc = manualRes.headers.get('location') || '';
-      if (loc && loc.startsWith('http') && !loc.includes('/login')) {
-        resUrl = loc;
-        const resolved = extractVideoIdFromStrings([loc, targetUrl]);
-        if (resolved.videoId) {
-          videoId = resolved.videoId;
-          isReel = resolved.isReel;
-        }
-        if (!ogImage || !ogTitle) {
-          const cleanFollow = videoId
-            ? isReel
-              ? `https://www.facebook.com/reel/${videoId}/`
-              : `https://www.facebook.com/watch/?v=${videoId}`
-            : loc;
-          const retryRes = await fetch(cleanFollow, {
-            headers: { 'User-Agent': FB_BOT_UA },
-            redirect: 'follow',
-            signal: AbortSignal.timeout(8000),
-          });
-          if (retryRes.ok) {
-            const retryHtml = await retryRes.text();
-            ogUrl = extractMetaContent(retryHtml, 'og:url') || ogUrl;
-            canonicalUrl = extractCanonicalLink(retryHtml) || canonicalUrl;
-            ogTitle = extractMetaContent(retryHtml, 'og:title') || ogTitle;
-            ogDesc =
-              extractMetaContent(retryHtml, 'og:description') ||
-              extractMetaContent(retryHtml, 'description') ||
-              ogDesc;
-            ogImage = extractMetaContent(retryHtml, 'og:image') || ogImage;
-            ogType = extractMetaContent(retryHtml, 'og:type') || ogType;
-            html = retryHtml;
-            if (!videoId) {
-              const after = extractVideoIdFromStrings([retryRes.url, ogUrl, canonicalUrl], retryHtml);
-              videoId = after.videoId;
-              isReel = after.isReel;
-            }
-          }
-        }
-      }
-    } catch {}
-  }
-
-  return {
-    finalUrl: resUrl,
-    html,
-    ogUrl,
-    canonicalUrl,
-    ogTitle,
-    ogDesc,
-    ogImage,
-    ogType,
-    videoId,
-    isReel,
-  };
+  return resolveFacebookVideoUrlAsync(targetUrl);
 }
 
 function isSingleVideoTarget(url: string): boolean {
@@ -421,6 +358,15 @@ async function crawlFacebookWithFetch(
           description: parsedText.description,
           detectedChannelName: parsedText.detectedChannelName,
           isReel: meta.isReel,
+          ogMeta: {
+            videoId: meta.videoId,
+            ogImage: meta.ogImage,
+            ogType: meta.ogType,
+            ogTitle: meta.ogTitle,
+            resStatus: meta.resStatus,
+            finalUrl: meta.finalUrl,
+            htmlLen: meta.html.length,
+          },
         },
       ],
       isFanpageEmpty: false,
@@ -567,6 +513,7 @@ export async function POST(req: Request) {
       category,
       uploadedImage,
       maxVideos = 50,
+      debug = false,
     } = await req.json();
 
     if (!url || !url.trim()) {
@@ -702,7 +649,7 @@ export async function POST(req: Request) {
       }
 
       // Kiểm tra quyền nhúng thực tế trước khi duyệt
-      const canEmbed = await isReelEmbeddable(r.url);
+      const canEmbed = await isReelEmbeddable(r.url, 7000, r.ogMeta);
       if (!canEmbed) {
         console.log(`[ReelCrawler] ❌ Bỏ qua video bị chặn nhúng hoặc riêng tư: ${r.url}`);
         blockedCount++;
@@ -764,6 +711,7 @@ export async function POST(req: Request) {
           success: false,
           foundCount: reels.length,
           blockedCount,
+          ...(debug ? { debugMeta: reels[0]?.ogMeta, debugUrl: reels[0]?.url, isCloudflareRuntime } : {}),
           message: `⚠️ Phát hiện ${blockedCount} video bị Facebook chặn nhúng ngoại trang hoặc chưa bật chế độ Công khai nên hệ thống đã tự động từ chối!`,
         });
       }

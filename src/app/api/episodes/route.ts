@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { adminAddEpisodeAsync, adminGetSeriesDetailAsync } from '@/lib/r2Admin';
 import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { parseVideoUrl } from '@/lib/parser';
+import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { Episode, Series } from '@/types/video';
 
 export async function POST(req: Request) {
@@ -23,7 +24,14 @@ export async function POST(req: Request) {
     }
 
     const detail = (await adminGetSeriesDetailAsync(compactTarget.slug)) || compactTarget;
-    const parsed = parseVideoUrl(originalUrl);
+    let effectiveUrl = originalUrl.trim();
+    if (effectiveUrl.includes('/share/') || effectiveUrl.includes('fb.watch')) {
+      const resolved = await resolveFacebookVideoUrlAsync(effectiveUrl);
+      if (resolved.canonicalUrl) {
+        effectiveUrl = resolved.canonicalUrl;
+      }
+    }
+    const parsed = parseVideoUrl(effectiveUrl);
     const calculatedPart = partNumber ? Number(partNumber) : (detail.episodes?.length || 0) + 1;
 
     const newEpisode: Episode = {
@@ -31,7 +39,7 @@ export async function POST(req: Request) {
       seriesId,
       partNumber: calculatedPart,
       title: title || `Tập ${calculatedPart}`,
-      originalUrl,
+      originalUrl: effectiveUrl,
       embedUrl: parsed.embedUrl,
       platform: parsed.platform,
       aspectRatio: parsed.aspectRatio,

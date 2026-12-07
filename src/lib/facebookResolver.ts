@@ -1,0 +1,298 @@
+import { getCloudflareEnv } from '@/lib/cfEnv';
+
+export const FB_BOT_UA = 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)';
+export const DISCORD_BOT_UA = 'Mozilla/5.0 (compatible; Discordbot/2.0; +https://discordapp.com)';
+export const TELEGRAM_BOT_UA = 'TelegramBot (like TwitterBot)';
+export const CURL_UA = 'curl/8.4.0';
+
+export function decodeHtmlEntities(input: string): string {
+  if (!input) return '';
+  return input
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, hex) => {
+      const code = parseInt(hex, 16);
+      return Number.isNaN(code) ? '' : String.fromCodePoint(code);
+    })
+    .replace(/&#(\d+);/g, (_, dec) => {
+      const code = parseInt(dec, 10);
+      return Number.isNaN(code) ? '' : String.fromCodePoint(code);
+    })
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#039;|&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>');
+}
+
+export function extractMetaContent(html: string, key: string): string {
+  if (!html) return '';
+  const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const patternA = new RegExp(
+    `<meta[^>]+(?:property|name)=["']${escaped}["'][^>]+content=["']([^"']*)["']`,
+    'i'
+  );
+  const patternB = new RegExp(
+    `<meta[^>]+content=["']([^"']*)["'][^>]+(?:property|name)=["']${escaped}["']`,
+    'i'
+  );
+  const raw = html.match(patternA)?.[1] || html.match(patternB)?.[1] || '';
+  return decodeHtmlEntities(raw.trim());
+}
+
+export function extractCanonicalLink(html: string): string {
+  if (!html) return '';
+  const m =
+    html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i)?.[1] ||
+    html.match(/<link[^>]+href=["']([^"']+)["'][^>]+rel=["']canonical["']/i)?.[1] ||
+    '';
+  return decodeHtmlEntities(m.trim());
+}
+
+function isLikelyImageBytes(bytes: Uint8Array, contentType: string): boolean {
+  if (!bytes || bytes.byteLength < 2048) return false;
+  if (contentType.startsWith('image/')) return true;
+  if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return true;
+  if (bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47) return true;
+  if (bytes[0] === 0x52 && bytes[1] === 0x49 && bytes[2] === 0x46 && bytes[3] === 0x46) return true;
+  return false;
+}
+
+export async function cacheFacebookThumbnailInR2(cleanId: string, imageUrl: string): Promise<boolean> {
+  if (!/^\d{6,25}$/.test(cleanId) || !imageUrl || !imageUrl.startsWith('http')) return false;
+  try {
+    const env = getCloudflareEnv();
+    if (!env?.R2_BUCKET) return false;
+
+    const imgRes = await fetch(imageUrl, {
+      headers: { 'User-Agent': FB_BOT_UA },
+      redirect: 'follow',
+      signal: AbortSignal.timeout(7000),
+    });
+    if (!imgRes.ok) return false;
+
+    const contentType = (imgRes.headers.get('content-type') || 'image/jpeg').split(';')[0].trim().toLowerCase();
+    const buf = await imgRes.arrayBuffer();
+    const bytes = new Uint8Array(buf);
+    if (!isLikelyImageBytes(bytes, contentType)) return false;
+
+    await env.R2_BUCKET.put(`thumbnails/${cleanId}.jpg`, buf, {
+      httpMetadata: {
+        contentType: contentType.startsWith('image/') ? contentType : 'image/jpeg',
+        cacheControl: 'public, max-age=31536000, immutable',
+      },
+    });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function extractVideoIdFromUrlOrHtml(candidates: string[], html: string = ''): string {
+  for (const raw of candidates) {
+    if (!raw) continue;
+    const urlsToInspect = [raw];
+    if (raw.includes('next=')) {
+      try {
+        const nextParam = new URL(raw, 'https://www.facebook.com').searchParams.get('next');
+        if (nextParam) {
+          urlsToInspect.unshift(decodeURIComponent(nextParam));
+        }
+      } catch {}
+    }
+
+    for (const s of urlsToInspect) {
+      const reelMatch = s.match(/\/reels?\/(\d{8,25})/);
+      if (reelMatch) return reelMatch[1];
+
+      const videosMatch = s.match(/\/videos\/(?:[^/?#]+\/)?(\d{8,25})/);
+      if (videosMatch) return videosMatch[1];
+
+      const watchMatch = s.match(/[?&]v=(\d{8,25})/);
+      if (watchMatch) return watchMatch[1];
+
+      const storyMatch = s.match(/[?&](?:story_fbid|fbid)=(\d{8,25})/);
+      if (storyMatch) return storyMatch[1];
+    }
+  }
+
+  if (html) {
+    const jsonVideoId = html.match(/"video_id":"(\d{10,25})"/)?.[1];
+    if (jsonVideoId) return jsonVideoId;
+    const htmlReel = html.match(/https?:\/\/(?:www\.|m\.)?facebook\.com\/reel\/(\d{10,25})/)?.[1];
+    if (htmlReel) return htmlReel;
+    const htmlVideos = html.match(/https?:\/\/(?:www\.|m\.)?facebook\.com\/[^/"'\s]+\/videos\/(?:[^/"'\s]+\/)?(\d{10,25})/)?.[1];
+    if (htmlVideos) return htmlVideos;
+  }
+
+  return '';
+}
+
+async function fetchHtmlWithUa(targetUrl: string, ua: string, timeoutMs: number = 8000) {
+  let finalUrl = targetUrl;
+  let html = '';
+  let status = 0;
+  try {
+    const res = await fetch(targetUrl, {
+      headers: { 'User-Agent': ua },
+      redirect: 'follow',
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+    status = res.status;
+    finalUrl = res.url || targetUrl;
+    if (res.ok) {
+      html = await res.text();
+    }
+  } catch {}
+
+  return {
+    status,
+    finalUrl,
+    html,
+    ogUrl: extractMetaContent(html, 'og:url'),
+    canonicalLink: extractCanonicalLink(html),
+    ogTitle: extractMetaContent(html, 'og:title'),
+    ogDesc: extractMetaContent(html, 'og:description') || extractMetaContent(html, 'description'),
+    ogImage: extractMetaContent(html, 'og:image') || extractMetaContent(html, 'twitter:image'),
+    ogType: extractMetaContent(html, 'og:type'),
+  };
+}
+
+/**
+ * Giải mã mọi loại link Facebook sao chép trên điện thoại/máy tính (/share/v/..., /share/r/..., fb.watch/..., /videos/...)
+ * hoạt động bền bỉ ngay trên Cloudflare Workers (ASN 13335):
+ * - Tầng 1: Thử Discordbot/TelegramBot trên cả www & m.facebook.com (Meta cho phép crawler đám mây bên thứ 3 đọc /share/v/).
+ * - Tầng 2: Nếu /share/ bị chuyển qua /login, dùng m.facebook.com + curl để bóc ID thật trong tham số ?next=%2Freel%2F{id}.
+ * - Tầng 3: Khi đã có videoId, tự động gọi /watch/?v={videoId} với FB_BOT_UA để lấy trọn bộ caption, tên kênh & og:image lưu vào R2.
+ */
+export async function resolveFacebookVideoUrlAsync(inputUrl: string): Promise<{
+  resStatus: number;
+  canonicalUrl: string;
+  videoId: string;
+  isReel: boolean;
+  ogTitle: string;
+  ogDesc: string;
+  ogImage: string;
+  ogType: string;
+  ogUrl: string;
+  finalUrl: string;
+  html: string;
+}> {
+  const trimmed = inputUrl.trim();
+  if (!trimmed.includes('facebook.com') && !trimmed.includes('fb.watch')) {
+    return {
+      resStatus: 200,
+      canonicalUrl: trimmed,
+      videoId: '',
+      isReel: false,
+      ogTitle: '',
+      ogDesc: '',
+      ogImage: '',
+      ogType: '',
+      ogUrl: '',
+      finalUrl: trimmed,
+      html: '',
+    };
+  }
+
+  const isShareOrShort = trimmed.includes('/share/') || trimmed.includes('fb.watch');
+  const mobileUrl = trimmed.replace('://www.facebook.com/', '://m.facebook.com/');
+
+  // Tầng 1: Với link /share/ ưu tiên dùng Discordbot / TelegramBot (không bị Meta chặn ASN spoofing như facebookexternalhit trên /share/)
+  let attempt = await fetchHtmlWithUa(trimmed, isShareOrShort ? DISCORD_BOT_UA : FB_BOT_UA);
+  let videoId = extractVideoIdFromUrlOrHtml(
+    [trimmed, attempt.ogUrl, attempt.canonicalLink, attempt.finalUrl],
+    attempt.html
+  );
+
+  if (!videoId && isShareOrShort) {
+    // Tầng 2A: Thử m.facebook.com với TelegramBot
+    const mobAttempt = await fetchHtmlWithUa(mobileUrl, TELEGRAM_BOT_UA, 7000);
+    videoId = extractVideoIdFromUrlOrHtml(
+      [mobAttempt.ogUrl, mobAttempt.canonicalLink, mobAttempt.finalUrl],
+      mobAttempt.html
+    );
+    if (mobAttempt.ogImage && !attempt.ogImage) attempt = mobAttempt;
+
+    // Tầng 2B: Thử m.facebook.com với curl (m.facebook.com giải mã /share/v/ thành /login/?next=%2Freel%2F{id})
+    if (!videoId) {
+      const curlAttempt = await fetchHtmlWithUa(mobileUrl, CURL_UA, 7000);
+      videoId = extractVideoIdFromUrlOrHtml(
+        [curlAttempt.finalUrl, curlAttempt.ogUrl, curlAttempt.canonicalLink],
+        curlAttempt.html
+      );
+    }
+
+    // Tầng 2C: Dự phòng FB_BOT_UA trên mobileUrl
+    if (!videoId) {
+      const fbMobAttempt = await fetchHtmlWithUa(mobileUrl, FB_BOT_UA, 7000);
+      videoId = extractVideoIdFromUrlOrHtml(
+        [fbMobAttempt.finalUrl, fbMobAttempt.ogUrl, fbMobAttempt.canonicalLink],
+        fbMobAttempt.html
+      );
+      if (fbMobAttempt.ogImage && !attempt.ogImage) attempt = fbMobAttempt;
+    }
+  }
+
+  // Tầng 3: Khi đã bóc được videoId nhưng trang gốc (/Page/videos/ID hoặc /share/) chưa nhả og:image / og:title trên Cloudflare IP,
+  // truy vấn thẳng endpoint chuẩn /watch/?v={videoId} (đã xác minh hoạt động 100% trên Cloudflare Workers!)
+  if (videoId && (!attempt.ogImage || !attempt.ogTitle)) {
+    const watchHydrate = await fetchHtmlWithUa(`https://www.facebook.com/watch/?v=${videoId}`, FB_BOT_UA, 8000);
+    if (watchHydrate.ogImage || watchHydrate.ogTitle) {
+      attempt = {
+        ...attempt,
+        status: watchHydrate.status || attempt.status,
+        ogUrl: watchHydrate.ogUrl || attempt.ogUrl,
+        ogTitle: watchHydrate.ogTitle || attempt.ogTitle,
+        ogDesc: watchHydrate.ogDesc || attempt.ogDesc,
+        ogImage: watchHydrate.ogImage || attempt.ogImage,
+        ogType: watchHydrate.ogType || attempt.ogType,
+        html: watchHydrate.html || attempt.html,
+      };
+    } else {
+      const discordHydrate = await fetchHtmlWithUa(`https://www.facebook.com/watch/?v=${videoId}`, DISCORD_BOT_UA, 8000);
+      if (discordHydrate.ogImage || discordHydrate.ogTitle) {
+        attempt = {
+          ...attempt,
+          status: discordHydrate.status || attempt.status,
+          ogUrl: discordHydrate.ogUrl || attempt.ogUrl,
+          ogTitle: discordHydrate.ogTitle || attempt.ogTitle,
+          ogDesc: discordHydrate.ogDesc || attempt.ogDesc,
+          ogImage: discordHydrate.ogImage || attempt.ogImage,
+          ogType: discordHydrate.ogType || attempt.ogType,
+          html: discordHydrate.html || attempt.html,
+        };
+      }
+    }
+  }
+
+  const explicitReel = trimmed.includes('/share/r/') || trimmed.includes('/reel/') || trimmed.includes('/reels/');
+  const explicitWatchVideo =
+    trimmed.includes('/share/v/') ||
+    trimmed.includes('/watch') ||
+    trimmed.includes('/videos/') ||
+    attempt.ogUrl.includes('/videos/');
+  const isReel = explicitReel || (!explicitWatchVideo && attempt.finalUrl.includes('/reel/'));
+
+  const canonicalUrl = videoId
+    ? isReel
+      ? `https://www.facebook.com/reel/${videoId}/`
+      : `https://www.facebook.com/watch/?v=${videoId}`
+    : (attempt.ogUrl || attempt.canonicalLink || attempt.finalUrl || trimmed).split('#')[0];
+
+  if (videoId && attempt.ogImage) {
+    await cacheFacebookThumbnailInR2(videoId, attempt.ogImage);
+  }
+
+  return {
+    resStatus: attempt.status,
+    canonicalUrl,
+    videoId,
+    isReel,
+    ogTitle: attempt.ogTitle,
+    ogDesc: attempt.ogDesc,
+    ogImage: attempt.ogImage,
+    ogType: attempt.ogType,
+    ogUrl: attempt.ogUrl,
+    finalUrl: attempt.finalUrl,
+    html: attempt.html,
+  };
+}

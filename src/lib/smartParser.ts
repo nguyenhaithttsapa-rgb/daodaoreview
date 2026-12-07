@@ -73,7 +73,9 @@ export function parseBatchReels(rawInput: string): ExtractedReel[] {
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
-    const urlMatch = line.match(/(https?:\/\/(?:www\.)?(?:facebook\.com\/(?:reel|reels|watch)\/[^\s]+|fb\.watch\/[^\s]+|youtube\.com\/[^\s]+|youtu\.be\/[^\s]+))/i);
+    const urlMatch = line.match(
+      /(https?:\/\/(?:(?:www|m|web)\.)?(?:facebook\.com\/(?:share\/[^\s]+|reel\/[^\s]+|reels\/[^\s]+|watch\/?[^\s]*|permalink\.php[^\s]*|story\.php[^\s]*|[^/\s]+\/videos\/[^\s]+)|fb\.watch\/[^\s]+|youtube\.com\/[^\s]+|youtu\.be\/[^\s]+))/i
+    );
 
     if (urlMatch) {
       const url = urlMatch[1];

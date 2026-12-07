@@ -5,6 +5,7 @@ import { parseBatchReels } from '@/lib/smartParser';
 import { parseVideoUrl, slugify } from '@/lib/parser';
 import { Series, Episode } from '@/types/video';
 import { isReelEmbeddable } from '@/lib/videoChecker';
+import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 
 export async function POST(req: Request) {
@@ -32,13 +33,21 @@ export async function POST(req: Request) {
     let blockedCount = 0;
 
     for (const item of extractedList) {
-      const canEmbed = await isReelEmbeddable(item.originalUrl);
+      let canonicalItemUrl = item.originalUrl.trim();
+      if (canonicalItemUrl.includes('/share/') || canonicalItemUrl.includes('fb.watch')) {
+        const resolved = await resolveFacebookVideoUrlAsync(canonicalItemUrl);
+        if (resolved.canonicalUrl) {
+          canonicalItemUrl = resolved.canonicalUrl;
+        }
+      }
+
+      const canEmbed = await isReelEmbeddable(canonicalItemUrl);
       if (!canEmbed) {
         blockedCount++;
         continue;
       }
 
-      const parsedVideo = parseVideoUrl(item.originalUrl);
+      const parsedVideo = parseVideoUrl(canonicalItemUrl);
       let matchedSeries = currentSeriesList.find((s) => {
         const sClean = s.title.toLowerCase().trim();
         const itemClean = item.seriesTitle.toLowerCase().trim();
@@ -51,7 +60,7 @@ export async function POST(req: Request) {
           slug: slugify(item.seriesTitle) + '-' + Math.floor(Math.random() * 1000),
           title: item.seriesTitle,
           description: `Tổng hợp trọn bộ các tập ${item.seriesTitle} review hoạt hình 3D tu tiên mới nhất.`,
-          thumbnail: getSafeThumbnail(item.originalUrl, item.seriesTitle),
+          thumbnail: getSafeThumbnail(canonicalItemUrl, item.seriesTitle),
           channelName: channelName || 'Đại Đạo Review',
           categories: ['Tu Tiên', 'Huyền Huyễn', 'Reels'],
           totalEpisodes: 0,
@@ -66,7 +75,7 @@ export async function POST(req: Request) {
       }
 
       const existingEp = (matchedSeries.episodes || []).find(
-        (ep) => ep.partNumber === item.partNumber || ep.originalUrl === item.originalUrl
+        (ep) => ep.partNumber === item.partNumber || ep.originalUrl === canonicalItemUrl
       );
 
       if (!existingEp) {
@@ -83,7 +92,7 @@ export async function POST(req: Request) {
                 .trim()
                 .slice(0, 80)
             : matchedSeries.title,
-          originalUrl: item.originalUrl,
+          originalUrl: canonicalItemUrl,
           embedUrl: parsedVideo.embedUrl,
           platform: parsedVideo.platform,
           aspectRatio: parsedVideo.aspectRatio,

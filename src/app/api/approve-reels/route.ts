@@ -42,7 +42,7 @@ export async function POST(req: Request) {
         description:
           item.description || `Tổng hợp trọn bộ review phim tóm tắt ${title} full thuyết minh mới nhất.`,
         thumbnail: posterImg,
-        channelName: effectiveChannelName,
+        channelName: item.channelName?.trim() || effectiveChannelName,
         categories: [cat, 'Hoạt Hình 3D', 'Reels'],
         totalEpisodes: 1,
         featured: false,
