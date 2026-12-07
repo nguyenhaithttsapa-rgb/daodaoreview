@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21371836_86466560",
+    "slug": "phim-top-viet-kenh-giai-tri-hang-dau-luon-cap-nhap-nhung-bo-phim-hay-n-6560",
+    "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:07)",
+    "description": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng,...",
+    "thumbnail": "/api/thumbnail/2137183686466560",
+    "coverImage": "/api/thumbnail/2137183686466560",
+    "channelName": "Những bộ phim hài hước vui nhộn",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-21371836_86466560",
+        "seriesId": "series-long-21371836_86466560",
+        "partNumber": 1,
+        "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2137183686466560",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2137183686466560&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:07",
+        "thumbnail": "/api/thumbnail/2137183686466560",
+        "viewsCount": 45231,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-18372998_73898009",
     "slug": "meomeo-audio-full-vo-tinh-to-tinh-voi-anh-de-sieu-noi-tieng-follow-ken-8009",
     "title": "[MEOMEO AUDIO - FULL] Vô Tình Tỏ Tính Với Ảnh Đế Siêu Nổi Tiếng Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 34:18)",
