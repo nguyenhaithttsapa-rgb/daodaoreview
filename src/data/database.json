@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18372998_73898009",
+    "slug": "meomeo-audio-full-vo-tinh-to-tinh-voi-anh-de-sieu-noi-tieng-follow-ken-8009",
+    "title": "[MEOMEO AUDIO - FULL] Vô Tình Tỏ Tính Với Ảnh Đế Siêu Nổi Tiếng Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 34:18)",
+    "description": "[MEOMEO AUDIO - FULL] Vô Tình Tỏ Tính Với Ảnh Đế Siêu Nổi Tiếng Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! ...",
+    "thumbnail": "/api/thumbnail/1837299873898009",
+    "coverImage": "/api/thumbnail/1837299873898009",
+    "channelName": "MeoMeo Audio",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-18372998_73898009",
+        "seriesId": "series-long-18372998_73898009",
+        "partNumber": 1,
+        "title": "[MEOMEO AUDIO - FULL] Vô Tình Tỏ Tính Với Ảnh Đế Siêu Nổi Tiếng Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! Cảm ơn bạn đã đồng hành cùng MeoMeo Audio ! | MeoMeo thích nghe truyện (Full Trọn Bộ 34:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1837299873898009",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1837299873898009&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "34:18",
+        "thumbnail": "/api/thumbnail/1837299873898009",
+        "viewsCount": 47000,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-24815432_39044642",
     "slug": "full-phim-hay-tron-bo-nguoi-thua-ke-phim-thuyet-minh-moi-nhat-phim-ai--4642",
     "title": "Full: Phim hay trọn bộ Người thừa kế , phim thuyết minh mới nhất, phim AI | Linh Linh (Full Trọn Bộ 1:59:12)",
