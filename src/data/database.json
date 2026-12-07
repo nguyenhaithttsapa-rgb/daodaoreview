@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-16613999_82380584",
+    "slug": "phim-moi-2026-lat-do-vuong-quyen-tap-11-sieu-pham-phim-co-trang-trung--0584",
+    "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 11 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Mua 1 thùng giấy tặng bình giữ nhiệt | Rạp Phim Trong Mơ (Full Trọn Bộ 2:06:31)",
+    "description": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 11 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Mua 1 thùng giấy tặng bình giữ nhiệt",
+    "thumbnail": "/api/thumbnail/1661399982380584",
+    "coverImage": "/api/thumbnail/1661399982380584",
+    "channelName": "Nghiện Phim Trung - Cổ Trang",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-16613999_82380584",
+        "seriesId": "series-long-16613999_82380584",
+        "partNumber": 1,
+        "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 11 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Mua 1 thùng giấy tặng bình giữ nhiệt | Rạp Phim Trong Mơ (Full Trọn Bộ 2:06:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1661399982380584",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1661399982380584&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:31",
+        "thumbnail": "/api/thumbnail/1661399982380584",
+        "viewsCount": 46398,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-10849425_37798537",
+        "seriesId": "series-long-16613999_82380584",
+        "partNumber": 2,
+        "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 11 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Cushion phấn nước che khuyết điểm | Cùng bạn nghiền phim Trung (Full Trọn Bộ 2:06:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1084942537798537",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1084942537798537&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:31",
+        "thumbnail": "/api/thumbnail/1084942537798537",
+        "viewsCount": 41775,
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "series-long-23833727_02067216",
     "slug": "lua-tinh-ngot-ngao-tap-9-phim-bo-ngon-tinh-trung-quoc-hay-nhat-2026-lo-7216",
     "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm túi xách tote | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
@@ -16216,14 +16267,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-07",
     "episodes": [
+      {
+        "id": "ep-long-16613999_82380584",
+        "seriesId": "series-long-10849425_37798537",
+        "partNumber": 1,
+        "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 11 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Mua 1 thùng giấy tặng bình giữ nhiệt | Rạp Phim Trong Mơ (Full Trọn Bộ 2:06:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1661399982380584",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1661399982380584&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:31",
+        "thumbnail": "/api/thumbnail/1661399982380584",
+        "viewsCount": 46398,
+        "publishedAt": "2026-12-07"
+      },
       {
         "id": "ep-long-10849425_37798537",
         "seriesId": "series-long-10849425_37798537",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 11 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Cushion phấn nước che khuyết điểm | Cùng bạn nghiền phim Trung (Full Trọn Bộ 2:06:31)",
         "originalUrl": "https://www.facebook.com/watch/?v=1084942537798537",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1084942537798537&show_text=0&autoplay=0",
