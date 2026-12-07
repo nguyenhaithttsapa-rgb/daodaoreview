@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21407830_96791866",
+    "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-1866",
+    "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Xuyên Không Thành Tạp Dịch Linh Kiếm Môn, Nhờ Hệ Thống Đoạt Cơ Duyên Lên Phó Chưởng Môn | Hồng Trần Ký (Full Trọn Bộ 2:02:12)",
+    "description": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Xuyên Không Thành Tạp Dịch Linh Kiếm Môn,...",
+    "thumbnail": "/api/thumbnail/2140783096791866",
+    "coverImage": "/api/thumbnail/2140783096791866",
+    "channelName": "Phim Hay Cho Mọi Nhà",
+    "genres": [
+      "Trọn Bộ Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-21407830_96791866",
+        "seriesId": "series-long-21407830_96791866",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: Xuyên Không Thành Tạp Dịch Linh Kiếm Môn, Nhờ Hệ Thống Đoạt Cơ Duyên Lên Phó Chưởng Môn | Hồng Trần Ký (Full Trọn Bộ 2:02:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2140783096791866",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2140783096791866&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:12",
+        "thumbnail": "/api/thumbnail/2140783096791866",
+        "viewsCount": 45937,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-16706042_80354631",
     "slug": "review-phim-tron-bo-full-phim-moi-nguoi-khong-ngo-nguoi-phu-nu-an-mac--4631",
     "title": "Review phim trọn bộ (full phim) - Mọi người không ngờ người phụ nữ ăn mặc xuề xòa lại là phú bà giàu có ©️ Nội dung được sản xuất bởi Vita Media | Vita Media Review Phim Hay (Full Trọn Bộ 1:01:12)",
