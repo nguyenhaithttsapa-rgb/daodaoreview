@@ -377,3 +377,43 @@ export async function adminCleanCatalogAsync() {
     emptySeriesRemoved,
   };
 }
+
+export interface AdminSeedChannel {
+  name: string;
+  directUrl: string;
+  category: string;
+  addedAt: string;
+}
+
+/**
+ * Tự động ghi nhận kênh nguồn của các phim Admin duyệt lên R2 (`data/admin-channels.json`)
+ * để bot cào nhẹ (`crawl_new_episodes_existing.mjs`) tự động quét thêm các tập/phim dài >= 30 phút cùng kênh.
+ */
+export async function adminRegisterChannelAsync(channel: {
+  name: string;
+  directUrl?: string;
+  category?: string;
+}): Promise<boolean> {
+  const cleanUrl = (channel.directUrl || '').trim();
+  const cleanName = (channel.name || '').trim();
+  if (!cleanUrl || !cleanUrl.includes('facebook.com')) return false;
+  if (cleanUrl.includes('61590438917651') || /khu trú ẩn 2am/i.test(cleanName)) return false;
+
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (!R2_BUCKET) return false;
+
+  const existing = await readR2Json<AdminSeedChannel[]>(R2_BUCKET, 'data/admin-channels.json', []);
+  const normKey = cleanUrl.toLowerCase().replace(/\/$/, '');
+  const alreadyExists = existing.some((c) => c.directUrl.toLowerCase().replace(/\/$/, '') === normKey);
+  if (alreadyExists) return false;
+
+  existing.unshift({
+    name: cleanName || 'Kênh Phim Chọn Lọc',
+    directUrl: cleanUrl,
+    category: channel.category || 'Phim Ngắn',
+    addedAt: new Date().toISOString(),
+  });
+
+  await writeR2Json(R2_BUCKET, 'data/admin-channels.json', existing);
+  return true;
+}

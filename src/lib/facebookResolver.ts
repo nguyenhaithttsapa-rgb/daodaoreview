@@ -156,6 +156,50 @@ async function fetchHtmlWithUa(targetUrl: string, ua: string, timeoutMs: number 
   };
 }
 
+export function extractFacebookChannelInfo(ogUrl: string, ogTitle: string, extraUrls: string[] = []): {
+  channelDirectUrl: string;
+  detectedChannelName: string;
+} {
+  let channelDirectUrl = '';
+  for (const candidate of [ogUrl, ...extraUrls]) {
+    if (!candidate) continue;
+    const pageMatch = candidate.match(/facebook\.com\/([^/?#]+)\/videos\//i);
+    if (pageMatch && pageMatch[1]) {
+      const slugOrId = pageMatch[1].trim();
+      if (!/^(watch|reel|reels|share|login|permalink\.php|story\.php|profile\.php)$/i.test(slugOrId)) {
+        // Cấm vĩnh viễn fanpage Khu Trú Ẩn 2AM (61590438917651) theo quy tắc dự án
+        if (slugOrId === '61590438917651') break;
+        channelDirectUrl = /^\d+$/.test(slugOrId)
+          ? `https://www.facebook.com/profile.php?id=${slugOrId}&sk=videos`
+          : `https://www.facebook.com/${slugOrId}/videos`;
+        break;
+      }
+    }
+    const profileIdMatch = candidate.match(/profile\.php\?id=(\d{8,25})/i);
+    if (profileIdMatch && profileIdMatch[1] && profileIdMatch[1] !== '61590438917651') {
+      channelDirectUrl = `https://www.facebook.com/profile.php?id=${profileIdMatch[1]}&sk=videos`;
+      break;
+    }
+  }
+
+  let detectedChannelName = '';
+  if (ogTitle) {
+    const pipeParts = ogTitle.split('|').map((p) => p.trim()).filter(Boolean);
+    if (pipeParts.length >= 2) {
+      const tail = pipeParts[pipeParts.length - 1].replace(/\s+/g, ' ').trim();
+      if (
+        tail.length >= 2 &&
+        tail.length <= 60 &&
+        !/^(facebook|facebook watch|reels|video|khu trú ẩn 2am)$/i.test(tail)
+      ) {
+        detectedChannelName = tail;
+      }
+    }
+  }
+
+  return { channelDirectUrl, detectedChannelName };
+}
+
 /**
  * Giải mã mọi loại link Facebook sao chép trên điện thoại/máy tính (/share/v/..., /share/r/..., fb.watch/..., /videos/...)
  * hoạt động bền bỉ ngay trên Cloudflare Workers (ASN 13335):
@@ -175,6 +219,8 @@ export async function resolveFacebookVideoUrlAsync(inputUrl: string): Promise<{
   ogUrl: string;
   finalUrl: string;
   html: string;
+  channelDirectUrl: string;
+  detectedChannelName: string;
 }> {
   const trimmed = inputUrl.trim();
   if (!trimmed.includes('facebook.com') && !trimmed.includes('fb.watch')) {
@@ -190,6 +236,8 @@ export async function resolveFacebookVideoUrlAsync(inputUrl: string): Promise<{
       ogUrl: '',
       finalUrl: trimmed,
       html: '',
+      channelDirectUrl: '',
+      detectedChannelName: '',
     };
   }
 
@@ -282,6 +330,12 @@ export async function resolveFacebookVideoUrlAsync(inputUrl: string): Promise<{
     await cacheFacebookThumbnailInR2(videoId, attempt.ogImage);
   }
 
+  const { channelDirectUrl, detectedChannelName } = extractFacebookChannelInfo(
+    attempt.ogUrl,
+    attempt.ogTitle,
+    [attempt.canonicalLink, attempt.finalUrl, trimmed]
+  );
+
   return {
     resStatus: attempt.status,
     canonicalUrl,
@@ -294,5 +348,7 @@ export async function resolveFacebookVideoUrlAsync(inputUrl: string): Promise<{
     ogUrl: attempt.ogUrl,
     finalUrl: attempt.finalUrl,
     html: attempt.html,
+    channelDirectUrl,
+    detectedChannelName,
   };
 }

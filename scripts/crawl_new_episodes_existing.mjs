@@ -8,8 +8,12 @@ const DB_PATH = path.resolve('src/data/database.json');
 const THUMBNAILS_DIR = path.resolve('public/thumbnails');
 const HISTORY_PATH = path.resolve('src/data/channel_crawl_history.json');
 const BATCHES_PATH = path.resolve('src/data/all_channel_batches.json');
+const ADMIN_CHANNELS_PATH = path.resolve('src/data/admin_seed_channels.json');
 const DEEP_CURSOR_PATH = path.resolve('src/data/deep_crawl_cursor.json');
 const UPDATE_CURSOR_PATH = path.resolve('src/data/existing_update_cursor.json');
+const ADMIN_ONLY_MODE = process.argv.includes('--admin-only');
+const CF_ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '48777b1a8744f7681cd7e137985d181e';
+const CF_R2_BUCKET = process.env.CLOUDFLARE_R2_BUCKET || 'daodaoreview';
 const LOG_DIR = path.resolve('logs');
 const LOG_PATH = path.join(LOG_DIR, 'existing_update.log');
 
@@ -404,6 +408,22 @@ function buildExistingTargets() {
     ])
   });
 
+  // Nạp các kênh ưu tiên từ danh sách phim người dùng tự duyệt trên trang /admin
+  const adminChannels = loadLocalAdminChannels();
+  for (const ac of adminChannels) {
+    if (!ac?.directUrl || ac.directUrl.includes('61590438917651')) continue;
+    const chName = (ac.name || 'Kênh Chọn Lọc').trim();
+    pageStats.set(chName, {
+      name: chName,
+      cleanQueryName: chName.replace(/\s*#\d+(\.\d+)?$/, '').trim(),
+      directUrl: ac.directUrl,
+      category: ac.category || 'Phim Ngắn',
+      count: 25,
+      isAdminSeed: true,
+      seriesNames: new Set()
+    });
+  }
+
   for (const s of db) {
     let realPage = '';
     const m = (s.title || '').match(/\|\s*([^|(]+?)\s*\(Full Trọn Bộ/i);
@@ -465,6 +485,7 @@ function buildExistingTargets() {
   }
 
   const sortedTargets = Array.from(pageStats.values()).sort((a, b) => {
+    if (Boolean(b.isAdminSeed) !== Boolean(a.isAdminSeed)) return b.isAdminSeed ? 1 : -1;
     if (b.seriesNames.size !== a.seriesNames.size) return b.seriesNames.size - a.seriesNames.size;
     return b.count - a.count;
   });
@@ -575,11 +596,11 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
   const db = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
   const existingVids = new Set();
   for (const s of db) {
-    const mId = (s.id || '').replace('series-long-', '').replace(/_/g, '');
+    const mId = (s.id || '').replace(/^series-(?:long|2am)-/, '').replace(/_/g, '');
     if (mId) existingVids.add(mId);
     if (s.episodes) {
       for (const ep of s.episodes) {
-        const m = ep.originalUrl && ep.originalUrl.match(/v=(\d+)/);
+        const m = ep.originalUrl && ep.originalUrl.match(/(?:v=|reel\/|videos\/)(\d+)/);
         if (m) existingVids.add(m[1]);
       }
     }
@@ -949,10 +970,128 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
   return stats;
 }
 
+function loadLocalAdminChannels() {
+  if (!fs.existsSync(ADMIN_CHANNELS_PATH)) return [];
+  try {
+    const parsed = JSON.parse(fs.readFileSync(ADMIN_CHANNELS_PATH, 'utf8'));
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+async function syncAdminChannelsWithR2() {
+  const localList = loadLocalAdminChannels();
+  const token = process.env.CLOUDFLARE_API_TOKEN;
+  if (!token) return localList;
+
+  const r2Url = `https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/r2/buckets/${CF_R2_BUCKET}/objects/data/admin-channels.json`;
+  try {
+    const res = await fetch(r2Url, {
+      headers: { Authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(12000),
+    });
+    if (res.ok) {
+      const remoteList = await res.json();
+      if (Array.isArray(remoteList)) {
+        const seen = new Set(localList.map((c) => (c.directUrl || '').toLowerCase().replace(/\/$/, '')));
+        let added = 0;
+        for (const rc of remoteList) {
+          if (!rc?.directUrl || rc.directUrl.includes('61590438917651')) continue;
+          const norm = rc.directUrl.toLowerCase().replace(/\/$/, '');
+          if (!seen.has(norm)) {
+            seen.add(norm);
+            localList.unshift(rc);
+            added++;
+          }
+        }
+        if (added > 0) {
+          safeWriteJson(ADMIN_CHANNELS_PATH, localList);
+          log(`🌟 [ADMIN CHANNELS] Đồng bộ ${added} kênh nguồn mới từ Cloudflare R2 về danh sách cào nhẹ!`);
+        }
+        return localList;
+      }
+    } else if (res.status === 404 && localList.length > 0) {
+      // Khởi tạo file data/admin-channels.json lần đầu lên R2 từ danh sách sẵn có
+      await fetch(r2Url, {
+        method: 'PUT',
+        headers: {
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/json; charset=utf-8',
+        },
+        body: JSON.stringify(localList),
+        signal: AbortSignal.timeout(12000),
+      });
+      log(`☁️ [ADMIN CHANNELS] Đã khởi tạo ${localList.length} kênh chọn lọc lên Cloudflare R2!`);
+    }
+  } catch {}
+
+  return localList;
+}
+
+async function crawlDueAdminChannels(browser, forceAll = false) {
+  const adminChannels = await syncAdminChannelsWithR2();
+  if (!adminChannels.length) return;
+
+  const TWO_HOURS_MS = 2 * 60 * 60 * 1000;
+  let updatedTimestamp = false;
+
+  for (let i = 0; i < adminChannels.length; i++) {
+    const ch = adminChannels[i];
+    if (!ch?.directUrl || ch.directUrl.includes('61590438917651')) continue;
+    const lastMs = ch.lastLightCrawledAt ? new Date(ch.lastLightCrawledAt).getTime() : 0;
+    const isDue = forceAll || !lastMs || Date.now() - lastMs >= TWO_HOURS_MS;
+    if (!isDue) continue;
+
+    const cleanName = (ch.name || 'Kênh Chọn Lọc').trim();
+    log(`🎯 [ƯU TIÊN CÀO NHẸ KÊNH ADMIN ${i + 1}/${adminChannels.length}]: "${cleanName}" -> ${ch.directUrl}`);
+    try {
+      await processExistingTarget(
+        browser,
+        {
+          index: i,
+          name: cleanName,
+          cleanQueryName: cleanName.replace(/\s*#\d+(\.\d+)?$/, '').trim(),
+          directUrl: ch.directUrl,
+          category: ch.category || 'Phim Ngắn',
+          existingMoviesCount: 1,
+          seriesList: [],
+        },
+        i,
+        adminChannels.length
+      );
+      ch.lastLightCrawledAt = new Date().toISOString();
+      updatedTimestamp = true;
+    } catch (err) {
+      log(`⚠️ [ADMIN CHANNELS] Lỗi khi cào nhẹ "${cleanName}": ${err.message}`);
+    }
+  }
+
+  if (updatedTimestamp) {
+    safeWriteJson(ADMIN_CHANNELS_PATH, adminChannels);
+  }
+}
+
 async function main() {
   log(`\n================================================================================`);
   log(`🚀 KHỞI ĐỘNG BOT CÀO TẬP MỚI CHO CÁC TẬP PHIM & KÊNH ĐÃ CÓ SẴN TRONG CSDL`);
   log(`================================================================================\n`);
+
+  await syncAdminChannelsWithR2();
+
+  let browser = await chromium.launch({
+    headless: true,
+    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage', '--disable-gpu']
+  });
+
+  if (ADMIN_ONLY_MODE) {
+    await crawlDueAdminChannels(browser, true);
+    try { await browser.close(); } catch {}
+    log(`🎉 Hoàn tất quét nhẹ danh sách Kênh Admin ưu tiên!`);
+    return;
+  }
+
+  await crawlDueAdminChannels(browser, false);
 
   const targets = buildExistingTargets();
   log(`📋 Tổng số Kênh & Cụm Bộ Phim đã có sẵn cần quét tập mới: ${targets.length} mục tiêu.`);
@@ -962,15 +1101,12 @@ async function main() {
     cursor.currentTargetIndex = 0;
   }
 
-  let browser = await chromium.launch({
-    headless: true,
-    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage', '--disable-gpu']
-  });
-
   let consecutive = 0;
+  let loopTicks = 0;
   while (cursor.currentTargetIndex < targets.length) {
     const target = targets[cursor.currentTargetIndex];
     consecutive++;
+    loopTicks++;
 
     if (consecutive > 3 || !browser || !browser.isConnected()) {
       try { await browser.close(); } catch {}
@@ -979,6 +1115,11 @@ async function main() {
         args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage', '--disable-gpu', '--js-flags=--max-old-space-size=512']
       });
       consecutive = 1;
+    }
+
+    // Cứ mỗi 5 kênh định kỳ, tự động kiểm tra Cloudflare R2 xem Admin vừa duyệt thêm kênh mới nào không để cào nhẹ ngay
+    if (loopTicks % 5 === 0) {
+      await crawlDueAdminChannels(browser, false);
     }
 
     try {

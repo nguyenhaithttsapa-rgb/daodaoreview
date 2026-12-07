@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
-import { adminCreateSeriesAsync } from '@/lib/r2Admin';
+import { adminCreateSeriesAsync, adminRegisterChannelAsync } from '@/lib/r2Admin';
+import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { slugify } from '@/lib/parser';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
@@ -82,6 +83,28 @@ export async function POST(req: Request) {
       await adminCreateSeriesAsync(newFilm);
       db.unshift(newFilm);
       addedCount++;
+
+      // Tự động đưa kênh Facebook nguồn của phim vừa duyệt vào danh sách cào nhẹ trên R2
+      if (newFilm.episodes[0]?.platform === 'facebook') {
+        let chUrl = (item.channelUrl || '').trim();
+        let chName = newFilm.channelName;
+        if (!chUrl && item.url) {
+          try {
+            const resolved = await resolveFacebookVideoUrlAsync(item.url);
+            chUrl = resolved.channelDirectUrl;
+            if ((!chName || chName === 'Đại Đạo Review') && resolved.detectedChannelName) {
+              chName = resolved.detectedChannelName;
+            }
+          } catch {}
+        }
+        if (chUrl) {
+          await adminRegisterChannelAsync({
+            name: chName,
+            directUrl: chUrl,
+            category: cat,
+          }).catch(() => false);
+        }
+      }
     }
 
     return NextResponse.json({

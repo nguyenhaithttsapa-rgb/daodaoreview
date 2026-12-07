@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { adminAddEpisodeAsync, adminCreateSeriesAsync } from '@/lib/r2Admin';
+import { adminAddEpisodeAsync, adminCreateSeriesAsync, adminRegisterChannelAsync } from '@/lib/r2Admin';
 import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { parseBatchReels } from '@/lib/smartParser';
 import { parseVideoUrl, slugify } from '@/lib/parser';
@@ -34,11 +34,18 @@ export async function POST(req: Request) {
 
     for (const item of extractedList) {
       let canonicalItemUrl = item.originalUrl.trim();
-      if (canonicalItemUrl.includes('/share/') || canonicalItemUrl.includes('fb.watch')) {
-        const resolved = await resolveFacebookVideoUrlAsync(canonicalItemUrl);
-        if (resolved.canonicalUrl) {
-          canonicalItemUrl = resolved.canonicalUrl;
-        }
+      const resolvedMeta = (canonicalItemUrl.includes('facebook.com') || canonicalItemUrl.includes('fb.watch'))
+        ? await resolveFacebookVideoUrlAsync(canonicalItemUrl)
+        : null;
+      if (resolvedMeta?.canonicalUrl) {
+        canonicalItemUrl = resolvedMeta.canonicalUrl;
+      }
+      if (resolvedMeta?.channelDirectUrl) {
+        await adminRegisterChannelAsync({
+          name: channelName || resolvedMeta.detectedChannelName || 'Kênh Phim Chọn Lọc',
+          directUrl: resolvedMeta.channelDirectUrl,
+          category: 'Tu Tiên',
+        }).catch(() => false);
       }
 
       const canEmbed = await isReelEmbeddable(canonicalItemUrl);

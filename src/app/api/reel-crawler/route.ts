@@ -32,6 +32,7 @@ interface CrawledVideo {
   rawCaption: string;
   description?: string;
   detectedChannelName?: string;
+  channelUrl?: string;
   isReel: boolean;
   ogMeta?: {
     videoId?: string;
@@ -288,19 +289,7 @@ async function cacheThumbnailInR2(cleanId: string, imageUrl: string): Promise<bo
   }
 }
 
-async function resolveFacebookTarget(targetUrl: string): Promise<{
-  resStatus: number;
-  finalUrl: string;
-  html: string;
-  ogUrl: string;
-  canonicalUrl: string;
-  ogTitle: string;
-  ogDesc: string;
-  ogImage: string;
-  ogType: string;
-  videoId: string;
-  isReel: boolean;
-}> {
+async function resolveFacebookTarget(targetUrl: string) {
   return resolveFacebookVideoUrlAsync(targetUrl);
 }
 
@@ -356,7 +345,8 @@ async function crawlFacebookWithFetch(
           poster,
           rawCaption: parsedText.rawCaption,
           description: parsedText.description,
-          detectedChannelName: parsedText.detectedChannelName,
+          detectedChannelName: parsedText.detectedChannelName || meta.detectedChannelName,
+          channelUrl: meta.channelDirectUrl,
           isReel: meta.isReel,
           ogMeta: {
             videoId: meta.videoId,
@@ -699,6 +689,7 @@ export async function POST(req: Request) {
         category: cat,
         poster: posterImg,
         channelName: effectiveChannelName,
+        channelUrl: r.channelUrl || '',
         platform: 'facebook',
         aspectRatio: r.isReel ? '9:16' : '16:9',
         embedUrl: `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(r.url)}&show_text=0&autoplay=0`,
