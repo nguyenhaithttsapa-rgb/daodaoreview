@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-10758278_28589133",
+    "slug": "anh-em-ung-ho-1-click-lay-dong-luc-nhe-xuyen-khong-thanh-hoang-tu-phe--9133",
+    "title": " Anh em ủng hộ 1 click lấy động lực nhé XUYÊN KHÔNG THÀNH HOÀNG TỬ PHẾ VẬT SUỐT NGÀY NGỦ , TA CÓ HỆ THỐNG THẦN CẤP! TỪ PHẾ VẬT ĐẾN VÔ ĐỊCH | Nguyễn Thị (Full Trọn Bộ 3:20:12)",
+    "description": " Anh em ủng hộ 1 click lấy động lực nhé XUYÊN KHÔNG THÀNH HOÀNG TỬ PHẾ VẬT SUỐT NGÀY NGỦ , TA CÓ HỆ THỐNG THẦN CẤP! TỪ PHẾ VẬT ĐẾN VÔ ĐỊCH",
+    "thumbnail": "/api/thumbnail/1075827828589133",
+    "coverImage": "/api/thumbnail/1075827828589133",
+    "channelName": "Hồ Thị Kim",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-10758278_28589133",
+        "seriesId": "series-long-10758278_28589133",
+        "partNumber": 1,
+        "title": " Anh em ủng hộ 1 click lấy động lực nhé XUYÊN KHÔNG THÀNH HOÀNG TỬ PHẾ VẬT SUỐT NGÀY NGỦ , TA CÓ HỆ THỐNG THẦN CẤP! TỪ PHẾ VẬT ĐẾN VÔ ĐỊCH | Nguyễn Thị (Full Trọn Bộ 3:20:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1075827828589133",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1075827828589133&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:20:12",
+        "thumbnail": "/api/thumbnail/1075827828589133",
+        "viewsCount": 40760,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14010902_54813065",
+    "slug": "mua-1-2-xuyen-khong-vao-phe-vat-bi-tong-mon-phan-boi-ta-kich-hoat-he-t-3065",
+    "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
+    "description": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh",
+    "thumbnail": "/api/thumbnail/1401090254813065",
+    "coverImage": "/api/thumbnail/1401090254813065",
+    "channelName": "Hồ Thị Kim",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-14010902_54813065",
+        "seriesId": "series-long-14010902_54813065",
+        "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1401090254813065",
+        "viewsCount": 49857,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-17206798_39140319",
     "slug": "phan-17-nhat-kiem-truong-sinh-tu-ten-tap-dich-khong-linh-can-ta-co-tan-0319",
     "title": "Phần 17 | Nhất kiếm Trường Sinh: Từ Tên Tạp Dịch Không Linh Căn, Ta Có Tàn Kiếm Nghịch Chuyển Mệnh. | Tu Tiên Review (Full Trọn Bộ 2:39:21)",
