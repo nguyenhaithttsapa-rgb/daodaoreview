@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18976691_27542216",
+    "slug": "tron-bo-tuong-quan-cay-ruong-anh-dat-gaming-tv-1-full-tron-bo-2-23-43-2216",
+    "title": "Trọn Bộ Tướng Quân Cày Ruộng | Anh Đạt Gaming Tv 1 (Full Trọn Bộ 2:23:43)",
+    "description": "Trọn Bộ Tướng Quân Cày Ruộng",
+    "thumbnail": "/api/thumbnail/1897669127542216",
+    "coverImage": "/api/thumbnail/1897669127542216",
+    "channelName": "Anh Đạt Gaming Tv 1",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-18976691_27542216",
+        "seriesId": "series-long-18976691_27542216",
+        "partNumber": 1,
+        "title": "Trọn Bộ Tướng Quân Cày Ruộng | Anh Đạt Gaming Tv 1 (Full Trọn Bộ 2:23:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1897669127542216",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1897669127542216&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:23:43",
+        "thumbnail": "/api/thumbnail/1897669127542216",
+        "viewsCount": 18043,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-11555167_57061016",
     "slug": "communion-sunday-service-06-12-2026-cop-mckeown-temple-asokwa-kumasi-f-1016",
     "title": "COMMUNION SUNDAY SERVICE 06.12.2026 | COP McKeown Temple Asokwa Kumasi (Full Trọn Bộ 1:29:55)",
