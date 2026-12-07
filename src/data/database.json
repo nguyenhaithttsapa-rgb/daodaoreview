@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15996910_17981574",
+    "slug": "truyen-audio-thanh-mai-vua-tro-ve-anh-ay-da-vut-bo-toi-sang-mot-ben-fu-1574",
+    "title": "Truyện Audio: Thanh Mai Vừa Trở Về, Anh Ấy Đã Vứt Bỏ Tôi Sang Một Bên FULL Trọn Bộ | Thư Quán Audio (Full Trọn Bộ 32:36)",
+    "description": "Trong cuộc sống thành thị đầy ắp ồn ào, Thanh Mai trở về sau một thời gian dài vắng bóng, mang theo một tâm hồn đầy tổn thương. Cô gặp lại anh chàng từng yêu cô nhưng đã vứt bỏ cô sang một bên. Giờ đây, anh ấy đã có một người yêu mới và đang chuẩn bị cưới. Xung đột cốt truyện bắt đầu khi Thanh Mai quyết định mạo hiểm và quay lại cuộc sống của anh chàng, nhưng điều gì sẽ xảy ra khi cô tiếp tục nhúng tay vào cuộc sống của người đàn ông đã từng bỏ rơi cô? Khi cuộc sống của Thanh Mai và anh chàng ngày càng phức tạp, chúng ta sẽ chứng kiến một cuộc đấu trí đầy hấp dẫn và một kết thúc đầy bất ngờ. Quay trở lại với Truyện Audio: Thanh Mai Vừa Trở Về, Anh Ấy Đã Vứt Bỏ Tôi Sang Một Bên FULL Trọn Bộ, bạn sẽ được trải nghiệm một câu chuyện đầy đủ và thú vị trong thời gian ngắn. Cùng khám phá xem Thanh Mai và anh chàng sẽ đi đến đâu sau những biến chuyển đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/1599691017981574",
+    "coverImage": "/api/thumbnail/1599691017981574",
+    "channelName": "Thư Quán Audio",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-15996910_17981574",
+        "seriesId": "series-long-15996910_17981574",
+        "partNumber": 1,
+        "title": "Truyện Audio: Thanh Mai Vừa Trở Về, Anh Ấy Đã Vứt Bỏ Tôi Sang Một Bên FULL Trọn Bộ | Thư Quán Audio (Full Trọn Bộ 32:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1599691017981574",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1599691017981574&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "32:36",
+        "thumbnail": "/api/thumbnail/1599691017981574",
+        "viewsCount": 23000,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-99542559_6823630",
     "slug": "truyen-audio-vo-tinh-lot-mat-xanh-cua-thieu-gia-ac-ma-full-tron-bo-moc-3630",
     "title": "Truyện Audio: Vô Tình Lọt Mắt Xanh Của Thiếu Gia Ác Ma [Full trọn bộ] | Mộc Lan Audio (Full Trọn Bộ 40:28)",
