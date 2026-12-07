@@ -1,5 +1,84 @@
 [
   {
+    "id": "series-long-23833727_02067216",
+    "slug": "lua-tinh-ngot-ngao-tap-9-phim-bo-ngon-tinh-trung-quoc-hay-nhat-2026-lo-7216",
+    "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm túi xách tote | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
+    "description": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm túi xách tote",
+    "thumbnail": "/api/thumbnail/2383372702067216",
+    "coverImage": "/api/thumbnail/2383372702067216",
+    "channelName": "Mê Phim HH 3D Trung Quốc",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-11182273_23951771",
+        "seriesId": "series-long-23833727_02067216",
+        "partNumber": 1,
+        "title": "Lửa Tình Ngọt Ngào - Tập 1 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Quần Bom Thụng Hoa Nhí Chất Đũi Mềm Mại Thoải Mái Mát Mẻ | List phim hay cuối tuần (Full Trọn Bộ 1:22:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1118227323951771",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1118227323951771&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:57",
+        "thumbnail": "/api/thumbnail/1118227323951771",
+        "viewsCount": 23890,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-10487884_51549449",
+        "seriesId": "series-long-23833727_02067216",
+        "partNumber": 2,
+        "title": "Lửa Tình Ngọt Ngào - Tập 5 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Túi xách nữ đeo chéo đeo vai basic trẻ trung túi công sở da pu trơn kèm gấu BABUMAP | Phim Tình Cảm Hay (Full Trọn Bộ 1:22:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1048788451549449",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048788451549449&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:54",
+        "thumbnail": "/api/thumbnail/1048788451549449",
+        "viewsCount": 31679,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-23833727_02067216",
+        "seriesId": "series-long-23833727_02067216",
+        "partNumber": 3,
+        "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm túi xách tote | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2383372702067216",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2383372702067216&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:55",
+        "thumbnail": "/api/thumbnail/2383372702067216",
+        "viewsCount": 34066,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-16877087_89611425",
+        "seriesId": "series-long-23833727_02067216",
+        "partNumber": 4,
+        "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Kỷ tử đỏ Organic hữu cơ ONFOD câu kỉ tử Ninh Hạ kỳ tử pha trà giảm cân tẩm bổ đẹp da sáng mắt | Hội review phim Trung (Full Trọn Bộ 1:22:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1687708789611425",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1687708789611425&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:55",
+        "thumbnail": "/api/thumbnail/1687708789611425",
+        "viewsCount": 35494,
+        "publishedAt": "2026-11-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-11329576_53047903",
     "slug": "hon-gioi-chi-chu-ca-tong-mon-phat-dien-full-mua-1-5-hon-luc-thuc-tinh--7903",
     "title": " **HỒN GIỚI CHI CHỦ – CẢ TÔNG MÔN PHÁT ĐIÊN | FULL MÙA 1-5**  Hồn lực thức tỉnh, phong vân biến sắc! Khi cả tông môn không còn tu luyện theo lẽ thường, một hành trình nghịch thiên đầy biến số chính thức bắt đầu!  Những màn giao đấu mãn nhãn, tình tiết bất ngờ cùng thế giới tu tiên đầy huyền bí đang chờ đón các đạo hữu khám phá!  **Tên phim:** Hồn Giới Chi Chủ – Cả Tông Môn Phát Điên.  **Tổng hợp:** Trọn bộ từ mùa 1 đến mùa 5.  **Thể loại:** Tu tiên, tiên hiệp, huyền huyễn, hoạt hình 3D. ️ **Phiên bản:** Lồng tiếng Việt. ️ Các đạo hữu nhớ thả tim, chia sẻ và theo dõi **Vạn Giới Hoa Ngữ** để không bỏ lỡ những mùa tiếp theo nhé! | Vạn Giới Hoa Ngữ (Full Trọn Bộ 9:46:09)",
@@ -104120,9 +104199,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-11182273_23951771",
@@ -104153,9 +104232,23 @@
         "publishedAt": "2026-11-28"
       },
       {
-        "id": "ep-long-16877087_89611425",
+        "id": "ep-long-23833727_02067216",
         "seriesId": "series-long-10487884_51549449",
         "partNumber": 3,
+        "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm túi xách tote | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2383372702067216",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2383372702067216&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:55",
+        "thumbnail": "/api/thumbnail/2383372702067216",
+        "viewsCount": 34066,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-16877087_89611425",
+        "seriesId": "series-long-10487884_51549449",
+        "partNumber": 4,
         "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Kỷ tử đỏ Organic hữu cơ ONFOD câu kỉ tử Ninh Hạ kỳ tử pha trà giảm cân tẩm bổ đẹp da sáng mắt | Hội review phim Trung (Full Trọn Bộ 1:22:55)",
         "originalUrl": "https://www.facebook.com/watch/?v=1687708789611425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1687708789611425&show_text=0&autoplay=0",
@@ -197192,9 +197285,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-11182273_23951771",
@@ -197225,9 +197318,23 @@
         "publishedAt": "2026-11-28"
       },
       {
-        "id": "ep-long-16877087_89611425",
+        "id": "ep-long-23833727_02067216",
         "seriesId": "series-long-16877087_89611425",
         "partNumber": 3,
+        "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm túi xách tote | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2383372702067216",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2383372702067216&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:55",
+        "thumbnail": "/api/thumbnail/2383372702067216",
+        "viewsCount": 34066,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-16877087_89611425",
+        "seriesId": "series-long-16877087_89611425",
+        "partNumber": 4,
         "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Kỷ tử đỏ Organic hữu cơ ONFOD câu kỉ tử Ninh Hạ kỳ tử pha trà giảm cân tẩm bổ đẹp da sáng mắt | Hội review phim Trung (Full Trọn Bộ 1:22:55)",
         "originalUrl": "https://www.facebook.com/watch/?v=1687708789611425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1687708789611425&show_text=0&autoplay=0",
@@ -215543,9 +215650,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-11182273_23951771",
@@ -215576,9 +215683,23 @@
         "publishedAt": "2026-11-28"
       },
       {
-        "id": "ep-long-16877087_89611425",
+        "id": "ep-long-23833727_02067216",
         "seriesId": "series-long-11182273_23951771",
         "partNumber": 3,
+        "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm túi xách tote | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2383372702067216",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2383372702067216&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:55",
+        "thumbnail": "/api/thumbnail/2383372702067216",
+        "viewsCount": 34066,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-16877087_89611425",
+        "seriesId": "series-long-11182273_23951771",
+        "partNumber": 4,
         "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Kỷ tử đỏ Organic hữu cơ ONFOD câu kỉ tử Ninh Hạ kỳ tử pha trà giảm cân tẩm bổ đẹp da sáng mắt | Hội review phim Trung (Full Trọn Bộ 1:22:55)",
         "originalUrl": "https://www.facebook.com/watch/?v=1687708789611425",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1687708789611425&show_text=0&autoplay=0",
