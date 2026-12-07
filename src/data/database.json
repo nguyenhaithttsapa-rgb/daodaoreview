@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10703391_85819585",
+    "slug": "tap-cuoi-phim-hay-tron-bo-noi-lai-to-duyen-phim-thuyet-minh-moi-nhat-p-9585",
+    "title": "Tập cuối : Phim hay trọn bộ Nối lại tơ duyên, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 31:35)",
+    "description": "Tập cuối : Phim hay trọn bộ Nối lại tơ duyên, phim thuyết minh mới nhất, phim AI",
+    "thumbnail": "/api/thumbnail/1070339185819585",
+    "coverImage": "/api/thumbnail/1070339185819585",
+    "channelName": "Hội Quán Phim Trung Quốc",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-10703391_85819585",
+        "seriesId": "series-long-10703391_85819585",
+        "partNumber": 1,
+        "title": "Tập cuối : Phim hay trọn bộ Nối lại tơ duyên, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 31:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1070339185819585",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1070339185819585&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "31:35",
+        "thumbnail": "/api/thumbnail/1070339185819585",
+        "viewsCount": 44750,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-17719758_70574033",
     "slug": "phim-hay-tron-bo-thai-hau-dinh-can-khon-phim-thuyet-minh-moi-nhat-phim-4033",
     "title": "Phim hay trọn bộ Thái hậu định càn khôn, phim thuyết minh mới nhất, phim AI | Phim hay mỗi ngày 87 (Full Trọn Bộ 58:32)",
