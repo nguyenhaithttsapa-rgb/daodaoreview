@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27975100_24885294_5",
+    "slug": "full-tron-bo-hoa-cuc-no-khap-nui-phong-lao-thi-phai-theo-lao-hot-xoan--2945",
+    "title": "《Full Trọn Bộ》Hoa Cúc Nở Khắp Núi, Phóng Lao Thì Phải Theo Lao | Hột Xoàn Săn Phim (Full Trọn Bộ 2:02:35)",
+    "description": "《Full Trọn Bộ》Hoa Cúc Nở Khắp Núi, Phóng Lao Thì Phải Theo Lao",
+    "thumbnail": "/api/thumbnail/27975100248852945",
+    "coverImage": "/api/thumbnail/27975100248852945",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-27975100_24885294_5",
+        "seriesId": "series-long-27975100_24885294_5",
+        "partNumber": 1,
+        "title": "《Full Trọn Bộ》Hoa Cúc Nở Khắp Núi, Phóng Lao Thì Phải Theo Lao | Hột Xoàn Săn Phim (Full Trọn Bộ 2:02:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=27975100248852945",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D27975100248852945&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:35",
+        "thumbnail": "/api/thumbnail/27975100248852945",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-16613999_82380584",
     "slug": "phim-moi-2026-lat-do-vuong-quyen-tap-11-sieu-pham-phim-co-trang-trung--0584",
     "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 11 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Mua 1 thùng giấy tặng bình giữ nhiệt | Rạp Phim Trong Mơ (Full Trọn Bộ 2:06:31)",
@@ -52560,7 +52597,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-07",
     "episodes": [
       {
         "id": "ep-long-19276557_21533506",
