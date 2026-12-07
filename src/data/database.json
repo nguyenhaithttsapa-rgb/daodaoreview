@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11080123_08591956",
+    "slug": "don-xem-ngay-phan-1-kich-hoat-he-thong-thu-nap-de-tu-xoay-chuyen-van-m-1956",
+    "title": " ĐÓN XEM NGAY: Phần 1 - Kích Hoạt Hệ Thống, Thu Nạp Đệ Tử, Xoay Chuyển Vận Mệnh Càn Khôn! Hành trình nghịch thiên cải mệnh, khai mở hệ thống tối thượng và thu phục những đồ đệ kiệt xuất chính thức bắt đầu. Đừng bỏ lỡ những tình tiết gay cấn và màn lội ngược dòng đỉnh cao! | Bee Review Phim (Full Trọn Bộ 4:43:46)",
+    "description": " ĐÓN XEM NGAY: Phần 1 - Kích Hoạt Hệ Thống, Thu Nạp Đệ Tử, Xoay Chuyển Vận Mệnh Càn Khôn! Hành trình nghịch thiên cải mệnh, khai mở hệ thống tối thượng và thu phục những đồ đệ kiệt xuất chính thức...",
+    "thumbnail": "/api/thumbnail/1108012308591956",
+    "coverImage": "/api/thumbnail/1108012308591956",
+    "channelName": "Nghịch Thiên Kỳ Tích Review #281",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-11080123_08591956",
+        "seriesId": "series-long-11080123_08591956",
+        "partNumber": 1,
+        "title": " ĐÓN XEM NGAY: Phần 1 - Kích Hoạt Hệ Thống, Thu Nạp Đệ Tử, Xoay Chuyển Vận Mệnh Càn Khôn! Hành trình nghịch thiên cải mệnh, khai mở hệ thống tối thượng và thu phục những đồ đệ kiệt xuất chính thức bắt đầu. Đừng bỏ lỡ những tình tiết gay cấn và màn lội ngược dòng đỉnh cao! | Bee Review Phim (Full Trọn Bộ 4:43:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108012308591956",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108012308591956&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:43:46",
+        "thumbnail": "/api/thumbnail/1108012308591956",
+        "viewsCount": 25538,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-16242869_09192903",
     "slug": "phim-hay-tron-bo-dung-luc-dung-nguoi-phim-thuyet-minh-moi-nhat-phim-ai-2903",
     "title": "Phim hay trọn bộ Đúng lúc đúng người, phim thuyết minh mới nhất, phim AI | Mèo Kể Truyện (Full Trọn Bộ 55:03)",
