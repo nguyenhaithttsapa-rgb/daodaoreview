@@ -16,9 +16,14 @@ export interface R2Bucket {
   ): Promise<unknown>;
 }
 
+export interface WorkersAiBinding {
+  run(model: string, inputs: Record<string, unknown>): Promise<unknown>;
+}
+
 export interface CloudflareRuntimeEnv {
   R2_BUCKET?: R2Bucket;
   ASSETS?: { fetch: (req: Request) => Promise<Response> };
+  AI?: WorkersAiBinding;
 }
 
 /** Local Node.js fallback: returns empty bindings so local disk storage is used. */

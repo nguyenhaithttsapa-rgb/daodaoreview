@@ -5,6 +5,7 @@ import { isReelEmbeddable } from '@/lib/videoChecker';
 import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { cleanCaption } from '@/lib/captionCleaner';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
+import { enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
 
 const FB_BOT_UA = 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)';
 const CHROME_UA =
@@ -677,15 +678,19 @@ export async function POST(req: Request) {
       if (!resolvedChannelName) resolvedChannelName = effectiveChannelName;
 
       const posterImg = uploadedImage || getSafeThumbnail(r.poster || r.url, cleanId);
+      const enrichedSummary = await enrichMovieSummaryWithAI(getCloudflareEnv().AI, {
+        title: videoTitle,
+        rawDescription: r.description || r.rawCaption,
+        channelName: effectiveChannelName,
+        categories: [cat, 'Hoạt Hình 3D', 'Reels'],
+        slug: cleanId,
+      });
 
       addedItems.push({
         id: cleanId,
         url: r.url,
         title: videoTitle,
-        description:
-          r.description && r.description.length >= 15
-            ? r.description.slice(0, 260)
-            : `Tổng hợp trọn bộ review phim tóm tắt ${videoTitle} full thuyết minh mới nhất.`,
+        description: enrichedSummary.description,
         category: cat,
         poster: posterImg,
         channelName: effectiveChannelName,

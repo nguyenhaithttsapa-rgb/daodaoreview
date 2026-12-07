@@ -7,6 +7,7 @@ import { notFound } from 'next/navigation';
 import UserInteractions from '@/components/UserInteractions';
 import SeoArticleView from '@/components/SeoArticleView';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
+import { countWords, enrichMovieSummary } from '@/lib/summaryEnricher';
 import { Play, Share2, ThumbsUp, ChevronRight, ChevronLeft, CheckCircle2, Bookmark, Sparkles } from 'lucide-react';
 
 interface WatchPageProps {
@@ -401,10 +402,33 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
             </div>
 
             {/* Mô tả bộ phim */}
-            <div className="p-4 rounded-xl bg-[#0a0514]/40 backdrop-blur-md border border-purple-900/40/80 text-base text-slate-300 leading-relaxed space-y-2">
+            <div className="p-4 rounded-xl bg-[#0a0514]/40 backdrop-blur-md border border-purple-900/40/80 text-base text-slate-300 leading-relaxed space-y-3">
               <h4 className="font-semibold text-white">Tóm tắt nội dung:</h4>
-              <p>{series.description}</p>
-              <div className="flex flex-wrap gap-2 pt-2">
+              {(() => {
+                const rawDesc = (series.description || '').trim();
+                const displaySummary =
+                  !seoArticle && countWords(rawDesc) < 85
+                    ? enrichMovieSummary({
+                        title: series.title,
+                        rawDescription: rawDesc,
+                        channelName: series.channelName,
+                        categories: series.categories,
+                        duration: currentEpisode.duration,
+                        totalEpisodes: series.episodes.length,
+                        slug: series.slug,
+                      })
+                    : rawDesc;
+                return displaySummary
+                  .split(/\n{2,}/)
+                  .map((p) => p.trim())
+                  .filter(Boolean)
+                  .map((para, idx) => (
+                    <p key={idx} className="text-slate-300 leading-relaxed">
+                      {para}
+                    </p>
+                  ));
+              })()}
+              <div className="flex flex-wrap gap-2 pt-1">
                 {series.categories.map((cat) => (
                   <span key={cat} className="text-sm px-2.5 py-1 rounded-md bg-purple-900/30 border border-purple-500/20 text-fuchsia-400 font-medium">
                     #{cat}

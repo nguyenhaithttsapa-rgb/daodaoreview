@@ -7,6 +7,8 @@ import { Series, Episode } from '@/types/video';
 import { isReelEmbeddable } from '@/lib/videoChecker';
 import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
+import { getCloudflareEnv } from '@/lib/cfEnv';
+import { enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
 
 export async function POST(req: Request) {
   try {
@@ -62,13 +64,19 @@ export async function POST(req: Request) {
       });
 
       if (!matchedSeries) {
+        const enrichedBatch = await enrichMovieSummaryWithAI(getCloudflareEnv().AI, {
+          title: item.seriesTitle,
+          rawDescription: item.rawCaption,
+          channelName: channelName || resolvedMeta?.detectedChannelName || 'Đại Đạo Review',
+          categories: ['Tu Tiên', 'Huyền Huyễn', 'Reels'],
+        });
         const newSeries: Series = {
           id: 'series-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
           slug: slugify(item.seriesTitle) + '-' + Math.floor(Math.random() * 1000),
           title: item.seriesTitle,
-          description: `Tổng hợp trọn bộ các tập ${item.seriesTitle} review hoạt hình 3D tu tiên mới nhất.`,
+          description: enrichedBatch.description,
           thumbnail: getSafeThumbnail(canonicalItemUrl, item.seriesTitle),
-          channelName: channelName || 'Đại Đạo Review',
+          channelName: channelName || resolvedMeta?.detectedChannelName || 'Đại Đạo Review',
           categories: ['Tu Tiên', 'Huyền Huyễn', 'Reels'],
           totalEpisodes: 0,
           featured: false,

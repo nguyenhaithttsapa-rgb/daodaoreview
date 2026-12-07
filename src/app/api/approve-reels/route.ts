@@ -4,6 +4,8 @@ import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { slugify } from '@/lib/parser';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
+import { getCloudflareEnv } from '@/lib/cfEnv';
+import { countWords, enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
 import { Series } from '@/types/video';
 
 export async function POST(req: Request) {
@@ -35,15 +37,28 @@ export async function POST(req: Request) {
       const title = item.title.trim();
       const slug = slugify(title) + '-' + cleanId.slice(-4);
       const posterImg = getSafeThumbnail(item.poster, cleanId || title);
+      const effectiveItemChannel = item.channelName?.trim() || effectiveChannelName;
+      const finalDescription =
+        item.description && countWords(item.description) >= 95
+          ? item.description.trim()
+          : (
+              await enrichMovieSummaryWithAI(getCloudflareEnv().AI, {
+                title,
+                rawDescription: item.description || '',
+                channelName: effectiveItemChannel,
+                categories: [cat, 'Hoạt Hình 3D', 'Reels'],
+                duration: item.duration || '30:00',
+                slug,
+              })
+            ).description;
 
       const newFilm: Series = {
         id: 'series-2am-' + cleanId,
         slug,
         title,
-        description:
-          item.description || `Tổng hợp trọn bộ review phim tóm tắt ${title} full thuyết minh mới nhất.`,
+        description: finalDescription,
         thumbnail: posterImg,
-        channelName: item.channelName?.trim() || effectiveChannelName,
+        channelName: effectiveItemChannel,
         categories: [cat, 'Hoạt Hình 3D', 'Reels'],
         totalEpisodes: 1,
         featured: false,

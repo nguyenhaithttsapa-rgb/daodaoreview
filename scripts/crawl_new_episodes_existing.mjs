@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { chromium } from 'playwright';
 import { execSync } from 'child_process';
+import { generateRichSummaryForCrawler } from './lib_summary_enricher.mjs';
 
 const DB_PATH = path.resolve('src/data/database.json');
 const THUMBNAILS_DIR = path.resolve('public/thumbnails');
@@ -73,6 +74,8 @@ function stripCosmeticAndShopeeSpam(text) {
   if (!text) return '';
   return text
     .replace(/^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ)[\s\S]*?(?=Mùa\s*\d+\s*:|Phần\s*\d+\s*:|Tập\s*\d+\s*:|Full\s*:|Xuyên\s+(?:Về|Không|Sách)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về)/i, '')
+    .replace(/\[SET ĐỒ NGỦ\][\s\S]*?(?=\||\(Full|$)/gi, '')
+    .replace(/Bộ\s+(?:Đồ\s+Ngủ|pijama)[\s\S]*?(?=\||\(Full|$)/gi, '')
     .replace(/Ủng hộ\s*\d*\s*lượt click Shopee[^|(\n]*/gi, ' ')
     .replace(/Link\s*Shopee\s*:?\s*https?:\/\/\S+/gi, ' ');
 }
@@ -145,9 +148,24 @@ function isMusicOrTrash(text) {
     'bài giảng kinh', 'đức phật', 'nibbāna', 'hòa thượng', 'thuyết giảng', 'pháp duyên khởi',
     'kinh mahāsatipaṭṭhāna', 'thiền sư', 'giáo pháp', 'phật giáo', 'tụng kinh', 'phóng sinh', 'cúng dường',
     'chùa ba vàng', 'thuyết pháp', 'giảng pháp', 'kinh phật', 'đạo phật', 'niết bàn',
-    'pháp thoại', 'vấn đáp phật pháp', 'lược giảng về pháp', 'chủ giảng tt.'
+    'pháp thoại', 'vấn đáp phật pháp', 'lược giảng về pháp', 'chủ giảng tt.',
+    'bích tọa đàm', 'diệu âm diệu ngộ', 'thích nhật từ', 'thích đạo thịnh', 'chùa khai nguyên', 'chùa giác ngộ',
+    'sunday service', 'sunday churc', 'cop mckeown', 'temple asokwa', 'children dedication', 'greater works crusade',
+    'by my spirit', 'area zonal monthly prayers', 'worship with us',
+    'bản tin tối', 'bản tin sáng', 'bản tin trưa', 'số xá', 'đảng viên và nhân dân', 'phát sóng trực tiếp (',
+    'pijama', 'lụa mango', 'đồ bộ nữ', 'xoài shop', 'quần áo giá rẻ', 'quần áo nam nữ',
+    'an thư kim cương', 'kim cương thiên nhiên', 'ancarat', 'bông tai hiện ngay', 'nhẫn đi làm', 'trang sức đi tiệc',
+    'tp solar', 'đèn năng lượng mặt trời', 'đèn phi thuyền', 'thế giới sữa', 'thegioisua', 'kosmen eco',
+    'siêu hội mua sắm', 'black friday', 'live sale', 'chốt đơn', 'mua 1 tặng 1', 'mua tour tặng tour', 'trợ giá mùa mưa',
+    'giải clan mẹ thiên hạ', 'lịch thi đấu ngày', 'blv pang', 'blv văn ánh', 'fc pro champions cup', 'student cup 2026', 'ea sports fc', 'esports',
+    'trọn bộ ở youtobe nhé', 'trọn bộ ở youtube nhé', 'hotline: 0', 'địa chỉ: 89a'
   ];
   return trashKeywords.some(kw => lower.includes(kw));
+}
+
+function looksLikeMovieContent(title, desc) {
+  const txt = `${title || ''} ${desc || ''}`.toLowerCase();
+  return /(phim|review|tóm tắt|trùng sinh|trọng sinh|xuyên không|xuyên sách|xuyên về|tu tiên|tổng tài|hoạt hình|3d|full bộ|trọn bộ|mùa\s*\d|tập\s*\d|phần\s*\d|lật kèo|báo thù|cổ trang|huyền huyễn|ngôn tình|đô thị|ngự thú|hệ thống|không gian|donghua|vương phi|hoàng đế|thiếu soái|ly hôn|chủ tịch|thuyết minh|vietsub|hắc long|linh căn|kiếm|mạt thế|hài hước|hàng xóm|cưới trước)/i.test(txt);
 }
 
 function parseDurationSeconds(durStr) {
@@ -447,10 +465,11 @@ function buildExistingTargets() {
       realPage = m[1].trim();
     }
     const chName = s.channelName || 'Đại Đạo Review';
+    if (isMusicOrTrash(chName) || isMusicOrTrash(s.title)) continue;
     const cat = (s.genres && s.genres[0]) || (s.categories && s.categories[0]) || 'Hoạt Hình 3D';
     const coreSeries = extractCoreSeriesName(s.title);
 
-    if (realPage && !/^(facebook|watch|video)$/i.test(realPage)) {
+    if (realPage && !/^(facebook|watch|video)$/i.test(realPage) && !isMusicOrTrash(realPage)) {
       if (!pageStats.has(realPage)) {
         const bInfo = batchChannelMap.get(realPage);
         pageStats.set(realPage, {
@@ -746,6 +765,7 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
           if (!discoveredVids.has(item.id)) {
             discoveredVids.set(item.id, {
               ...item,
+              mode: scanItem.mode,
               seriesHint: scanItem.seriesHint || null,
               durationSec: parseDurationSeconds(item.duration)
             });
@@ -820,6 +840,13 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
       const ogDesc = descMatch ? descMatch[1] : '';
       const ogImage = imgMatch ? imgMatch[1].replace(/&amp;/g, '&') : '';
 
+      const pipeParts = decodeHtmlEntities(ogTitle).split('|').map(p => p.trim()).filter(Boolean);
+      const ogRealPage = pipeParts.length >= 2 ? pipeParts[pipeParts.length - 1] : '';
+      if (isMusicOrTrash(ogRealPage)) {
+        stats.musicRejected++;
+        continue;
+      }
+
       let cleanTitle = sanitizeText(ogTitle || videoInfo.title);
       cleanTitle = cleanTitle.replace(/^\d+([,.]\d+)?\s*[KkMmbB]?\s*lượt xem\s*(·\s*\d+([,.]\d+)?\s*[KkMmbB]?\s*(cảm xúc|bình luận))?\s*[|·-]\s*/i, '');
       cleanTitle = cleanTitle.replace(/^\d+([,.]\d+)?\s*(cảm xúc|bình luận)\s*(·\s*\d+([,.]\d+)?\s*(cảm xúc|bình luận))?\s*[|·-]\s*/i, '');
@@ -833,6 +860,17 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
                              .trim();
 
       if (isMusicOrTrash(cleanTitle) || isMusicOrTrash(ogDesc)) {
+        stats.musicRejected++;
+        continue;
+      }
+
+      // Chặn video lạc loài từ Watch Search không khớp kênh và không phải nội dung phim/review
+      const matchedPageName =
+        ogRealPage &&
+        target.cleanQueryName &&
+        (ogRealPage.toLowerCase().includes(target.cleanQueryName.toLowerCase()) ||
+          target.cleanQueryName.toLowerCase().includes(ogRealPage.toLowerCase()));
+      if (videoInfo.mode !== 'TOP_LAYER_PAGE' && !matchedPageName && !looksLikeMovieContent(cleanTitle, ogDesc)) {
         stats.musicRejected++;
         continue;
       }
@@ -921,11 +959,21 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
         log(`🔗 [GHÉP TẬP MỚI VÀO BỘ ĐÃ CÓ]: Đã thêm Tập ${mergedEps.length} vào bộ "${matchHint}" (${matchedExistingSeriesList.length} mục liên kết)!`);
       }
 
+      const enrichedSummary = await generateRichSummaryForCrawler({
+        title: cleanTitle,
+        rawDescription: sanitizeText(ogDesc),
+        channelName: target.name,
+        categories: [target.category || 'Hoạt Hình 3D', 'Phim Dài Full', 'Review Tóm Tắt'],
+        duration: formatDuration(finalSec),
+        totalEpisodes: combinedEpisodesForNewSeries.length,
+        slug,
+      });
+
       const newSeries = {
         id: seriesId,
         slug,
         title: cleanTitle,
-        description: sanitizeText(ogDesc) || `Trọn bộ phim dài đặc sắc: ${cleanTitle}. Thời lượng: ${formatDuration(finalSec)}. Kênh: ${target.name}.`,
+        description: enrichedSummary.description,
         thumbnail: `/api/thumbnail/${vid}`,
         coverImage: `/api/thumbnail/${vid}`,
         channelName: target.name,

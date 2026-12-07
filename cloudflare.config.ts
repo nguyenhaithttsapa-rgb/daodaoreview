@@ -19,6 +19,7 @@ export default defineConfig({
       ...cache.env,
       ASSETS: bindings.assets(),
       R2_BUCKET: bindings.r2({ name: "daodaoreview" }),
+      AI: bindings.ai(),
     },
   }),
 });

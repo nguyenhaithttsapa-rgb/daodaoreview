@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { execSync } from 'child_process';
+import { generateRichSummaryForCrawler } from './lib_summary_enricher.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -754,11 +755,20 @@ export async function runCrawlAndReport() {
 
       const safeId = item.id.replace(/(\d{8})(?=\d)/g, '$1_');
       const dynThumb = `/api/thumbnail/${item.id}`;
+      const enrichedDesc = await generateRichSummaryForCrawler({
+        title,
+        rawDescription: cleanDescription(meta.description, title),
+        channelName: source.name,
+        categories: [cat, 'Phim Dài Full', 'Hoạt Hình 3D'],
+        duration: finalDuration,
+        totalEpisodes: 1,
+        slug,
+      });
       const newFilm = {
         id: 'series-long-' + safeId,
         slug,
         title,
-        description: cleanDescription(meta.description, title),
+        description: enrichedDesc.description,
         thumbnail: dynThumb,
         coverImage: dynThumb,
         channelName: source.name,
