@@ -160,6 +160,55 @@ async function main() {
 
   console.log('📦 Reading database.json...');
   const rawDb = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
+
+  // Bảo toàn 2 chiều: Tự động hợp nhất các bộ phim được thêm trực tiếp từ trang quản trị web (daodaoreview.com/admin) trên R2 về database.json cục bộ
+  try {
+    const r2CompactUrl = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/r2/buckets/${BUCKET_NAME}/objects/data/series-compact.json`;
+    const r2Res = await fetch(r2CompactUrl, {
+      headers: { Authorization: `Bearer ${API_TOKEN}` },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (r2Res.ok) {
+      const remoteList = await r2Res.json();
+      if (Array.isArray(remoteList)) {
+        const localIds = new Set(rawDb.map((s) => s.id));
+        const localSlugs = new Set(rawDb.map((s) => s.slug));
+        const missingWebAdminItems = remoteList.filter(
+          (rs) =>
+            rs &&
+            rs.id &&
+            !localIds.has(rs.id) &&
+            !localSlugs.has(rs.slug) &&
+            (String(rs.id).startsWith('series-2am-') || /^series-\d+/.test(String(rs.id)))
+        );
+
+        if (missingWebAdminItems.length > 0) {
+          for (const item of missingWebAdminItems.reverse()) {
+            let fullItem = item;
+            try {
+              const shardKey = getSlugShardKey(item.slug).split('/').map(encodeURIComponent).join('/');
+              const shardRes = await fetch(
+                `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/r2/buckets/${BUCKET_NAME}/objects/${shardKey}`,
+                { headers: { Authorization: `Bearer ${API_TOKEN}` }, signal: AbortSignal.timeout(10000) }
+              );
+              if (shardRes.ok) {
+                const shardMap = await shardRes.json();
+                if (shardMap?.[item.slug]?.series) {
+                  fullItem = shardMap[item.slug].series;
+                }
+              }
+            } catch {}
+            rawDb.unshift(fullItem);
+          }
+          fs.writeFileSync(DB_PATH, JSON.stringify(rawDb, null, 2), 'utf8');
+          console.log(`🔄 Merged ${missingWebAdminItems.length} web-admin series from R2 into local database.json!`);
+        }
+      }
+    }
+  } catch (mergeErr) {
+    console.warn(`⚠️ R2 web-admin merge check skipped: ${mergeErr.message}`);
+  }
+
   const allSeries = normalizeSeriesList(rawDb);
   const totalSeries = allSeries.length;
   console.log(`🎬 Loaded ${totalSeries} series.`);
