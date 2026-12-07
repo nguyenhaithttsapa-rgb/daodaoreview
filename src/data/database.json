@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12879590_69383779",
+    "slug": "review-phim-tron-bo-full-phim-moi-nguoi-khong-ngo-nguoi-phu-nu-an-mac--3779",
+    "title": "Review phim trọn bộ (full phim) - Mọi người không ngờ người phụ nữ ăn mặc xuề xòa lại là phú bà giàu có ©️ Nội dung được sản xuất bởi Vita Media | Bạch Lệ Chi (Full Trọn Bộ 1:01:12)",
+    "description": "Bộ phim này xoay quanh cuộc sống của một người phụ nữ có vẻ ngoài bình thường nhưng lại sở hữu một bí mật lớn. Cô là một phú bà giàu có, nhưng khi mọi người nhìn thấy cô mặc quần áo giản dị, họ không thể ngờ rằng cô là một người giàu có. Cô đã sống một cuộc sống bình thường, không để người khác biết đến tài sản của mình, và điều này đã trở thành một phần quan trọng của cuộc sống cô. Khi xem bộ phim này, bạn sẽ được trải nghiệm một câu chuyện đầy bất ngờ và thú vị. Nhịp độ cao trào của bộ phim sẽ khiến bạn không thể rời mắt, và cảm xúc của bạn sẽ được đẩy đến mức tối đa. Bộ phim kéo dài 1 giờ 1 phút, đủ để bạn được trải nghiệm một câu chuyện đầy hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/1287959069383779",
+    "coverImage": "/api/thumbnail/1287959069383779",
+    "channelName": "Vita Media.review",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-12879590_69383779",
+        "seriesId": "series-long-12879590_69383779",
+        "partNumber": 1,
+        "title": "Review phim trọn bộ (full phim) - Mọi người không ngờ người phụ nữ ăn mặc xuề xòa lại là phú bà giàu có ©️ Nội dung được sản xuất bởi Vita Media | Bạch Lệ Chi (Full Trọn Bộ 1:01:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1287959069383779",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1287959069383779&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:01:12",
+        "thumbnail": "/api/thumbnail/1287959069383779",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-15996910_17981574",
     "slug": "truyen-audio-thanh-mai-vua-tro-ve-anh-ay-da-vut-bo-toi-sang-mot-ben-fu-1574",
     "title": "Truyện Audio: Thanh Mai Vừa Trở Về, Anh Ấy Đã Vứt Bỏ Tôi Sang Một Bên FULL Trọn Bộ | Thư Quán Audio (Full Trọn Bộ 32:36)",
