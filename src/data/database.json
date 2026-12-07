@@ -1,5 +1,106 @@
 [
   {
+    "id": "series-long-11023050_05136446",
+    "slug": "review-phim-lam-lai-cuoc-song-moi-tron-bo-adg-review-full-tron-bo-2-23-6446",
+    "title": "REVIEW PHIM : LÀM LẠI CUỘC SỐNG MỚI.TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:23:33)",
+    "description": "REVIEW PHIM : LÀM LẠI CUỘC SỐNG MỚI.TRỌN BỘ",
+    "thumbnail": "/api/thumbnail/1102305005136446",
+    "coverImage": "/api/thumbnail/1102305005136446",
+    "channelName": "AĐG Review",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-11023050_05136446",
+        "seriesId": "series-long-11023050_05136446",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : LÀM LẠI CUỘC SỐNG MỚI.TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:23:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1102305005136446",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1102305005136446&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:23:33",
+        "thumbnail": "/api/thumbnail/1102305005136446",
+        "viewsCount": 4000,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-2am-1629289192335349",
+    "slug": "chien-than-hac-giap-review-tom-tat-hanh-dong-full-thuyet-minh-5349",
+    "title": "Chiến Thần Hắc Giáp - Review Tóm Tắt - Hành Động - Full Thuyết Minh",
+    "description": "https://s.shopee.vn/2gD7LB5tnV Khăn Giấy Pio TopGia Đa Năng Cao Cấp Siêu Dai Cao Cấp Mềm Mịn 200 Lần Rút (FULL TRỌN BỘ) Bà Lão 90 Tuổi Trọng Sinh Về Thập Niên 80, Nhặt Được Thùng Rác Thần Kỳ Khiến Cả...",
+    "thumbnail": "/api/thumbnail/1629289192335349",
+    "channelName": "Đại Đạo Review",
+    "categories": [
+      "Hành Động",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-series-2am-16292891_92335349",
+        "seriesId": "series-2am-1629289192335349",
+        "partNumber": 1,
+        "title": "Chiến Thần Hắc Giáp - Review Tóm Tắt - Hành Động - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=1629289192335349",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1629289192335349&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1629289192335349",
+        "viewsCount": 31558,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-2am-1892222755133399",
+    "slug": "phim-hay-tron-bo-5-tieng-review-tom-tat-phim-ngan-full-thuyet-minh-3399",
+    "title": "Phim Hay Trọn Bộ 5 tiếng - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+    "description": "Phim Hay Trọn Bộ 5 tiếng Full: Xuyên Về Thập Niên 70, Cô Kết Hôn Chớp Nhoáng Với Đại Khoa Học, Nào Ngờ Anh Công Khai Bảo Vệ Vợ! Ủng hộ 1 lượt click Shopee https://s.shopee.vn/114ws29xBG #phimngan...",
+    "thumbnail": "/api/thumbnail/1892222755133399",
+    "channelName": "Ếch Mần Phim Al",
+    "categories": [
+      "Phim Ngắn",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-series-2am-18922227_55133399",
+        "seriesId": "series-2am-1892222755133399",
+        "partNumber": 1,
+        "title": "Phim Hay Trọn Bộ 5 tiếng - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/reel/1892222755133399/",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1892222755133399%2F&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1892222755133399",
+        "viewsCount": 68925,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-10845766_84642110",
     "slug": "full-bi-ep-bai-duong-cung-ga-trong-nang-nao-ngo-cuu-song-phe-vuong-hap-2110",
     "title": "Full | Bị Ép Bái Đường Cùng Gà Trống, Nàng Nào Ngờ Cứu Sống Phế Vương Hấp Hối, Từ Đó Mở Ra Mối Lương Duyên Khuynh Đảo Cả Triều Đình! - Phần 2 ￼Gel giữ nếp tóc xoăn tạo kiểu tóc bóp tóc xoăn hippie Bellena Curly Hair Holding Gel 250ml  | Mộng Du Ký (Full Trọn Bộ 53:13)",
