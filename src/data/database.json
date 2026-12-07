@@ -1,5 +1,370 @@
 [
   {
+    "id": "series-2am-1527933416112822",
+    "slug": "reel-by-lieu-nhuoc-hy-review-tom-tat-phim-ngan-full-thuyet-minh-2822",
+    "title": "Reel by Liễu Nhược Hy - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+    "description": "Reel by Liễu Nhược Hy",
+    "thumbnail": "/api/thumbnail/1527933416112822",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "categories": [
+      "Phim Ngắn",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-2am-1527933416112822",
+        "seriesId": "series-2am-1527933416112822",
+        "partNumber": 1,
+        "title": "Reel by Liễu Nhược Hy - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=1527933416112822",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1527933416112822&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1527933416112822",
+        "viewsCount": 94500,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14596086_66242655",
+    "slug": "7-gio-30-trong-sinh-thanh-hac-long-cang-an-cang-tien-hoa-nuot-van-vat--2655",
+    "title": "7 GIỜ 30 Trọng Sinh Thành Hắc Long Càng Ăn Càng Tiến Hóa Nuốt Vạn Vật Thành Bá Chu | Liễu Nhược Hy (Full Trọn Bộ 7:39:29)",
+    "description": "7 GIỜ 30 Trọng Sinh Thành Hắc Long Càng Ăn Càng Tiến Hóa Nuốt Vạn Vật Thành Bá Chu",
+    "thumbnail": "/api/thumbnail/1459608666242655",
+    "coverImage": "/api/thumbnail/1459608666242655",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-14596086_66242655",
+        "seriesId": "series-long-14596086_66242655",
+        "partNumber": 1,
+        "title": "7 GIỜ 30 Trọng Sinh Thành Hắc Long Càng Ăn Càng Tiến Hóa Nuốt Vạn Vật Thành Bá Chu | Liễu Nhược Hy (Full Trọn Bộ 7:39:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1459608666242655",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1459608666242655&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:39:29",
+        "thumbnail": "/api/thumbnail/1459608666242655",
+        "viewsCount": 28000,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-31415203_29513211",
+    "slug": "8-gio-thoa-man-bien-phe-tho-thanh-game-online-trieu-hoi-game-thu-xay-c-3211",
+    "title": "8 GIỜ THỎA MÃN Biến Phế Thổ Thành Game Online Triệu Hồi Game Thủ Xây Cả Đế Chế | Liễu Nhược Hy (Full Trọn Bộ 8:01:18)",
+    "description": "8 GIỜ THỎA MÃN Biến Phế Thổ Thành Game Online Triệu Hồi Game Thủ Xây Cả Đế Chế",
+    "thumbnail": "/api/thumbnail/3141520329513211",
+    "coverImage": "/api/thumbnail/3141520329513211",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-31415203_29513211",
+        "seriesId": "series-long-31415203_29513211",
+        "partNumber": 1,
+        "title": "8 GIỜ THỎA MÃN Biến Phế Thổ Thành Game Online Triệu Hồi Game Thủ Xây Cả Đế Chế | Liễu Nhược Hy (Full Trọn Bộ 8:01:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3141520329513211",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3141520329513211&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:01:18",
+        "thumbnail": "/api/thumbnail/3141520329513211",
+        "viewsCount": 6700,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-18519511_92897528",
+    "slug": "mua-1-2-moi-ngay-mot-the-thanh-nhan-trieu-hoi-dai-de-xay-dung-van-co-d-7528",
+    "title": "MÙA 1 2 Mỗi Ngày Một Thẻ Thánh Nhân Triệu Hồi Đại Đế Xây Dựng Vạn Cổ Đệ Nhất | Liễu Nhược Hy (Full Trọn Bộ 6:12:19)",
+    "description": "MÙA 1 2 Mỗi Ngày Một Thẻ Thánh Nhân Triệu Hồi Đại Đế Xây Dựng Vạn Cổ Đệ Nhất",
+    "thumbnail": "/api/thumbnail/1851951192897528",
+    "coverImage": "/api/thumbnail/1851951192897528",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-18519511_92897528",
+        "seriesId": "series-long-18519511_92897528",
+        "partNumber": 1,
+        "title": "MÙA 1 2 Mỗi Ngày Một Thẻ Thánh Nhân Triệu Hồi Đại Đế Xây Dựng Vạn Cổ Đệ Nhất | Liễu Nhược Hy (Full Trọn Bộ 6:12:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1851951192897528",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1851951192897528&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:12:19",
+        "thumbnail": "/api/thumbnail/1851951192897528",
+        "viewsCount": 6100,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-20343811_63832403",
+    "slug": "xuyen-khong-tu-tien-gioi-chi-minh-ta-la-nguoi-choi-bi-canh-thien-ha-tr-2403",
+    "title": "Xuyên Không Tu Tiên Giới Chỉ Mình Ta Là Người Chơi Bí Cảnh Thiên Hạ Tranh Đoạt | Liễu Nhược Hy (Full Trọn Bộ 2:31:20)",
+    "description": "Xuyên Không Tu Tiên Giới Chỉ Mình Ta Là Người Chơi Bí Cảnh Thiên Hạ Tranh Đoạt",
+    "thumbnail": "/api/thumbnail/2034381163832403",
+    "coverImage": "/api/thumbnail/2034381163832403",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-20343811_63832403",
+        "seriesId": "series-long-20343811_63832403",
+        "partNumber": 1,
+        "title": "Xuyên Không Tu Tiên Giới Chỉ Mình Ta Là Người Chơi Bí Cảnh Thiên Hạ Tranh Đoạt | Liễu Nhược Hy (Full Trọn Bộ 2:31:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2034381163832403",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2034381163832403&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:31:20",
+        "thumbnail": "/api/thumbnail/2034381163832403",
+        "viewsCount": 2600,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-22608990_54456211",
+    "slug": "10h-mua-1-4-thuc-tinh-tu-bao-huong-lo-sao-chep-linh-thach-dan-duoc-tu--6211",
+    "title": "10H MÙA 1 4 Thức Tỉnh Tụ Bảo Hương Lô Sao Chép Linh Thạch Đan Dược Tu Phục | Liễu Nhược Hy (Full Trọn Bộ 10:17:49)",
+    "description": "10H MÙA 1 4 Thức Tỉnh Tụ Bảo Hương Lô Sao Chép Linh Thạch Đan Dược Tu Phục",
+    "thumbnail": "/api/thumbnail/2260899054456211",
+    "coverImage": "/api/thumbnail/2260899054456211",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-22608990_54456211",
+        "seriesId": "series-long-22608990_54456211",
+        "partNumber": 1,
+        "title": "10H MÙA 1 4 Thức Tỉnh Tụ Bảo Hương Lô Sao Chép Linh Thạch Đan Dược Tu Phục | Liễu Nhược Hy (Full Trọn Bộ 10:17:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2260899054456211",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2260899054456211&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "10:17:49",
+        "thumbnail": "/api/thumbnail/2260899054456211",
+        "viewsCount": 2500,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-17084100_00977039",
+    "slug": "tu-tien-gioi-de-nhat-nu-nhat-bao-di-den-dau-co-duyen-ve-tay-den-do-lie-7039",
+    "title": "Tu Tiên Giới Đệ Nhất Nữ Nhặt Bảo Đi Đến Đâu Cơ Duyên Về Tay Đến Đó | Liễu Nhược Hy (Full Trọn Bộ 3:11:51)",
+    "description": "Tu Tiên Giới Đệ Nhất Nữ Nhặt Bảo Đi Đến Đâu Cơ Duyên Về Tay Đến Đó",
+    "thumbnail": "/api/thumbnail/1708410000977039",
+    "coverImage": "/api/thumbnail/1708410000977039",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-17084100_00977039",
+        "seriesId": "series-long-17084100_00977039",
+        "partNumber": 1,
+        "title": "Tu Tiên Giới Đệ Nhất Nữ Nhặt Bảo Đi Đến Đâu Cơ Duyên Về Tay Đến Đó | Liễu Nhược Hy (Full Trọn Bộ 3:11:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1708410000977039",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1708410000977039&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:11:51",
+        "thumbnail": "/api/thumbnail/1708410000977039",
+        "viewsCount": 2200,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-18922241_55298050",
+    "slug": "full-mua-1-2-the-gioi-ngu-thu-nguoi-khac-nuoi-than-thu-ta-lai-coi-chun-8050",
+    "title": "FULL MÙA 1 2 Thế Giới Ngự Thú Người Khác Nuôi Thần Thú Ta Lại Coi Chúng Là Mỹ Vị | Liễu Nhược Hy (Full Trọn Bộ 4:12:04)",
+    "description": "FULL MÙA 1 2 Thế Giới Ngự Thú Người Khác Nuôi Thần Thú Ta Lại Coi Chúng Là Mỹ Vị",
+    "thumbnail": "/api/thumbnail/1892224155298050",
+    "coverImage": "/api/thumbnail/1892224155298050",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-18922241_55298050",
+        "seriesId": "series-long-18922241_55298050",
+        "partNumber": 1,
+        "title": "FULL MÙA 1 2 Thế Giới Ngự Thú Người Khác Nuôi Thần Thú Ta Lại Coi Chúng Là Mỹ Vị | Liễu Nhược Hy (Full Trọn Bộ 4:12:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1892224155298050",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1892224155298050&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:12:04",
+        "thumbnail": "/api/thumbnail/1892224155298050",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11400861_78628653",
+    "slug": "xuyen-khong-thanh-nha-dich-thuc-tinh-he-thong-hap-thu-trang-bi-sieu-ss-8653",
+    "title": "Xuyên Không Thành Nha Dịch Thức Tỉnh Hệ Thống Hấp Thu Trang Bị Siêu SSS Trảm Yêu | Liễu Nhược Hy (Full Trọn Bộ 3:23:19)",
+    "description": "Xuyên Không Thành Nha Dịch Thức Tỉnh Hệ Thống Hấp Thu Trang Bị Siêu SSS Trảm Yêu",
+    "thumbnail": "/api/thumbnail/1140086178628653",
+    "coverImage": "/api/thumbnail/1140086178628653",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-11400861_78628653",
+        "seriesId": "series-long-11400861_78628653",
+        "partNumber": 1,
+        "title": "Xuyên Không Thành Nha Dịch Thức Tỉnh Hệ Thống Hấp Thu Trang Bị Siêu SSS Trảm Yêu | Liễu Nhược Hy (Full Trọn Bộ 3:23:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1140086178628653",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1140086178628653&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:23:19",
+        "thumbnail": "/api/thumbnail/1140086178628653",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "series-long-22392475_70226432",
+    "slug": "tron-bo-o-youtobe-nhe-lieu-nhuoc-hy-full-tron-bo-39-15-6432",
+    "title": "trọn bộ ở youtobe nhé -> | Liễu Nhược Hy (Full Trọn Bộ 39:15)",
+    "description": "trọn bộ ở youtobe nhé ->",
+    "thumbnail": "/api/thumbnail/2239247570226432",
+    "coverImage": "/api/thumbnail/2239247570226432",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-07",
+    "episodes": [
+      {
+        "id": "ep-long-22392475_70226432",
+        "seriesId": "series-long-22392475_70226432",
+        "partNumber": 1,
+        "title": "trọn bộ ở youtobe nhé -> | Liễu Nhược Hy (Full Trọn Bộ 39:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2239247570226432",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2239247570226432&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "39:15",
+        "thumbnail": "/api/thumbnail/2239247570226432",
+        "viewsCount": 23307,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-2am-1534051895453125",
     "slug": "reel-by-nana-me-ai-4-review-tom-tat-phim-ngan-full-thuyet-minh-3125",
     "title": "Reel by NANA Mê AI 4 - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
@@ -16,7 +381,7 @@
     "updatedAt": "2026-12-07",
     "episodes": [
       {
-        "id": "ep-2am-1534051895453125",
+        "id": "ep-long-series-2am-15340518_95453125",
         "seriesId": "series-2am-1534051895453125",
         "partNumber": 1,
         "title": "Reel by NANA Mê AI 4 - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
