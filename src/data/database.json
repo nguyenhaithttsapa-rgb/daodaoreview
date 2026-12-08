@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-14167180_80342088",
+    "slug": "mua-1-2-xuyen-khong-vao-phe-vat-bi-tong-mon-phan-boi-ta-kich-hoat-he-t-2088",
+    "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
+    "description": "Trong thế giới huyền bí, thời gian không phải là một khái niệm cố định. Là một người có khả năng xuyên không, nhân vật chính đã trải qua nhiều mùa khác nhau trong một cuộc phiêu lưu không ngừng nghỉ. Nhưng khi đến mùa 1-2, mọi thứ bắt đầu thay đổi. Anh đã phải đối mặt với một biến cố khó khăn khi bị tông môn phản bội, khiến anh bị tổn thương nặng nề. Nhưng anh không bỏ cuộc. Thay vào đó, anh đã kích hoạt hệ thống trường sinh tu vi mạnh mẽ, giúp anh hồi phục và trở lại mạnh mẽ hơn trước. Với khả năng này, anh đã có thể vượt qua mọi khó khăn và tiếp tục cuộc phiêu lưu của mình. Bộ phim MÙA 1-2 mang lại cho người xem một trải nghiệm không thể quên, với nhịp độ cao trào và cảm xúc mạnh mẽ. Mặc dù thời lượng dài 4 giờ 3 phút, nhưng người xem sẽ không thể rời mắt khỏi màn hình khi chứng kiến cuộc phiêu lưu đầy thách thức và chiến thắng của nhân vật chính.",
+    "thumbnail": "/api/thumbnail/1416718080342088",
+    "coverImage": "/api/thumbnail/1416718080342088",
+    "channelName": "Hồ Thị Kim",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-14167180_80342088",
+        "seriesId": "series-long-14167180_80342088",
+        "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1416718080342088",
+        "viewsCount": 40911,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-14010902_54813065",
+        "seriesId": "series-long-14167180_80342088",
+        "partNumber": 2,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1401090254813065",
+        "viewsCount": 49857,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-14795660_75802720",
     "slug": "vietsub-full-duc-van-dau-tieu-xa-mua-2-tap-7-thuong-quay-bung-cong-vie-2720",
     "title": "[VIETSUB FULL] ĐỨC VÂN ĐẤU TIẾU XÃ mùa 2 | Tập 7 thượng: Quẩy bung công viên nước Tập 7 thượng mlem mlem hơn cả bing chilling đã chính thức ra mắt rồi đây. Thiếu gia đi làm, đi quay phim ở ngoài, nuôi cả Xã vất vả. Lần này trở về lại còn đi công viên nước cùng với anh em thì chắc chắn sẽ vui vẻ, quậy bung nóc luôn. Xin mời mọi người cùng thưởng thức ~ | Tiệm Lẩu Đức Vân (Full Trọn Bộ 2:03:16)",
@@ -19621,14 +19672,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-08",
     "episodes": [
+      {
+        "id": "ep-long-14167180_80342088",
+        "seriesId": "series-long-14010902_54813065",
+        "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1416718080342088",
+        "viewsCount": 40911,
+        "publishedAt": "2026-12-08"
+      },
       {
         "id": "ep-long-14010902_54813065",
         "seriesId": "series-long-14010902_54813065",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
