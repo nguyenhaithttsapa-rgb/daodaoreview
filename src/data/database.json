@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-26258788_44556222",
+    "slug": "phan-2-linh-ho-tien-duyen-pham-phu-van-dao-tap-01-200-lu-quan-review-f-6222",
+    "title": "Phần 2 | Linh Hồ Tiên Duyên: Phàm Phu Vấn Đạo (Tập 01 - 200) | Lữ Quán Review (Full Trọn Bộ 2:27:20)",
+    "description": "Phần 2 của Linh Hồ Tiên Duyên: Phàm Phu Vấn Đạo mở ra một thế giới kỳ lạ nơi linh hồn được tái sinh trong một thế giới mới. Nhân vật chính, một phàm phu, đã tìm thấy bản thân mình trong một cơ thể mới sau khi tái sinh. Anh ta bắt đầu cuộc hành trình khám phá thế giới mới và tìm kiếm ý nghĩa cuộc sống. Tuy nhiên, cuộc hành trình của anh ta không dễ dàng khi anh ta phải đối mặt với nhiều thử thách và xung đột từ các linh hồn khác. Cuộc hành trình của nhân vật chính trong Phần 2 của Linh Hồ Tiên Duyên: Phàm Phu Vấn Đạo là một trải nghiệm đầy hấp dẫn và cảm xúc. Bộ phim mang đến cho người xem một thế giới kỳ lạ và đầy màu sắc, cùng với các nhân vật phức tạp và đa chiều. Nhịp độ cao trào của bộ phim tạo ra một cảm giác hồi hộp và thú vị, khiến người xem không thể rời mắt.",
+    "thumbnail": "/api/thumbnail/2625878844556222",
+    "coverImage": "/api/thumbnail/2625878844556222",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-26258788_44556222",
+        "seriesId": "series-long-26258788_44556222",
+        "partNumber": 1,
+        "title": "Phần 2 | Linh Hồ Tiên Duyên: Phàm Phu Vấn Đạo (Tập 01 - 200) | Lữ Quán Review (Full Trọn Bộ 2:27:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2625878844556222",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2625878844556222&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:27:20",
+        "thumbnail": "/api/thumbnail/2625878844556222",
+        "viewsCount": 42256,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "series-long-16489662_36557908",
     "slug": "tap-cuoi-phim-hay-tron-bo-van-le-vuong-phim-thuyet-minh-moi-nhat-phim--7908",
     "title": "Tập Cuối: Phim hay trọn bộ Vân lệ vương, phim thuyết minh mới nhất, phim AI Từ một cô gái bị h ã m h ạ i, Nam Mạt trở thành Vân Lệ Vương, mở nữ học, phá bỏ xiềng xích lễ giáo và viết nên huyền thoại của một nữ nhân thay đổi cả thời đại. | Mê phim trung (Full Trọn Bộ 37:13)",
