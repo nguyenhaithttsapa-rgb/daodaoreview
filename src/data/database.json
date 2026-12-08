@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11078274_88604387",
+    "slug": "em-moi-ban-hang-moi-nguoi-ung-ho-em-1-click-nhe-phan-5-phe-vat-tap-dic-4387",
+    "title": " Em mới bán hàng mọi người ủng hộ em 1 Click nhé  Phần 5 | Phế Vật Tạp Dịch nhặt được Hồ Lô Thần Bí, Từ Kẻ Yếu Nhất Nghịch Thiên Thành Tiên Tôn. | Hebe (Full Trọn Bộ 2:12:17)",
+    "description": "Trong thế giới huyền bí, nơi mà các loại phế vật tạp dịch thường bị bỏ rơi và phải sống một cuộc sống nghèo khổ, một người đàn ông tên là Hồ Lô đã phải đối mặt với những thử thách khó khăn. Anh ta đã sống một cuộc sống đơn điệu, nhưng mọi thứ đã thay đổi khi anh ta nhặt được một vật dụng kỳ lạ. Vật dụng này không chỉ mang lại cho anh ta một sức mạnh phi thường, mà còn giúp anh ta trở thành một vị thần bí ẩn. Khi Hồ Lô trở thành một vị thần, anh ta đã phải đối mặt với những thử thách mới và phải học cách sử dụng sức mạnh của mình một cách thông minh. Anh ta đã phải đối mặt với những kẻ thù mạnh mẽ và phải sử dụng tất cả sức mạnh và trí thông minh của mình để chiến thắng. Với sự giúp đỡ của một số người bạn mới, Hồ Lô đã phải đối mặt với những thử thách khó khăn và phải học cách trở thành một vị thần thực sự.",
+    "thumbnail": "/api/thumbnail/1107827488604387",
+    "coverImage": "/api/thumbnail/1107827488604387",
+    "channelName": "Sống Và Suy Ngẫm",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-11078274_88604387",
+        "seriesId": "series-long-11078274_88604387",
+        "partNumber": 1,
+        "title": " Em mới bán hàng mọi người ủng hộ em 1 Click nhé  Phần 5 | Phế Vật Tạp Dịch nhặt được Hồ Lô Thần Bí, Từ Kẻ Yếu Nhất Nghịch Thiên Thành Tiên Tôn. | Hebe (Full Trọn Bộ 2:12:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1107827488604387",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107827488604387&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:12:17",
+        "thumbnail": "/api/thumbnail/1107827488604387",
+        "viewsCount": 42107,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "series-long-14318595_95094349",
     "slug": "full-phan-4-nhu-nhu-xuong-nui-van-nhu-nhu-moi-6-tuoi-da-duoc-su-phu-ph-4349",
     "title": "FULL PHẦN 4 - NHU NHU XUỐNG NÚI Vân Nhu Nhu mới 6 tuổi đã được sư phụ phái xuống núi lịch luyện v... | Kaylin (Full Trọn Bộ 2:18:46)",
@@ -47583,7 +47620,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-08",
     "episodes": [
       {
         "id": "ep-long-28276002_47872964_1",
@@ -47676,7 +47713,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-08",
     "episodes": [
       {
         "id": "ep-long-28276002_47872964_1",
@@ -68717,7 +68754,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-08",
     "episodes": [
       {
         "id": "ep-long-28276002_47872964_1",
@@ -68810,7 +68847,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-08",
     "episodes": [
       {
         "id": "ep-long-28276002_47872964_1",
@@ -88163,7 +88200,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-08",
     "episodes": [
       {
         "id": "ep-long-28276002_47872964_1",
