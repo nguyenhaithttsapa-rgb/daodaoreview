@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-26258272_11251518",
+    "slug": "ngu-thu-ta-nuoi-mot-con-rong-tren-tang-may-lan-lac-review-lieu-nhuoc-h-1518",
+    "title": "Ngự Thú- Ta Nuôi Một Con Rồng Trên Tầng Mây - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 11:40:23)",
+    "description": "Trong thế giới cổ tích, nơi những sinh vật huyền bí và kỳ lạ tồn tại, một gia đình nông dân vô cùng thân thiện và yêu thương đã quyết định nuôi một con rồng trên tầng mây. Con rồng này không chỉ mang lại niềm vui và sự kỳ diệu cho gia đình họ, mà còn trở thành một phần không thể thiếu trong cuộc sống hàng ngày. Tuy nhiên, không ai có thể ngờ rằng con rồng này sẽ mang lại nhiều bất ngờ và thử thách cho gia đình nông dân này. Khi con rồng bắt đầu lớn lên và trở nên mạnh mẽ hơn, gia đình nông dân phải đối mặt với nhiều thách thức và nguy hiểm. Họ phải tìm cách bảo vệ con rồng khỏi những kẻ muốn hại nó, đồng thời cũng phải học cách kiểm soát và yêu thương nó một cách đúng đắn. Quá trình này không chỉ giúp gia đình nông dân trở nên gần gũi hơn, mà còn giúp họ phát triển và trưởng thành.",
+    "thumbnail": "/api/thumbnail/2625827211251518",
+    "coverImage": "/api/thumbnail/2625827211251518",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-26258272_11251518",
+        "seriesId": "series-long-26258272_11251518",
+        "partNumber": 1,
+        "title": "Ngự Thú- Ta Nuôi Một Con Rồng Trên Tầng Mây - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 11:40:23)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2625827211251518",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2625827211251518&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:40:23",
+        "thumbnail": "/api/thumbnail/2625827211251518",
+        "viewsCount": 40171,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "series-2am-2413082979429613",
     "slug": "reel-by-tieu-tieu-studio-review-tom-tat-phim-ngan-full-thuyet-minh-9613",
     "title": "Reel by Tiểu Tiểu Studio - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
@@ -16,7 +53,7 @@
     "updatedAt": "2026-12-08",
     "episodes": [
       {
-        "id": "ep-2am-2413082979429613",
+        "id": "ep-long-series-2am-24130829_79429613",
         "seriesId": "series-2am-2413082979429613",
         "partNumber": 1,
         "title": "Reel by Tiểu Tiểu Studio - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
