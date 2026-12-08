@@ -1,9 +1,46 @@
 [
   {
+    "id": "series-long-23667631_57504334",
+    "slug": "han-co-the-quay-nguoc-thoi-gian-sau-khi-chet-lan-lac-review-1-lieu-nhu-4334",
+    "title": "Hắn Có Thể Quay Ngược Thời Gian Sau Khi Chết - Lan Lắc Review (1) | Liễu Nhược Hy (Full Trọn Bộ 5:36:34)",
+    "description": "Bộ phim \"Hắn Có Thể Quay Ngược Thời Gian Sau Khi Chết\" là một tác phẩm kinh dị tâm lý thú vị, xoay quanh câu chuyện về một người đàn ông bị sát hại và tái sinh trở lại với khả năng quay ngược thời gian sau khi chết. Nhân vật chính, một kẻ sát nhân bất ngờ bị giết chết, nhưng nhờ vào khả năng đặc biệt, anh ta đã quay trở lại cuộc sống để tìm kiếm sự trả thù cho cái chết của mình. Nhịp độ cao trào của phim được đẩy lên cao khi nhân vật chính bắt đầu thực hiện kế hoạch trả thù của mình, tạo ra một cảm giác hồi hộp và bất an cho người xem. Với thời lượng dài 5 giờ 36 phút, bộ phim mang lại một trải nghiệm xem đầy thách thức và hấp dẫn, buộc người xem phải theo dõi chặt chẽ từng bước của nhân vật chính để hiểu rõ hơn về câu chuyện bí ẩn và kinh dị này.",
+    "thumbnail": "/api/thumbnail/2366763157504334",
+    "coverImage": "/api/thumbnail/2366763157504334",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-23667631_57504334",
+        "seriesId": "series-long-23667631_57504334",
+        "partNumber": 1,
+        "title": "Hắn Có Thể Quay Ngược Thời Gian Sau Khi Chết - Lan Lắc Review (1) | Liễu Nhược Hy (Full Trọn Bộ 5:36:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2366763157504334",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2366763157504334&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:36:34",
+        "thumbnail": "/api/thumbnail/2366763157504334",
+        "viewsCount": 26457,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "series-2am-2592223214607208",
     "slug": "cau-hoc-sinh-18-tuoi-trong-sinh-ve-nam-2010-mang-theo-28-trieu-te-can-quet-thi-truong-chung-khoan-review-tom-tat-trong-sinh-full-thuyet-minh-7208",
     "title": "Cậu Học Sinh 18 Tuổi Trọng Sinh Về Năm 2010: Mang Theo 2.8 Triệu Tệ Càn Quét Thị Trường Chứng Khoán, - Review Tóm Tắt - Trọng Sinh - Full Thuyết Minh",
-    "description": "Trong năm 2010, một cậu học sinh 18 tuổi bất ngờ trọng sinh trở lại. Cậu không thể nhớ lại lý do tại sao mình lại trở lại thời điểm đó, nhưng một điều chắc chắn là cậu sẽ phải đối mặt với một thế giới hoàn toàn khác biệt. Cậu học sinh này phải vật lộn để thích nghi với cuộc sống mới, từ việc sử dụng điện thoại di động cổ điển đến việc học cách sử dụng internet.\n\nKhi cậu học sinh này bắt đầu khám phá thế giới, cậu phát hiện ra một công ty chứng khoán đang bị một loại \"tệ\" càn quét thị trường. Cậu quyết định mang theo 2,8 triệu tệ để giúp đỡ công ty này. Quá trình này không chỉ giúp cậu học sinh này trở thành một nhà đầu tư tài phán, mà còn đưa cậu vào một thế giới đầy thách thức và nguy hiểm.",
+    "description": "Trong năm 2010, một cậu học sinh 18 tuổi bất ngờ trọng sinh trở lại. Cậu không thể nhớ lại lý do tại sao mình lại trở lại thời điểm đó, nhưng một điều chắc chắn là cậu sẽ phải đối mặt với một thế giới hoàn toàn khác biệt. Cậu học sinh này phải vật lộn để thích nghi với cuộc sống mới, từ việc sử dụng điện thoại di động cổ điển đến việc học cách sử dụng internet. Khi cậu học sinh này bắt đầu khám phá thế giới, cậu phát hiện ra một công ty chứng khoán đang bị một loại \"tệ\" càn quét thị trường. Cậu quyết định mang theo 2,8 triệu tệ để giúp đỡ công ty này. Quá trình này không chỉ giúp cậu học sinh này trở thành một nhà đầu tư tài phán, mà còn đưa cậu vào một thế giới đầy thách thức và nguy hiểm.",
     "thumbnail": "/api/thumbnail/2592223214607208",
     "channelName": "Đại Đạo Review",
     "categories": [
@@ -16,7 +53,7 @@
     "updatedAt": "2026-12-08",
     "episodes": [
       {
-        "id": "ep-2am-2592223214607208",
+        "id": "ep-long-series-2am-25922232_14607208",
         "seriesId": "series-2am-2592223214607208",
         "partNumber": 1,
         "title": "Cậu Học Sinh 18 Tuổi Trọng Sinh Về Năm 2010: Mang Theo 2.8 Triệu Tệ Càn Quét Thị Trường Chứng Khoán, - Review Tóm Tắt - Trọng Sinh - Full Thuyết Minh",
