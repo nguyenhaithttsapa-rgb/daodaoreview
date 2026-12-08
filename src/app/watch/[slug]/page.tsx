@@ -176,15 +176,34 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
     ? safeThumb
     : `https://daodaoreview.com${safeThumb}`;
 
+  const rawDescForPage = (series.description || '').trim();
+  const richSummaryText =
+    !seoArticle && countWords(rawDescForPage) < 85
+      ? enrichMovieSummary({
+          title: series.title,
+          rawDescription: rawDescForPage,
+          channelName: series.channelName,
+          categories: series.categories,
+          duration: currentEpisode?.duration,
+          totalEpisodes: series.episodes.length,
+          slug: series.slug,
+        })
+      : rawDescForPage;
+
   const schemaGraph: Record<string, unknown>[] = [
     {
       '@type': 'VideoObject',
       name: currentEpisode?.title || series.title,
-      description: seoArticle?.metaDescription || series.description || series.title,
+      description: seoArticle?.metaDescription || richSummaryText || series.title,
       thumbnailUrl: [thumbFullUrl],
       uploadDate: `${currentEpisode?.publishedAt || series.updatedAt || '2026-10-01'}T00:00:00+07:00`,
       duration: durationToIso8601(currentEpisode?.duration),
       embedUrl: currentEpisode?.embedUrl,
+      publisher: {
+        '@type': 'Organization',
+        name: 'Đao Đao Review',
+        url: 'https://daodaoreview.com/',
+      },
       interactionStatistic: {
         '@type': 'InteractionCounter',
         interactionType: { '@type': 'WatchAction' },

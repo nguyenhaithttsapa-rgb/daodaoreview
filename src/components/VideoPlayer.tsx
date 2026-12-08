@@ -4,6 +4,7 @@ import { useState, useRef, useEffect, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
 import { Maximize, Minimize, ChevronLeft, ChevronRight, ArrowUpDown, Sparkles, Film } from 'lucide-react';
 import { Episode } from '@/types/video';
+import { trackGaEvent } from '@/lib/analytics';
 
 export interface NavFilmInfo {
   slug: string;
@@ -60,6 +61,82 @@ export default function VideoPlayer({
     setTransitioning(null);
   }, [episode.id, cleanEmbedUrl]);
 
+  // Đo thời gian xem thực tế & tương tác bên trong iframe cho GA4 (khắc phục lỗi GA4 chỉ đếm 10 giây khi xem video nhúng)
+  useEffect(() => {
+    trackGaEvent('watch_session_start', {
+      series_id: episode.seriesId,
+      episode_id: episode.id,
+      part_number: episode.partNumber,
+      platform: episode.platform,
+      aspect_ratio: episode.aspectRatio,
+      duration: episode.duration || '30:00',
+    });
+
+    let visibleSeconds = 0;
+    let lastTick = Date.now();
+    let engaged60Fired = false;
+    let iframeClicked = false;
+
+    const handleWindowBlur = () => {
+      if (iframeClicked) return;
+      if (typeof document !== 'undefined' && document.activeElement?.tagName === 'IFRAME') {
+        iframeClicked = true;
+        trackGaEvent('video_play_interact', {
+          series_id: episode.seriesId,
+          episode_id: episode.id,
+          part_number: episode.partNumber,
+          platform: episode.platform,
+          engagement_time_msec: 1000,
+        });
+      }
+    };
+
+    const tick = () => {
+      const now = Date.now();
+      if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
+        const deltaSec = Math.round((now - lastTick) / 1000);
+        if (deltaSec > 0 && deltaSec <= 45) {
+          visibleSeconds += deltaSec;
+          if (visibleSeconds === 15 || (visibleSeconds >= 30 && visibleSeconds % 30 < deltaSec)) {
+            trackGaEvent('watch_heartbeat', {
+              series_id: episode.seriesId,
+              episode_id: episode.id,
+              part_number: episode.partNumber,
+              platform: episode.platform,
+              elapsed_seconds: visibleSeconds,
+              engagement_time_msec: Math.min(deltaSec * 1000, 30000),
+            });
+          }
+          if (!engaged60Fired && visibleSeconds >= 60) {
+            engaged60Fired = true;
+            trackGaEvent('watch_engaged_60s', {
+              series_id: episode.seriesId,
+              episode_id: episode.id,
+              part_number: episode.partNumber,
+              platform: episode.platform,
+              engagement_time_msec: 60000,
+            });
+          }
+        }
+      }
+      lastTick = now;
+    };
+
+    const handleVisibility = () => {
+      lastTick = Date.now();
+    };
+
+    window.addEventListener('blur', handleWindowBlur);
+    document.addEventListener('visibilitychange', handleVisibility);
+    const timer = window.setInterval(tick, 15000);
+
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener('blur', handleWindowBlur);
+      document.removeEventListener('visibilitychange', handleVisibility);
+    };
+  }, [episode.id, episode.seriesId, episode.partNumber, episode.platform, episode.aspectRatio, episode.duration]);
+
   // Lắng nghe sự kiện thoát Fullscreen (bằng nút cứng điện thoại hoặc phím Esc)
   useEffect(() => {
     const handleFullscreenChange = () => {
@@ -72,18 +149,20 @@ export default function VideoPlayer({
   // Điều hướng sang phim trước
   const navigateToPrev = useCallback(() => {
     if (!prevFilm?.slug) return;
+    trackGaEvent('navigate_prev_film', { from_episode: episode.id, to_slug: prevFilm.slug });
     setTransitioning({ direction: 'prev', title: prevFilm.title });
     router.push(`/watch/${prevFilm.slug}`);
     setTimeout(() => setTransitioning(null), 2000);
-  }, [prevFilm, router]);
+  }, [prevFilm, router, episode.id]);
 
   // Điều hướng sang phim tiếp theo
   const navigateToNext = useCallback(() => {
     if (!nextFilm?.slug) return;
+    trackGaEvent('navigate_next_film', { from_episode: episode.id, to_slug: nextFilm.slug });
     setTransitioning({ direction: 'next', title: nextFilm.title });
     router.push(`/watch/${nextFilm.slug}`);
     setTimeout(() => setTransitioning(null), 2000);
-  }, [nextFilm, router]);
+  }, [nextFilm, router, episode.id]);
 
   // Lắng nghe phím điều hướng bàn phím (Desktop)
   useEffect(() => {
@@ -223,6 +302,7 @@ export default function VideoPlayer({
       if (!document.fullscreenElement) {
         await containerRef.current?.requestFullscreen();
         setIsFullscreen(true);
+        trackGaEvent('episode_fullscreen', { episode_id: episode.id, platform: episode.platform });
         // @ts-ignore
         if (screen.orientation && screen.orientation.lock) {
           // Luôn khóa xoay ngang màn hình (Landscape) khi bấm phóng to để xem to và rõ nhất
