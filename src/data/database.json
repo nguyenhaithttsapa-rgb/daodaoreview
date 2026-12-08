@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14726892_84367613",
+    "slug": "xuyen-khong-thanh-thieu-chu-giang-gia-ta-co-he-thong-van-boi-phan-hoi--7613",
+    "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Kaylin (Full Trọn Bộ 4:29:31)",
+    "description": "Trong thế giới đô thị khốc liệt, một người đàn ông bất ngờ bị kéo vào một thế giới khác, nơi mà những nhân vật từ các bộ phim nổi tiếng đã trở thành hiện thực. Anh ta, một người đàn ông bình thường, đột nhiên trở thành chủ gia đình của một gia tộc quyền lực và được trang bị một hệ thống vô biên phản hồi, cho phép anh ta điều khiển và dự đoán mọi thứ xung quanh. Khi anh ta cố gắng thích nghi với cuộc sống mới này, anh ta gặp phải nhiều khó khăn và thử thách, bao gồm cả những người khác muốn phá vỡ thế lực của anh ta. Nhưng với sự giúp đỡ của hệ thống phản hồi, anh ta có thể vượt qua mọi trở ngại và trở thành một vị chủ gia đình quyền lực, được mọi người kính phục.",
+    "thumbnail": "/api/thumbnail/1472689284367613",
+    "coverImage": "/api/thumbnail/1472689284367613",
+    "channelName": "Đại Gia Vô Địch Marathon Dài #286",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-14726892_84367613",
+        "seriesId": "series-long-14726892_84367613",
+        "partNumber": 1,
+        "title": "Xuyên Không Thành Thiếu Chủ Giang Gia Ta Có Hệ Thống VẠN BỘI PHẢN HỒI Khế Ước Thiên Tài Liền Vô Địch | Kaylin (Full Trọn Bộ 4:29:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1472689284367613",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1472689284367613&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:29:31",
+        "thumbnail": "/api/thumbnail/1472689284367613",
+        "viewsCount": 21733,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "series-long-16082532_94386700",
     "slug": "quyen-khuynh-giai-nhan-tap-07-thien-kim-trung-sinh-bao-thu-dung-tam-ke-6700",
     "title": "QUYỀN KHUYNH GIAI NHÂN - Tập 07 | Thiên Kim Trùng Sinh Báo Thù, Dùng Tâm Kế Khuynh Đảo Hậu Cung | Nguyễn Hoàng (Full Trọn Bộ 42:25)",
