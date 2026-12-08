@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16191351_19791084",
+    "slug": "tap-cuoi-phim-hay-tron-bo-tai-nhan-dua-muoi-phim-thuyet-minh-moi-nhat--1084",
+    "title": "Tập Cuối : Phim hay trọn bộ Tài nhân dưa muối, phim thuyết minh mới nhất, phim AI | Cày Phim (Full Trọn Bộ 34:06)",
+    "description": "Trong thế giới hoạt hình đầy màu sắc, \"Tập Cuối\" là một câu chuyện về một người tài năng nhưng không may mắn. Anh ta là một người thợ dưa muối, chuyên biến những quả dưa tươi thành những món ăn ngon. Tuy nhiên, cuộc sống của anh ta đang gặp khó khăn khi công ty của anh ta sắp bị phá sản. Anh ta phải tìm cách cứu công ty và bảo vệ công việc của mình. Cuộc phiêu lưu của anh ta bắt đầu khi anh ta quyết định thử nghiệm một công thức mới để tạo ra một loại dưa muối đặc biệt. Anh ta đã thành công, nhưng cũng tạo ra một vấn đề lớn khi dưa muối của anh ta trở nên quá ngon và hấp dẫn, khiến mọi người không thể cưỡng lại được. Anh ta phải tìm cách giải quyết vấn đề này để cứu công ty và bảo vệ công việc của mình.",
+    "thumbnail": "/api/thumbnail/1619135119791084",
+    "coverImage": "/api/thumbnail/1619135119791084",
+    "channelName": "Cày Nát Phim AI",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-16191351_19791084",
+        "seriesId": "series-long-16191351_19791084",
+        "partNumber": 1,
+        "title": "Tập Cuối : Phim hay trọn bộ Tài nhân dưa muối, phim thuyết minh mới nhất, phim AI | Cày Phim (Full Trọn Bộ 34:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1619135119791084",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1619135119791084&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "34:06",
+        "thumbnail": "/api/thumbnail/1619135119791084",
+        "viewsCount": 22833,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "series-long-10945585_03025561",
     "slug": "tap-3-phim-hay-tron-bo-3-nam-pha-cuc-phim-thuyet-minh-moi-nhat-phim-ai-5561",
     "title": "Tập 3: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Thùy Link (Full Trọn Bộ 31:04)",
