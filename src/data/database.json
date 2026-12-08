@@ -1,5 +1,294 @@
 [
   {
+    "id": "series-long-20079303_90576125",
+    "slug": "phan-35-nhat-kiem-truong-sinh-tap-dich-khong-linh-can-ta-dung-tan-kiem-6125",
+    "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+    "description": "Trong Phần 35 của Nhất Kiếm Trường Sinh, chúng ta được tiếp tục theo dõi cuộc phiêu lưu của Nhất Kiếm Trường Sinh. Anh ta đang phải đối mặt với một thử thách mới khi phải đối đầu với Tạp Dịch Không Linh Căn - một kẻ thù đáng sợ. Tạp Dịch Không Linh Căn là một thế lực mạnh mẽ, không có linh hồn và không có cảm xúc. Anh ta chỉ biết đến việc tàn phá và tiêu diệt mọi thứ trên đường đi của mình. Cuộc chiến giữa Nhất Kiếm Trường Sinh và Tạp Dịch Không Linh Căn là một cuộc chiến giữa sự sống và cái chết. Nhất Kiếm Trường Sinh phải sử dụng tất cả sức mạnh và kỹ năng của mình để có thể đánh bại kẻ thù đáng sợ này. Cuộc chiến này mang lại cho người xem một trải nghiệm đầy cảm xúc và hồi hộp, với nhiều tình tiết bất ngờ và giằng co. Với thời lượng 2 giờ 1 phút, Phần 35 của Nhất Kiếm Trường Sinh là một trải nghiệm xem không thể bỏ qua.",
+    "thumbnail": "/api/thumbnail/2007930390576125",
+    "coverImage": "/api/thumbnail/2007930390576125",
+    "channelName": "Nữ Phụ Nghịch Chuyển Triệu View #168.4",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 19,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-17206798_39140319",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 1,
+        "title": "Phần 17 | Nhất kiếm Trường Sinh: Từ Tên Tạp Dịch Không Linh Căn, Ta Có Tàn Kiếm Nghịch Chuyển Mệnh. | Tu Tiên Review (Full Trọn Bộ 2:39:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1720679839140319",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1720679839140319&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:39:21",
+        "thumbnail": "/api/thumbnail/1720679839140319",
+        "viewsCount": 2000,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-28642362_03969905",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 2,
+        "title": "Phần 19| Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem full tại: | Brylee Edwards (Full Trọn Bộ 2:21:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2864236203969905",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2864236203969905&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:21:40",
+        "thumbnail": "/api/thumbnail/2864236203969905",
+        "viewsCount": 21050,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-16830259_00499197",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 3,
+        "title": "Phần 23 | Nhất Kiếm Trường Sinh:Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Brylee Edwards (Full Trọn Bộ 2:47:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1683025900499197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1683025900499197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:47:01",
+        "thumbnail": "/api/thumbnail/1683025900499197",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-19931706_98051311",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 4,
+        "title": "Phần 28 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Brylee Edwards (Full Trọn Bộ 3:00:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1993170698051311",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1993170698051311&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:00:55",
+        "thumbnail": "/api/thumbnail/1993170698051311",
+        "viewsCount": 37462,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-15805397_63518016",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 5,
+        "title": "Phần 29 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Brylee Edwards (Full Trọn Bộ 2:28:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1580539763518016",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1580539763518016&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:28:42",
+        "thumbnail": "/api/thumbnail/1580539763518016",
+        "viewsCount": 1700,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-26065933_33109598",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 6,
+        "title": "Phần 30 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Brylee Edwards (Full Trọn Bộ 2:16:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2606593333109598",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2606593333109598&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:25",
+        "thumbnail": "/api/thumbnail/2606593333109598",
+        "viewsCount": 2300,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-10758106_18385655",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 7,
+        "title": "Phần 31 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Brylee Edwards (Full Trọn Bộ 2:14:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1075810618385655",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1075810618385655&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:14:41",
+        "thumbnail": "/api/thumbnail/1075810618385655",
+        "viewsCount": 57841,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-16688122_28014619",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 8,
+        "title": "Phần 33 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Brylee Edwards (Full Trọn Bộ 2:18:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1668812228014619",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1668812228014619&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:04",
+        "thumbnail": "/api/thumbnail/1668812228014619",
+        "viewsCount": 2200,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-45128525_45709739",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 9,
+        "title": "Phần 34(FULL) | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Hoàng Hữu Hiệp (Full Trọn Bộ 2:07:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4512852545709739",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4512852545709739&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:07:36",
+        "thumbnail": "/api/thumbnail/4512852545709739",
+        "viewsCount": 1600,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-11290855_03044263",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 10,
+        "title": "Phần 34 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Săn Sale Hàng Hiệu (Full Trọn Bộ 2:02:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1129085503044263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1129085503044263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:07",
+        "thumbnail": "/api/thumbnail/1129085503044263",
+        "viewsCount": 36462,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-19242962_85212807",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 11,
+        "title": "Phần 34 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Brylee Edwards (Full Trọn Bộ 2:15:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1924296285212807",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1924296285212807&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:41",
+        "thumbnail": "/api/thumbnail/1924296285212807",
+        "viewsCount": 17000,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-28460452_59111872",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 12,
+        "title": "Phần 34 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Phạm Thành Duy (Full Trọn Bộ 2:02:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2846045259111872",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2846045259111872&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:07",
+        "thumbnail": "/api/thumbnail/2846045259111872",
+        "viewsCount": 52472,
+        "publishedAt": "2026-10-31"
+      },
+      {
+        "id": "ep-long-20079303_90576125",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 14,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/1503708405242095",
+        "viewsCount": 48232,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-43120387_95753045",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 15,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/4312038795753045",
+        "viewsCount": 39982,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-10822824_67853004",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 16,
+        "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:49:21",
+        "thumbnail": "/api/thumbnail/1082282467853004",
+        "viewsCount": 1100,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-21036900_96908335",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 17,
+        "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:49:21",
+        "thumbnail": "/api/thumbnail/2103690096908335",
+        "viewsCount": 28567,
+        "publishedAt": "2026-10-14"
+      },
+      {
+        "id": "ep-long-10775133_35125349",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 18,
+        "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:49:21",
+        "thumbnail": "/api/thumbnail/1077513335125349",
+        "viewsCount": 46632,
+        "publishedAt": "2026-10-13"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 19,
+        "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:12:32",
+        "thumbnail": "/api/thumbnail/1598754098245595",
+        "viewsCount": 22000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-15139833_13972458",
     "slug": "ta-da-lay-duoc-buc-hoa-cua-vinh-da-ma-de-cho-nguoi-roi-cau-chuyen-kich-2458",
     "title": " Ta đã lấy được bức họa của Vĩnh Dạ Ma Đế cho ngươi rồi | Câu Chuyện Kịch Tính Tập 10  TÓM TẮT NỘI DUNG: Diễn biến kịch tính trong tập 10 của bộ phim Câu Chuyện Kịch Tính tiếp tục cuốn khán giả vào những nút thắt cao trào nghẹt thở. Mâu thuẫn giữa các phe phái âm thầm bùng nổ khi vang lên câu nói: \"Ngươi đến chỗ Giới Bích trước đi\", đẩy các nhân vật vào ranh giới hiểm nguy cùng cực. Đặc biệt, tình thế bất ngờ đảo chiều với khoảnh khắc then chốt: \"Ta đã lấy được bức họa của Vĩnh Dạ Ma Đế cho ngươi rồi\", báo hiệu một cuộc đối đầu sinh tử không thể nào né tránh. ⏰ TẬP 11 HẸN BẠN: Phát sóng Thứ Hai lúc 20:27 (23/11)! Màn đối đầu sinh tử nghẹt thở đang chờ đón. Bấm \"Theo dõi\" trang để nhận thông báo ngay khi vừa lên sóng! Xem trọn bộ bản HD/4K đầy đủ không cắt tại kênh YouTube: Mã Nhi Tu Tiên (Link chính thức ghim dưới phần bình luận)!  Bấm Đăng ký kênh YouTube [Mã Nhi Tu Tiên] để theo dõi các video mới nhất mỗi ngày nhé! | Thiên Di Review (Full Trọn Bộ 1:00:11)",
@@ -5126,7 +5415,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -5299,9 +5588,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-15037084_05242095",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-15037084_05242095",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -5315,7 +5618,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-15037084_05242095",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -5329,7 +5632,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-15037084_05242095",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -5343,7 +5646,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-15037084_05242095",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -5357,7 +5660,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-15037084_05242095",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -5371,7 +5674,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-15037084_05242095",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -29042,7 +29345,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -29215,9 +29518,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-17206798_39140319",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-17206798_39140319",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -29231,7 +29548,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-17206798_39140319",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -29245,7 +29562,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-17206798_39140319",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -29259,7 +29576,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-17206798_39140319",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -29273,7 +29590,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-17206798_39140319",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -29287,7 +29604,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-17206798_39140319",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -67204,7 +67521,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -67377,9 +67694,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-43120387_95753045",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-43120387_95753045",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -67393,7 +67724,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-43120387_95753045",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -67407,7 +67738,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-43120387_95753045",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -67421,7 +67752,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-43120387_95753045",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -67435,7 +67766,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-43120387_95753045",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -67449,7 +67780,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-43120387_95753045",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -69463,7 +69794,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -69636,9 +69967,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-26065933_33109598",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-26065933_33109598",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -69652,7 +69997,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-26065933_33109598",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -69666,7 +70011,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-26065933_33109598",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -69680,7 +70025,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-26065933_33109598",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -69694,7 +70039,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-26065933_33109598",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -69708,7 +70053,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-26065933_33109598",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -69738,7 +70083,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -69911,9 +70256,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-16830259_00499197",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-16830259_00499197",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -69927,7 +70286,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-16830259_00499197",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -69941,7 +70300,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-16830259_00499197",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -69955,7 +70314,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-16830259_00499197",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -69969,7 +70328,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-16830259_00499197",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -69983,7 +70342,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-16830259_00499197",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -70013,7 +70372,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -70186,9 +70545,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-15805397_63518016",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-15805397_63518016",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -70202,7 +70575,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-15805397_63518016",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -70216,7 +70589,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-15805397_63518016",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -70230,7 +70603,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-15805397_63518016",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -70244,7 +70617,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-15805397_63518016",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -70258,7 +70631,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-15805397_63518016",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -70288,7 +70661,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -70461,9 +70834,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-10758106_18385655",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-10758106_18385655",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -70477,7 +70864,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-10758106_18385655",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -70491,7 +70878,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-10758106_18385655",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -70505,7 +70892,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-10758106_18385655",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -70519,7 +70906,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-10758106_18385655",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -70533,7 +70920,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-10758106_18385655",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -115153,7 +115540,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -115326,9 +115713,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-15987540_98245595",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-15987540_98245595",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -115342,7 +115743,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-15987540_98245595",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -115356,7 +115757,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-15987540_98245595",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -115370,7 +115771,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-15987540_98245595",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -115384,7 +115785,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-15987540_98245595",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -115398,7 +115799,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-15987540_98245595",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -162909,7 +163310,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -163082,9 +163483,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-19931706_98051311",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-19931706_98051311",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -163098,7 +163513,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-19931706_98051311",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -163112,7 +163527,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-19931706_98051311",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -163126,7 +163541,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-19931706_98051311",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -163140,7 +163555,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-19931706_98051311",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -163154,7 +163569,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-19931706_98051311",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -169581,7 +169996,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -169754,9 +170169,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-10822824_67853004",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-10822824_67853004",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -169770,7 +170199,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-10822824_67853004",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -169784,7 +170213,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-10822824_67853004",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -169798,7 +170227,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-10822824_67853004",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -169812,7 +170241,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-10822824_67853004",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -169826,7 +170255,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-10822824_67853004",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -206744,7 +207173,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -206917,9 +207346,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-16688122_28014619",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-16688122_28014619",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -206933,7 +207376,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-16688122_28014619",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -206947,7 +207390,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-16688122_28014619",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -206961,7 +207404,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-16688122_28014619",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -206975,7 +207418,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-16688122_28014619",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -206989,7 +207432,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-16688122_28014619",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -226519,7 +226962,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -226692,9 +227135,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-45128525_45709739",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-45128525_45709739",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -226708,7 +227165,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-45128525_45709739",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -226722,7 +227179,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-45128525_45709739",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -226736,7 +227193,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-45128525_45709739",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -226750,7 +227207,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-45128525_45709739",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -226764,7 +227221,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-45128525_45709739",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -279599,7 +280056,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -279772,9 +280229,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-11290855_03044263",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-11290855_03044263",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -279788,7 +280259,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-11290855_03044263",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -279802,7 +280273,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-11290855_03044263",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -279816,7 +280287,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-11290855_03044263",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -279830,7 +280301,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-11290855_03044263",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -279844,7 +280315,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-11290855_03044263",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -313340,7 +313811,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -313513,9 +313984,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-19242962_85212807",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-19242962_85212807",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -313529,7 +314014,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-19242962_85212807",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -313543,7 +314028,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-19242962_85212807",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -313557,7 +314042,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-19242962_85212807",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -313571,7 +314056,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-19242962_85212807",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -313585,7 +314070,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-19242962_85212807",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -314430,7 +314915,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -314603,9 +315088,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-28642362_03969905",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-28642362_03969905",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -314619,7 +315118,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-28642362_03969905",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -314633,7 +315132,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-28642362_03969905",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -314647,7 +315146,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-28642362_03969905",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -314661,7 +315160,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-28642362_03969905",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -314675,7 +315174,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-28642362_03969905",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -338369,7 +338868,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -338542,9 +339041,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-28460452_59111872",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-28460452_59111872",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -338558,7 +339071,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-28460452_59111872",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -338572,7 +339085,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-28460452_59111872",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -338586,7 +339099,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-28460452_59111872",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -338600,7 +339113,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-28460452_59111872",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -338614,7 +339127,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-28460452_59111872",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -377677,7 +378190,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -377850,9 +378363,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-21036900_96908335",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-21036900_96908335",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -377866,7 +378393,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-21036900_96908335",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -377880,7 +378407,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-21036900_96908335",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -377894,7 +378421,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-21036900_96908335",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -377908,7 +378435,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-21036900_96908335",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -377922,7 +378449,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-21036900_96908335",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -385538,7 +386065,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 18,
+    "totalEpisodes": 19,
     "featured": true,
     "updatedAt": "2026-12-08",
     "episodes": [
@@ -385711,9 +386238,23 @@
         "publishedAt": "2026-10-31"
       },
       {
-        "id": "ep-long-15037084_05242095",
+        "id": "ep-long-20079303_90576125",
         "seriesId": "series-long-10775133_35125349",
         "partNumber": 13,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15037084_05242095",
+        "seriesId": "series-long-10775133_35125349",
+        "partNumber": 14,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Tạ Công Minh (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=1503708405242095",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1503708405242095&show_text=0&autoplay=0",
@@ -385727,7 +386268,7 @@
       {
         "id": "ep-long-43120387_95753045",
         "seriesId": "series-long-10775133_35125349",
-        "partNumber": 14,
+        "partNumber": 15,
         "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Jasmine (Full Trọn Bộ 2:01:28)",
         "originalUrl": "https://www.facebook.com/watch/?v=4312038795753045",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4312038795753045&show_text=0&autoplay=0",
@@ -385741,7 +386282,7 @@
       {
         "id": "ep-long-10822824_67853004",
         "seriesId": "series-long-10775133_35125349",
-        "partNumber": 15,
+        "partNumber": 16,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
@@ -385755,7 +386296,7 @@
       {
         "id": "ep-long-21036900_96908335",
         "seriesId": "series-long-10775133_35125349",
-        "partNumber": 16,
+        "partNumber": 17,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Phế vật tạp dịch không linh căn? Cả tông môn khinh bỉ, coi như cỏ rác!  Nhân gian chê bai, thiên địa bất công... nhưng trong tay ta có TÀN KIẾM! ️ Một kiếm xuất vỏ, chấn động cửu thiên! Kẻ từng coi thường ta, chuẩn bị trả giá đắt!  Liệu tạp dịch nhỏ bé có thể nghịch thiên cải mệnh, một bước thành thần?  Xem ngay để chứng kiến màn lội ngược dòng cực mãn nhãn!  | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=2103690096908335",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2103690096908335&show_text=0&autoplay=0",
@@ -385769,7 +386310,7 @@
       {
         "id": "ep-long-10775133_35125349",
         "seriesId": "series-long-10775133_35125349",
-        "partNumber": 17,
+        "partNumber": 18,
         "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh Cho xin 1 like và 1 share để tụi mình có động lực sản xuất video đều đặn, chứ đói tương tác quá là team chuẩn bị đi bán muối rồi đây này! 梁️ [TẶNG CÂY KẸP LAU] Khăn ướt cao cấp TopGia 80 tờ mềm mại, không mùi không parabens dành cho em bé | Thanh Xuân Năm Ấy (Full Trọn Bộ 2:49:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1077513335125349",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1077513335125349&show_text=0&autoplay=0",
@@ -385783,7 +386324,7 @@
       {
         "id": "ep-long-15987540_98245595",
         "seriesId": "series-long-10775133_35125349",
-        "partNumber": 18,
+        "partNumber": 19,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. Xem Tiếp tại | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
