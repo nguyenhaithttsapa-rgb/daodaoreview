@@ -20,6 +20,8 @@ export function cleanCaption(raw: string): string {
       !low.includes('kem chống nắng') &&
       !low.includes('serum hỗ trợ') &&
       !low.includes('gel giữ nếp') &&
+      !low.includes('xịt dưỡng căng bóng') &&
+      !low.includes('torriden') &&
       !l.includes('Thùng') &&
       !l.includes('chiếc')
     );
