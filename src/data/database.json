@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29900969_54665882",
+    "slug": "o-o-nhung-nam-thang-ta-lam-nu-de-review-phim-hay-full-tron-bo-2-03-56-5882",
+    "title": "️《 퐅퐔퐋퐋 퐓퐑Ọ퐍 퐁Ộ 》 NHỮNG NĂM THÁNG TA LÀM NỮ ĐẾ | Review Phim Hay (Full Trọn Bộ 2:03:56)",
+    "description": "Bộ phim \"NHỮNG NĂM THÁNG TA LÀM NỮ ĐẾ\" là một tác phẩm xuyên không hài hước đổi đời đầy thú vị. Cốt truyện xoay quanh nhân vật chính, một người đàn ông được đưa trở lại thời đại của phụ nữ, nơi mà xã hội và quy tắc đều được định nghĩa bởi giới tính nữ. Anh ta phải thích nghi với cuộc sống mới và học cách trở thành một người phụ nữ trong một thế giới nơi mà các quy tắc và chuẩn mực là hoàn toàn khác. Khi bắt đầu cuộc hành trình mới, nhân vật chính phải đối mặt với nhiều thử thách và khó khăn, từ việc học cách sử dụng các sản phẩm chăm sóc da và thời trang đến việc thích nghi với các quy tắc xã hội mới. Mỗi bước đi đều mang lại cho anh ta một trải nghiệm mới và thú vị, đồng thời cũng giúp anh ta khám phá bản thân và học cách trở thành một người phụ nữ thực sự.",
+    "thumbnail": "/api/thumbnail/2990096954665882",
+    "coverImage": "/api/thumbnail/2990096954665882",
+    "channelName": "Review Phim Hay Mỗi Ngày",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-29900969_54665882",
+        "seriesId": "series-long-29900969_54665882",
+        "partNumber": 1,
+        "title": "️《 퐅퐔퐋퐋 퐓퐑Ọ퐍 퐁Ộ 》 NHỮNG NĂM THÁNG TA LÀM NỮ ĐẾ | Review Phim Hay (Full Trọn Bộ 2:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2990096954665882",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2990096954665882&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:03:56",
+        "thumbnail": "/api/thumbnail/2990096954665882",
+        "viewsCount": 37056,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "series-long-98268415_7719860",
     "slug": "tien-nghich-tap-140-165-thuyet-minh-phim-hoat-hinh-3d-full-tron-bo-6-0-9860",
     "title": "Tiên Nghịch Tập 140 - 165 Thuyết Minh | Phim Hoạt Hình 3D (Full Trọn Bộ 6:09:48)",
