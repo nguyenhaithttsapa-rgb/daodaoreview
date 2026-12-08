@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-14795660_75802720",
+    "slug": "vietsub-full-duc-van-dau-tieu-xa-mua-2-tap-7-thuong-quay-bung-cong-vie-2720",
+    "title": "[VIETSUB FULL] ĐỨC VÂN ĐẤU TIẾU XÃ mùa 2 | Tập 7 thượng: Quẩy bung công viên nước Tập 7 thượng mlem mlem hơn cả bing chilling đã chính thức ra mắt rồi đây. Thiếu gia đi làm, đi quay phim ở ngoài, nuôi cả Xã vất vả. Lần này trở về lại còn đi công viên nước cùng với anh em thì chắc chắn sẽ vui vẻ, quậy bung nóc luôn. Xin mời mọi người cùng thưởng thức ~ | Tiệm Lẩu Đức Vân (Full Trọn Bộ 2:03:16)",
+    "description": "Đức Vân Đấu Tiếu Xã mùa 2 là một phần tiếp theo của series hài hước và thú vị. Trong tập 7 thượng, thiếu gia đã trở về sau một thời gian đi làm và quay phim ở ngoài. Anh đã quay lại để chăm sóc và nuôi dưỡng Xã, người phụ nữ vất vả trong gia đình. Lần này, thiếu gia đã quyết định đưa Xã đi công viên nước để thư giãn và quây quần bên nhau. Tuy nhiên, điều này đã mang lại một số biến cố bất ngờ và thú vị. Tập 7 thượng của Đức Vân Đấu Tiếu Xã mùa 2 là một trải nghiệm xem tuyệt vời, mang lại cảm giác hứng thú và thú vị cho người xem. Với nhịp độ cao trào và những khoảnh khắc hài hước, tập phim này sẽ không làm bạn thất vọng. Nếu bạn đang tìm kiếm một bộ phim hài hước và thú vị, thì Đức Vân Đấu Tiếu Xã mùa 2 là một lựa chọn tuyệt vời. Hãy thưởng thức tập 7 thượng của bộ phim này trên kênh Tiệm Lẩu Đức Vân.",
+    "thumbnail": "/api/thumbnail/1479566075802720",
+    "coverImage": "/api/thumbnail/1479566075802720",
+    "channelName": "Tiệm Lẩu Đức Vân",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-14795660_75802720",
+        "seriesId": "series-long-14795660_75802720",
+        "partNumber": 1,
+        "title": "[VIETSUB FULL] ĐỨC VÂN ĐẤU TIẾU XÃ mùa 2 | Tập 7 thượng: Quẩy bung công viên nước Tập 7 thượng mlem mlem hơn cả bing chilling đã chính thức ra mắt rồi đây. Thiếu gia đi làm, đi quay phim ở ngoài, nuôi cả Xã vất vả. Lần này trở về lại còn đi công viên nước cùng với anh em thì chắc chắn sẽ vui vẻ, quậy bung nóc luôn. Xin mời mọi người cùng thưởng thức ~ | Tiệm Lẩu Đức Vân (Full Trọn Bộ 2:03:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1479566075802720",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1479566075802720&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:03:16",
+        "thumbnail": "/api/thumbnail/1479566075802720",
+        "viewsCount": 6600,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-75469008_2534534",
+        "seriesId": "series-long-14795660_75802720",
+        "partNumber": 2,
+        "title": "[VIETSUB FULL] ĐỨC VÂN ĐẤU TIẾU XÃ mùa 2 | Tập 8 thượng: Phong khởi Đức Vân Ai sẽ là người thừa kế ngai vàng trở thành Quốc công Vân Quốc? Là 1 trong 8 vị công tử của Quách Lãnh Công? Hay là Người hiền tài Tích Cốc Tử (Đại Lâm)? Hay chính là Phần Dương????? Một chút gia vị giải trí cho thứ 2 đầu tuần căng thẳng, mời mọi người thưởng thức món ngon hôm nay. | Tiệm Lẩu Đức Vân (Full Trọn Bộ 2:36:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=754690082534534",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D754690082534534&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:36:27",
+        "thumbnail": "/api/thumbnail/754690082534534",
+        "viewsCount": 5300,
+        "publishedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-18252077_42104335",
     "slug": "phan-35-tu-ten-tap-dich-khong-linh-can-ta-dung-tan-kiem-nghich-chuyen--4335",
     "title": "Phần 35 | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Issac (Full Trọn Bộ 2:14:57)",
@@ -143090,14 +143141,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-08",
     "episodes": [
+      {
+        "id": "ep-long-14795660_75802720",
+        "seriesId": "series-long-75469008_2534534",
+        "partNumber": 1,
+        "title": "[VIETSUB FULL] ĐỨC VÂN ĐẤU TIẾU XÃ mùa 2 | Tập 7 thượng: Quẩy bung công viên nước Tập 7 thượng mlem mlem hơn cả bing chilling đã chính thức ra mắt rồi đây. Thiếu gia đi làm, đi quay phim ở ngoài, nuôi cả Xã vất vả. Lần này trở về lại còn đi công viên nước cùng với anh em thì chắc chắn sẽ vui vẻ, quậy bung nóc luôn. Xin mời mọi người cùng thưởng thức ~ | Tiệm Lẩu Đức Vân (Full Trọn Bộ 2:03:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1479566075802720",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1479566075802720&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:03:16",
+        "thumbnail": "/api/thumbnail/1479566075802720",
+        "viewsCount": 6600,
+        "publishedAt": "2026-12-08"
+      },
       {
         "id": "ep-long-75469008_2534534",
         "seriesId": "series-long-75469008_2534534",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "[VIETSUB FULL] ĐỨC VÂN ĐẤU TIẾU XÃ mùa 2 | Tập 8 thượng: Phong khởi Đức Vân Ai sẽ là người thừa kế ngai vàng trở thành Quốc công Vân Quốc? Là 1 trong 8 vị công tử của Quách Lãnh Công? Hay là Người hiền tài Tích Cốc Tử (Đại Lâm)? Hay chính là Phần Dương????? Một chút gia vị giải trí cho thứ 2 đầu tuần căng thẳng, mời mọi người thưởng thức món ngon hôm nay. | Tiệm Lẩu Đức Vân (Full Trọn Bộ 2:36:27)",
         "originalUrl": "https://www.facebook.com/watch/?v=754690082534534",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D754690082534534&show_text=0&autoplay=0",
