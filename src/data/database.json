@@ -1,5 +1,333 @@
 [
   {
+    "id": "series-2am-2413082979429613",
+    "slug": "reel-by-tieu-tieu-studio-review-tom-tat-phim-ngan-full-thuyet-minh-9613",
+    "title": "Reel by Tiểu Tiểu Studio - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+    "description": "Bộ phim hoạt hình 3D này kể về cuộc phiêu lưu của một cô bé tên là Tiểu Tiểu, người sống trong một thế giới đầy màu sắc và bí ẩn. Cô bé này luôn có một niềm đam mê mãnh liệt với việc khám phá và tìm kiếm những bí mật chưa được khám phá. Một ngày nọ, khi đang đi dạo trong rừng, Tiểu Tiểu đã tình cờ phát hiện ra một chiếc vòng cổ cổ xưa với một biểu tượng bí ẩn. Biểu tượng này đã kích hoạt một chiếc vòng cổ phép thuật, khiến cho Tiểu Tiểu có thể biến thành một con rồng. Nhịp độ cao trào của bộ phim diễn ra khi Tiểu Tiểu phải đối mặt với một cuộc chiến để bảo vệ thế giới của mình khỏi những kẻ muốn lấy đi chiếc vòng cổ phép thuật. Cô bé đã phải sử dụng tất cả kỹ năng và tài năng của mình để đánh bại kẻ thù và bảo vệ chiếc vòng cổ.",
+    "thumbnail": "/api/thumbnail/2413082979429613",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "categories": [
+      "Phim Ngắn",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-2am-2413082979429613",
+        "seriesId": "series-2am-2413082979429613",
+        "partNumber": 1,
+        "title": "Reel by Tiểu Tiểu Studio - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=2413082979429613",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2413082979429613&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/2413082979429613",
+        "viewsCount": 53576,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "series-long-15427319_84333001",
+    "slug": "full-tu-thien-kim-bi-hat-hui-thanh-thien-tai-toan-ly-tieu-tieu-studio--3001",
+    "title": "Full _ TỪ THIÊN KIM BỊ HẮT HỦI THÀNH THIÊN TÀI TOÁN LÝ | Tiểu Tiểu Studio (Full Trọn Bộ 3:10:19)",
+    "description": "Trong thế giới đầy mộng mơ, một thiên kim bí ẩn được tạo ra bởi một vị thần tài tình. Nhưng rồi, một ngày nọ, thiên kim bị hắt hủi thành thiên tài toán lý, một người có khả năng tính toán và giải quyết vấn đề một cách nhanh chóng và chính xác. Thiên tài toán lý này là một nhân vật phức tạp, vừa có khả năng giải quyết vấn đề, vừa có một tâm hồn cô đơn và bất an. Bằng việc theo dõi hành trình của thiên tài toán lý, người xem sẽ được trải nghiệm một cuộc phiêu lưu đầy hấp dẫn và đầy thử thách. Với thời lượng 3 giờ 10 phút, bộ phim dài này sẽ mang lại cho người xem một cảm giác đầy đủ và sâu sắc về nhân vật và cốt truyện. Qua đó, người xem sẽ có thể hiểu rõ hơn về bản chất của thiên tài toán lý và cách mà họ vượt qua được những khó khăn và trở thành một người mạnh mẽ và tự tin.",
+    "thumbnail": "/api/thumbnail/1542731984333001",
+    "coverImage": "/api/thumbnail/1542731984333001",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-15427319_84333001",
+        "seriesId": "series-long-15427319_84333001",
+        "partNumber": 1,
+        "title": "Full _ TỪ THIÊN KIM BỊ HẮT HỦI THÀNH THIÊN TÀI TOÁN LÝ | Tiểu Tiểu Studio (Full Trọn Bộ 3:10:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1542731984333001",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1542731984333001&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:10:19",
+        "thumbnail": "/api/thumbnail/1542731984333001",
+        "viewsCount": 218100,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14705535_91853653",
+    "slug": "full-cam-nang-quan-gia-cua-co-vo-danh-da-thap-nien-tieu-tieu-studio-fu-3653",
+    "title": "Full _ Cẩm Nang Quản Gia Của Cô Vợ Đanh Đá Thập Niên | Tiểu Tiểu Studio (Full Trọn Bộ 5:23:48)",
+    "description": "Bộ phim \"Cẩm Nang Quản Gia Của Cô Vợ Đanh Đá Thập Niên\" là một tác phẩm dài 5 giờ 23 phút do Reel by Tiểu Tiểu Studio thực hiện. Cốt truyện xoay quanh cuộc sống của một gia đình có vợ đanh đá thập niên, người chồng và hai đứa con nhỏ. Vợ chồng họ thường xuyên xảy ra mâu thuẫn, khiến cho cuộc sống gia đình trở nên căng thẳng và khó khăn. Bản chất của cuộc sống gia đình này dần được phơi bày khi người chồng cố gắng tìm kiếm bí quyết để cải thiện tình hình. Anh ta khám phá ra rằng vợ mình không phải là người khó khăn như anh tưởng, mà ngược lại cô ấy đang cố gắng tìm kiếm sự thay đổi. Quá trình tìm kiếm và khám phá này tạo nên một câu chuyện đầy cảm xúc, khiến người xem phải suy nghĩ về bản chất của cuộc sống gia đình và cách thức để cải thiện nó.",
+    "thumbnail": "/api/thumbnail/1470553591853653",
+    "coverImage": "/api/thumbnail/1470553591853653",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-14705535_91853653",
+        "seriesId": "series-long-14705535_91853653",
+        "partNumber": 1,
+        "title": "Full _ Cẩm Nang Quản Gia Của Cô Vợ Đanh Đá Thập Niên | Tiểu Tiểu Studio (Full Trọn Bộ 5:23:48)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1470553591853653",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1470553591853653&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:23:48",
+        "thumbnail": "/api/thumbnail/1470553591853653",
+        "viewsCount": 168100,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "series-long-18236035_05525855",
+    "slug": "full-trong-sinh-co-bat-ngo-quay-ve-nam-1976-de-yeu-lai-tu-dau-tieu-tie-5855",
+    "title": "Full _ TRỌNG SINH CÔ BẤT NGỜ QUAY VỀ NĂM 1976 ĐỂ YÊU LẠI TỪ ĐẦU | Tiểu Tiểu Studio (Full Trọn Bộ 3:56:18)",
+    "description": "Trong bộ phim này, chúng ta được đưa trở lại năm 1976, một thời điểm đầy biến động và thay đổi lớn. Cô bé Bất Ngờ, một nhân vật chính đầy tính hấp dẫn, đã sống qua những khoảng thời gian khó khăn và thử thách. Cô đã phải đối mặt với nhiều khó khăn, từ đó hình thành nên một nhân cách mạnh mẽ và kiên cường. Nhưng sau đó, cô đã quyết định quay trở lại năm 1976 để yêu lại từ đầu. Bộ phim này mang đến một nhịp độ cao trào đầy hấp dẫn, với những khoảnh khắc đầy cảm xúc và bất ngờ. Qua đó, người xem sẽ được trải nghiệm một hành trình đầy thú vị và ý nghĩa. Với thời lượng dài 3 giờ 56 phút, bộ phim này sẽ mang đến cho người xem một trải nghiệm đầy đủ và sâu sắc.",
+    "thumbnail": "/api/thumbnail/1823603505525855",
+    "coverImage": "/api/thumbnail/1823603505525855",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-18236035_05525855",
+        "seriesId": "series-long-18236035_05525855",
+        "partNumber": 1,
+        "title": "Full _ TRỌNG SINH CÔ BẤT NGỜ QUAY VỀ NĂM 1976 ĐỂ YÊU LẠI TỪ ĐẦU | Tiểu Tiểu Studio (Full Trọn Bộ 3:56:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1823603505525855",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1823603505525855&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:18",
+        "thumbnail": "/api/thumbnail/1823603505525855",
+        "viewsCount": 9900,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "series-long-18431450_70215551",
+    "slug": "phan-3-long-nguoi-lanh-leo-tinh-nghia-co-han-85-te-lap-nghiep-thanh-ty-5551",
+    "title": "PHẦN 3 _ Lòng người lạnh lẽo, tình nghĩa cơ hàn, 85 Tệ lập nghiệp thành tỷ phú | Tiểu Tiểu Studio (Full Trọn Bộ 2:13:48)",
+    "description": "Trong bộ phim \"PHẦN 3 _ Lòng người lạnh lẽo, tình nghĩa cơ hàn, 85 Tệ lập nghiệp thành tỷ phú\", chúng ta được gặp một nhân vật chính đầy hấp dẫn, là một người đàn ông đã trải qua nhiều khó khăn trong cuộc sống. Anh ta đã phải đối mặt với sự nghèo đói và vô gia cư, nhưng không vì vậy mà anh ta đã bỏ cuộc. Thay vào đó, anh ta đã tìm thấy động lực để trở thành một tỷ phú. Tuy nhiên, trên con đường thành công, anh ta đã phải đối mặt với nhiều thử thách và xung đột. Bộ phim mang đến một nhịp độ cao trào đầy hấp dẫn, với nhiều tình huống bất ngờ và cảm xúc mạnh mẽ. Người xem sẽ được trải nghiệm một hành trình đầy thách thức và thành công của nhân vật chính, cùng với những tình tiết bất ngờ và cảm xúc sâu sắc. Với thời lượng 2 giờ 13 phút, bộ phim sẽ mang đến một trải nghiệm xem đầy hấp dẫn và sâu sắc cho người xem.",
+    "thumbnail": "/api/thumbnail/1843145070215551",
+    "coverImage": "/api/thumbnail/1843145070215551",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-18431450_70215551",
+        "seriesId": "series-long-18431450_70215551",
+        "partNumber": 1,
+        "title": "PHẦN 3 _ Lòng người lạnh lẽo, tình nghĩa cơ hàn, 85 Tệ lập nghiệp thành tỷ phú | Tiểu Tiểu Studio (Full Trọn Bộ 2:13:48)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1843145070215551",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1843145070215551&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:48",
+        "thumbnail": "/api/thumbnail/1843145070215551",
+        "viewsCount": 6200,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "series-long-16660871_88388440",
+    "slug": "full-vua-xuyen-sach-da-bi-ep-ga-chong-mot-tay-khai-hoang-ca-lang-ne-so-8440",
+    "title": "Full _ Vừa Xuyên Sách Đã Bị Ép Gả Chồng, Một Tay Khai Hoang Cả Làng Nể Sợ | Tiểu Tiểu Studio (Full Trọn Bộ 4:20:17)",
+    "description": "Trong bộ phim \"Vừa Xuyên Sách Đã Bị Ép Gả Chồng, Một Tay Khai Hoang Cả Làng Nể Sợ\", chúng ta được gặp gỡ nhân vật chính, một cô gái trẻ với tài năng đặc biệt - khả năng xuyên sách. Cô ấy đã sử dụng kỹ năng này để cứu người mà mình yêu, nhưng điều đó lại dẫn đến một loạt biến cố. Cô bị ép buộc phải gả chồng và sống trong một xã hội đầy áp bức. Lối sống của cô trở nên ngày càng chật chội và cô bắt đầu tìm kiếm một cách thoát. Khi khám phá ra khả năng khai hoang của mình, cô bắt đầu một cuộc phiêu lưu đầy thử thách. Cô phải đối mặt với nhiều khó khăn và nguy hiểm, nhưng cũng nhận được sự giúp đỡ và yêu thương từ những người xung quanh. Bộ phim mang đến một trải nghiệm đầy cảm xúc và hấp dẫn, với nhịp độ cao trào và một kết thúc bất ngờ. Với thời lượng 4 giờ 20 phút, bộ phim này sẽ mang đến cho bạn một trải nghiệm xem phim dài và đầy thú vị.",
+    "thumbnail": "/api/thumbnail/1666087188388440",
+    "coverImage": "/api/thumbnail/1666087188388440",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-16660871_88388440",
+        "seriesId": "series-long-16660871_88388440",
+        "partNumber": 1,
+        "title": "Full _ Vừa Xuyên Sách Đã Bị Ép Gả Chồng, Một Tay Khai Hoang Cả Làng Nể Sợ | Tiểu Tiểu Studio (Full Trọn Bộ 4:20:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1666087188388440",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1666087188388440&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:20:17",
+        "thumbnail": "/api/thumbnail/1666087188388440",
+        "viewsCount": 5200,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "series-long-18007760_34316089",
+    "slug": "full-doi-doi-nho-kho-tang-tri-thuc-tu-hoa-khoi-thon-den-nu-can-bo-tieu-6089",
+    "title": "Full _ Đổi Đời Nhờ Kho Tàng Tri Thức, Từ Hoa Khôi Thôn Đến Nữ Cán Bộ | Tiểu Tiểu Studio (Full Trọn Bộ 2:55:25)",
+    "description": "Bộ phim \"Đổi Đời Nhờ Kho Tàng Tri Thức, Từ Hoa Khôi Thôn Đến Nữ Cán Bộ\" kể câu chuyện về một cô gái tên Hoa Khôi, đến từ một ngôi làng nhỏ. Cô sống một cuộc sống bình thường, nhưng luôn khao khát được biết đến và có một cuộc sống tốt đẹp hơn. Một ngày nọ, Hoa Khôi tình cờ phát hiện ra một kho tàng tri thức bí mật, chứa đựng tất cả kiến thức và bí quyết để trở thành một người thành công. Khi Hoa Khôi bắt đầu sử dụng kho tàng tri thức, cô đã thay đổi hoàn toàn cuộc sống của mình. Cô trở thành một người thông minh, có tài năng và được mọi người yêu mến. Tuy nhiên, cuộc sống mới của Hoa Khôi cũng mang lại cho cô nhiều thách thức và khó khăn. Cô phải đối mặt với sự phản đối và nghi ngờ của người dân làng, cũng như phải đối phó với những người muốn lấy kho tàng tri thức của cô.",
+    "thumbnail": "/api/thumbnail/1800776034316089",
+    "coverImage": "/api/thumbnail/1800776034316089",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-18007760_34316089",
+        "seriesId": "series-long-18007760_34316089",
+        "partNumber": 1,
+        "title": "Full _ Đổi Đời Nhờ Kho Tàng Tri Thức, Từ Hoa Khôi Thôn Đến Nữ Cán Bộ | Tiểu Tiểu Studio (Full Trọn Bộ 2:55:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1800776034316089",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1800776034316089&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:55:25",
+        "thumbnail": "/api/thumbnail/1800776034316089",
+        "viewsCount": 4900,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "series-long-18534290_25792266",
+    "slug": "phan-3-doi-doi-nho-kho-tang-tri-thuc-tu-hoa-khoi-thon-den-nu-can-bo-ti-2266",
+    "title": "PHẦN 3 _ Đổi Đời Nhờ Kho Tàng Tri Thức, Từ Hoa Khôi Thôn Đến Nữ Cán Bộ | Tiểu Tiểu Studio (Full Trọn Bộ 2:30:16)",
+    "description": "Bộ phim \"Phần 3 _ Đổi Đời Nhờ Kho Tàng Tri Thức, Từ Hoa Khôi Thôn Đến Nữ Cán Bộ\" kể về cuộc đời của một người phụ nữ tên Hoa Khôi, đến từ một ngôi làng nhỏ. Cô là một người thông minh và khát khao học hỏi, nhưng cuộc sống của cô bị giới hạn bởi môi trường và hoàn cảnh. Hoa Khôi quyết định mạo hiểm và rời khỏi làng để tìm kiếm kiến thức và một cuộc sống mới. Cô gặp phải nhiều khó khăn và thử thách trên con đường này, nhưng không bao giờ bỏ cuộc. Quá trình chuyển đổi của Hoa Khôi là một hành trình đầy cảm xúc và thú vị. Cô phải đối mặt với nhiều thử thách và thách thức, nhưng cũng gặp được nhiều người bạn và thầy cô giáo giúp đỡ cô. Bộ phim mang đến một trải nghiệm xem hấp dẫn và đầy ý nghĩa, giúp người xem cảm nhận được sự đổi thay và phát triển của nhân vật chính.",
+    "thumbnail": "/api/thumbnail/1853429025792266",
+    "coverImage": "/api/thumbnail/1853429025792266",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-18534290_25792266",
+        "seriesId": "series-long-18534290_25792266",
+        "partNumber": 1,
+        "title": "PHẦN 3 _ Đổi Đời Nhờ Kho Tàng Tri Thức, Từ Hoa Khôi Thôn Đến Nữ Cán Bộ | Tiểu Tiểu Studio (Full Trọn Bộ 2:30:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1853429025792266",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1853429025792266&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:30:16",
+        "thumbnail": "/api/thumbnail/1853429025792266",
+        "viewsCount": 4200,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11148454_44670931",
+    "slug": "full-thien-kim-cua-dao-si-huyen-mon-tieu-tieu-studio-full-tron-bo-2-37-0931",
+    "title": "Full _ Thiên Kim Của Đạo Sĩ Huyền Môn | Tiểu Tiểu Studio (Full Trọn Bộ 2:37:13)",
+    "description": "Trong thế giới võ thuật huyền bí, Thiên Kim Của Đạo Sĩ Huyền Môn xoay quanh cuộc đời của một thanh niên tài năng và kiên cường, người đã quyết định theo đuổi con đường võ thuật để trở thành một đạo sĩ huyền bí. Anh ta đã vượt qua nhiều thử thách khó khăn, từ những người bạn thân thiết đến những kẻ thù hung hãn, để đạt được mục tiêu của mình. Khi anh ta cuối cùng cũng đạt được danh hiệu đạo sĩ huyền bí, anh ta đã nhận ra rằng danh tiếng và quyền lực không phải là tất cả. Anh ta phải đối mặt với một cuộc chiến nội tâm để giữ vững bản lĩnh và không bị ảnh hưởng bởi những người xung quanh. Nhịp độ cao trào của phim mang lại cho người xem một cảm giác hồi hộp và hồi hộp, đồng thời cũng truyền tải được một thông điệp sâu sắc về tầm quan trọng của sự kiên trì và tự tin.",
+    "thumbnail": "/api/thumbnail/1114845444670931",
+    "coverImage": "/api/thumbnail/1114845444670931",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-08",
+    "episodes": [
+      {
+        "id": "ep-long-11148454_44670931",
+        "seriesId": "series-long-11148454_44670931",
+        "partNumber": 1,
+        "title": "Full _ Thiên Kim Của Đạo Sĩ Huyền Môn | Tiểu Tiểu Studio (Full Trọn Bộ 2:37:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1114845444670931",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1114845444670931&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:37:13",
+        "thumbnail": "/api/thumbnail/1114845444670931",
+        "viewsCount": 3300,
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "series-long-23667631_57504334",
     "slug": "han-co-the-quay-nguoc-thoi-gian-sau-khi-chet-lan-lac-review-1-lieu-nhu-4334",
     "title": "Hắn Có Thể Quay Ngược Thời Gian Sau Khi Chết - Lan Lắc Review (1) | Liễu Nhược Hy (Full Trọn Bộ 5:36:34)",
