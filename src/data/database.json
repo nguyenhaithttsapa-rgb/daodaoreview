@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13834930_67233577",
+    "slug": "phim-hay-tron-bo-van-tu-de-nhat-phim-thuyet-minh-moi-nhat-phim-ai-happ-3577",
+    "title": "Phim hay trọn bộ Vân tú đệ nhất, phim thuyết minh mới nhất, phim AI | Happy Green (Full Trọn Bộ 1:18:51)",
+    "description": "Trong \"Vân tú đệ nhất\", một nhà văn nổi tiếng phải đối mặt với những biến cố bất ngờ khi được mời trở về quê hương để viết tiểu thuyết về cuộc đời của một người đàn ông giàu có và quyền lực. Người đàn ông này đã khiến nhiều người trong làng văn hóa phải kinh ngạc với tài năng và phong cách sống xa hoa của mình. Vào quê hương, nhà văn phải đối mặt với những ký ức và cảm xúc sâu sắc từ quá khứ. Nhịp độ cao trào của phim diễn ra khi nhà văn phải đối mặt với những thử thách và khó khăn trong việc viết tiểu thuyết về người đàn ông quyền lực này. Cảm xúc mà người xem sẽ trải qua là sự bất ngờ và cảm động khi thấy nhà văn phải đối mặt với những câu hỏi và thách thức về bản thân và sự nghiệp của mình. Trải nghiệm xem phim này sẽ mang lại cho người xem một cái nhìn sâu sắc về thế giới văn hóa và xã hội, cũng như về bản thân họ.",
+    "thumbnail": "/api/thumbnail/1383493067233577",
+    "coverImage": "/api/thumbnail/1383493067233577",
+    "channelName": "Happy Green",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-13834930_67233577",
+        "seriesId": "series-long-13834930_67233577",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Vân tú đệ nhất, phim thuyết minh mới nhất, phim AI | Happy Green (Full Trọn Bộ 1:18:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1383493067233577",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1383493067233577&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:18:51",
+        "thumbnail": "/api/thumbnail/1383493067233577",
+        "viewsCount": 29656,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-10162287_10747264",
     "slug": "phim-hay-tron-bo-hoa-mai-roi-phim-thuyet-minh-moi-nhat-phim-ai-news-36-7264",
     "title": "Phim hay trọn bộ Hoa mai rơi, phim thuyết minh mới nhất, Phim AI | News 36 (Full Trọn Bộ 35:52)",
