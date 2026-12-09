@@ -1,9 +1,46 @@
 [
   {
+    "id": "series-long-41352775_13428878",
+    "slug": "truyen-audio-song-lai-lan-2-toi-ngoi-im-xem-tra-xanh-dien-tro-be-moc-f-8878",
+    "title": "Truyện Audio: Sống lại lần 2, tôi ngồi im xem trà xanh diễn trò Bé mộc [Full trọn bộ ]#reviewphim | Hoa Ảnh Các (Full Trọn Bộ 31:56)",
+    "description": "Trong thế giới huyền bí, một cô gái trẻ tên Bé Mộc đã trở thành một ngôi sao trong mắt người hâm mộ. Cô không chỉ có khả năng diễn xuất tài năng mà còn sở hữu một nụ cười duyên dáng. Tuy nhiên, cuộc sống của Bé Mộc đã trở nên phức tạp khi cô bắt đầu nhận được những lời đe dọa từ một đối thủ bí ẩn. Bé Mộc cảm thấy không an toàn và lo lắng trước những mối đe dọa này. Cô bắt đầu tìm kiếm sự giúp đỡ từ những người bạn thân thiết của mình. Tuy nhiên, việc tìm kiếm sự giúp đỡ không dễ dàng khi đối thủ của Bé Mộc luôn tìm cách để làm hại cô. Cô phải đối mặt với những khó khăn và thử thách để bảo vệ bản thân và danh tiếng của mình. Cuộc chiến của Bé Mộc đã trở nên nhộn nhịp và đầy thách thức. Cô đã phải sử dụng tất cả khả năng và tài năng của mình để bảo vệ bản thân và danh tiếng của mình.",
+    "thumbnail": "/api/thumbnail/4135277513428878",
+    "coverImage": "/api/thumbnail/4135277513428878",
+    "channelName": "Mộc Lan Audio",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-41352775_13428878",
+        "seriesId": "series-long-41352775_13428878",
+        "partNumber": 1,
+        "title": "Truyện Audio: Sống lại lần 2, tôi ngồi im xem trà xanh diễn trò Bé mộc [Full trọn bộ ]#reviewphim | Hoa Ảnh Các (Full Trọn Bộ 31:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4135277513428878",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4135277513428878&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "31:56",
+        "thumbnail": "/api/thumbnail/4135277513428878",
+        "viewsCount": 15000,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-2am-2190189994904695",
     "slug": "729k-views-12k-likes-review-tom-tat-phim-ngan-full-thuyet-minh-4695",
     "title": "729K views • 12K likes - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
-    "description": "Bộ phim hoạt hình 3D này kể về cuộc phiêu lưu của một nhóm bạn trẻ trong một thế giới đầy màu sắc và thú vị. Nhân vật chính, một chàng trai trẻ đầy táo bạo và sáng tạo, đã được mời tham gia một cuộc phiêu lưu bất ngờ. Khi anh đến địa điểm gặp gỡ, anh đã phát hiện ra một bí mật đáng kinh ngạc và một nguy cơ lớn đang đe dọa đến sự an toàn của cả thế giới.\n\nCuộc phiêu lưu của nhóm bạn trẻ đã trở thành một cuộc đua ngược thời gian để ngăn chặn thảm họa. Bộ phim này mang lại cho người xem một nhịp độ cao trào đầy hấp dẫn và cảm xúc mãnh liệt. Với hình ảnh 3D sống động và câu chuyện đầy thú vị, bộ phim này chắc chắn sẽ mang lại cho người xem một trải nghiệm xem phim tuyệt vời.",
+    "description": "Bộ phim hoạt hình 3D này kể về cuộc phiêu lưu của một nhóm bạn trẻ trong một thế giới đầy màu sắc và thú vị. Nhân vật chính, một chàng trai trẻ đầy táo bạo và sáng tạo, đã được mời tham gia một cuộc phiêu lưu bất ngờ. Khi anh đến địa điểm gặp gỡ, anh đã phát hiện ra một bí mật đáng kinh ngạc và một nguy cơ lớn đang đe dọa đến sự an toàn của cả thế giới. Cuộc phiêu lưu của nhóm bạn trẻ đã trở thành một cuộc đua ngược thời gian để ngăn chặn thảm họa. Bộ phim này mang lại cho người xem một nhịp độ cao trào đầy hấp dẫn và cảm xúc mãnh liệt. Với hình ảnh 3D sống động và câu chuyện đầy thú vị, bộ phim này chắc chắn sẽ mang lại cho người xem một trải nghiệm xem phim tuyệt vời.",
     "thumbnail": "/api/thumbnail/2190189994904695",
     "channelName": "Reel by Gấu Béo TV",
     "categories": [
@@ -16,7 +53,7 @@
     "updatedAt": "2026-12-09",
     "episodes": [
       {
-        "id": "ep-2am-2190189994904695",
+        "id": "ep-long-series-2am-21901899_94904695",
         "seriesId": "series-2am-2190189994904695",
         "partNumber": 1,
         "title": "729K views • 12K likes - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
