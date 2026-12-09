@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13789012_84234319",
+    "slug": "san-pham-chinh-hang-phan-ma-hong-3ce-min-li-mood-recipe-face-blush-5-5-4319",
+    "title": "Sản Phẩm Chính Hãng Phấn Má Hồng 3CE Mịn Lì Mood Recipe Face Blush 5.5g Mùa 2: Thập Niên 70: Dắt Em Trai Gả Cho Tên Lưu Manh Cả Làng Ghét Bỏ, Cô Gái Khiến Ai Cũng Sững Sờ! | Tủn Mũm Mĩm Review (Full Trọn Bộ 2:14:52)",
+    "description": "Bộ phim này kể về câu chuyện của một cô gái xinh đẹp, trở thành tâm điểm chú ý của làng. Cô được mọi người ghét bỏ vì đã dắt trai gả cho tên lưu manh cả làng, nhưng cô lại khiến ai cũng sững sờ với vẻ đẹp của mình. Cô gái này có một vẻ đẹp kiệt tác, không thể chối cãi, khiến mọi người phải ngưỡng mộ. Nhịp độ cao trào của phim diễn ra khi cô gái này bắt đầu thể hiện vẻ đẹp của mình, khiến mọi người phải sững sờ. Cảm xúc mà phim mang lại cho người xem là sự ngưỡng mộ và bất ngờ. Với thời lượng 2 giờ 14 phút, bộ phim này mang lại trải nghiệm xem bản dài trọn bộ đầy hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1378901284234319",
+    "coverImage": "/api/thumbnail/1378901284234319",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-13789012_84234319",
+        "seriesId": "series-long-13789012_84234319",
+        "partNumber": 1,
+        "title": "Sản Phẩm Chính Hãng Phấn Má Hồng 3CE Mịn Lì Mood Recipe Face Blush 5.5g Mùa 2: Thập Niên 70: Dắt Em Trai Gả Cho Tên Lưu Manh Cả Làng Ghét Bỏ, Cô Gái Khiến Ai Cũng Sững Sờ! | Tủn Mũm Mĩm Review (Full Trọn Bộ 2:14:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1378901284234319",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1378901284234319&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:14:52",
+        "thumbnail": "/api/thumbnail/1378901284234319",
+        "viewsCount": 53043,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-16413901_64038867",
     "slug": "phan-9-tu-bao-tien-bon-tu-chan-gioi-ngu-hanh-tap-linh-can-ta-co-tu-bao-8867",
     "title": "Phần 9 Tụ Bảo Tiên Bồn Tu Chân Giới, Ngũ Hành Tạp Linh Căn, Ta Có Tụ Bảo Tiên Bồn. | Nhi Anh Vietsub (Full Trọn Bộ 2:39:23)",
