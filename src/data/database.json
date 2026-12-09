@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12395614_88232922",
+    "slug": "full-truyen-audio-chua-kip-suong-da-muon-bo-tron-thien-than-doc-truyen-2922",
+    "title": "FULL TRUYỆN AUDIO || Chưa Kịp Sướng Đã Muốn Bỏ Trốn || Thiên Thần Đọc Truyện | Thiên Thần Đọc Truyện (Full Trọn Bộ 32:11)",
+    "description": "Trong \"Truyện Audio\", một câu chuyện xuyên không đầy hài hước và đổi đời đã được kể lại. Bộ phim này xoay quanh nhân vật chính, một người đàn ông không may mắn phải nghe một loạt các truyện ngắn được phát trên radio. Mỗi lần nghe xong, người đàn ông sẽ bị kéo vào thế giới trong truyện, phải trải qua những cuộc phiêu lưu đầy bất ngờ và thử thách. Nhịp độ cao trào của bộ phim đến từ việc nhân vật chính phải đối mặt với những tình huống khó xử và bất ngờ, khiến người xem không thể đoán trước được điều gì sẽ xảy ra tiếp theo. Cảm xúc mang lại cho người xem là sự bất ngờ và hài hước, cùng với việc được theo dõi cuộc phiêu lưu đầy thú vị của nhân vật chính.",
+    "thumbnail": "/api/thumbnail/1239561488232922",
+    "coverImage": "/api/thumbnail/1239561488232922",
+    "channelName": "Thiên Thần Đọc Truyện",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-12395614_88232922",
+        "seriesId": "series-long-12395614_88232922",
+        "partNumber": 1,
+        "title": "FULL TRUYỆN AUDIO || Chưa Kịp Sướng Đã Muốn Bỏ Trốn || Thiên Thần Đọc Truyện | Thiên Thần Đọc Truyện (Full Trọn Bộ 32:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1239561488232922",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1239561488232922&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "32:11",
+        "thumbnail": "/api/thumbnail/1239561488232922",
+        "viewsCount": 39771,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-96199520_3516574",
     "slug": "gai-ngoan-xuyen-toi-thap-nien-70-nam-thop-ca-nha-phan-1-bo-nay-co-2-ph-6574",
     "title": "Gái Ngoan Xuyên Tới Thập Niên 70: Nắm Thóp Cả Nhà (Phần 1) Bộ này có 2 phần nha mấy bà, phần 2 mai tớ sẽ lên (Full Trọn Bộ 3:25:01)",
