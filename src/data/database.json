@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-49295881_3025289",
+    "slug": "vietsub-full-tap-4-show-hanh-dong-het-minh-vi-tan-tieu-hien-quen-het-m-5289",
+    "title": "Vietsub full tập 4 Show Hành Động Hết Mình | Vì Tần Tiêu Hiền Quên Hết Muộn Phiền Thế Gian (Full Trọn Bộ 1:01:40)",
+    "description": "Trong tập 4 của Show Hành Động Hết Mình, chúng ta được chứng kiến cuộc chiến giữa hai lực lượng đối địch ở thành phố. Nhân vật chính, một chiến binh tài năng, đã quyết định đứng lên chống lại kẻ thù xâm lược. Khi biết tin về cái chết của người thân, anh đã trở nên quyết tâm hơn bao giờ hết trong việc bảo vệ thành phố và người dân. Cảnh chiến đấu sôi động và đầy kịch tính đã diễn ra khi hai lực lượng đối đầu nhau. Mỗi bên đều có chiến lược và kỹ năng riêng, tạo nên một cuộc chiến đấu đầy hấp dẫn. Người xem sẽ được trải nghiệm một cảm giác hồi hộp và căng thẳng khi theo dõi cuộc chiến này.",
+    "thumbnail": "/api/thumbnail/492958813025289",
+    "coverImage": "/api/thumbnail/492958813025289",
+    "channelName": "Vì Tần Tiêu Hiền Quên Hết Muộn Phiền Thế Gian",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-49295881_3025289",
+        "seriesId": "series-long-49295881_3025289",
+        "partNumber": 1,
+        "title": "Vietsub full tập 4 Show Hành Động Hết Mình | Vì Tần Tiêu Hiền Quên Hết Muộn Phiền Thế Gian (Full Trọn Bộ 1:01:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=492958813025289",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D492958813025289&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:01:40",
+        "thumbnail": "/api/thumbnail/492958813025289",
+        "viewsCount": 24000,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-89572383_6197837",
     "slug": "truyen-audio-nu-dac-cong-thay-em-gai-son-sinh-tham-gia-show-sinh-ton-f-7837",
     "title": "Truyện Audio: Nữ Đặc Công Thay Em Gái Son Sinh Tham Gia Show Sinh Tồn Full Trọn Bộ FULL | Lạc Lạc Audio (Full Trọn Bộ 31:03)",
