@@ -1,5 +1,74 @@
 [
   {
+    "id": "series-2am-2238817693717101",
+    "slug": "ca-kich-ban-chech-huong-vi-mot-mieng-ngoc-nu-phao-review-tom-tat-phim-ngan-full-thuyet-minh-7101",
+    "title": "Cả Kịch Bản Chệch Hướng Vì Một Miếng Ngọc! Nữ Pháo... - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+    "description": "Trong thế giới hoạt hình 3D, một nhân vật nữ pháo được tạo ra để trở thành một phần của một kịch bản cụ thể. Tuy nhiên, nhân vật này có ý định riêng biệt và quyết định đi theo con đường khác, khiến cho kịch bản ban đầu bị đảo lộn. Cô bắt đầu một cuộc phiêu lưu mới, khám phá những điều mà trước đây cô chưa từng biết đến.\n\nCuộc phiêu lưu đầy hấp dẫn này mang lại cho người xem một trải nghiệm thú vị và đầy bất ngờ. Với nhịp độ cao trào và những cảnh quay ấn tượng, người xem sẽ bị cuốn vào thế giới của nữ pháo và khám phá những bí mật ẩn sâu trong kịch bản ban đầu. Xem phim Cả Kịch Bản Chệch Hướng Vì Một Miếng Ngọc! Nữ Pháo... để khám phá thêm về cuộc phiêu lưu đầy bất ngờ này.",
+    "thumbnail": "/api/thumbnail/2238817693717101",
+    "channelName": "Đại Đạo Review",
+    "categories": [
+      "Phim Ngắn",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-2am-2238817693717101",
+        "seriesId": "series-2am-2238817693717101",
+        "partNumber": 1,
+        "title": "Cả Kịch Bản Chệch Hướng Vì Một Miếng Ngọc! Nữ Pháo... - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=2238817693717101",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2238817693717101&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/2238817693717101",
+        "viewsCount": 62237,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-72222608_9294425",
+    "slug": "phim-top-viet-kenh-giai-tri-hang-dau-luon-cap-nhap-nhung-bo-phim-hay-n-4425",
+    "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:27)",
+    "description": "Bộ phim này kể về một người đàn ông bình thường, sống trong thế giới hiện đại, nhưng một ngày nọ anh ta bất ngờ bị kéo vào một thế giới khác, nơi mọi thứ đều khác biệt. Anh ta bắt đầu trải qua những trải nghiệm kỳ lạ, từ cuộc sống đơn giản đến những cuộc phiêu lưu đầy nguy hiểm. Anh ta phải học cách thích nghi với môi trường mới, đồng thời cố gắng tìm cách trở về thế giới ban đầu của mình. Khi xem bộ phim này, người xem sẽ được trải nghiệm một cuộc phiêu lưu đầy thú vị và hài hước. Mỗi cảnh đều mang lại cảm giác bất ngờ và thú vị, khiến người xem không thể rời mắt. Bộ phim này cũng đưa ra một câu hỏi lớn về việc liệu chúng ta có thể thích nghi với những thay đổi lớn trong cuộc sống hay không. Đăng ký kênh để xem thêm những bộ phim chất lượng và thú vị khác.",
+    "thumbnail": "/api/thumbnail/722226089294425",
+    "coverImage": "/api/thumbnail/722226089294425",
+    "channelName": "THTV - Truyền Hình TOP VIỆT",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-72222608_9294425",
+        "seriesId": "series-long-72222608_9294425",
+        "partNumber": 1,
+        "title": "PHIM TOP VIỆT - Kênh giải trí hàng đầu luôn cập nhập những bộ phim hay nhất, mới nhất, chất lượng nhất cho khán giả hằng ngày. Đăng ký PHIM TOP VIỆT ngay để không bỏ lỡ những sản phẩm chất lượng, những video hài kịch vui nhộn, những bộ phim đặc sắc, ý nghĩa. | PHIM TOP VIỆT (Full Trọn Bộ 45:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=722226089294425",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D722226089294425&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:27",
+        "thumbnail": "/api/thumbnail/722226089294425",
+        "viewsCount": 21809,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-59362420_6468801",
     "slug": "full-tron-bo-co-gai-xinh-dep-the-ky-21-xuyen-khong-ve-co-dai-tranh-sun-8801",
     "title": "[ Full Trọn Bộ ] Cô gái xinh đẹp thế kỷ 21 xuyên không về cổ đại tranh sủng cùng ngũ phi và cái kết | Vita Tomahawk (Full Trọn Bộ 3:40:18)",
