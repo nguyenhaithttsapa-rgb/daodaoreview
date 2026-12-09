@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16497563_89860814",
+    "slug": "phan-4-co-gai-bi-that-lac-tro-ve-thuc-tinh-khong-gian-sss-va-nghe-duoc-0814",
+    "title": "Phần 4 - Cô Gái Bị Thất Lạc Trở Về, Thức Tỉnh Không Gian SSS Và Nghe Được Vạn Vật Cùng xem trọn bộ hành trình (Full Trọn Bộ 2:20:08)",
+    "description": "Trong Phần 4 - Cô Gái Bị Thất Lạc Trở Về, Thức Tỉnh Không Gian SSS Và Nghe Được Vạn Vật, chúng ta được theo dõi hành trình của một cô gái bị thất lạc trong không gian SSS. Cô gái này đã sống trong một thế giới khác biệt, nơi mà không gian và thời gian không còn tồn tại như chúng ta biết. Cô đã phải đối mặt với nhiều thử thách và nguy hiểm để tìm cách trở về thế giới của mình. Trong hành trình này, cô gái đã gặp phải nhiều người và sự kiện thú vị, giúp cô dần hiểu được bản thân và thế giới xung quanh. Phần phim này mang đến cho người xem một trải nghiệm tuyệt vời với nhịp độ cao trào và cảm xúc mạnh mẽ. Qua hành trình của cô gái, chúng ta được thấy một thế giới mới mẻ và thú vị, nơi mà không gian và thời gian không còn là giới hạn.",
+    "thumbnail": "/api/thumbnail/1649756389860814",
+    "coverImage": "/api/thumbnail/1649756389860814",
+    "channelName": "Yao Yao Review",
+    "genres": [
+      "Binh Vương",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-16497563_89860814",
+        "seriesId": "series-long-16497563_89860814",
+        "partNumber": 1,
+        "title": "Phần 4 - Cô Gái Bị Thất Lạc Trở Về, Thức Tỉnh Không Gian SSS Và Nghe Được Vạn Vật Cùng xem trọn bộ hành trình (Full Trọn Bộ 2:20:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1649756389860814",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1649756389860814&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:20:08",
+        "thumbnail": "/api/thumbnail/1649756389860814",
+        "viewsCount": 48000,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-22477329_55777914",
     "slug": "phim-hay-tron-bo-8-tieng-full-bi-ban-gai-bo-roi-sau-4-nam-nuoi-an-hoc--7914",
     "title": "Phim Hay Trọn Bộ 8 Tiếng Full: Bị Bạn Gái Bỏ Rơi Sau 4 Năm Nuôi Ăn Học, Chàng Thực Tập Sinh Nhận Hệ Thống (Full Trọn Bộ 8:23:33)",
