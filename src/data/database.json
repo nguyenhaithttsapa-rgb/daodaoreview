@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19683482_93731702",
+    "slug": "review-phim-bi-an-tiem-vang-tron-bo-hai-vo-chong-mua-vang-o-1-cua-tiem-1702",
+    "title": "REVIEW PHIM : BÍ ẨN TIỆM VÀNG.TRỌN BỘ Hai vợ chồng mua vàng ở 1 cửa tiệm đảo lừa, nhờ sự giúp đỡ của hội trưởng đã vạch trần bộ mặt thật của tên quản lý tiệm | AĐG TV2 (Full Trọn Bộ 1:32:09)",
+    "description": "Trong bộ phim Bí Ẩn Tiệm Vàng, hai vợ chồng chính là những người mua vàng ở một tiệm đảo lừa. Sau khi bị lừa, họ nhờ sự giúp đỡ của hội trưởng để vạch trần bộ mặt thật của tên quản lý tiệm. Quá trình điều tra và đối đầu với tên lừa đảo mang lại cho người xem một câu chuyện đầy bất ngờ và thú vị. Nhịp độ cao trào của phim đến từ những pha đối đầu sôi nổi giữa hai vợ chồng và tên quản lý tiệm. Cảm xúc của người xem được kích thích khi thấy sự quyết tâm và kiên nhẫn của hai vợ chồng trong việc tìm ra sự thật. Trải nghiệm xem bản dài trọn bộ 1 giờ 32 phút của phim là một trải nghiệm đầy thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1968348293731702",
+    "coverImage": "/api/thumbnail/1968348293731702",
+    "channelName": "AĐG TV2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-19683482_93731702",
+        "seriesId": "series-long-19683482_93731702",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : BÍ ẨN TIỆM VÀNG.TRỌN BỘ Hai vợ chồng mua vàng ở 1 cửa tiệm đảo lừa, nhờ sự giúp đỡ của hội trưởng đã vạch trần bộ mặt thật của tên quản lý tiệm | AĐG TV2 (Full Trọn Bộ 1:32:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1968348293731702",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1968348293731702&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:32:09",
+        "thumbnail": "/api/thumbnail/1968348293731702",
+        "viewsCount": 29681,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-13611910_45931390",
     "slug": "phim-hay-tron-bo-mong-ho-diep-phim-thuyet-minh-moi-nhat-phim-ai-meo-ri-1390",
     "title": "Phim hay trọn bộ Mộng hồ điệp, phim thuyết minh mới nhất, phim AI | Mèo Rì Viu (Full Trọn Bộ 1:20:47)",
