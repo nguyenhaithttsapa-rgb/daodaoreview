@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25352497_26888385",
+    "slug": "vita-media-review-phim-hay-o-o-nguoi-dung-dau-canh-cua-dang-tham-yeu-b-8385",
+    "title": "Vita Media Review phim hay ️ 《 퐅퐔퐋퐋 퐓퐑Ọ퐍 퐁Ộ 》- Người đứng đầu cánh cửa đang thầm yêu | Bạch Nguyệt Quang (Full Trọn Bộ 1:45:56)",
+    "description": "Bộ phim \"Người đứng đầu cánh cửa đang thầm yêu\" kể về câu chuyện của một cô gái mạnh mẽ và kiên định, người đã chứng kiến sự thay đổi lớn trong cuộc sống của mình. Cô trở thành người đứng đầu một gia đình quyền lực và trở thành đối tượng của sự khinh thường và hận thù từ người khác. Tuy nhiên, cô vẫn không bỏ cuộc và tiếp tục theo đuổi mục tiêu của mình. Nhịp độ cao trào của bộ phim diễn ra khi nhân vật chính phải đối mặt với những thử thách và khó khăn lớn. Cô phải đối mặt với sự phản bội và hận thù của những người xung quanh, nhưng vẫn không bỏ cuộc. Bộ phim mang lại cho người xem một cảm giác hồi hộp và căng thẳng, đồng thời cũng thể hiện sự kiên định và mạnh mẽ của nhân vật chính.",
+    "thumbnail": "/api/thumbnail/2535249726888385",
+    "coverImage": "/api/thumbnail/2535249726888385",
+    "channelName": "Vita media Tomahawk",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-25352497_26888385",
+        "seriesId": "series-long-25352497_26888385",
+        "partNumber": 1,
+        "title": "Vita Media Review phim hay ️ 《 퐅퐔퐋퐋 퐓퐑Ọ퐍 퐁Ộ 》- Người đứng đầu cánh cửa đang thầm yêu | Bạch Nguyệt Quang (Full Trọn Bộ 1:45:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2535249726888385",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2535249726888385&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:45:56",
+        "thumbnail": "/api/thumbnail/2535249726888385",
+        "viewsCount": 4100,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-17141150_90148883",
     "slug": "phim-hay-tron-bo-thue-nha-cua-co-truong-lanh-lung-co-chu-dong-theo-duo-8883",
     "title": "[Phim Hay Trọn Bộ] Thuê Nhà Của Cơ Trưởng Lạnh Lùng, Cô Chủ Động Theo Đuổi Khiến Cuộc Sống Bình Lặng Của Anh (Full Trọn Bộ 2:06:08)",
