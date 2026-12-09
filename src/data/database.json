@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14912500_39779687",
+    "slug": "mua-2-di-xem-mat-than-phan-thuy-than-bi-lo-full-tron-bo-2-43-03-9687",
+    "title": "[MÙA 2] ĐI XEM MẮT, THÂN PHẬN THỦY THẦN BỊ LỘ! (Full Trọn Bộ 2:43:03)",
+    "description": "Lâm Nghiễn, một thanh niên bình thường, quyết định đi xem mắt để cải thiện thị lực của mình. Tuy nhiên, anh ta không biết rằng cuộc phẫu thuật này sẽ khiến anh trở thành một người nắm giữ bí mật cổ xưa. Lâm Nghiễn được phát hiện ra là người sở hữu tuyệt kỹ cứu hộ dưới nước cổ xưa đầy bí ẩn. Anh ta không thể hiểu được lý do tại sao mình lại có khả năng này và phải đối mặt với những thử thách khó khăn để khám phá nguồn gốc của mình. Nhịp độ của bộ phim tăng cao khi Lâm Nghiễn bắt đầu khám phá khả năng của mình. Anh ta phải đối mặt với những kẻ thù mạnh mẽ và phải sử dụng tất cả khả năng của mình để bảo vệ mình và người khác. Bộ phim mang lại cho người xem một cảm giác hồi hộp và bất ngờ, với những tình huống đầy bất ngờ và những chuyển biến khó lường. Với thời lượng 2 giờ 43 phút, bộ phim mang lại một trải nghiệm xem bản dài trọn bộ đầy thú vị.",
+    "thumbnail": "/api/thumbnail/1491250039779687",
+    "coverImage": "/api/thumbnail/1491250039779687",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-14912500_39779687",
+        "seriesId": "series-long-14912500_39779687",
+        "partNumber": 1,
+        "title": "[MÙA 2] ĐI XEM MẮT, THÂN PHẬN THỦY THẦN BỊ LỘ! (Full Trọn Bộ 2:43:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1491250039779687",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1491250039779687&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:43:03",
+        "thumbnail": "/api/thumbnail/1491250039779687",
+        "viewsCount": 52200,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-11368447_75796020",
     "slug": "trong-kinh-doanh-mot-mon-qua-trao-di-dung-luc-khong-chi-la-loi-tri-an--6020",
     "title": "Trong kinh doanh, một món quà trao đi đúng lúc không chỉ là lời tri ân, mà còn là \"chìa khóa vàng\" mở ra (Full Trọn Bộ 2:24:04)",
