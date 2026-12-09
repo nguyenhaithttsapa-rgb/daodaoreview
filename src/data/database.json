@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10162287_10747264",
+    "slug": "phim-hay-tron-bo-hoa-mai-roi-phim-thuyet-minh-moi-nhat-phim-ai-news-36-7264",
+    "title": "Phim hay trọn bộ Hoa mai rơi, phim thuyết minh mới nhất, Phim AI | News 36 (Full Trọn Bộ 35:52)",
+    "description": "Bộ phim \"Hoa mai rơi\" kể về cuộc sống của những người trẻ trong một thành phố lớn, nơi họ phải đối mặt với áp lực và cạnh tranh khốc liệt để đạt được thành công. Nhân vật chính là một cô gái trẻ, cô đã phải rời bỏ quê hương để theo đuổi ước mơ của mình. Tuy nhiên, cuộc sống thành phố không dễ dàng như cô tưởng tượng, và cô phải đối mặt với nhiều khó khăn và thách thức. Khi một biến cố bất ngờ xảy ra, cuộc sống của cô gái trẻ bị đảo lộn hoàn toàn. Cô phải tìm cách vượt qua khó khăn và khôi phục lại cuộc sống của mình. Bộ phim mang đến một câu chuyện đầy cảm xúc và ý nghĩa, giúp người xem hiểu được giá trị của sự kiên nhẫn và quyết tâm. Với nhịp độ nhanh và hấp dẫn, bộ phim \"Hoa mai rơi\" là một trải nghiệm không thể bỏ qua.",
+    "thumbnail": "/api/thumbnail/1016228710747264",
+    "coverImage": "/api/thumbnail/1016228710747264",
+    "channelName": "News 36",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-10162287_10747264",
+        "seriesId": "series-long-10162287_10747264",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Hoa mai rơi, phim thuyết minh mới nhất, Phim AI | News 36 (Full Trọn Bộ 35:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1016228710747264",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1016228710747264&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "35:52",
+        "thumbnail": "/api/thumbnail/1016228710747264",
+        "viewsCount": 3600,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-19683482_93731702",
     "slug": "review-phim-bi-an-tiem-vang-tron-bo-hai-vo-chong-mua-vang-o-1-cua-tiem-1702",
     "title": "REVIEW PHIM : BÍ ẨN TIỆM VÀNG.TRỌN BỘ Hai vợ chồng mua vàng ở 1 cửa tiệm đảo lừa, nhờ sự giúp đỡ của hội trưởng đã vạch trần bộ mặt thật của tên quản lý tiệm | AĐG TV2 (Full Trọn Bộ 1:32:09)",
