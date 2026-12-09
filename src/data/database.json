@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12908639_26566743",
+    "slug": "truyen-audio-chi-vi-nem-nua-muom-dam-ba-chu-quan-xai-xe-toi-full-cau-b-6743",
+    "title": "Truyện Audio: CHỈ VÌ NÊM NỬA MUỖM DẤM BÀ CHỦ QUÁN XÀI XỂ TÔI FULL  | Cậu Bơ Ngơ Ngác (Full Trọn Bộ 43:54)",
+    "description": "Trong thế giới đầy những bí ẩn và nguy hiểm, một người đàn ông bí ẩn đã quyết định trở thành một vị chủ quán xá để khám phá những điều tối tăm. Anh ta, với một tâm hồn tàn nhẫn và một lòng kiên quyết, đã bắt đầu cuộc hành trình khám phá những bí mật tối tăm của thành phố. Tuy nhiên, cuộc sống của anh ta đã trở nên phức tạp khi anh ta bắt gặp một người phụ nữ bí ẩn, người có thể có liên quan đến những bí mật đó. Cuộc hành trình của anh ta đã trở nên đầy thử thách khi anh ta phải đối mặt với những kẻ thù nguy hiểm và những bí mật tối tăm. Nhưng anh ta không thể dừng lại, vì anh ta đã tìm thấy một điều gì đó trong lòng mình - một điều gì đó khiến anh ta phải tiếp tục khám phá và tìm hiểu. Và đó là lúc anh ta đã bắt đầu một cuộc chiến không ngừng nghỉ để khám phá những bí mật tối tăm của thành phố.",
+    "thumbnail": "/api/thumbnail/1290863926566743",
+    "coverImage": "/api/thumbnail/1290863926566743",
+    "channelName": "Quán truyện Audio",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-12908639_26566743",
+        "seriesId": "series-long-12908639_26566743",
+        "partNumber": 1,
+        "title": "Truyện Audio: CHỈ VÌ NÊM NỬA MUỖM DẤM BÀ CHỦ QUÁN XÀI XỂ TÔI FULL  | Cậu Bơ Ngơ Ngác (Full Trọn Bộ 43:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1290863926566743",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1290863926566743&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "43:54",
+        "thumbnail": "/api/thumbnail/1290863926566743",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-18934897_28276829",
     "slug": "phim-hay-tron-bo-thai-hau-dinh-can-khon-phim-thuyet-minh-moi-nhat-phim-6829",
     "title": "Phim hay trọn bộ Thái hậu định càn khôn, phim thuyết minh mới nhất, phim AI | Zlove1988 (Full Trọn Bộ 58:32)",
