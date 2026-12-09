@@ -140,7 +140,7 @@ function parseFacebookMetaText(ogTitle: string, ogDesc: string): {
 } {
   let titleText = ogTitle
     .replace(
-      /^\d[\d.,KMBkmb]*\s*(?:lượt xem|views?|cảm xúc|reactions?)(?:\s*[·•|]\s*\d[\d.,KMBkmb]*\s*(?:lượt xem|views?|cảm xúc|reactions?))*\s*\|\s*/i,
+      /^\d[\d.,KMBkmb]*\s*(?:lượt xem|views?|likes?|lượt thích|cảm xúc|reactions?|bình luận|comments?)(?:\s*[·•|\-]\s*\d[\d.,KMBkmb]*\s*(?:lượt xem|views?|likes?|lượt thích|cảm xúc|reactions?|bình luận|comments?))*\s*[|·•\-]*\s*/i,
       ''
     )
     .trim();

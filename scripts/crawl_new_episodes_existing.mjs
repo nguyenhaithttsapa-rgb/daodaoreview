@@ -116,8 +116,12 @@ function cleanAffiliateSpam(str) {
 
 function sanitizeText(str) {
   if (!str) return '';
-  let clean = cleanAffiliateSpam(decodeHtmlEntities(str));
+  let clean = cleanAffiliateSpam(decodeHtmlEntities(str).normalize('NFKC'));
   return clean
+    .replace(/[\uE000-\uF8FF\uFFFD]/g, ' ')
+    .replace(/\*\*|__/g, ' ')
+    .replace(/Cảm ơn mọi người đã luôn theo dõi[\s\S]*?(?=\||\(Full|$)/gi, ' ')
+    .replace(/S\.h\.o\.p\.e\.e[\s\S]*?(?=\||\(Full|$)/gi, ' ')
     .replace(/(?:^|\s)#[a-zA-Z0-9_\p{L}]+/gu, ' ')
     .replace(/(https?:\/\/[^\s]+)/g, '')
     .replace(/(0\d{9,10})/g, '')
@@ -877,6 +881,16 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
       }
 
       if (!cleanTitle || cleanTitle.length < 5) cleanTitle = `Phim Review Trọn Bộ ${vid}`;
+      if (cleanTitle.length > 115) {
+        const sentMatch = cleanTitle.match(/^(.{18,120}?[!?.])(?:\s*((?:PHẦN|Phần|MÙA|Mùa|TẬP|Tập)\s*\d+(?:\s*[-–+]\s*\d+)*))?\s+/);
+        if (sentMatch) {
+          cleanTitle = sentMatch[2] ? `${sentMatch[1].trim()} (${sentMatch[2].trim()})` : sentMatch[1].trim();
+        } else {
+          const cut = cleanTitle.slice(0, 110);
+          const sp = cut.lastIndexOf(' ');
+          cleanTitle = (sp >= 55 ? cut.slice(0, sp) : cut).replace(/[,:;–—\-|]+$/, '').trim();
+        }
+      }
       cleanTitle = `${cleanTitle} (Full Trọn Bộ ${formatDuration(finalSec)})`;
 
       if (!ogImage) {
