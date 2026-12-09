@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24838121_71918809_7",
+    "slug": "review-phim-thuc-the-9-van-nam-tron-bo-phimne-full-tron-bo-1-29-26-8097",
+    "title": "Review phim_ Thực Thể 9 Vạn Năm - trọn bộ | Phimne (Full Trọn Bộ 1:29:26)",
+    "description": "Bộ phim \"Thực Thể 9 Vạn Năm\" mang đến một thế giới huyền bí, nơi con người và thần y sống cùng nhau. Nhân vật chính, một vị thần y có khả năng chữa bệnh kỳ diệu, phải đối mặt với một biến cố lớn khi một loại virus chết chóc xuất hiện, đe dọa đến sự sống còn của toàn bộ dân cư thành phố. Vị thần y này phải sử dụng mọi khả năng của mình để tìm ra nguyên nhân và cách chữa bệnh cho người dân. Bộ phim mang đến một nhịp độ cao trào, đầy bất ngờ và thú vị. Người xem sẽ được trải nghiệm một thế giới huyền bí, đầy bí ẩn và cảm xúc. Với thời lượng 1 giờ 29 phút, \"Thực Thể 9 Vạn Năm\" là một bộ phim dài đầy hấp dẫn, mang đến cho người xem một trải nghiệm xem phim tuyệt vời.",
+    "thumbnail": "/api/thumbnail/24838121719188097",
+    "coverImage": "/api/thumbnail/24838121719188097",
+    "channelName": "Phimne",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-24838121_71918809_7",
+        "seriesId": "series-long-24838121_71918809_7",
+        "partNumber": 1,
+        "title": "Review phim_ Thực Thể 9 Vạn Năm - trọn bộ | Phimne (Full Trọn Bộ 1:29:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=24838121719188097",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D24838121719188097&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:29:26",
+        "thumbnail": "/api/thumbnail/24838121719188097",
+        "viewsCount": 42935,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-13686671_18447828",
     "slug": "phim-hay-tron-bo-van-tu-de-nhat-phim-thuyet-minh-moi-nhat-phim-ai-vita-7828",
     "title": "Phim hay trọn bộ Vân tú đệ nhất, phim thuyết minh mới nhất, phim AI | Vitamin Sách 1988 (Full Trọn Bộ 1:18:51)",
