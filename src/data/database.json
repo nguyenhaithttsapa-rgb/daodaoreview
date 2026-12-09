@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13611910_45931390",
+    "slug": "phim-hay-tron-bo-mong-ho-diep-phim-thuyet-minh-moi-nhat-phim-ai-meo-ri-1390",
+    "title": "Phim hay trọn bộ Mộng hồ điệp, phim thuyết minh mới nhất, phim AI | Mèo Rì Viu (Full Trọn Bộ 1:20:47)",
+    "description": "Bộ phim \"Mộng hồ điệp\" là một câu chuyện thần y đô thị và cứu thế đầy hấp dẫn. Cốt truyện xoay quanh nhân vật chính, một cô gái trẻ có khả năng đặc biệt trong việc chữa bệnh và tìm kiếm sự thật. Bối cảnh phim được đặt trong một thế giới hiện đại với các vấn đề xã hội và tâm lý phức tạp. Biến cố mở đầu của phim là một sự kiện bất ngờ và đau thương, khiến nhân vật chính phải tìm kiếm sự thật và sự giúp đỡ. Nhịp độ cao trào của phim là một cuộc chiến giữa nhân vật chính và các đối thủ của cô. Cảm xúc mang lại cho người xem là sự bất ngờ, sự thắc mắc và sự cảm thông với nhân vật chính. Trải nghiệm xem bản dài trọn bộ \"Mộng hồ điệp\" trên kênh Mèo Rì Viu là một trải nghiệm đầy thú vị và hấp dẫn, với thời lượng 1 giờ 20 phút.",
+    "thumbnail": "/api/thumbnail/1361191045931390",
+    "coverImage": "/api/thumbnail/1361191045931390",
+    "channelName": "Mèo Rì Viu",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-13611910_45931390",
+        "seriesId": "series-long-13611910_45931390",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Mộng hồ điệp, phim thuyết minh mới nhất, phim AI | Mèo Rì Viu (Full Trọn Bộ 1:20:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1361191045931390",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1361191045931390&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:20:47",
+        "thumbnail": "/api/thumbnail/1361191045931390",
+        "viewsCount": 22979,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-87766564_1947615",
     "slug": "tap-2-phim-hay-tron-bo-quan-huyen-tham-lam-phim-thuyet-minh-moi-nhat-p-7615",
     "title": "Tập 2 : Phim hay trọn bộ Quan huyện tham lam, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 32:18)",
