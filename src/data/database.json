@@ -1,5 +1,687 @@
 [
   {
+    "id": "series-2am-2190189994904695",
+    "slug": "729k-views-12k-likes-review-tom-tat-phim-ngan-full-thuyet-minh-4695",
+    "title": "729K views • 12K likes - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+    "description": "Bộ phim hoạt hình 3D này kể về cuộc phiêu lưu của một nhóm bạn trẻ trong một thế giới đầy màu sắc và thú vị. Nhân vật chính, một chàng trai trẻ đầy táo bạo và sáng tạo, đã được mời tham gia một cuộc phiêu lưu bất ngờ. Khi anh đến địa điểm gặp gỡ, anh đã phát hiện ra một bí mật đáng kinh ngạc và một nguy cơ lớn đang đe dọa đến sự an toàn của cả thế giới.\n\nCuộc phiêu lưu của nhóm bạn trẻ đã trở thành một cuộc đua ngược thời gian để ngăn chặn thảm họa. Bộ phim này mang lại cho người xem một nhịp độ cao trào đầy hấp dẫn và cảm xúc mãnh liệt. Với hình ảnh 3D sống động và câu chuyện đầy thú vị, bộ phim này chắc chắn sẽ mang lại cho người xem một trải nghiệm xem phim tuyệt vời.",
+    "thumbnail": "/api/thumbnail/2190189994904695",
+    "channelName": "Reel by Gấu Béo TV",
+    "categories": [
+      "Phim Ngắn",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-2am-2190189994904695",
+        "seriesId": "series-2am-2190189994904695",
+        "partNumber": 1,
+        "title": "729K views • 12K likes - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=2190189994904695",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2190189994904695&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/2190189994904695",
+        "viewsCount": 15329,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-45392151_29669633",
+    "slug": "trong-sinh-thanh-son-nu-ta-dua-vao-dac-san-nui-rung-de-phat-tai-full-g-9633",
+    "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | FULL | Gấu Béo TV (Full Trọn Bộ 2:02:12)",
+    "description": "Trong bộ phim \"Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài\", chúng ta được đưa đến một vùng núi rural hẻo lánh, nơi cuộc sống của người dân còn rất truyền thống. Nhân vật chính của bộ phim là một người phụ nữ trẻ tuổi, người đã quyết định trở về quê hương để phát triển kinh doanh dựa trên những đặc sản của núi rừng. Cô ấy hy vọng rằng với sự đầu tư và cố gắng, sẽ giúp người dân địa phương thoát khỏi cảnh nghèo đói và có một cuộc sống tốt đẹp hơn. Khi bước vào cuộc sống của người dân vùng núi, chúng ta sẽ thấy được sự đa dạng và phong phú của nền văn hóa địa phương. Người dân ở đây vẫn giữ được những truyền thống và giá trị lâu đời, và cuộc sống của họ còn rất gần gũi với thiên nhiên. Bộ phim sẽ đưa chúng ta vào một thế giới mới mẻ và thú vị, nơi mà chúng ta có thể thấy được sự sáng tạo và ý chí của người dân vùng núi.",
+    "thumbnail": "/api/thumbnail/4539215129669633",
+    "coverImage": "/api/thumbnail/4539215129669633",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-45392151_29669633",
+        "seriesId": "series-long-45392151_29669633",
+        "partNumber": 1,
+        "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | FULL | Gấu Béo TV (Full Trọn Bộ 2:02:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4539215129669633",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4539215129669633&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:12",
+        "thumbnail": "/api/thumbnail/4539215129669633",
+        "viewsCount": 868800,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-21500497_85717756",
+    "slug": "ai-bao-cong-tu-an-choi-khong-the-do-trang-nguyen-phan-8-gau-beo-tv-ful-7756",
+    "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 8 | Gấu Béo TV (Full Trọn Bộ 2:18:21)",
+    "description": "Bộ phim \"Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 8\" là phần tiếp theo của câu chuyện về một công tử giàu có và tự tin, nhưng lại không có ý định học hành chăm chỉ để trở thành một người có giá trị thực sự. Anh ta thường xuyên chơi đùa và không quan tâm đến việc học hành, điều này khiến anh ta trở nên vô cảm và thiếu trách nhiệm với bản thân. Xung đột cốt truyện chính bắt đầu khi công tử này quyết định tham gia kỳ thi Trạng Nguyên, một kỳ thi quan trọng để chọn ra những người có tài năng và trí tuệ cao nhất. Tuy nhiên, anh ta không có bất kỳ kỹ năng hay kiến thức nào để giúp anh ta vượt qua kỳ thi này. Điều này khiến anh ta phải đối mặt với những khó khăn và thử thách lớn, và anh ta phải quyết định liệu có nên thay đổi bản thân hay không.",
+    "thumbnail": "/api/thumbnail/2150049785717756",
+    "coverImage": "/api/thumbnail/2150049785717756",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-10876622_83663761",
+        "seriesId": "series-long-21500497_85717756",
+        "partNumber": 1,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:19:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1087662283663761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1087662283663761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:20",
+        "thumbnail": "/api/thumbnail/1087662283663761",
+        "viewsCount": 110800,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11078654_75205761",
+        "seriesId": "series-long-21500497_85717756",
+        "partNumber": 2,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 5 | Gấu Béo TV (Full Trọn Bộ 2:05:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1107865475205761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107865475205761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:46",
+        "thumbnail": "/api/thumbnail/1107865475205761",
+        "viewsCount": 19300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11554611_57131020",
+        "seriesId": "series-long-21500497_85717756",
+        "partNumber": 3,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 6 | Gấu Béo TV (Full Trọn Bộ 1:35:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1155461157131020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1155461157131020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:35:40",
+        "thumbnail": "/api/thumbnail/1155461157131020",
+        "viewsCount": 41300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-29456796_46068098_8",
+        "seriesId": "series-long-21500497_85717756",
+        "partNumber": 4,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 7 | Gấu Béo TV (Full Trọn Bộ 2:15:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29456796460680988",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29456796460680988&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:28",
+        "thumbnail": "/api/thumbnail/29456796460680988",
+        "viewsCount": 59900,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-21500497_85717756",
+        "seriesId": "series-long-21500497_85717756",
+        "partNumber": 5,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 8 | Gấu Béo TV (Full Trọn Bộ 2:18:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2150049785717756",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2150049785717756&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:21",
+        "thumbnail": "/api/thumbnail/2150049785717756",
+        "viewsCount": 236400,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14619319_32323641",
+    "slug": "trong-sinh-thanh-son-nu-ta-dua-vao-dac-san-nui-rung-de-phat-tai-phan-1-3641",
+    "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 1 + 2 +3 | Gấu Béo TV (Full Trọn Bộ 5:52:46)",
+    "description": "Trong vùng núi rừng sâu, một phụ nữ mạnh mẽ và thông minh tên Thành Sơn Nữ đã quyết định dựa vào những đặc sản của vùng đất này để phát triển kinh doanh và tạo ra cuộc sống tốt đẹp hơn cho bản thân và gia đình. Cô đã dành nhiều thời gian và công sức để nghiên cứu và tìm ra những bí quyết nấu ăn tuyệt vời từ những nguyên liệu quý giá của núi rừng. Tuy nhiên, con đường phát triển kinh doanh của Thành Sơn Nữ không dễ dàng. Cô phải đối mặt với nhiều khó khăn và thách thức từ những đối thủ cạnh tranh, cũng như những bất đồng quan điểm trong gia đình. Nhưng với sự kiên trì và quyết tâm của mình, Thành Sơn Nữ đã chứng minh rằng cô có thể vượt qua mọi khó khăn và đạt được thành công. Khi xem Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài, bạn sẽ được trải nghiệm một câu chuyện đầy cảm xúc và đầy thách thức.",
+    "thumbnail": "/api/thumbnail/1461931932323641",
+    "coverImage": "/api/thumbnail/1461931932323641",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-14619319_32323641",
+        "seriesId": "series-long-14619319_32323641",
+        "partNumber": 1,
+        "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 1 + 2 +3 | Gấu Béo TV (Full Trọn Bộ 5:52:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1461931932323641",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1461931932323641&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:52:46",
+        "thumbnail": "/api/thumbnail/1461931932323641",
+        "viewsCount": 228500,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-10876622_83663761",
+    "slug": "ai-bao-cong-tu-an-choi-khong-the-do-trang-nguyen-phan-4-gau-beo-tv-ful-3761",
+    "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:19:20)",
+    "description": "Bộ phim \"Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 4\" là phần tiếp theo của câu chuyện về một công tử giàu có và thiếu trách nhiệm. Anh ta đã bỏ qua cơ hội học tập và dẫn đến việc không thể đỗ trạng nguyên. Trong phần 4, công tử này phải đối mặt với hậu quả của hành động của mình và phải tìm cách khắc phục. Đến với bộ phim này, người xem sẽ được trải nghiệm một câu chuyện đầy thử thách và thay đổi. Bộ phim sẽ đưa người xem vào thế giới của công tử này, nơi mà anh ta phải đối mặt với sự thất vọng và hối hận. Với thời lượng 2 giờ 19 phút, người xem sẽ được theo dõi hành trình của công tử này và cảm nhận được sự thay đổi của anh ta.",
+    "thumbnail": "/api/thumbnail/1087662283663761",
+    "coverImage": "/api/thumbnail/1087662283663761",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-10876622_83663761",
+        "seriesId": "series-long-10876622_83663761",
+        "partNumber": 1,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:19:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1087662283663761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1087662283663761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:20",
+        "thumbnail": "/api/thumbnail/1087662283663761",
+        "viewsCount": 110800,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11078654_75205761",
+        "seriesId": "series-long-10876622_83663761",
+        "partNumber": 2,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 5 | Gấu Béo TV (Full Trọn Bộ 2:05:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1107865475205761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107865475205761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:46",
+        "thumbnail": "/api/thumbnail/1107865475205761",
+        "viewsCount": 19300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11554611_57131020",
+        "seriesId": "series-long-10876622_83663761",
+        "partNumber": 3,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 6 | Gấu Béo TV (Full Trọn Bộ 1:35:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1155461157131020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1155461157131020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:35:40",
+        "thumbnail": "/api/thumbnail/1155461157131020",
+        "viewsCount": 41300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-29456796_46068098_8",
+        "seriesId": "series-long-10876622_83663761",
+        "partNumber": 4,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 7 | Gấu Béo TV (Full Trọn Bộ 2:15:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29456796460680988",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29456796460680988&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:28",
+        "thumbnail": "/api/thumbnail/29456796460680988",
+        "viewsCount": 59900,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-21500497_85717756",
+        "seriesId": "series-long-10876622_83663761",
+        "partNumber": 5,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 8 | Gấu Béo TV (Full Trọn Bộ 2:18:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2150049785717756",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2150049785717756&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:21",
+        "thumbnail": "/api/thumbnail/2150049785717756",
+        "viewsCount": 236400,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-42995107_43693965",
+    "slug": "trong-sinh-thanh-son-nu-ta-dua-vao-dac-san-nui-rung-de-phat-tai-phan-3-3965",
+    "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 3 | Gấu Béo TV (Full Trọn Bộ 2:15:09)",
+    "description": "Trong thế giới đầy thách thức này, cuộc sống của Thành Sơn Nữ đã gặp phải nhiều biến cố. Cô là một người phụ nữ thông minh và mạnh mẽ, nhưng cuộc sống của cô đã bị ảnh hưởng bởi những khó khăn và thử thách. Cô phải đối mặt với việc nuôi dưỡng con trai và tìm kiếm cách để phát triển kinh doanh. Đến một ngày, Thành Sơn Nữ quyết định dựa vào đặc sản núi rừng để phát tài, nhưng điều này cũng khiến cô phải đối mặt với nhiều rủi ro và thách thức. Cuộc hành trình của Thành Sơn Nữ đầy thử thách và đầy cảm xúc. Cô phải đối mặt với nhiều khó khăn và thách thức, nhưng cô cũng được trải nghiệm những khoảnh khắc hạnh phúc và thành công. Với thời lượng 2 giờ 15 phút, bộ phim này mang lại cho người xem một trải nghiệm đầy cảm xúc và thú vị. Câu chuyện đầy thách thức và thử thách của Thành Sơn Nữ sẽ làm cho người xem phải suy ngẫm và cảm thấy hứng thú.",
+    "thumbnail": "/api/thumbnail/4299510743693965",
+    "coverImage": "/api/thumbnail/4299510743693965",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-42995107_43693965",
+        "seriesId": "series-long-42995107_43693965",
+        "partNumber": 1,
+        "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 3 | Gấu Béo TV (Full Trọn Bộ 2:15:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4299510743693965",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4299510743693965&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:09",
+        "thumbnail": "/api/thumbnail/4299510743693965",
+        "viewsCount": 80200,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-29456796_46068098_8",
+    "slug": "ai-bao-cong-tu-an-choi-khong-the-do-trang-nguyen-phan-7-gau-beo-tv-ful-0988",
+    "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 7 | Gấu Béo TV (Full Trọn Bộ 2:15:28)",
+    "description": "Bộ phim \"Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 7\" là một phần tiếp theo của câu chuyện về một công tử giàu có và tài năng, nhưng lại không có ý chí học tập nghiêm túc. Anh ta được cha mẹ yêu cầu phải thi đỗ Trạng Nguyên, nhưng lại không có động lực để học tập và làm việc chăm chỉ. Khi biết được tin này, anh ta quyết định phải tìm cách để đạt được mục tiêu của mình, bất kể giá trị của nó. Nhịp độ cao trào của bộ phim này đến từ việc công tử phải đối mặt với nhiều khó khăn và thử thách trong quá trình học tập và thi cử. Người xem sẽ được trải nghiệm cảm giác hồi hộp và lo lắng khi theo dõi hành trình của anh ta. Với thời lượng 2 giờ 15 phút, bộ phim mang lại một trải nghiệm xem đầy hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/29456796460680988",
+    "coverImage": "/api/thumbnail/29456796460680988",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-10876622_83663761",
+        "seriesId": "series-long-29456796_46068098_8",
+        "partNumber": 1,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:19:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1087662283663761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1087662283663761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:20",
+        "thumbnail": "/api/thumbnail/1087662283663761",
+        "viewsCount": 110800,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11078654_75205761",
+        "seriesId": "series-long-29456796_46068098_8",
+        "partNumber": 2,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 5 | Gấu Béo TV (Full Trọn Bộ 2:05:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1107865475205761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107865475205761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:46",
+        "thumbnail": "/api/thumbnail/1107865475205761",
+        "viewsCount": 19300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11554611_57131020",
+        "seriesId": "series-long-29456796_46068098_8",
+        "partNumber": 3,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 6 | Gấu Béo TV (Full Trọn Bộ 1:35:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1155461157131020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1155461157131020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:35:40",
+        "thumbnail": "/api/thumbnail/1155461157131020",
+        "viewsCount": 41300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-29456796_46068098_8",
+        "seriesId": "series-long-29456796_46068098_8",
+        "partNumber": 4,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 7 | Gấu Béo TV (Full Trọn Bộ 2:15:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29456796460680988",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29456796460680988&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:28",
+        "thumbnail": "/api/thumbnail/29456796460680988",
+        "viewsCount": 59900,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-21500497_85717756",
+        "seriesId": "series-long-29456796_46068098_8",
+        "partNumber": 5,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 8 | Gấu Béo TV (Full Trọn Bộ 2:18:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2150049785717756",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2150049785717756&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:21",
+        "thumbnail": "/api/thumbnail/2150049785717756",
+        "viewsCount": 236400,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-15858988_99647317",
+    "slug": "trong-sinh-thanh-son-nu-ta-dua-vao-dac-san-nui-rung-de-phat-tai-phan-5-7317",
+    "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 5 | Gấu Béo TV (Full Trọn Bộ 1:35:25)",
+    "description": "Trong phim Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 5, chúng ta được chứng kiến cuộc sống của một người phụ nữ trẻ, Thành Sơn Nữ, người đã quyết định dựa vào đặc sản núi rừng để phát tài. Cô là một người thông minh và nhanh chóng thích nghi, nhưng cũng có một chút tò mò và ham muốn thành công. Cuộc đời của cô đã được đảo lộn khi cô gặp một số biến cố không mong đợi, khiến cô phải đối mặt với những khó khăn và thử thách. Phim mang đến một nhịp độ cao trào hấp dẫn, với những tình huống bất ngờ và những quyết định đầy tranh cãi. Người xem sẽ được trải nghiệm một hành trình đầy thách thức và sự thay đổi của nhân vật chính. Dù chỉ có 1 giờ 35 phút, phim đã mang lại một cảm giác đầy đủ và sâu sắc, khiến người xem không thể rời mắt.",
+    "thumbnail": "/api/thumbnail/1585898899647317",
+    "coverImage": "/api/thumbnail/1585898899647317",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-15858988_99647317",
+        "seriesId": "series-long-15858988_99647317",
+        "partNumber": 1,
+        "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 5 | Gấu Béo TV (Full Trọn Bộ 1:35:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585898899647317",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585898899647317&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:35:25",
+        "thumbnail": "/api/thumbnail/1585898899647317",
+        "viewsCount": 43300,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11554611_57131020",
+    "slug": "ai-bao-cong-tu-an-choi-khong-the-do-trang-nguyen-phan-6-gau-beo-tv-ful-1020",
+    "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 6 | Gấu Béo TV (Full Trọn Bộ 1:35:40)",
+    "description": "Bộ phim \"Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 6\" là một phần của câu chuyện dài và đầy kịch tính. Cốt truyện xoay quanh cuộc đời của một công tử giàu có, người được sinh ra trong một gia đình quý tộc nhưng lại không có ý chí và quyết tâm để trở thành một vị trạng nguyên. Mặc dù được cha mẹ và gia đình ủng hộ, công tử này vẫn không thể đạt được mục tiêu của mình và luôn bị đánh giá thấp bởi người khác. Trong phần 6 của bộ phim, công tử này phải đối mặt với một thử thách mới khi phải cạnh tranh với các học giả tài năng khác để trở thành trạng nguyên. Với nhịp độ cao trào và đầy kịch tính, bộ phim mang lại cho người xem một trải nghiệm xem hấp dẫn và đầy cảm xúc. Với thời lượng 1 giờ 35 phút, người xem sẽ được theo dõi cuộc đời của công tử này và biết được kết quả cuối cùng của cuộc cạnh tranh đầy kịch tính này.",
+    "thumbnail": "/api/thumbnail/1155461157131020",
+    "coverImage": "/api/thumbnail/1155461157131020",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-10876622_83663761",
+        "seriesId": "series-long-11554611_57131020",
+        "partNumber": 1,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:19:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1087662283663761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1087662283663761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:20",
+        "thumbnail": "/api/thumbnail/1087662283663761",
+        "viewsCount": 110800,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11078654_75205761",
+        "seriesId": "series-long-11554611_57131020",
+        "partNumber": 2,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 5 | Gấu Béo TV (Full Trọn Bộ 2:05:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1107865475205761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107865475205761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:46",
+        "thumbnail": "/api/thumbnail/1107865475205761",
+        "viewsCount": 19300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11554611_57131020",
+        "seriesId": "series-long-11554611_57131020",
+        "partNumber": 3,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 6 | Gấu Béo TV (Full Trọn Bộ 1:35:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1155461157131020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1155461157131020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:35:40",
+        "thumbnail": "/api/thumbnail/1155461157131020",
+        "viewsCount": 41300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-29456796_46068098_8",
+        "seriesId": "series-long-11554611_57131020",
+        "partNumber": 4,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 7 | Gấu Béo TV (Full Trọn Bộ 2:15:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29456796460680988",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29456796460680988&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:28",
+        "thumbnail": "/api/thumbnail/29456796460680988",
+        "viewsCount": 59900,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-21500497_85717756",
+        "seriesId": "series-long-11554611_57131020",
+        "partNumber": 5,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 8 | Gấu Béo TV (Full Trọn Bộ 2:18:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2150049785717756",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2150049785717756&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:21",
+        "thumbnail": "/api/thumbnail/2150049785717756",
+        "viewsCount": 236400,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-32018240_40013825",
+    "slug": "trong-sinh-thanh-son-nu-ta-dua-vao-dac-san-nui-rung-de-phat-tai-phan-4-3825",
+    "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:11:02)",
+    "description": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 4 xoay quanh cuộc sống của những người dân sống ở vùng núi rừng. Họ phải đối mặt với nhiều khó khăn và thách thức để tồn tại và phát triển. Trong số đó, có một người phụ nữ tên Thành Sơn Nữ, người đã quyết định dựa vào đặc sản của núi rừng để phát tài. Cô ấy đã bắt đầu một doanh nghiệp nhỏ, nhưng con đường đến thành công không dễ dàng. Cuộc sống của Thành Sơn Nữ và gia đình đã thay đổi đáng kể sau khi doanh nghiệp của cô ấy bắt đầu phát triển. Cô ấy đã trở thành một người phụ nữ mạnh mẽ và tự tin, nhưng cũng phải đối mặt với nhiều thử thách và thách thức mới. Bộ phim này sẽ đưa người xem vào thế giới đầy khó khăn và thách thức của những người dân sống ở vùng núi rừng, và sẽ cho người xem một cái nhìn sâu sắc về cuộc sống và tinh thần của họ.",
+    "thumbnail": "/api/thumbnail/3201824040013825",
+    "coverImage": "/api/thumbnail/3201824040013825",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-32018240_40013825",
+        "seriesId": "series-long-32018240_40013825",
+        "partNumber": 1,
+        "title": "Trọng Sinh Thành Sơn Nữ, Ta Dựa Vào Đặc Sản Núi Rừng Để Phát Tài | Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:11:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3201824040013825",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3201824040013825&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:11:02",
+        "thumbnail": "/api/thumbnail/3201824040013825",
+        "viewsCount": 30800,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11078654_75205761",
+    "slug": "ai-bao-cong-tu-an-choi-khong-the-do-trang-nguyen-phan-5-gau-beo-tv-ful-5761",
+    "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 5 | Gấu Béo TV (Full Trọn Bộ 2:05:46)",
+    "description": "Bộ phim \"Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 5\" xoay quanh câu chuyện của một công tử giàu có, tự tin và chơi tính, nhưng lại không có kiến thức hay kỹ năng thực sự. Anh ta đã được cha mẹ gửi đến trường để học hành, nhưng thay vì nghiêm túc học tập, anh ta lại thích chơi đùa và gây rắc rối. Trong một lần chơi cờ, công tử đã đánh bại được một học giả tài năng, khiến cho cả trường biết đến sự xuất hiện của anh ta. Tuy nhiên, khi công tử quyết định tham gia kỳ thi Đỗ Trạng Nguyên, anh ta đã phải đối mặt với sự cạnh tranh khốc liệt từ các học giả tài năng khác. Câu hỏi đặt ra là liệu công tử có thể vượt qua được thử thách này hay không? Với nhịp độ cao trào và những tình huống bất ngờ, bộ phim mang lại cho người xem một trải nghiệm thú vị và đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/1107865475205761",
+    "coverImage": "/api/thumbnail/1107865475205761",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-09",
+    "episodes": [
+      {
+        "id": "ep-long-10876622_83663761",
+        "seriesId": "series-long-11078654_75205761",
+        "partNumber": 1,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:19:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1087662283663761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1087662283663761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:20",
+        "thumbnail": "/api/thumbnail/1087662283663761",
+        "viewsCount": 110800,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11078654_75205761",
+        "seriesId": "series-long-11078654_75205761",
+        "partNumber": 2,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 5 | Gấu Béo TV (Full Trọn Bộ 2:05:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1107865475205761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107865475205761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:46",
+        "thumbnail": "/api/thumbnail/1107865475205761",
+        "viewsCount": 19300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11554611_57131020",
+        "seriesId": "series-long-11078654_75205761",
+        "partNumber": 3,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 6 | Gấu Béo TV (Full Trọn Bộ 1:35:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1155461157131020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1155461157131020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:35:40",
+        "thumbnail": "/api/thumbnail/1155461157131020",
+        "viewsCount": 41300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-29456796_46068098_8",
+        "seriesId": "series-long-11078654_75205761",
+        "partNumber": 4,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 7 | Gấu Béo TV (Full Trọn Bộ 2:15:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29456796460680988",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29456796460680988&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:28",
+        "thumbnail": "/api/thumbnail/29456796460680988",
+        "viewsCount": 59900,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-21500497_85717756",
+        "seriesId": "series-long-11078654_75205761",
+        "partNumber": 5,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 8 | Gấu Béo TV (Full Trọn Bộ 2:18:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2150049785717756",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2150049785717756&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:21",
+        "thumbnail": "/api/thumbnail/2150049785717756",
+        "viewsCount": 236400,
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-16125063_07159378",
     "slug": "full-tron-bo-moi-nhat-hay-nhat-2026-minh-dang-co-gang-kiem-them-chut-t-9378",
     "title": "FULL TRỌN BỘ MỚI NHẤT HAY NHẤT 2026  Mình đang cố gắng kiếm thêm chút thu nhập. Nếu được, mọi người ủng hộ mình một lượt click vào đây nhé ạ: | Tiệm Phim Của Miu (Full Trọn Bộ 1:40:20)",
