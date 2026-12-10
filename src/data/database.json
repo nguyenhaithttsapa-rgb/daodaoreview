@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14224796_39517024",
+    "slug": "phan-15-tien-tu-bao-bon-tap-linh-can-moi-la-trum-cuoi-tap-01-300-lu-qu-7024",
+    "title": "Phần 15 | Tiên Tụ Bảo Bồn: Tạp Linh Căn Mới Là Trùm Cuối (Tập 01 - 300) | Lữ Quán Review (Full Trọn Bộ 6:44:39)",
+    "description": "Trong Phần 15 của Tiên Tụ Bảo Bồn, chúng ta sẽ được theo dõi cuộc phiêu lưu của Tiên Tụ cùng với Tạp Linh Căn. Câu chuyện bắt đầu khi Tạp Linh Căn bất ngờ trở thành trùm cuối mới của thế giới. Điều này khiến cho Tiên Tụ và các nhân vật khác phải đối mặt với một thử thách mới. Họ phải tìm cách đánh bại Tạp Linh Căn để bảo vệ thế giới khỏi sự tàn phá. Bản dài này mang lại cho người xem một trải nghiệm đầy thú vị với nhịp độ cao trào không ngừng nghỉ. Cảm xúc của người xem sẽ được đẩy đến mức tối đa khi theo dõi cuộc chiến giữa Tiên Tụ và Tạp Linh Căn. Với thời lượng 6 giờ 44 phút, người xem sẽ được tận hưởng một thế giới đầy màu sắc và đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/1422479639517024",
+    "coverImage": "/api/thumbnail/1422479639517024",
+    "channelName": "Phim Hay Sướng Nhá",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-14224796_39517024",
+        "seriesId": "series-long-14224796_39517024",
+        "partNumber": 1,
+        "title": "Phần 15 | Tiên Tụ Bảo Bồn: Tạp Linh Căn Mới Là Trùm Cuối (Tập 01 - 300) | Lữ Quán Review (Full Trọn Bộ 6:44:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1422479639517024",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1422479639517024&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:44:39",
+        "thumbnail": "/api/thumbnail/1422479639517024",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-17196491_72450888",
     "slug": "mua-4-mua-5-giac-tinh-thap-dien-diem-la-ta-chinh-la-hong-tan-quy-tien--0888",
     "title": "Mùa 4 + Mùa 5 | Giác Tỉnh Thập Điện Diêm La, Ta Chính Là Hồng Tán Quỷ Tiên | Review phim hay nhất (Full Trọn Bộ 5:33:18)",
