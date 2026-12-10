@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13114109_27836353",
+    "slug": "sivel-serum-35ml-giai-phap-2in1-ho-tro-duong-sang-trang-da-cai-thien-t-6353",
+    "title": "Sivel Serum 35ML - Giải Pháp 2in1 Hỗ Trợ Dưỡng Sáng Trắng Da Cải Thiện Thâm Sạm Nám & Chậm Lão Hóa Mùa 1 (Full Trọn Bộ 3:15:07)",
+    "description": "Trong thế giới của Sivel Serum 35ML, chúng ta được gặp gỡ với một nhân vật chính đặc biệt - một người phụ nữ 70 tuổi, sống một cuộc sống bình thường làm công nhân. Tuy nhiên, cuộc sống bình thường này đã bị phá vỡ khi cô phát hiện ra một bí mật quan trọng về một loại serum làm trắng da có thể cải thiện thâm sạm, nám và chậm lão hóa. Nhịp độ cao trào của phim diễn ra khi nhân vật chính bắt đầu sử dụng serum này và trải qua một quá trình chuyển đổi đáng kinh ngạc. Cảm xúc mang lại cho người xem là sự bất ngờ và ngạc nhiên trước những hiệu quả tuyệt vời của serum này. Trải nghiệm xem bản dài trọn bộ 3 giờ 15 phút của phim trên kênh Tủn Mũm Mĩm Review sẽ mang lại cho bạn một sự khám phá thú vị và đầy ấn tượng về thế giới của Sivel Serum 35ML.",
+    "thumbnail": "/api/thumbnail/1311410927836353",
+    "coverImage": "/api/thumbnail/1311410927836353",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-13114109_27836353",
+        "seriesId": "series-long-13114109_27836353",
+        "partNumber": 1,
+        "title": "Sivel Serum 35ML - Giải Pháp 2in1 Hỗ Trợ Dưỡng Sáng Trắng Da Cải Thiện Thâm Sạm Nám & Chậm Lão Hóa Mùa 1 (Full Trọn Bộ 3:15:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1311410927836353",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1311410927836353&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:15:07",
+        "thumbnail": "/api/thumbnail/1311410927836353",
+        "viewsCount": 39555,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-30209321_48114047",
     "slug": "tron-bo-xuyen-khong-vao-trang-re-phe-vat-bi-coi-thuong-me-phim-full-tr-4047",
     "title": "Trọn bộ_ xuyên không vào tràng rể phế vật bị coi thường, | mê phim (Full Trọn Bộ 1:36:41)",
