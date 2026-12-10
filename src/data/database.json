@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11109543_35132094",
+    "slug": "anh-sao-va-em-tap-08-sieu-pham-ngon-tinh-trung-quoc-dac-sac-thuyet-min-2094",
+    "title": "Ánh Sao Và Em - Tập 08 Siêu Phẩm Ngôn Tình Trung Quốc Đặc Sắc Thuyết Minh 2026 Áo sơ mi trơn vải đũi | Top (Full Trọn Bộ 47:10)",
+    "description": "Bộ phim \"Ánh Sao Và Em\" là một tác phẩm chiến thần & dị năng đô thị, mang đến cho người xem một câu chuyện đầy hấp dẫn và cảm xúc. Cốt truyện xoay quanh nhân vật chính, người phải đối mặt với một biến cố khó khăn khi anh ta bị cuốn vào một thế giới đầy bí ẩn và nguy hiểm. Với một chiếc áo sơ mi trơn vải đũi, anh ta bắt đầu một hành trình đầy thử thách và khám phá, trong đó anh phải đối mặt với những siêu phẩm ngôn tình và dị năng đô thị đặc sắc. Nhịp độ cao trào của bộ phim là một trải nghiệm đầy cảm xúc và thú vị, khi người xem được đưa vào một thế giới đầy màu sắc và thử thách. Với thời lượng 47 phút, bộ phim mang đến cho người xem một trải nghiệm xem bản dài trọn bộ đầy hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/1110954335132094",
+    "coverImage": "/api/thumbnail/1110954335132094",
+    "channelName": "PHIM TRUNG VIP",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-11109543_35132094",
+        "seriesId": "series-long-11109543_35132094",
+        "partNumber": 1,
+        "title": "Ánh Sao Và Em - Tập 08 Siêu Phẩm Ngôn Tình Trung Quốc Đặc Sắc Thuyết Minh 2026 Áo sơ mi trơn vải đũi | Top (Full Trọn Bộ 47:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1110954335132094",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1110954335132094&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "47:10",
+        "thumbnail": "/api/thumbnail/1110954335132094",
+        "viewsCount": 36728,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-16708435_41308600",
     "slug": "phan-21-vo-linh-chung-dao-ai-bao-khong-co-linh-can-thi-khong-the-tu-ti-8600",
     "title": "PHẦN 21: VÔ LINH CHỨNG ĐẠO – AI BẢO KHÔNG CÓ LINH CĂN THÌ KHÔNG THỂ TU TIÊN? (Full Trọn Bộ 2:11:21)",
