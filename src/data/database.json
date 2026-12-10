@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10347752_29058871",
+    "slug": "phan-1-5-nam-bi-goi-la-phe-vat-ta-thuc-tinh-thien-linh-can-cuc-pham-sa-8871",
+    "title": "[PHẦN 1] 5 Năm Bị Gọi Là PHẾ VẬT Ta Thức Tỉnh Thiên Linh Căn Cực Phẩm SAN BẰNG Tu Tiên Giới | Vietsub (Full Trọn Bộ 1:24:16)",
+    "description": "Trong thế giới tu tiên, Thiên Linh Căn Cực Phẩm là một danh gia cao quý, được mọi người kính trọng. Tuy nhiên, 5 năm trước, người ta bắt đầu gọi Thiên Linh là phế vật. Cái mà mọi người không thể hiểu được là tại sao một người có tài năng và khả năng như vậy lại trở thành phế vật. Thiên Linh vẫn tiếp tục sống trong bóng tối, không ai biết được sự thật đằng sau cuộc sống của anh ta. Nhịp độ của bộ phim này cao trào khi Thiên Linh thức tỉnh và quyết định thay đổi cuộc sống của mình. Quá trình thay đổi của anh ta mang lại cho người xem một cảm giác thú vị và bất ngờ. Với thời lượng 1 giờ 24 phút, bộ phim mang lại một trải nghiệm xem đầy hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/1034775229058871",
+    "coverImage": "/api/thumbnail/1034775229058871",
+    "channelName": "Linh San Vietsub",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-10347752_29058871",
+        "seriesId": "series-long-10347752_29058871",
+        "partNumber": 1,
+        "title": "[PHẦN 1] 5 Năm Bị Gọi Là PHẾ VẬT Ta Thức Tỉnh Thiên Linh Căn Cực Phẩm SAN BẰNG Tu Tiên Giới | Vietsub (Full Trọn Bộ 1:24:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1034775229058871",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1034775229058871&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:24:16",
+        "thumbnail": "/api/thumbnail/1034775229058871",
+        "viewsCount": 34000,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-14224796_39517024",
     "slug": "phan-15-tien-tu-bao-bon-tap-linh-can-moi-la-trum-cuoi-tap-01-300-lu-qu-7024",
     "title": "Phần 15 | Tiên Tụ Bảo Bồn: Tạp Linh Căn Mới Là Trùm Cuối (Tập 01 - 300) | Lữ Quán Review (Full Trọn Bộ 6:44:39)",
