@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-90474281_9162070",
+    "slug": "phim-hay-tron-bo-chi-y-ca-phim-thuyet-minh-moi-nhat-phim-ai-cay-phim-f-2070",
+    "title": "Phim hay trọn bộ Chi ý ca, phim thuyết minh mới nhất, phim AI | Cày Phim (Full Trọn Bộ 1:08:37)",
+    "description": "Bộ phim \"Chi ý ca\" là một tác phẩm thần y đô thị và cứu thế, mang đến cho người xem một câu chuyện đầy màu sắc và hấp dẫn. Cốt truyện xoay quanh nhân vật chính, một người có khả năng nhìn thấy và giao tiếp với thế giới tâm linh. Anh ta được yêu cầu giúp đỡ một người phụ nữ bị bệnh và đang dần mất đi khả năng sống sót. Bối cảnh phim được đặt trong một thế giới hiện đại, nơi mà thần y và thế giới tâm linh coexist. Nhân vật chính phải đối mặt với một số thách thức và thử thách, bao gồm cả sự chống đối từ những người không tin vào thế giới tâm linh. Nhịp độ cao trào của phim đến từ những khoảnh khắc đầy cảm xúc và bất ngờ, khi nhân vật chính phải đưa ra quyết định khó khăn và đối mặt với hậu quả của những hành động của mình. Bộ phim mang lại cho người xem một trải nghiệm đầy cảm xúc và suy ngẫm, về giá trị của cuộc sống và tầm quan trọng của việc giúp đỡ người khác.",
+    "thumbnail": "/api/thumbnail/904742819162070",
+    "coverImage": "/api/thumbnail/904742819162070",
+    "channelName": "Thế Giới Phim AI",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-90474281_9162070",
+        "seriesId": "series-long-90474281_9162070",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Chi ý ca, phim thuyết minh mới nhất, phim AI | Cày Phim (Full Trọn Bộ 1:08:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=904742819162070",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D904742819162070&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:08:37",
+        "thumbnail": "/api/thumbnail/904742819162070",
+        "viewsCount": 53923,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-14762561_54625034",
     "slug": "full-tron-bo-vietsub-moi-nhat-2026-khan-giay-ve-sinh-treo-tuong-topgia-5034",
     "title": "FULL TRỌN BỘ VIETSUB MỚI NHẤT 2026 Khăn giấy vệ sinh treo tường TopGia – mình để link đây để mọi người xem (Full Trọn Bộ 1:39:24)",
