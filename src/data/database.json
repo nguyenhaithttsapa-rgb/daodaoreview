@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13819110_64099055",
+    "slug": "tap-18-tro-tan-cuu-chau-bo-phim-hoat-hinh-trung-quoc-ket-hop-yeu-to-xu-9055",
+    "title": "Tập 18 | Tro Tàn Cửu Châu Bộ phim hoạt hình Trung Quốc kết hợp yếu tố xuyên không, cổ đại và công nghệ hiện đại. (Full Trọn Bộ 2:16:58)",
+    "description": "Trong tập phim hoạt hình Trung Quốc \"Tro Tàn Cửu Châu\", chúng ta được theo dõi hành trình của nhân vật chính khi sử dụng kiến thức hiện đại để lội ngược dòng thời gian. Cốt truyện bắt đầu khi nhân vật chính bất ngờ được đưa đến thế giới cổ đại, nơi họ gặp gỡ những nhân vật lịch sử nổi tiếng. Tuy nhiên, sự hiện diện của nhân vật này không chỉ mang lại lợi ích, mà còn tạo ra những xung đột và phức tạp khó giải quyết. Nhịp độ của phim được đẩy lên cao trào khi nhân vật chính phải đối mặt với những thử thách và thách thức mới. Sự kết hợp giữa yếu tố xuyên không, cổ đại và công nghệ hiện đại mang lại một trải nghiệm xem độc đáo và hấp dẫn. Với thời lượng 2 giờ 16 phút, người xem sẽ được tham gia vào một hành trình đầy màu sắc và thú vị.",
+    "thumbnail": "/api/thumbnail/1381911064099055",
+    "coverImage": "/api/thumbnail/1381911064099055",
+    "channelName": "Nguyen Tri",
+    "genres": [
+      "Huyền Huyễn Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-13819110_64099055",
+        "seriesId": "series-long-13819110_64099055",
+        "partNumber": 1,
+        "title": "Tập 18 | Tro Tàn Cửu Châu Bộ phim hoạt hình Trung Quốc kết hợp yếu tố xuyên không, cổ đại và công nghệ hiện đại. (Full Trọn Bộ 2:16:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1381911064099055",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1381911064099055&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:58",
+        "thumbnail": "/api/thumbnail/1381911064099055",
+        "viewsCount": 37123,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-15812000_37004611",
     "slug": "khong-ngo-nguoi-tuong-da-het-thoi-lai-chinh-la-at-chu-bai-full-tron-bo-4611",
     "title": "Không ngờ người tưởng đã hết thời lại chính là át chủ bài! (Full Trọn Bộ 1:00:00)",
