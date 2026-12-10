@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15812000_37004611",
+    "slug": "khong-ngo-nguoi-tuong-da-het-thoi-lai-chinh-la-at-chu-bai-full-tron-bo-4611",
+    "title": "Không ngờ người tưởng đã hết thời lại chính là át chủ bài! (Full Trọn Bộ 1:00:00)",
+    "description": "Bộ phim \"Không ngờ người tưởng đã hết thời lại chính là át chủ bài!\" là một tác phẩm thuộc thể loại Tu Chân Huyền Huyễn 3D, mang đến cho người xem một trải nghiệm hấp dẫn và bất ngờ. Cốt truyện xoay quanh một nhân vật chính, người tưởng đã hết thời nhưng lại trở thành át chủ bài. Bối cảnh của phim không được tiết lộ chi tiết, nhưng rõ ràng nó liên quan đến một thế giới huyền bí và đầy bất ngờ. Khi xem phim, người xem sẽ được trải nghiệm một nhịp độ cao trào đầy bất ngờ. Cảm xúc của người xem sẽ được đẩy đến đỉnh điểm khi nhân vật chính bất ngờ trở thành át chủ bài. Bộ phim mang đến một trải nghiệm xem bản dài trọn bộ đầy thú vị, giúp người xem cảm thấy bất ngờ và hứng thú.",
+    "thumbnail": "/api/thumbnail/1581200037004611",
+    "coverImage": "/api/thumbnail/1581200037004611",
+    "channelName": "Hoàng Quốc",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-15812000_37004611",
+        "seriesId": "series-long-15812000_37004611",
+        "partNumber": 1,
+        "title": "Không ngờ người tưởng đã hết thời lại chính là át chủ bài! (Full Trọn Bộ 1:00:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1581200037004611",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1581200037004611&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:00",
+        "thumbnail": "/api/thumbnail/1581200037004611",
+        "viewsCount": 32083,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-13704643_65280559",
     "slug": "khong-ngo-nguoi-tuong-da-het-thoi-lai-chinh-la-at-chu-bai-full-tron-bo-0559",
     "title": "Không ngờ người tưởng đã hết thời lại chính là át chủ bài! (Full Trọn Bộ 1:00:00)",
