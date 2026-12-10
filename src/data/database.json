@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19582677_81825469",
+    "slug": "bi-gia-toc-va-dong-mon-cuoi-nhao-vi-chi-chon-nhung-linh-thu-bi-ruong-b-5469",
+    "title": "Bị gia tộc và đồng môn cười nhạo vì chỉ chọn những linh thú bị ruồng bỏ, nào ngờ mỗi con đều mang huyết mạch (Full Trọn Bộ 35:27)",
+    "description": "Trong thế giới huyền bí, một thiếu niên tài năng đã chọn con đường tu tiên ít được người khác biết đến. Anh ta quyết định trở thành một ngự thú sư, sử dụng năng lực đặc biệt của mình để thu hút và huấn luyện những linh thú bị ruồng bỏ. Tuy nhiên, quyết định này đã khiến anh ta bị cười nhạo và xa lánh bởi gia tộc và đồng môn của mình. Hành trình của thiếu niên ngự thú sư trở nên thú vị khi anh ta khám phá ra rằng mỗi con linh thú mà anh ta đã chọn đều mang huyết mạch thần thú cổ đại. Sự bất ngờ này đã mở ra một cánh cửa mới cho anh ta, giúp anh ta chinh phục và vượt qua những thử thách khó khăn. Cảm xúc mãnh liệt và sự bất ngờ liên tục sẽ mang lại cho người xem một trải nghiệm xem phim đầy thú vị.",
+    "thumbnail": "/api/thumbnail/1958267781825469",
+    "coverImage": "/api/thumbnail/1958267781825469",
+    "channelName": "Tiên Phong 3D Thần Tọa Thuyết Minh Hay #213.4",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-19582677_81825469",
+        "seriesId": "series-long-19582677_81825469",
+        "partNumber": 1,
+        "title": "Bị gia tộc và đồng môn cười nhạo vì chỉ chọn những linh thú bị ruồng bỏ, nào ngờ mỗi con đều mang huyết mạch (Full Trọn Bộ 35:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1958267781825469",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1958267781825469&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "35:27",
+        "thumbnail": "/api/thumbnail/1958267781825469",
+        "viewsCount": 20212,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-16963385_78713730",
     "slug": "phan-3-2-moi-nam-tang-mot-tang-canh-gioi-full-tron-bo-1-50-48-3730",
     "title": "Phần 3.2 - Mỗi Năm Tăng Một Tầng Cảnh Giới. (Full Trọn Bộ 1:50:48)",
