@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15174908_23606048",
+    "slug": "linh-ho-tien-do-ky-phan-1-tap-dich-phe-vat-nhat-duoc-ho-lo-than-luyen--6048",
+    "title": "Linh Hồ Tiên Đồ Ký | Phần 1 | Tạp Dịch Phế Vật Nhặt Được Hồ Lô Thần, Luyện Đan Vượt Mặt Thiên Tài TẠP DỊCH (Full Trọn Bộ 1:38:55)",
+    "description": "Trong thế giới huyền bí, nơi mà phép thuật và công nghệ cùng tồn tại, một người phụ nữ trẻ tên Linh Hồ quyết định trở thành một Tiên Đồ. Cô bắt đầu bằng việc nhặt một phế vật kỳ lạ từ hồ Lô, một nơi được cho là có sức mạnh kỳ lạ. Linh Hồ tin rằng phế vật này sẽ giúp cô trở thành một Tiên Đồ tài năng, nhưng cô không biết rằng đó là một quyết định nguy hiểm. Khi Linh Hồ bắt đầu luyện đan, cô nhanh chóng vượt mặt các Tiên Đồ khác. Cô sử dụng phép thuật để tạo ra các vật phẩm kỳ lạ và dần dần trở thành một Tiên Đồ nổi tiếng. Tuy nhiên, con đường đến đỉnh cao không phải lúc nào cũng dễ dàng. Linh Hồ phải đối mặt với các thử thách và nguy hiểm, nhưng cô vẫn quyết tâm trở thành một Tiên Đồ mạnh mẽ nhất.",
+    "thumbnail": "/api/thumbnail/1517490823606048",
+    "coverImage": "/api/thumbnail/1517490823606048",
+    "channelName": "Sống Và Suy Ngẫm",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-15174908_23606048",
+        "seriesId": "series-long-15174908_23606048",
+        "partNumber": 1,
+        "title": "Linh Hồ Tiên Đồ Ký | Phần 1 | Tạp Dịch Phế Vật Nhặt Được Hồ Lô Thần, Luyện Đan Vượt Mặt Thiên Tài TẠP DỊCH (Full Trọn Bộ 1:38:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1517490823606048",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1517490823606048&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:38:55",
+        "thumbnail": "/api/thumbnail/1517490823606048",
+        "viewsCount": 2600,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-16303342_84856672",
     "slug": "full-5-tieng-mua-7-8-tieu-su-muoi-duoc-ca-tong-mon-cung-chieu-mot-kiem-6672",
     "title": "《Full 5 Tiếng - Mùa 7 & 8》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:44:51)",
