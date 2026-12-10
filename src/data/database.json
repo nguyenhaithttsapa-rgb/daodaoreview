@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14920690_09556682",
+    "slug": "bi-gia-toc-ruong-bo-bi-mat-than-phan-sau-27-nam-truyen-audio-drama-tru-6682",
+    "title": "BỊ GIA TỘC RUỒNG BỎ – BÍ MẬT THÂN PHẬN SAU 27 NĂM | TRUYỆN AUDIO DRAMA TRUNG QUỐC Suốt 27 năm, Lục Thanh Nghi (Full Trọn Bộ 8:00:06)",
+    "description": "Lục Thanh Nghi đã sống trong bóng tối của sự bất công trong gia đình suốt 27 năm. Cô luôn nghĩ rằng mình không được yêu thương bởi cha và anh trai. Tuy nhiên, sự thật thực sự khác xa với những gì cô nghĩ. Khi khám phá ra bí mật về cuộc đời của mình, Lục Thanh Nghi phải đối mặt với sự thật đau đớn và khó chịu. Bằng cách lắng nghe câu chuyện đầy đủ của Lục Thanh Nghi, người xem sẽ được trải nghiệm một thế giới đầy bất ngờ và cảm xúc. Với thời lượng 8 giờ trọn vẹn, bộ phim audio drama này sẽ đưa bạn vào một thế giới đầy bí ẩn và bất ngờ. Qua đó, bạn sẽ được khám phá sâu hơn về cuộc sống và tâm lý của nhân vật chính.",
+    "thumbnail": "/api/thumbnail/1492069009556682",
+    "coverImage": "/api/thumbnail/1492069009556682",
+    "channelName": "Lunce Audio",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-14920690_09556682",
+        "seriesId": "series-long-14920690_09556682",
+        "partNumber": 1,
+        "title": "BỊ GIA TỘC RUỒNG BỎ – BÍ MẬT THÂN PHẬN SAU 27 NĂM | TRUYỆN AUDIO DRAMA TRUNG QUỐC Suốt 27 năm, Lục Thanh Nghi (Full Trọn Bộ 8:00:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1492069009556682",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1492069009556682&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:00:06",
+        "thumbnail": "/api/thumbnail/1492069009556682",
+        "viewsCount": 21196,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-14821805_49921674",
     "slug": "review-phim-hay-tron-bo-moi-nhat-va-hay-nhat-2026-khan-giay-ve-sinh-tr-1674",
     "title": "REVIEW PHIM HAY TRỌN BỘ MỚI NHẤT VÀ HAY NHẤT 2026 Khăn giấy vệ sinh treo tường TopGia – mình để link đây để (Full Trọn Bộ 2:18:03)",
