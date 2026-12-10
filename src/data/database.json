@@ -1,5 +1,84 @@
 [
   {
+    "id": "series-long-18284638_11912255",
+    "slug": "tan-phong-than-dien-nghia-tap-42-bon-thanh-nhan-dai-chien-tru-tien-tru-2255",
+    "title": "Tân Phong Thần Diễn Nghĩa – Tập 42 | Bốn Thánh Nhân Đại Chiến Tru Tiên | Truyện Tiên Hiệp Audio TÂN PHONG (Full Trọn Bộ 1:01:54)",
+    "description": "Trong thế giới huyền bí, nơi mà thần y và các nhân vật siêu nhiên tồn tại, Tân Phong Thần Diễn Nghĩa – Tập 42 là một phần quan trọng của câu chuyện. Tập này chứng kiến cuộc gặp gỡ giữa bốn người có khả năng siêu nhiên, mỗi người đều có khả năng đặc biệt và sức mạnh không thể phủ nhận. Cuộc gặp gỡ này đánh dấu sự bắt đầu của một cuộc chiến lớn, nơi mà các nhân vật chính sẽ phải đối mặt với những thử thách và nguy hiểm không thể lường trước. Tập 42 này là một trong những phần hấp dẫn nhất của Tân Phong Thần Diễn Nghĩa, nơi mà người xem sẽ được trải nghiệm một cuộc chiến lớn giữa các nhân vật chính. Nhịp độ cao trào của tập này sẽ mang lại cho người xem một cảm giác hồi hộp và bất ngờ. Với thời lượng 1 giờ 1 phút, Tân Phong Thần Diễn Nghĩa – Tập 42 là một phần không thể bỏ qua của câu chuyện.",
+    "thumbnail": "/api/thumbnail/1828463811912255",
+    "coverImage": "/api/thumbnail/1828463811912255",
+    "channelName": "Đậu hero review",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-17575220_08851530",
+        "seriesId": "series-long-18284638_11912255",
+        "partNumber": 1,
+        "title": "Tân Phong Thần Diễn Nghĩa – Tập 28 | Mạc Trần Đối Đầu Thánh Chỉ Của Thánh Nhân TÂN PHONG THẦN DIỄN NGHĨA | Đậu hero review (Full Trọn Bộ 47:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1757522008851530",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1757522008851530&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "47:26",
+        "thumbnail": "/api/thumbnail/1757522008851530",
+        "viewsCount": 46615,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-14087831_07901130",
+        "seriesId": "series-long-18284638_11912255",
+        "partNumber": 2,
+        "title": "Tân Phong Thần Diễn Nghĩa – Tập 36 | Mạc Trần Nghênh Chiến Vạn Tiên | Truyện Tiên Hiệp Audio TÂN PHONG THẦN | Đậu hero review (Full Trọn Bộ 1:04:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1408783107901130",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1408783107901130&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:04:59",
+        "thumbnail": "/api/thumbnail/1408783107901130",
+        "viewsCount": 26024,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-18257611_28549388",
+        "seriesId": "series-long-18284638_11912255",
+        "partNumber": 3,
+        "title": "Tân Phong Thần Diễn Nghĩa – Tập 40 | Đỡ Đòn Đả Thần Tiên | Truyện Tiên Hiệp Audio TÂN PHONG THẦN DIỄN NGHĨA | Đậu hero review (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1825761128549388",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1825761128549388&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1825761128549388",
+        "viewsCount": 53745,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-18284638_11912255",
+        "seriesId": "series-long-18284638_11912255",
+        "partNumber": 4,
+        "title": "Tân Phong Thần Diễn Nghĩa – Tập 42 | Bốn Thánh Nhân Đại Chiến Tru Tiên | Truyện Tiên Hiệp Audio TÂN PHONG (Full Trọn Bộ 1:01:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1828463811912255",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828463811912255&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:01:54",
+        "thumbnail": "/api/thumbnail/1828463811912255",
+        "viewsCount": 43485,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-16729377_40970341",
     "slug": "xuyen-thanh-hoang-tu-phe-vat-phan-dien-ta-co-he-thong-cong-luoc-nu-nha-0341",
     "title": "Xuyên Thành Hoàng Tử Phế Vật Phản Diện, Ta Có Hệ Thống Công Lược Nữ Nhân Khí Vận Chi Tử (Phần 4) | Lục Tử Huyên. (Full Trọn Bộ 2:16:18)",
@@ -21130,9 +21209,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "episodes": [
       {
         "id": "ep-long-17575220_08851530",
@@ -21175,6 +21254,20 @@
         "thumbnail": "/api/thumbnail/1825761128549388",
         "viewsCount": 53745,
         "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-18284638_11912255",
+        "seriesId": "series-long-17575220_08851530",
+        "partNumber": 4,
+        "title": "Tân Phong Thần Diễn Nghĩa – Tập 42 | Bốn Thánh Nhân Đại Chiến Tru Tiên | Truyện Tiên Hiệp Audio TÂN PHONG (Full Trọn Bộ 1:01:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1828463811912255",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828463811912255&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:01:54",
+        "thumbnail": "/api/thumbnail/1828463811912255",
+        "viewsCount": 43485,
+        "publishedAt": "2026-12-10"
       }
     ]
   },
@@ -21195,9 +21288,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "episodes": [
       {
         "id": "ep-long-17575220_08851530",
@@ -21240,6 +21333,20 @@
         "thumbnail": "/api/thumbnail/1825761128549388",
         "viewsCount": 53745,
         "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-18284638_11912255",
+        "seriesId": "series-long-18257611_28549388",
+        "partNumber": 4,
+        "title": "Tân Phong Thần Diễn Nghĩa – Tập 42 | Bốn Thánh Nhân Đại Chiến Tru Tiên | Truyện Tiên Hiệp Audio TÂN PHONG (Full Trọn Bộ 1:01:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1828463811912255",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828463811912255&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:01:54",
+        "thumbnail": "/api/thumbnail/1828463811912255",
+        "viewsCount": 43485,
+        "publishedAt": "2026-12-10"
       }
     ]
   },
@@ -40771,9 +40878,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "episodes": [
       {
         "id": "ep-long-17575220_08851530",
@@ -40816,6 +40923,20 @@
         "thumbnail": "/api/thumbnail/1825761128549388",
         "viewsCount": 53745,
         "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-18284638_11912255",
+        "seriesId": "series-long-14087831_07901130",
+        "partNumber": 4,
+        "title": "Tân Phong Thần Diễn Nghĩa – Tập 42 | Bốn Thánh Nhân Đại Chiến Tru Tiên | Truyện Tiên Hiệp Audio TÂN PHONG (Full Trọn Bộ 1:01:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1828463811912255",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828463811912255&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:01:54",
+        "thumbnail": "/api/thumbnail/1828463811912255",
+        "viewsCount": 43485,
+        "publishedAt": "2026-12-10"
       }
     ]
   },
