@@ -1,5 +1,163 @@
 [
   {
+    "id": "series-long-51510660_1551690",
+    "slug": "vinh-sinh-tap-3-4-thuyet-minh-full-hd-phim-hoat-hinh-3d-hay-khong-so-v-1690",
+    "title": "Vĩnh Sinh - Tập 3 + 4 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 40:04)",
+    "description": "Trong thế giới huyền bí, nơi mà ma thuật và sức mạnh siêu nhiên là điều bình thường, Vĩnh Sinh - Tập 3 + 4 tiếp tục kể câu chuyện về cuộc phiêu lưu của một nhân vật chính vô danh. Bối cảnh là một thế giới nơi mà các loài sinh vật khác nhau sống cùng nhau, nhưng cũng có những kẻ xấu muốn phá hủy sự cân bằng này. Tập phim bắt đầu với biến cố mở đầu khi nhân vật chính gặp phải một cuộc tấn công bất ngờ từ phía kẻ thù, khiến cho cuộc phiêu lưu trở nên đầy thách thức hơn bao giờ hết. Nhịp độ cao trào của tập phim mang lại cảm giác hồi hộp và hồi hộp cho người xem, khi mà nhân vật chính phải đối mặt với nhiều thử thách và nguy hiểm. Trải nghiệm xem bản dài trọn bộ của Vĩnh Sinh - Tập 3 + 4 sẽ mang lại cho người xem cảm giác thích thú và hồi hộp, khi mà họ được theo dõi cuộc phiêu lưu đầy thách thức của nhân vật chính.",
+    "thumbnail": "/api/thumbnail/515106601551690",
+    "coverImage": "/api/thumbnail/515106601551690",
+    "channelName": "Hoạt Hình 3D Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-51510660_1551690",
+        "seriesId": "series-long-51510660_1551690",
+        "partNumber": 1,
+        "title": "Vĩnh Sinh - Tập 3 + 4 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 40:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=515106601551690",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D515106601551690&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "40:04",
+        "thumbnail": "/api/thumbnail/515106601551690",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-89549253_2754746",
+        "seriesId": "series-long-51510660_1551690",
+        "partNumber": 2,
+        "title": "Vĩnh Sinh - Tập 7 + 8 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 41:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=895492532754746",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D895492532754746&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "41:05",
+        "thumbnail": "/api/thumbnail/895492532754746",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-58449881_7648490",
+        "seriesId": "series-long-51510660_1551690",
+        "partNumber": 3,
+        "title": "Vĩnh Sinh - Tập 13 - 14 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 39:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=584498817648490",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D584498817648490&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:30",
+        "thumbnail": "/api/thumbnail/584498817648490",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-11655667_78484866",
+        "seriesId": "series-long-51510660_1551690",
+        "partNumber": 4,
+        "title": "Vĩnh Sinh - Tập 27 +28 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 31:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1165566778484866",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1165566778484866&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "31:26",
+        "thumbnail": "/api/thumbnail/1165566778484866",
+        "viewsCount": 41178,
+        "publishedAt": "2026-10-09"
+      }
+    ]
+  },
+  {
+    "id": "series-long-89549253_2754746",
+    "slug": "vinh-sinh-tap-7-8-thuyet-minh-full-hd-phim-hoat-hinh-3d-hay-khong-so-v-4746",
+    "title": "Vĩnh Sinh - Tập 7 + 8 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 41:05)",
+    "description": "Trong tập 7 và 8 của Vĩnh Sinh, chúng ta tiếp tục theo dõi cuộc phiêu lưu của nhân vật chính khi họ khám phá những bí mật sâu kín về thế giới của mình. Bối cảnh được đặt trong một thế giới huyền bí, nơi mà những sức mạnh kỳ lạ và bí ẩn đang chờ đợi khám phá. Nhân vật chính của chúng ta đang cố gắng tìm kiếm sự thật về bản thân và thế giới xung quanh mình, nhưng họ sớm phát hiện ra rằng có những thế lực mạnh mẽ đang theo dõi và cố gắng ngăn cản họ. Khi nhân vật chính tiếp tục cuộc phiêu lưu của mình, họ phải đối mặt với những thử thách và nguy hiểm mới. Câu chuyện trở nên nhanh chóng và đầy kịch tính, mang lại cho người xem những cảm xúc mãnh liệt và bất ngờ. Dù bạn đã xem trước hay chưa, bạn vẫn sẽ cảm thấy được thổi bùng bởi nhịp độ cao trào và sự bất ngờ trong từng khoảnh khắc. Đây là một trải nghiệm xem phim tuyệt vời và bạn sẽ không thể bỏ lỡ.",
+    "thumbnail": "/api/thumbnail/895492532754746",
+    "coverImage": "/api/thumbnail/895492532754746",
+    "channelName": "Hoạt Hình 3D Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-51510660_1551690",
+        "seriesId": "series-long-89549253_2754746",
+        "partNumber": 1,
+        "title": "Vĩnh Sinh - Tập 3 + 4 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 40:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=515106601551690",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D515106601551690&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "40:04",
+        "thumbnail": "/api/thumbnail/515106601551690",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-89549253_2754746",
+        "seriesId": "series-long-89549253_2754746",
+        "partNumber": 2,
+        "title": "Vĩnh Sinh - Tập 7 + 8 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 41:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=895492532754746",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D895492532754746&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "41:05",
+        "thumbnail": "/api/thumbnail/895492532754746",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-58449881_7648490",
+        "seriesId": "series-long-89549253_2754746",
+        "partNumber": 3,
+        "title": "Vĩnh Sinh - Tập 13 - 14 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 39:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=584498817648490",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D584498817648490&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:30",
+        "thumbnail": "/api/thumbnail/584498817648490",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "id": "ep-long-11655667_78484866",
+        "seriesId": "series-long-89549253_2754746",
+        "partNumber": 4,
+        "title": "Vĩnh Sinh - Tập 27 +28 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 31:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1165566778484866",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1165566778484866&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "31:26",
+        "thumbnail": "/api/thumbnail/1165566778484866",
+        "viewsCount": 41178,
+        "publishedAt": "2026-10-09"
+      }
+    ]
+  },
+  {
     "id": "series-long-20176062_15576587",
     "slug": "phan-5-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-6587",
     "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. (Full Trọn Bộ 3:48:14)",
@@ -110306,14 +110464,42 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-10",
     "episodes": [
+      {
+        "id": "ep-long-51510660_1551690",
+        "seriesId": "series-long-58449881_7648490",
+        "partNumber": 1,
+        "title": "Vĩnh Sinh - Tập 3 + 4 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 40:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=515106601551690",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D515106601551690&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "40:04",
+        "thumbnail": "/api/thumbnail/515106601551690",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-89549253_2754746",
+        "seriesId": "series-long-58449881_7648490",
+        "partNumber": 2,
+        "title": "Vĩnh Sinh - Tập 7 + 8 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 41:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=895492532754746",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D895492532754746&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "41:05",
+        "thumbnail": "/api/thumbnail/895492532754746",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-10"
+      },
       {
         "id": "ep-long-58449881_7648490",
         "seriesId": "series-long-58449881_7648490",
-        "partNumber": 1,
+        "partNumber": 3,
         "title": "Vĩnh Sinh - Tập 13 - 14 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 39:30)",
         "originalUrl": "https://www.facebook.com/watch/?v=584498817648490",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D584498817648490&show_text=0&autoplay=0",
@@ -110327,7 +110513,7 @@
       {
         "id": "ep-long-11655667_78484866",
         "seriesId": "series-long-58449881_7648490",
-        "partNumber": 2,
+        "partNumber": 4,
         "title": "Vĩnh Sinh - Tập 27 +28 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 31:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1165566778484866",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1165566778484866&show_text=0&autoplay=0",
@@ -434035,14 +434221,42 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-10",
     "episodes": [
+      {
+        "id": "ep-long-51510660_1551690",
+        "seriesId": "series-long-11655667_78484866",
+        "partNumber": 1,
+        "title": "Vĩnh Sinh - Tập 3 + 4 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 40:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=515106601551690",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D515106601551690&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "40:04",
+        "thumbnail": "/api/thumbnail/515106601551690",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-89549253_2754746",
+        "seriesId": "series-long-11655667_78484866",
+        "partNumber": 2,
+        "title": "Vĩnh Sinh - Tập 7 + 8 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 41:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=895492532754746",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D895492532754746&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "41:05",
+        "thumbnail": "/api/thumbnail/895492532754746",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-10"
+      },
       {
         "id": "ep-long-58449881_7648490",
         "seriesId": "series-long-11655667_78484866",
-        "partNumber": 1,
+        "partNumber": 3,
         "title": "Vĩnh Sinh - Tập 13 - 14 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 39:30)",
         "originalUrl": "https://www.facebook.com/watch/?v=584498817648490",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D584498817648490&show_text=0&autoplay=0",
@@ -434056,7 +434270,7 @@
       {
         "id": "ep-long-11655667_78484866",
         "seriesId": "series-long-11655667_78484866",
-        "partNumber": 2,
+        "partNumber": 4,
         "title": "Vĩnh Sinh - Tập 27 +28 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 31:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1165566778484866",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1165566778484866&show_text=0&autoplay=0",
