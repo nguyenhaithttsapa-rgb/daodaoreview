@@ -1,5 +1,84 @@
 [
   {
+    "id": "series-long-16402673_81174315",
+    "slug": "con-luan-tong-phan-34-tu-tien-gioi-full-tron-bo-56-31-4315",
+    "title": "Côn Luân Tông - Phần 34 | Tu Tiên Giới (Full Trọn Bộ 56:31)",
+    "description": "Trong Côn Luân Tông - Phần 34, chúng ta tiếp tục theo dõi cuộc phiêu lưu của các nhân vật trong thế giới tu tiên. Bối cảnh của bộ phim vẫn còn đó, với các thế lực khác nhau đang đấu tranh cho quyền lực và sự tồn tại. Trong một biến cố bất ngờ, nhân vật chính phải đối mặt với một quyết định khó khăn và phải lựa chọn giữa hai con đường khác nhau. Nhịp độ cao trào của bộ phim tạo nên một trải nghiệm xem hấp dẫn và đầy cảm xúc. Người xem sẽ được chứng kiến các nhân vật chính phải đối mặt với nhiều khó khăn và thử thách, đồng thời phải quyết định cho tương lai của mình. Trải nghiệm xem bản dài trọn bộ của Côn Luân Tông - Phần 34 sẽ mang lại cho người xem một cảm giác mãn nguyện và muốn biết thêm về các sự kiện tiếp theo.",
+    "thumbnail": "/api/thumbnail/1640267381174315",
+    "coverImage": "/api/thumbnail/1640267381174315",
+    "channelName": "Tu Tiên Giới",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-29252080_76442436_1",
+        "seriesId": "series-long-16402673_81174315",
+        "partNumber": 1,
+        "title": "Côn Luân Tông - Phần 1 | Tu Tiên Giới (Full Trọn Bộ 32:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29252080764424361",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29252080764424361&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "32:40",
+        "thumbnail": "/api/thumbnail/29252080764424361",
+        "viewsCount": 24700,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-16955272_51996859",
+        "seriesId": "series-long-16402673_81174315",
+        "partNumber": 2,
+        "title": "Phần 2 | Côn Luân Tông: Vừa Xuyên Không Đã Lập Tông Môn, Đệ Tử Của Ta Đều Là Tuyệt Thế Thiên Kiêu | Review Huyền Huyễn (Full Trọn Bộ 13:20:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1695527251996859",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1695527251996859&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "13:20:07",
+        "thumbnail": "/api/thumbnail/1695527251996859",
+        "viewsCount": 50049,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-28862041_95016260_7",
+        "seriesId": "series-long-16402673_81174315",
+        "partNumber": 3,
+        "title": "Phần 3 | Côn Luân Tông: Vừa Xuyên Không Đã Lập Tông Môn, Đệ Tử Của Ta Đều Là Tuyệt Thế Thiên Kiêu | Góc Nhỏ Màn Ảnh (Full Trọn Bộ 11:12:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=28862041950162607",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28862041950162607&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:12:56",
+        "thumbnail": "/api/thumbnail/28862041950162607",
+        "viewsCount": 1900,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-16402673_81174315",
+        "seriesId": "series-long-16402673_81174315",
+        "partNumber": 4,
+        "title": "Côn Luân Tông - Phần 34 | Tu Tiên Giới (Full Trọn Bộ 56:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1640267381174315",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1640267381174315&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "56:31",
+        "thumbnail": "/api/thumbnail/1640267381174315",
+        "viewsCount": 6500,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-16994700_94950258",
     "slug": "xuyen-khong-thanh-lao-to-ta-nam-trong-mo-van-nuoi-ca-gia-toc-full-tap--0258",
     "title": "Xuyên Không Thành Lão Tổ, Ta Nằm Trong Mộ Vẫn Nuôi Cả Gia Tộc (FULL TẬP 1-180) Cây Lau Nhà Tự Vắt 45cm - Cây (Full Trọn Bộ 3:54:34)",
@@ -223112,9 +223191,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-10",
     "episodes": [
       {
         "id": "ep-long-29252080_76442436_1",
@@ -223157,6 +223236,20 @@
         "thumbnail": "/api/thumbnail/28862041950162607",
         "viewsCount": 1900,
         "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-16402673_81174315",
+        "seriesId": "series-long-28862041_95016260_7",
+        "partNumber": 4,
+        "title": "Côn Luân Tông - Phần 34 | Tu Tiên Giới (Full Trọn Bộ 56:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1640267381174315",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1640267381174315&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "56:31",
+        "thumbnail": "/api/thumbnail/1640267381174315",
+        "viewsCount": 6500,
+        "publishedAt": "2026-12-10"
       }
     ]
   },
@@ -223177,9 +223270,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-10",
     "episodes": [
       {
         "id": "ep-long-29252080_76442436_1",
@@ -223222,6 +223315,20 @@
         "thumbnail": "/api/thumbnail/28862041950162607",
         "viewsCount": 1900,
         "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-16402673_81174315",
+        "seriesId": "series-long-29252080_76442436_1",
+        "partNumber": 4,
+        "title": "Côn Luân Tông - Phần 34 | Tu Tiên Giới (Full Trọn Bộ 56:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1640267381174315",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1640267381174315&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "56:31",
+        "thumbnail": "/api/thumbnail/1640267381174315",
+        "viewsCount": 6500,
+        "publishedAt": "2026-12-10"
       }
     ]
   },
@@ -293883,9 +293990,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-10",
     "episodes": [
       {
         "id": "ep-long-29252080_76442436_1",
@@ -293928,6 +294035,20 @@
         "thumbnail": "/api/thumbnail/28862041950162607",
         "viewsCount": 1900,
         "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-16402673_81174315",
+        "seriesId": "series-long-16955272_51996859",
+        "partNumber": 4,
+        "title": "Côn Luân Tông - Phần 34 | Tu Tiên Giới (Full Trọn Bộ 56:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1640267381174315",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1640267381174315&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "56:31",
+        "thumbnail": "/api/thumbnail/1640267381174315",
+        "viewsCount": 6500,
+        "publishedAt": "2026-12-10"
       }
     ]
   },
