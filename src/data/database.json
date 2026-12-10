@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13785731_64003557",
+    "slug": "review-phim-nguoi-vo-mien-phi-tron-bo-chang-trai-xuyen-khong-duoc-trie-3557",
+    "title": "REVIEW PHIM : NGƯỜI VỢ MIỄN PHÍ.TRỌN BỘ Chàng trai xuyên không được triều đình cấp cho 3 cô vợ xinh đẹp và (Full Trọn Bộ 2:00:40)",
+    "description": "Trong thế giới của triều đình phong kiến, một chàng trai trẻ đã bị lạc vào thời đại này. Bất ngờ, anh được triều đình cấp cho 3 cô vợ xinh đẹp, với hy vọng rằng anh sẽ trở thành một người chồng mẫu mực và mang lại hạnh phúc cho họ. Tuy nhiên, chàng trai này lại không có bất kỳ kỹ năng nào để trở thành một người chồng hoàn hảo, và anh phải đối mặt với những thử thách khó khăn khi phải sống cùng 3 cô vợ này. Khi xem bộ phim này, bạn sẽ được trải nghiệm một cuộc phiêu lưu đầy hài hước và thú vị. Với nhịp độ cao trào, bộ phim sẽ mang lại cho bạn những cảm xúc mãn nguyện và hài lòng. 2 giờ trọn vẹn của bộ phim sẽ giúp bạn cảm thấy như đang được sống cùng với chàng trai này và 3 cô vợ xinh đẹp của anh.",
+    "thumbnail": "/api/thumbnail/1378573164003557",
+    "coverImage": "/api/thumbnail/1378573164003557",
+    "channelName": "AĐG TV1",
+    "genres": [
+      "Xuyên Không",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-13785731_64003557",
+        "seriesId": "series-long-13785731_64003557",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : NGƯỜI VỢ MIỄN PHÍ.TRỌN BỘ Chàng trai xuyên không được triều đình cấp cho 3 cô vợ xinh đẹp và (Full Trọn Bộ 2:00:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1378573164003557",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1378573164003557&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:00:40",
+        "thumbnail": "/api/thumbnail/1378573164003557",
+        "viewsCount": 24447,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-17299980_87637410",
     "slug": "full-tron-bo-luyen-khi-canh-vo-dich-phim-top-trending-phim-top-trendin-7410",
     "title": "[Full trọn bộ] LUYỆN KHÍ CẢNH VÔ ĐỊCH - Phim top trending | Phim Top Trending (Full Trọn Bộ 2:13:25)",
