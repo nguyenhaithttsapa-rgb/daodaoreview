@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-16303342_84856672",
+    "slug": "full-5-tieng-mua-7-8-tieu-su-muoi-duoc-ca-tong-mon-cung-chieu-mot-kiem-6672",
+    "title": "《Full 5 Tiếng - Mùa 7 & 8》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:44:51)",
+    "description": "Trong mùa thứ 7 và 8 của bộ phim hoạt hình 3D \"Full 5 Tiếng\", chúng ta được gặp gỡ nhân vật chính là một tiểu sư muội. Cô được cả tông môn cưng chiều và trở thành một người mạnh mẽ, quyết đoán. Tuy nhiên, cuộc sống của cô không còn yên bình khi một kiếm diệt thiên địa xuất hiện, đe dọa đến sự an toàn của cả tông môn. Cuộc phiêu lưu của tiểu sư muội bắt đầu khi cô phải đối mặt với nguy hiểm này. Cô phải sử dụng hết khả năng và sức mạnh của mình để bảo vệ tông môn và những người thân yêu. Với nhịp độ cao trào và những cảnh chiến đấu đỉnh cao, bộ phim mang lại cho người xem một trải nghiệm thú vị và đầy cảm xúc. Dù chỉ xem được 1 phần của bộ phim dài 5 giờ 44 phút, người xem vẫn có thể cảm nhận được sự thú vị và hấp dẫn của câu chuyện.",
+    "thumbnail": "/api/thumbnail/1630334284856672",
+    "coverImage": "/api/thumbnail/1630334284856672",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-16303342_84856672",
+        "seriesId": "series-long-16303342_84856672",
+        "partNumber": 1,
+        "title": "《Full 5 Tiếng - Mùa 7 & 8》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:44:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1630334284856672",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1630334284856672&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:44:51",
+        "thumbnail": "/api/thumbnail/1630334284856672",
+        "viewsCount": 40000,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-19367767_84150584",
+        "seriesId": "series-long-16303342_84856672",
+        "partNumber": 2,
+        "title": "《Full 5 Tiếng - Mùa 9 & 10》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột | Hột Xoàn Săn Phim (Full Trọn Bộ 5:39:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1936776784150584",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1936776784150584&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:39:47",
+        "thumbnail": "/api/thumbnail/1936776784150584",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-17378151_08050828",
     "slug": "tron-bo-phan-1-than-mang-kinh-the-tai-luoc-cung-nu-de-giu-son-ha-bi-nh-0828",
     "title": "[TRỌN BỘ PHẦN 1] Thân Mang Kinh Thế Tài Lược, Cùng Nữ Đế Giữ Sơn Hà ️ - Bị nhà họ Cố coi thường và ép ở rể (Full Trọn Bộ 8:46:28)",
@@ -123199,14 +123250,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-10",
     "episodes": [
+      {
+        "id": "ep-long-16303342_84856672",
+        "seriesId": "series-long-19367767_84150584",
+        "partNumber": 1,
+        "title": "《Full 5 Tiếng - Mùa 7 & 8》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:44:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1630334284856672",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1630334284856672&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:44:51",
+        "thumbnail": "/api/thumbnail/1630334284856672",
+        "viewsCount": 40000,
+        "publishedAt": "2026-12-10"
+      },
       {
         "id": "ep-long-19367767_84150584",
         "seriesId": "series-long-19367767_84150584",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "《Full 5 Tiếng - Mùa 9 & 10》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột | Hột Xoàn Săn Phim (Full Trọn Bộ 5:39:47)",
         "originalUrl": "https://www.facebook.com/watch/?v=1936776784150584",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1936776784150584&show_text=0&autoplay=0",
