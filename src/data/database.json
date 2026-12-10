@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22104336_26348250",
+    "slug": "mat-nut-thoat-cay-game-tu-tien-full-phan-6-chon-do-kho-cao-nhat-ngay-t-8250",
+    "title": "MẤT NÚT THOÁT CÀY GAME TU TIÊN — FULL PHẦN 6 Chọn độ khó cao nhất ngay từ đầu để mở khóa cội nguồn tâm linh (Full Trọn Bộ 2:42:24)",
+    "description": "Trong thế giới game Tu Tiên, người chơi thường bắt đầu với độ khó thấp và dần dần tăng lên để thách thức bản thân. Tuy nhiên, một người chơi bất thường đã chọn độ khó cao nhất ngay từ đầu, mở khóa cội nguồn tâm linh và bước vào một hành trình đầy thách thức. Người chơi này đã bị cuốn vào một thế giới khác, nơi họ phải đối mặt với những thử thách và nguy hiểm chưa từng có. Khi xem bộ phim này, bạn sẽ được trải nghiệm một hành trình đầy cảm xúc và hài hước. Bộ phim có nhịp độ cao trào, với nhiều tình huống hài hước và đầy bất ngờ. Người xem sẽ được theo dõi hành trình của người chơi, từ những bước đầu đầy khó khăn đến những chiến thắng đầy tự hào. Với thời lượng 2 giờ 42 phút, bạn sẽ được tận hưởng một hành trình đầy thú vị và hài hước.",
+    "thumbnail": "/api/thumbnail/2210433626348250",
+    "coverImage": "/api/thumbnail/2210433626348250",
+    "channelName": "Xuyên Không Khuấy Đảo Triều Đình Full Tập #186.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-22104336_26348250",
+        "seriesId": "series-long-22104336_26348250",
+        "partNumber": 1,
+        "title": "MẤT NÚT THOÁT CÀY GAME TU TIÊN — FULL PHẦN 6 Chọn độ khó cao nhất ngay từ đầu để mở khóa cội nguồn tâm linh (Full Trọn Bộ 2:42:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2210433626348250",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2210433626348250&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:42:24",
+        "thumbnail": "/api/thumbnail/2210433626348250",
+        "viewsCount": 32096,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-22114222_56049786",
     "slug": "review-phim-tron-bo-co-be-luc-si-thuy-duong-store-full-tron-bo-2-03-32-9786",
     "title": "Review Phim trọn Bộ Cô Bé Lực Sĩ | Thuỳ Dương Store (Full Trọn Bộ 2:03:32)",
