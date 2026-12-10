@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19865859_85387949",
+    "slug": "tap-cuoi-phim-hay-tron-bo-tai-nhan-dua-muoi-phim-thuyet-minh-moi-nhat--7949",
+    "title": "Tập Cuối : Phim hay trọn bộ Tài nhân dưa muối, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 34:06)",
+    "description": "Tập phim \"Tài nhân dưa muối\" bắt đầu với cảnh một người phụ nữ bị thương nặng sau một tai nạn giao thông. Cô được đưa đến bệnh viện nơi bác sĩ trẻ và tài năng đang làm việc. Bác sĩ này đã sử dụng kỹ năng và kinh nghiệm của mình để cứu sống người phụ nữ. Tuy nhiên, không may là người phụ nữ này lại là mẹ của một nhân vật chính trong phim, người đã phải đối mặt với những khó khăn và thách thức trong cuộc sống. Khi người phụ nữ này được cứu sống, nhân vật chính đã cảm thấy một chút hy vọng và quyết định tìm kiếm bác sĩ trẻ này để xin sự giúp đỡ. Tuy nhiên, bác sĩ trẻ này lại có một bí mật mà anh ta không muốn người khác biết. Anh ta đã sử dụng một phương pháp chữa bệnh không chính thống và có thể gây ra những hậu quả không lường trước được.",
+    "thumbnail": "/api/thumbnail/1986585985387949",
+    "coverImage": "/api/thumbnail/1986585985387949",
+    "channelName": "Bác Sĩ Hồi Xuân Phim Dài Full #226.4",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-19865859_85387949",
+        "seriesId": "series-long-19865859_85387949",
+        "partNumber": 1,
+        "title": "Tập Cuối : Phim hay trọn bộ Tài nhân dưa muối, phim thuyết minh mới nhất, phim AI | Hội Quán Phim Trung Quốc (Full Trọn Bộ 34:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1986585985387949",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1986585985387949&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "34:06",
+        "thumbnail": "/api/thumbnail/1986585985387949",
+        "viewsCount": 36253,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-16436612_33936213",
     "slug": "phim-hay-tron-bo-mong-ho-diep-phim-thuyet-minh-moi-nhat-phim-ai-phim-n-6213",
     "title": "Phim hay trọn bộ Mộng hồ điệp, phim thuyết minh mới nhất, phim AI | Phim ngắn tổng tài (Full Trọn Bộ 1:20:47)",
