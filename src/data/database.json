@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15407526_67343221",
+    "slug": "review-phim-gia-toc-sieu-cap-tron-bo-dang-sau-anh-hao-quang-cua-quyen--3221",
+    "title": "REVIEW PHIM : GIA TỘC SIÊU CẤP.TRỌN BỘ Đằng sau ánh hào quang của quyền lực, là bí mật chỉ truyền cho người (Full Trọn Bộ 2:08:15)",
+    "description": "Trong thế giới quyền lực và bí mật, một số ít người được thừa hưởng dòng máu quý giá và được truyền lại những bí mật chỉ có trong truyền thống gia đình. Những người này không chỉ có quyền lực và ảnh hưởng, mà còn có nhiệm vụ bảo vệ và tiếp tục truyền thống gia đình. Tuy nhiên, trong bộ phim này, một biến cố bất ngờ xảy ra khi một người không thuộc dòng máu quý giá lại được đưa vào thế giới quyền lực và bí mật này. Người đó không chỉ phải đối mặt với xung đột nội tâm, mà còn phải đối mặt với những nguy hiểm và thử thách từ bên ngoài. Khi người không thuộc dòng máu quý giá này phải đối mặt với những thử thách và nguy hiểm, họ phải tìm cách để bảo vệ bản thân và tìm ra bí mật thực sự về dòng máu quý giá này. Bộ phim này mang lại cho người xem một trải nghiệm đầy thách thức và hấp dẫn, với nhịp độ cao trào và những cảnh hành động đầy kịch tính.",
+    "thumbnail": "/api/thumbnail/1540752667343221",
+    "coverImage": "/api/thumbnail/1540752667343221",
+    "channelName": "Huyết Lang Vương Quyền Review Phim #232.3",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-15407526_67343221",
+        "seriesId": "series-long-15407526_67343221",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : GIA TỘC SIÊU CẤP.TRỌN BỘ Đằng sau ánh hào quang của quyền lực, là bí mật chỉ truyền cho người (Full Trọn Bộ 2:08:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1540752667343221",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1540752667343221&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:08:15",
+        "thumbnail": "/api/thumbnail/1540752667343221",
+        "viewsCount": 53000,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-18157228_09282176",
     "slug": "khong-ngo-nguoi-tuong-da-het-thoi-lai-chinh-la-at-chu-bai-full-tron-bo-2176",
     "title": "Không ngờ người tưởng đã hết thời lại chính là át chủ bài! (Full Trọn Bộ 1:00:00)",
