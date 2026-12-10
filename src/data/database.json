@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22114222_56049786",
+    "slug": "review-phim-tron-bo-co-be-luc-si-thuy-duong-store-full-tron-bo-2-03-32-9786",
+    "title": "Review Phim trọn Bộ Cô Bé Lực Sĩ | Thuỳ Dương Store (Full Trọn Bộ 2:03:32)",
+    "description": "Bộ phim \"Trọn Bộ Cô Bé Lực Sĩ\" là một tác phẩm trọng sinh đầy hấp dẫn. Câu chuyện xoay quanh cuộc sống của một cô bé có khả năng siêu nhiên, sở hữu sức mạnh phi thường và khả năng chiến đấu xuất sắc. Cô bé này đã phải đối mặt với nhiều thử thách và khó khăn trong cuộc sống, từ việc phải sống ngoài xã hội đến việc phải đối đầu với những người muốn khai thác sức mạnh của cô. Đoạn phim mở đầu cho thấy sự xuất hiện của cô bé lực sĩ, với những cảnh quay đầy hành động và kịch tính. Cô bé này đã nhanh chóng trở thành tâm điểm chú ý của nhiều người, và cuộc sống của cô đã trở nên phức tạp hơn bao giờ hết. Trong suốt bộ phim, người xem sẽ được theo dõi cuộc phiêu lưu đầy cảm xúc của cô bé lực sĩ, từ những khoảnh khắc đầy cảm xúc đến những cảnh đấu tranh đầy kịch tính.",
+    "thumbnail": "/api/thumbnail/2211422256049786",
+    "coverImage": "/api/thumbnail/2211422256049786",
+    "channelName": "Bee Review Phim",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-22114222_56049786",
+        "seriesId": "series-long-22114222_56049786",
+        "partNumber": 1,
+        "title": "Review Phim trọn Bộ Cô Bé Lực Sĩ | Thuỳ Dương Store (Full Trọn Bộ 2:03:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2211422256049786",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2211422256049786&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:03:32",
+        "thumbnail": "/api/thumbnail/2211422256049786",
+        "viewsCount": 28863,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-20168895_36107391",
     "slug": "nguoi-xuyen-sach-ke-trong-sinh-deu-muon-gianh-anh-nao-ngo-truc-ma-lanh-7391",
     "title": "Người Xuyên Sách Kẻ Trọng Sinh Đều Muốn Giành Anh, Nào Ngờ Trúc Mã Lạnh Lùng Chỉ Yêu Cô Bạn 18 Năm | Mẹ Bỉm (Full Trọn Bộ 2:42:43)",
