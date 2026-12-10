@@ -1,5 +1,140 @@
 [
   {
+    "id": "series-long-17696061_90614151",
+    "slug": "mua-1-2-xuyen-khong-vao-phe-vat-bi-tong-mon-phan-boi-ta-kich-hoat-he-t-4151",
+    "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+    "description": "Mùa 1-2 kể về cuộc phiêu lưu của Ta, một người có khả năng xuyên không vào thế giới huyền huyễn. Sau khi xuyên không, Ta trở thành một phế vật bị các tông môn mạnh mẽ coi thường. Tuy nhiên, Ta không chịu khuất phục và quyết định kích hoạt hệ thống trường sinh tu vi mạnh. Điều này khiến Ta trở thành một đối tượng đáng sợ trong thế giới huyền huyễn. Nhịp độ cao trào của phim diễn ra khi Ta bắt đầu kích hoạt hệ thống trường sinh tu vi mạnh. Người xem sẽ được trải nghiệm sự thay đổi đáng kinh ngạc của Ta, từ một phế vật trở thành một cường giả mạnh mẽ. Cảm xúc mang lại cho người xem là sự bất ngờ và thú vị khi theo dõi quá trình chuyển đổi của Ta. Với thời lượng 4 giờ 3 phút, người xem sẽ được tận hưởng một hành trình đầy thú vị và đầy đủ các chi tiết quan trọng của cốt truyện.",
+    "thumbnail": "/api/thumbnail/1769606190614151",
+    "coverImage": "/api/thumbnail/1769606190614151",
+    "channelName": "Bridget",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 8,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-17696061_90614151",
+        "seriesId": "series-long-17696061_90614151",
+        "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1769606190614151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1769606190614151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1769606190614151",
+        "viewsCount": 26444,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-23001859_00734013",
+        "seriesId": "series-long-17696061_90614151",
+        "partNumber": 2,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Milcah (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2300185900734013",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2300185900734013&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/2300185900734013",
+        "viewsCount": 23310,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-14407631_94640190",
+        "seriesId": "series-long-17696061_90614151",
+        "partNumber": 3,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kaylin (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1440763194640190",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1440763194640190&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1440763194640190",
+        "viewsCount": 38898,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-18289116_78133324",
+        "seriesId": "series-long-17696061_90614151",
+        "partNumber": 4,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kerenza (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1828911678133324",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828911678133324&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1828911678133324",
+        "viewsCount": 57203,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-18692623_87568037",
+        "seriesId": "series-long-17696061_90614151",
+        "partNumber": 5,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Phạm Giang Linh (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1869262387568037",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1869262387568037&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1869262387568037",
+        "viewsCount": 31892,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-45030038_63178267",
+        "seriesId": "series-long-17696061_90614151",
+        "partNumber": 6,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Drusilla (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4503003863178267",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4503003863178267&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/4503003863178267",
+        "viewsCount": 49761,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-14167180_80342088",
+        "seriesId": "series-long-17696061_90614151",
+        "partNumber": 7,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1416718080342088",
+        "viewsCount": 40911,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-14010902_54813065",
+        "seriesId": "series-long-17696061_90614151",
+        "partNumber": 8,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1401090254813065",
+        "viewsCount": 49857,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-10129865_24707771",
     "slug": "phan-1-full-review-full-tron-bo-phim-gia-nh-lai-v-o-ye-u-tran-phan-95--7771",
     "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Trần Phan 95 (Full Trọn Bộ 3:48:55)",
@@ -3365,14 +3500,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-10",
     "episodes": [
       {
-        "id": "ep-long-23001859_00734013",
+        "id": "ep-long-17696061_90614151",
         "seriesId": "series-long-23001859_00734013",
         "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1769606190614151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1769606190614151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1769606190614151",
+        "viewsCount": 26444,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-23001859_00734013",
+        "seriesId": "series-long-23001859_00734013",
+        "partNumber": 2,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Milcah (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2300185900734013",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2300185900734013&show_text=0&autoplay=0",
@@ -3386,7 +3535,7 @@
       {
         "id": "ep-long-14407631_94640190",
         "seriesId": "series-long-23001859_00734013",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kaylin (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1440763194640190",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1440763194640190&show_text=0&autoplay=0",
@@ -3400,7 +3549,7 @@
       {
         "id": "ep-long-18289116_78133324",
         "seriesId": "series-long-23001859_00734013",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kerenza (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1828911678133324",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828911678133324&show_text=0&autoplay=0",
@@ -3414,7 +3563,7 @@
       {
         "id": "ep-long-18692623_87568037",
         "seriesId": "series-long-23001859_00734013",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Phạm Giang Linh (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1869262387568037",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1869262387568037&show_text=0&autoplay=0",
@@ -3428,7 +3577,7 @@
       {
         "id": "ep-long-45030038_63178267",
         "seriesId": "series-long-23001859_00734013",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Drusilla (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4503003863178267",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4503003863178267&show_text=0&autoplay=0",
@@ -3442,7 +3591,7 @@
       {
         "id": "ep-long-14167180_80342088",
         "seriesId": "series-long-23001859_00734013",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
@@ -3456,7 +3605,7 @@
       {
         "id": "ep-long-14010902_54813065",
         "seriesId": "series-long-23001859_00734013",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
@@ -3486,14 +3635,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-10",
     "episodes": [
       {
-        "id": "ep-long-23001859_00734013",
+        "id": "ep-long-17696061_90614151",
         "seriesId": "series-long-14407631_94640190",
         "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1769606190614151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1769606190614151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1769606190614151",
+        "viewsCount": 26444,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-23001859_00734013",
+        "seriesId": "series-long-14407631_94640190",
+        "partNumber": 2,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Milcah (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2300185900734013",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2300185900734013&show_text=0&autoplay=0",
@@ -3507,7 +3670,7 @@
       {
         "id": "ep-long-14407631_94640190",
         "seriesId": "series-long-14407631_94640190",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kaylin (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1440763194640190",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1440763194640190&show_text=0&autoplay=0",
@@ -3521,7 +3684,7 @@
       {
         "id": "ep-long-18289116_78133324",
         "seriesId": "series-long-14407631_94640190",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kerenza (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1828911678133324",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828911678133324&show_text=0&autoplay=0",
@@ -3535,7 +3698,7 @@
       {
         "id": "ep-long-18692623_87568037",
         "seriesId": "series-long-14407631_94640190",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Phạm Giang Linh (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1869262387568037",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1869262387568037&show_text=0&autoplay=0",
@@ -3549,7 +3712,7 @@
       {
         "id": "ep-long-45030038_63178267",
         "seriesId": "series-long-14407631_94640190",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Drusilla (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4503003863178267",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4503003863178267&show_text=0&autoplay=0",
@@ -3563,7 +3726,7 @@
       {
         "id": "ep-long-14167180_80342088",
         "seriesId": "series-long-14407631_94640190",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
@@ -3577,7 +3740,7 @@
       {
         "id": "ep-long-14010902_54813065",
         "seriesId": "series-long-14407631_94640190",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
@@ -3607,14 +3770,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-10",
     "episodes": [
       {
-        "id": "ep-long-23001859_00734013",
+        "id": "ep-long-17696061_90614151",
         "seriesId": "series-long-18289116_78133324",
         "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1769606190614151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1769606190614151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1769606190614151",
+        "viewsCount": 26444,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-23001859_00734013",
+        "seriesId": "series-long-18289116_78133324",
+        "partNumber": 2,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Milcah (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2300185900734013",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2300185900734013&show_text=0&autoplay=0",
@@ -3628,7 +3805,7 @@
       {
         "id": "ep-long-14407631_94640190",
         "seriesId": "series-long-18289116_78133324",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kaylin (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1440763194640190",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1440763194640190&show_text=0&autoplay=0",
@@ -3642,7 +3819,7 @@
       {
         "id": "ep-long-18289116_78133324",
         "seriesId": "series-long-18289116_78133324",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kerenza (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1828911678133324",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828911678133324&show_text=0&autoplay=0",
@@ -3656,7 +3833,7 @@
       {
         "id": "ep-long-18692623_87568037",
         "seriesId": "series-long-18289116_78133324",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Phạm Giang Linh (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1869262387568037",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1869262387568037&show_text=0&autoplay=0",
@@ -3670,7 +3847,7 @@
       {
         "id": "ep-long-45030038_63178267",
         "seriesId": "series-long-18289116_78133324",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Drusilla (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4503003863178267",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4503003863178267&show_text=0&autoplay=0",
@@ -3684,7 +3861,7 @@
       {
         "id": "ep-long-14167180_80342088",
         "seriesId": "series-long-18289116_78133324",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
@@ -3698,7 +3875,7 @@
       {
         "id": "ep-long-14010902_54813065",
         "seriesId": "series-long-18289116_78133324",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
@@ -16093,14 +16270,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-10",
     "episodes": [
       {
-        "id": "ep-long-23001859_00734013",
+        "id": "ep-long-17696061_90614151",
         "seriesId": "series-long-18692623_87568037",
         "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1769606190614151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1769606190614151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1769606190614151",
+        "viewsCount": 26444,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-23001859_00734013",
+        "seriesId": "series-long-18692623_87568037",
+        "partNumber": 2,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Milcah (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2300185900734013",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2300185900734013&show_text=0&autoplay=0",
@@ -16114,7 +16305,7 @@
       {
         "id": "ep-long-14407631_94640190",
         "seriesId": "series-long-18692623_87568037",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kaylin (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1440763194640190",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1440763194640190&show_text=0&autoplay=0",
@@ -16128,7 +16319,7 @@
       {
         "id": "ep-long-18289116_78133324",
         "seriesId": "series-long-18692623_87568037",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kerenza (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1828911678133324",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828911678133324&show_text=0&autoplay=0",
@@ -16142,7 +16333,7 @@
       {
         "id": "ep-long-18692623_87568037",
         "seriesId": "series-long-18692623_87568037",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Phạm Giang Linh (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1869262387568037",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1869262387568037&show_text=0&autoplay=0",
@@ -16156,7 +16347,7 @@
       {
         "id": "ep-long-45030038_63178267",
         "seriesId": "series-long-18692623_87568037",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Drusilla (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4503003863178267",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4503003863178267&show_text=0&autoplay=0",
@@ -16170,7 +16361,7 @@
       {
         "id": "ep-long-14167180_80342088",
         "seriesId": "series-long-18692623_87568037",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
@@ -16184,7 +16375,7 @@
       {
         "id": "ep-long-14010902_54813065",
         "seriesId": "series-long-18692623_87568037",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
@@ -16214,14 +16405,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-10",
     "episodes": [
       {
-        "id": "ep-long-23001859_00734013",
+        "id": "ep-long-17696061_90614151",
         "seriesId": "series-long-45030038_63178267",
         "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1769606190614151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1769606190614151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1769606190614151",
+        "viewsCount": 26444,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-23001859_00734013",
+        "seriesId": "series-long-45030038_63178267",
+        "partNumber": 2,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Milcah (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2300185900734013",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2300185900734013&show_text=0&autoplay=0",
@@ -16235,7 +16440,7 @@
       {
         "id": "ep-long-14407631_94640190",
         "seriesId": "series-long-45030038_63178267",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kaylin (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1440763194640190",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1440763194640190&show_text=0&autoplay=0",
@@ -16249,7 +16454,7 @@
       {
         "id": "ep-long-18289116_78133324",
         "seriesId": "series-long-45030038_63178267",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kerenza (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1828911678133324",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828911678133324&show_text=0&autoplay=0",
@@ -16263,7 +16468,7 @@
       {
         "id": "ep-long-18692623_87568037",
         "seriesId": "series-long-45030038_63178267",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Phạm Giang Linh (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1869262387568037",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1869262387568037&show_text=0&autoplay=0",
@@ -16277,7 +16482,7 @@
       {
         "id": "ep-long-45030038_63178267",
         "seriesId": "series-long-45030038_63178267",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Drusilla (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4503003863178267",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4503003863178267&show_text=0&autoplay=0",
@@ -16291,7 +16496,7 @@
       {
         "id": "ep-long-14167180_80342088",
         "seriesId": "series-long-45030038_63178267",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
@@ -16305,7 +16510,7 @@
       {
         "id": "ep-long-14010902_54813065",
         "seriesId": "series-long-45030038_63178267",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
@@ -27374,14 +27579,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-10",
     "episodes": [
       {
-        "id": "ep-long-23001859_00734013",
+        "id": "ep-long-17696061_90614151",
         "seriesId": "series-long-14167180_80342088",
         "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1769606190614151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1769606190614151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1769606190614151",
+        "viewsCount": 26444,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-23001859_00734013",
+        "seriesId": "series-long-14167180_80342088",
+        "partNumber": 2,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Milcah (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2300185900734013",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2300185900734013&show_text=0&autoplay=0",
@@ -27395,7 +27614,7 @@
       {
         "id": "ep-long-14407631_94640190",
         "seriesId": "series-long-14167180_80342088",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kaylin (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1440763194640190",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1440763194640190&show_text=0&autoplay=0",
@@ -27409,7 +27628,7 @@
       {
         "id": "ep-long-18289116_78133324",
         "seriesId": "series-long-14167180_80342088",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kerenza (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1828911678133324",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828911678133324&show_text=0&autoplay=0",
@@ -27423,7 +27642,7 @@
       {
         "id": "ep-long-18692623_87568037",
         "seriesId": "series-long-14167180_80342088",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Phạm Giang Linh (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1869262387568037",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1869262387568037&show_text=0&autoplay=0",
@@ -27437,7 +27656,7 @@
       {
         "id": "ep-long-45030038_63178267",
         "seriesId": "series-long-14167180_80342088",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Drusilla (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4503003863178267",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4503003863178267&show_text=0&autoplay=0",
@@ -27451,7 +27670,7 @@
       {
         "id": "ep-long-14167180_80342088",
         "seriesId": "series-long-14167180_80342088",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
@@ -27465,7 +27684,7 @@
       {
         "id": "ep-long-14010902_54813065",
         "seriesId": "series-long-14167180_80342088",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
@@ -48612,14 +48831,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-10",
     "episodes": [
       {
-        "id": "ep-long-23001859_00734013",
+        "id": "ep-long-17696061_90614151",
         "seriesId": "series-long-14010902_54813065",
         "partNumber": 1,
+        "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Halcyon (Full Trọn Bộ 4:03:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1769606190614151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1769606190614151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:03:56",
+        "thumbnail": "/api/thumbnail/1769606190614151",
+        "viewsCount": 26444,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-23001859_00734013",
+        "seriesId": "series-long-14010902_54813065",
+        "partNumber": 2,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Milcah (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=2300185900734013",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2300185900734013&show_text=0&autoplay=0",
@@ -48633,7 +48866,7 @@
       {
         "id": "ep-long-14407631_94640190",
         "seriesId": "series-long-14010902_54813065",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kaylin (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1440763194640190",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1440763194640190&show_text=0&autoplay=0",
@@ -48647,7 +48880,7 @@
       {
         "id": "ep-long-18289116_78133324",
         "seriesId": "series-long-14010902_54813065",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Kerenza (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1828911678133324",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828911678133324&show_text=0&autoplay=0",
@@ -48661,7 +48894,7 @@
       {
         "id": "ep-long-18692623_87568037",
         "seriesId": "series-long-14010902_54813065",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Phạm Giang Linh (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1869262387568037",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1869262387568037&show_text=0&autoplay=0",
@@ -48675,7 +48908,7 @@
       {
         "id": "ep-long-45030038_63178267",
         "seriesId": "series-long-14010902_54813065",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Drusilla (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=4503003863178267",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4503003863178267&show_text=0&autoplay=0",
@@ -48689,7 +48922,7 @@
       {
         "id": "ep-long-14167180_80342088",
         "seriesId": "series-long-14010902_54813065",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Almira (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1416718080342088",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1416718080342088&show_text=0&autoplay=0",
@@ -48703,7 +48936,7 @@
       {
         "id": "ep-long-14010902_54813065",
         "seriesId": "series-long-14010902_54813065",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MÙA 1-2 | Xuyên Không vào Phế Vật bị Tông Môn phản bội, Ta Kích hoạt hệ thống trường sinh tu vi mạnh | Bridget (Full Trọn Bộ 4:03:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1401090254813065",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401090254813065&show_text=0&autoplay=0",
