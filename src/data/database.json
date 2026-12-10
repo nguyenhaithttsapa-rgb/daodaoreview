@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16729377_40970341",
+    "slug": "xuyen-thanh-hoang-tu-phe-vat-phan-dien-ta-co-he-thong-cong-luoc-nu-nha-0341",
+    "title": "Xuyên Thành Hoàng Tử Phế Vật Phản Diện, Ta Có Hệ Thống Công Lược Nữ Nhân Khí Vận Chi Tử (Phần 4) | Lục Tử Huyên. (Full Trọn Bộ 2:16:18)",
+    "description": "Bộ phim \"Xuyên Thành Hoàng Tử Phế Vật Phản Diện, Ta Có Hệ Thống Công Lược Nữ Nhân Khí Vận Chi Tử\" là một phần tiếp theo của câu chuyện về một người đàn ông đã xuyên không vào thế giới huyền huyễn, nơi anh trở thành một \"phế vật\" trong mắt người khác. Anh ta đã trở thành một trong những nhân vật yếu nhất trong câu chuyện, nhưng anh ta lại có một hệ thống công lược để đối phó với các nhân vật mạnh mẽ khác. Câu chuyện bắt đầu khi anh ta phải đối mặt với một nữ nhân vật khí vận chi tử, người có khả năng kiểm soát khí vận và trở thành một trong những nhân vật mạnh mẽ nhất trong thế giới này. Câu chuyện trở nên thú vị và hấp dẫn khi nhân vật chính phải đối mặt với những thử thách và khó khăn trong thế giới huyền huyễn này.",
+    "thumbnail": "/api/thumbnail/1672937740970341",
+    "coverImage": "/api/thumbnail/1672937740970341",
+    "channelName": "Donghua 3D Đấu Phá Kịch Tính #188.4",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-16729377_40970341",
+        "seriesId": "series-long-16729377_40970341",
+        "partNumber": 1,
+        "title": "Xuyên Thành Hoàng Tử Phế Vật Phản Diện, Ta Có Hệ Thống Công Lược Nữ Nhân Khí Vận Chi Tử (Phần 4) | Lục Tử Huyên. (Full Trọn Bộ 2:16:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1672937740970341",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1672937740970341&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:18",
+        "thumbnail": "/api/thumbnail/1672937740970341",
+        "viewsCount": 2000,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-63543772_2926192",
     "slug": "tron-bo-doc-quan-tro-ve-cuu-vo-con-minh-va-biet-minh-co-them-1-dua-con-6192",
     "title": "TRỌN BỘ Đốc quân trở về cứu vợ con mình và biết mình có thêm 1 đứa con nuôi là ngôi sao may mắn luôn giúp đỡ (Full Trọn Bộ 1:51:26)",
@@ -366240,7 +366277,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "episodes": [
       {
         "id": "ep-long-15483840_13970502",
@@ -393478,7 +393515,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "episodes": [
       {
         "id": "ep-long-15483840_13970502",
