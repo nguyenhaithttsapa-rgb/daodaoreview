@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10006267_32631912",
+    "slug": "tron-bo-phim-full-hd-thuyet-minh-xem-tap-tiep-theo-xem-tai-tieu-de-phe-1912",
+    "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Xem tập tiếp theo XEM TẠI: Tiêu đề: Phế Nhân Xuyên Không Kích Hoạt Hệ (Full Trọn Bộ 3:14:26)",
+    "description": "Trong thế giới này, có một nền tảng thời gian và không gian vô cùng phức tạp, nơi mà các nhân vật có thể di chuyển qua các khoảng thời gian khác nhau và không gian đa chiều. Thay vì sống một cuộc sống bình thường, một người đàn ông được gọi là Thu Toàn Thiên Kiêu đã chọn con đường khác, trở thành một \"phế nhân\" trong hệ thống thời gian và không gian. Anh ta đã bị loại ra khỏi hệ thống và phải sống một cuộc sống cô độc, không có ai để tin tưởng. Nhịp độ của phim tăng cao khi Thu Toàn Thiên Kiêu bắt đầu khám phá thế giới mới của mình và tìm kiếm cách để trở lại hệ thống thời gian và không gian. Cảm xúc của người xem sẽ được đẩy đến giới hạn khi họ theo dõi hành trình đầy thử thách của Thu Toàn Thiên Kiêu. Với thời lượng 3 giờ 14 phút, người xem sẽ được trải nghiệm một hành trình đầy cảm xúc và tri thức qua các khoảng thời gian khác nhau và không gian đa chiều.",
+    "thumbnail": "/api/thumbnail/1000626732631912",
+    "coverImage": "/api/thumbnail/1000626732631912",
+    "channelName": "Madison Anne Gomez",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-10006267_32631912",
+        "seriesId": "series-long-10006267_32631912",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Xem tập tiếp theo XEM TẠI: Tiêu đề: Phế Nhân Xuyên Không Kích Hoạt Hệ (Full Trọn Bộ 3:14:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1000626732631912",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1000626732631912&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:14:26",
+        "thumbnail": "/api/thumbnail/1000626732631912",
+        "viewsCount": 53831,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-46234178_47933464",
     "slug": "phim-hay-tron-bo-trai-tim-lac-nhip-phim-thuyet-minh-moi-nhat-phim-ai-p-3464",
     "title": "Phim hay trọn bộ Trái tim lạc nhịp, phim thuyết minh mới nhất, phim AI | Phương Linh (Full Trọn Bộ 2:02:10)",
