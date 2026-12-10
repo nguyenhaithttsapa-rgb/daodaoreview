@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17910388_68632665",
+    "slug": "tap-3-phim-hay-tron-bo-tho-ren-toan-phong-p-1-phim-thuyet-minh-moi-nha-2665",
+    "title": "Tập 3: Phim hay trọn bộ “Thợ rèn toàn phong” P.1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Thợ (Full Trọn Bộ 30:00)",
+    "description": "Trong tập 3 của \"Thợ rèn toàn phong\", chúng ta được theo dõi cuộc phiêu lưu của một thợ rèn tài năng được đưa đến thời đại phong kiến. Anh ta được gửi đến thời đại đó để giúp đỡ người dân địa phương. Tuy nhiên, khi đến nơi, anh ta sớm phát hiện ra rằng mình đã bị nhầm lẫn và không phải là người được giao nhiệm vụ. Thợ rèn này phải đối mặt với nhiều khó khăn và thử thách khi cố gắng tìm ra cách trở về thời đại của mình. Tập 3 này mang lại cho người xem một nhịp độ cao trào thú vị khi thợ rèn phải đối mặt với nhiều tình huống hài hước và đầy thử thách. Qua đó, chúng ta cũng được trải nghiệm cuộc sống của người dân thời phong kiến và cách họ đối mặt với khó khăn. Nếu bạn đang tìm kiếm một bộ phim hài hước và đầy cảm xúc, \"Thợ rèn toàn phong\" là một lựa chọn tuyệt vời.",
+    "thumbnail": "/api/thumbnail/1791038868632665",
+    "coverImage": "/api/thumbnail/1791038868632665",
+    "channelName": "Vương Bá Phong",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-17910388_68632665",
+        "seriesId": "series-long-17910388_68632665",
+        "partNumber": 1,
+        "title": "Tập 3: Phim hay trọn bộ “Thợ rèn toàn phong” P.1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Thợ (Full Trọn Bộ 30:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1791038868632665",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1791038868632665&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1791038868632665",
+        "viewsCount": 39600,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-16402673_81174315",
     "slug": "con-luan-tong-phan-34-tu-tien-gioi-full-tron-bo-56-31-4315",
     "title": "Côn Luân Tông - Phần 34 | Tu Tiên Giới (Full Trọn Bộ 56:31)",
