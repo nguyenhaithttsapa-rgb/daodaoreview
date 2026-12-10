@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17253287_69207538",
+    "slug": "d-alba-official-combo-2-first-spray-serum-d-alba-100ml-serum-xit-cang--7538",
+    "title": "[d'Alba Official] Combo 2 First Spray Serum d'Alba 100ml | Serum xịt căng bóng, dưỡng ẩm sâu, da mịn sáng tức (Full Trọn Bộ 2:13:27)",
+    "description": "Bộ phim \"Combo 2 First Spray Serum d'Alba 100ml\" là một bộ phim ngắn hài hước và thú vị. Bộ phim này bắt đầu với một biến cố bất ngờ khi một chú chó đầu thai thành một bé gái 3 tuổi. Chú chó này đã trở thành một bé gái và phải thích nghi với cuộc sống mới của mình. Xung đột cốt truyện chính của bộ phim này là việc bé gái mới này phải học cách sống như một người và phải đối mặt với những khó khăn và thách thức trong cuộc sống. Bộ phim \"Combo 2 First Spray Serum d'Alba 100ml\" là một bộ phim đầy cảm xúc và thú vị. Nhịp độ cao trào của bộ phim này là khi bé gái mới này phải đối mặt với những khó khăn và thách thức trong cuộc sống. Người xem sẽ được trải nghiệm một cảm giác hài hước và thú vị khi xem bộ phim này. Bộ phim này có thời lượng 2 giờ 13 phút, đủ dài để người xem có thể được trải nghiệm một cảm giác hoàn chỉnh và thú vị.",
+    "thumbnail": "/api/thumbnail/1725328769207538",
+    "coverImage": "/api/thumbnail/1725328769207538",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-17253287_69207538",
+        "seriesId": "series-long-17253287_69207538",
+        "partNumber": 1,
+        "title": "[d'Alba Official] Combo 2 First Spray Serum d'Alba 100ml | Serum xịt căng bóng, dưỡng ẩm sâu, da mịn sáng tức (Full Trọn Bộ 2:13:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1725328769207538",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1725328769207538&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:27",
+        "thumbnail": "/api/thumbnail/1725328769207538",
+        "viewsCount": 24087,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-17529258_39786578",
     "slug": "mat-than-thau-thi-mot-cai-nhin-thau-suot-gia-tri-van-vat-full-tron-bo--6578",
     "title": "MẮT THẦN THẤU THỊ: MỘT CÁI NHÌN, THẤU SUỐT GIÁ TRỊ VẠN VẬT! (Full Trọn Bộ 1:22:45)",
