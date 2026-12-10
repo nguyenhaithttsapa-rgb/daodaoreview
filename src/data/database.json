@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16436612_33936213",
+    "slug": "phim-hay-tron-bo-mong-ho-diep-phim-thuyet-minh-moi-nhat-phim-ai-phim-n-6213",
+    "title": "Phim hay trọn bộ Mộng hồ điệp, phim thuyết minh mới nhất, phim AI | Phim ngắn tổng tài (Full Trọn Bộ 1:20:47)",
+    "description": "Bộ phim \"Mộng hồ điệp\" kể về cuộc sống của một người phụ nữ trẻ, tên là Diệp, người đã trở thành người hầu của một gia đình giàu có. Tuy nhiên, cuộc sống của Diệp đã bị đảo lộn khi cô phát hiện ra bí mật về gia đình chủ nhà. Diệp đã quyết định đứng lên và đòi quyền lợi cho bản thân, nhưng điều này đã khiến cô phải đối mặt với những khó khăn và thử thách. Cốt truyện của phim xoay quanh cuộc đấu tranh của Diệp để bảo vệ bản thân và tìm kiếm sự công bằng. Qua đó, bộ phim cũng khám phá các vấn đề xã hội như sự bất công và sự kiêu ngạo của người giàu. Nhịp độ cao trào của phim tạo ra cảm giác hồi hộp và bất ngờ cho người xem, đồng thời cũng giúp họ hiểu rõ hơn về nhân vật Diệp và quyết tâm của cô.",
+    "thumbnail": "/api/thumbnail/1643661233936213",
+    "coverImage": "/api/thumbnail/1643661233936213",
+    "channelName": "Phim Ngắn Tổng Tài Hay",
+    "genres": [
+      "Tổng Tài & Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-16436612_33936213",
+        "seriesId": "series-long-16436612_33936213",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Mộng hồ điệp, phim thuyết minh mới nhất, phim AI | Phim ngắn tổng tài (Full Trọn Bộ 1:20:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1643661233936213",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1643661233936213&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:20:47",
+        "thumbnail": "/api/thumbnail/1643661233936213",
+        "viewsCount": 57034,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-10363360_22512048",
     "slug": "tap-3-phim-hay-tron-bo-me-ke-phim-thuyet-minh-moi-nhat-phim-ai-phim-ha-2048",
     "title": "Tập 3: Phim hay trọn bộ Mẹ kế, Phim thuyết minh mới nhất, phim AI | Phim hay mỗi ngày 87 (Full Trọn Bộ 32:49)",
