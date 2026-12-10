@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17491835_09147694",
+    "slug": "loi-vang-phat-day-giai-thich-nguon-goc-cua-su-kho-dau-muoi-hai-nhan-du-7694",
+    "title": "\"Lời Vàng Phật Dạy: Giải thích nguồn gốc của sự khổ đau, Mười Hai Nhân Duyên. (Full Trọn Bộ 1:11:04)",
+    "description": "Trong \"Lời Vàng Phật Dạy: Giải thích nguồn gốc của sự khổ đau, Mười Hai Nhân Duyên\", chúng ta sẽ được khám phá những nguyên nhân sâu xa dẫn đến sự khổ đau của con người. Nhân vật chính của câu chuyện này không được đề cập cụ thể, nhưng chúng ta sẽ theo dõi hành trình của họ trong hành trình tìm kiếm sự hiểu biết về cuộc sống và thế giới xung quanh. Bối cảnh của bộ phim này lấy từ kinh Phật, nơi chúng ta sẽ được giới thiệu về bốn chân lý cơ bản và sự ảnh hưởng của chúng đến cuộc sống con người. Quá trình khám phá của nhân vật chính sẽ dẫn đến những cuộc đối thoại sâu sắc và những nhận thức mới về bản thân và thế giới xung quanh. Nhịp độ cao trào của bộ phim sẽ mang lại cho người xem những cảm xúc sâu sắc và những suy nghĩ nghiêm túc về cuộc sống. Với thời lượng 1 giờ 11 phút, \"Lời Vàng Phật Dạy\" sẽ là một trải nghiệm ý nghĩa và sâu sắc cho người xem.",
+    "thumbnail": "/api/thumbnail/1749183509147694",
+    "coverImage": "/api/thumbnail/1749183509147694",
+    "channelName": "Tuệ Tâm Huyền Nhiệm",
+    "genres": [
+      "Donghua 3D & Tu Tiên Full",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-17491835_09147694",
+        "seriesId": "series-long-17491835_09147694",
+        "partNumber": 1,
+        "title": "\"Lời Vàng Phật Dạy: Giải thích nguồn gốc của sự khổ đau, Mười Hai Nhân Duyên. (Full Trọn Bộ 1:11:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1749183509147694",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1749183509147694&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:11:04",
+        "thumbnail": "/api/thumbnail/1749183509147694",
+        "viewsCount": 41144,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-13871856_99548897",
     "slug": "phim-hay-tron-bo-thai-hau-dinh-can-khon-phim-thuyet-minh-moi-nhat-phim-8897",
     "title": "Phim hay trọn bộ Thái hậu định càn khôn, phim thuyết minh mới nhất, phim AI | News 36 (Full Trọn Bộ 58:32)",
