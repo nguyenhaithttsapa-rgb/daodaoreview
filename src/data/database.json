@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-11533389_57682077",
+    "slug": "tieu-su-muoi-duoc-ca-kiem-tong-cung-chieu-tap-1-phim-hay-full-tron-bo--2077",
+    "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 1 | Phim Hay (Full Trọn Bộ 1:57:57)",
+    "description": "Trong thế giới cổ tích, một cô gái trẻ tên là Tiểu Sư Muội được nhận làm học trò của Kiếm Tông Cưng Chiều, một vị cao thủ kiếm thuật danh tiếng. Tuy nhiên, Tiểu Sư Muội lại không có bất kỳ kỹ năng kiếm thuật nào, điều này khiến cô trở thành mục tiêu của những kẻ thù muốn tận dụng cơ hội này để loại bỏ Kiếm Tông Cưng Chiều. Một ngày nọ, một nhóm kẻ thù bất ngờ tấn công Kiếm Tông Cưng Chiều và Tiểu Sư Muội, khiến cô phải tự vệ và tìm cách bảo vệ thầy mình. Cốt truyện của phim Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 1 xoay quanh sự bất ngờ và bất ngờ, với những tình huống đầy đủ cảm xúc và hành động nhanh chóng. Dù chỉ là tập đầu tiên, phim đã mang lại cho người xem một trải nghiệm xem hấp dẫn và đầy bất ngờ. Với thời lượng 1 giờ 57 phút, người xem sẽ được trải nghiệm một thế giới cổ tích đầy màu sắc và hành động sôi động.",
+    "thumbnail": "/api/thumbnail/1153338957682077",
+    "coverImage": "/api/thumbnail/1153338957682077",
+    "channelName": "LCK Phim Hay",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-11533389_57682077",
+        "seriesId": "series-long-11533389_57682077",
+        "partNumber": 1,
+        "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 1 | Phim Hay (Full Trọn Bộ 1:57:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1153338957682077",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1153338957682077&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:57:57",
+        "thumbnail": "/api/thumbnail/1153338957682077",
+        "viewsCount": 39384,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-22832056_88891145",
+        "seriesId": "series-long-11533389_57682077",
+        "partNumber": 2,
+        "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 2 | Phim Hay (Full Trọn Bộ 1:21:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2283205688891145",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2283205688891145&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:21:41",
+        "thumbnail": "/api/thumbnail/2283205688891145",
+        "viewsCount": 51559,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-15762084_70875904",
+        "seriesId": "series-long-11533389_57682077",
+        "partNumber": 3,
+        "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 2 | Tũn Review (Full Trọn Bộ 1:21:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1576208470875904",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1576208470875904&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:21:40",
+        "thumbnail": "/api/thumbnail/1576208470875904",
+        "viewsCount": 3000,
+        "publishedAt": "2026-10-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-10928681_20408897",
     "slug": "phan-3-xuyen-khong-thanh-thieu-chu-tieu-cuc-no-nan-khi-dai-thieu-gia-b-8897",
     "title": "PHẦN 3: Xuyên Không Thành Thiếu Chủ Tiêu Cục Nợ Nần - Khi đại thiếu gia bị dồn vào đường cùng và màn lật (Full Trọn Bộ 1:43:45)",
@@ -28830,14 +28895,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "episodes": [
+      {
+        "id": "ep-long-11533389_57682077",
+        "seriesId": "series-long-22832056_88891145",
+        "partNumber": 1,
+        "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 1 | Phim Hay (Full Trọn Bộ 1:57:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1153338957682077",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1153338957682077&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:57:57",
+        "thumbnail": "/api/thumbnail/1153338957682077",
+        "viewsCount": 39384,
+        "publishedAt": "2026-12-10"
+      },
       {
         "id": "ep-long-22832056_88891145",
         "seriesId": "series-long-22832056_88891145",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 2 | Phim Hay (Full Trọn Bộ 1:21:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=2283205688891145",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2283205688891145&show_text=0&autoplay=0",
@@ -28851,7 +28930,7 @@
       {
         "id": "ep-long-15762084_70875904",
         "seriesId": "series-long-22832056_88891145",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 2 | Tũn Review (Full Trọn Bộ 1:21:40)",
         "originalUrl": "https://www.facebook.com/watch/?v=1576208470875904",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1576208470875904&show_text=0&autoplay=0",
@@ -373322,14 +373401,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "episodes": [
+      {
+        "id": "ep-long-11533389_57682077",
+        "seriesId": "series-long-15762084_70875904",
+        "partNumber": 1,
+        "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 1 | Phim Hay (Full Trọn Bộ 1:57:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1153338957682077",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1153338957682077&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:57:57",
+        "thumbnail": "/api/thumbnail/1153338957682077",
+        "viewsCount": 39384,
+        "publishedAt": "2026-12-10"
+      },
       {
         "id": "ep-long-22832056_88891145",
         "seriesId": "series-long-15762084_70875904",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 2 | Phim Hay (Full Trọn Bộ 1:21:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=2283205688891145",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2283205688891145&show_text=0&autoplay=0",
@@ -373343,7 +373436,7 @@
       {
         "id": "ep-long-15762084_70875904",
         "seriesId": "series-long-15762084_70875904",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều - Tập 2 | Tũn Review (Full Trọn Bộ 1:21:40)",
         "originalUrl": "https://www.facebook.com/watch/?v=1576208470875904",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1576208470875904&show_text=0&autoplay=0",
