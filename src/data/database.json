@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23391721_30267530",
+    "slug": "thap-nien-80-vo-chong-son-nam-bat-thoi-co-lang-le-phat-tai-va-mat-ke-g-7530",
+    "title": "Thập Niên 80: Vợ Chồng Son Nắm Bắt Thời Cơ Lặng Lẽ Phát Tài, Vả Mặt Kẻ Ghen Ăn Tức Ở (Phần 6) Trời ơi trầy (Full Trọn Bộ 2:21:27)",
+    "description": "Thập Niên 80: Vợ Chồng Son Nắm Bắt Thời Cơ Lặng Lẽ Phát Tài, Vả Mặt Kẻ Ghen Ăn Tức Ở (Phần 6) Trời ơi trầy là phần tiếp theo của câu chuyện về cuộc sống của một đôi vợ chồng trong thế hệ 80. Họ đã sống qua nhiều năm tháng khó khăn, nhưng bây giờ đã có cơ hội phát tài và sống một cuộc sống yên bình. Tuy nhiên, cuộc sống của họ không còn yên bình khi một người đàn ông ghen tị với thành công của họ bắt đầu theo dõi và gây rắc rối cho họ. Cuộc sống của họ trở nên đầy thách thức khi họ phải đối mặt với kẻ ghen ăn tức. Mặc dù họ đã sống qua nhiều thử thách, nhưng họ vẫn phải sử dụng tất cả sự khôn ngoan và kinh nghiệm của mình để bảo vệ cuộc sống của mình. Bộ phim này sẽ đưa bạn vào một thế giới đầy bất ngờ và thách thức, nơi mà bạn sẽ phải theo dõi từng bước của đôi vợ chồng này để biết họ sẽ làm gì tiếp theo.",
+    "thumbnail": "/api/thumbnail/2339172130267530",
+    "coverImage": "/api/thumbnail/2339172130267530",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-23391721_30267530",
+        "seriesId": "series-long-23391721_30267530",
+        "partNumber": 1,
+        "title": "Thập Niên 80: Vợ Chồng Son Nắm Bắt Thời Cơ Lặng Lẽ Phát Tài, Vả Mặt Kẻ Ghen Ăn Tức Ở (Phần 6) Trời ơi trầy (Full Trọn Bộ 2:21:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2339172130267530",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2339172130267530&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:21:27",
+        "thumbnail": "/api/thumbnail/2339172130267530",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-17645135_38178139",
     "slug": "phan-6-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-8139",
     "title": "Phần 6 | Linh Căn Ngũ Hành Tu Tiên: Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. (Full Trọn Bộ 2:15:48)",
