@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10868848_11033890",
+    "slug": "2-5-gio-nhan-duoc-cuon-sach-den-bi-an-anh-tro-thanh-nguoi-cam-kiem-bao-3890",
+    "title": "2,5 Giờ - Nhận Được Cuốn Sách Đen Bí Ẩn, Anh Trở Thành Người Cầm Kiếm Bảo Vệ Thành Phố (1) | Liễu Nhược Hy (Full Trọn Bộ 2:35:30)",
+    "description": "Bộ phim \"2,5 Giờ - Nhận Được Cuốn Sách Đen Bí Ẩn, Anh Trở Thành Người Cầm Kiếm Bảo Vệ Thành Phố\" là một câu chuyện đầy hấp dẫn và đầy bất ngờ. Bối cảnh phim được đặt tại một thành phố hiện đại, nơi mà cuộc sống của người dân đã trở nên dễ dàng và an toàn. Tuy nhiên, mọi thứ đã thay đổi khi một người đàn ông bất ngờ nhận được một cuốn sách đen bí ẩn. Cuốn sách này chứa đựng một bí mật lớn và đã thay đổi cuộc sống của người đàn ông này. Khi người đàn ông đọc cuốn sách, anh đã trở thành một người cầm kiếm bảo vệ thành phố. Anh phải đối mặt với những nguy hiểm và thử thách mới, và phải quyết định xem mình có thể làm gì để bảo vệ thành phố và người dân của mình. Với nhịp độ cao trào và cảm xúc mạnh mẽ, bộ phim này sẽ mang lại cho người xem một trải nghiệm đầy bất ngờ và thú vị.",
+    "thumbnail": "/api/thumbnail/1086884811033890",
+    "coverImage": "/api/thumbnail/1086884811033890",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-10868848_11033890",
+        "seriesId": "series-long-10868848_11033890",
+        "partNumber": 1,
+        "title": "2,5 Giờ - Nhận Được Cuốn Sách Đen Bí Ẩn, Anh Trở Thành Người Cầm Kiếm Bảo Vệ Thành Phố (1) | Liễu Nhược Hy (Full Trọn Bộ 2:35:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1086884811033890",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1086884811033890&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:35:30",
+        "thumbnail": "/api/thumbnail/1086884811033890",
+        "viewsCount": 50671,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-14127106_64296090",
     "slug": "phim-hay-tron-bo-vo-y-thanh-hau-phim-thuyet-minh-moi-nhat-phim-ai-phim-6090",
     "title": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI | Phim hay trọn bộ 87 (Full Trọn Bộ 2:11:45)",
