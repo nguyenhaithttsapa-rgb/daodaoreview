@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10281214_47005695",
+    "slug": "review-full-mua-1-vo-phu-dan-than-ai-dam-day-han-luyen-kiem-bay-full-t-5695",
+    "title": "REVIEW FULL MÙA 1 – VÕ PHU DÁN THÂN, AI DÁM DẠY HẮN LUYỆN KIẾM BAY! (Full Trọn Bộ 4:35:36)",
+    "description": "Bộ phim REVIEW FULL MÙA 1 – VÕ PHU DÁN THÂN, AI DÁM DẠY HẮN LUYỆN KIẾM BAY! kể câu chuyện về Tần Quan, một võ phu chuyên cận chiến, đã từng bước lĩnh ngộ kiếm đạo và phá vỡ giới hạn tu luyện. Ban đầu, Tần Quan chỉ biết đến việc chiến đấu với đao, nhưng sau đó, anh đã bắt đầu tìm kiếm sự hoàn thiện và phát triển kỹ năng của mình. Anh đã gặp gỡ nhiều người có thể lực phi thường và bắt đầu học hỏi từ họ. Quá trình tu luyện của Tần Quan trở nên ngày càng khó khăn và đầy thử thách khi anh đối đầu với nhiều đối thủ mạnh mẽ. Bộ phim mang lại cho người xem một trải nghiệm đầy cảm xúc và hấp dẫn, với những cảnh chiến đấu激 động và những cảnh tu luyện đầy thách thức. Với thời lượng 4 giờ 35 phút, người xem sẽ được tận hưởng một hành trình đầy thú vị và cảm xúc.",
+    "thumbnail": "/api/thumbnail/1028121447005695",
+    "coverImage": "/api/thumbnail/1028121447005695",
+    "channelName": "Nguyễn Tự",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-10281214_47005695",
+        "seriesId": "series-long-10281214_47005695",
+        "partNumber": 1,
+        "title": "REVIEW FULL MÙA 1 – VÕ PHU DÁN THÂN, AI DÁM DẠY HẮN LUYỆN KIẾM BAY! (Full Trọn Bộ 4:35:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1028121447005695",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1028121447005695&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:35:36",
+        "thumbnail": "/api/thumbnail/1028121447005695",
+        "viewsCount": 43042,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-10889634_83692100",
     "slug": "lao-to-khong-can-noi-nhieu-thuc-luc-tu-len-tieng-full-tron-bo-1-00-00-2100",
     "title": "Lão tổ không cần nói nhiều, thực lực tự lên tiếng! (Full Trọn Bộ 1:00:00)",
