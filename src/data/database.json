@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-47239456_71167697",
+    "slug": "bi-che-he-bong-toi-phe-vat-ta-dung-he-thong-sat-luc-tro-thanh-am-anh-q-7697",
+    "title": "BỊ CHÊ HỆ BÓNG TỐI PHẾ VẬT, TA DÙNG HỆ THỐNG SÁT LỤC TRỞ THÀNH ÁM ẢNH QUÂN VƯƠNG! (Full Trọn Bộ 5:28:35)",
+    "description": "Trong thế giới nơi sức mạnh quyết định tất cả, một người đàn ông bất thường thức tỉnh hệ bóng tối bên trong mình. Tuy nhiên, thay vì được công nhận và tôn vinh, anh bị mọi người chế giễu và xem như một kẻ bất thường. Hệ bóng tối này là một sức mạnh kỳ lạ, khiến anh trở thành một mục tiêu của các tổ chức và cá nhân muốn khai thác nó cho lợi ích riêng. Nhịp độ cao trào của bộ phim này mang lại cho người xem một trải nghiệm đầy thách thức và bất ngờ. Với thời lượng dài 5 giờ 28 phút, bộ phim sẽ đưa người xem vào một thế giới đầy rẫy nguy hiểm và thử thách. Cảm xúc của người xem sẽ được đẩy đến giới hạn khi chứng kiến sự chiến đấu và sự kiên cường của nhân vật chính trong cuộc đấu tranh để bảo vệ hệ bóng tối của mình.",
+    "thumbnail": "/api/thumbnail/4723945671167697",
+    "coverImage": "/api/thumbnail/4723945671167697",
+    "channelName": "Mỏ Khoét Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-47239456_71167697",
+        "seriesId": "series-long-47239456_71167697",
+        "partNumber": 1,
+        "title": "BỊ CHÊ HỆ BÓNG TỐI PHẾ VẬT, TA DÙNG HỆ THỐNG SÁT LỤC TRỞ THÀNH ÁM ẢNH QUÂN VƯƠNG! (Full Trọn Bộ 5:28:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4723945671167697",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4723945671167697&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:28:35",
+        "thumbnail": "/api/thumbnail/4723945671167697",
+        "viewsCount": 29326,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-85680676_3421595",
     "slug": "review-phim-mon-qua-bat-ngo-tron-bo-riviewphimne-full-tron-bo-2-21-42-1595",
     "title": "REVIEW PHIM : MÓN QUÀ BẤT NGỜ.TRỌN BỘ | RiviewPhimne (Full Trọn Bộ 2:21:42)",
