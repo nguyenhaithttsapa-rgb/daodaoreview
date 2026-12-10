@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18849488_89040079",
+    "slug": "tong-tai-va-tieu-thu-cai-trang-de-di-xem-mat-nhin-thay-nhan-sac-cua-nh-0079",
+    "title": "Tổng tài và tiểu thư cải trang để đi xem mắt, nhìn thấy nhan sắc của nhau mà giật mình | Mê Phim Hay (Full Trọn Bộ 1:49:56)",
+    "description": "Tổng tài và tiểu thư cải trang để đi xem mắt, nhìn thấy nhan sắc của nhau mà giật mình là một bộ phim hài kịch tình huống đầy màu sắc và thú vị. Câu chuyện xoay quanh cuộc gặp gỡ giữa một tổng tài nghiêm túc và một tiểu thư xinh đẹp khi họ đều đi khám mắt. Ban đầu, họ không hề nhận ra nhau, nhưng sau khi nhìn thấy nhan sắc của nhau, họ đều giật mình vì sự bất ngờ này. Bộ phim nhanh chóng chuyển sang một nhịp độ cao trào, khi tổng tài và tiểu thư bắt đầu khám phá về nhau. Cảm xúc của người xem được kích thích khi họ chứng kiến sự bất ngờ và hài hước của hai nhân vật chính. Với thời lượng 1 giờ 49 phút, bộ phim này mang lại một trải nghiệm xem đầy thú vị và hài hước.",
+    "thumbnail": "/api/thumbnail/1884948889040079",
+    "coverImage": "/api/thumbnail/1884948889040079",
+    "channelName": "Review Phim Ngắn Hay",
+    "genres": [
+      "Kịch Tính Gia Đấu",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-18849488_89040079",
+        "seriesId": "series-long-18849488_89040079",
+        "partNumber": 1,
+        "title": "Tổng tài và tiểu thư cải trang để đi xem mắt, nhìn thấy nhan sắc của nhau mà giật mình | Mê Phim Hay (Full Trọn Bộ 1:49:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1884948889040079",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1884948889040079&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:49:56",
+        "thumbnail": "/api/thumbnail/1884948889040079",
+        "viewsCount": 46102,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-51510660_1551690",
     "slug": "vinh-sinh-tap-3-4-thuyet-minh-full-hd-phim-hoat-hinh-3d-hay-khong-so-v-1690",
     "title": "Vĩnh Sinh - Tập 3 + 4 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 40:04)",
