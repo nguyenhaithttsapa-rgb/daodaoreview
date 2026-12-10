@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23047826_66784386",
+    "slug": "son-bong-3ce-glazy-phan-2-thap-nien-70-duyen-nham-chon-thon-que-phu-qu-4386",
+    "title": "Son Bóng 3CE Glazy Phần 2: Thập Niên 70 - Duyên Nhầm Chốn Thôn Quê, Phu Quân Thợ Săn Của Tôi! (Full Trọn Bộ 2:20:12)",
+    "description": "Bộ phim Son Bóng 3CE Glazy Phần 2: Thập Niên 70 - Duyên Nhầm Chốn Thôn Quê, Phu Quân Thợ Săn Của Tôi! là một câu chuyện tình cảm hài hước và đầy màu sắc. Tiểu thư thành phố Bạch Kiều Kiều quyết định xuống nông thôn để thực hiện ước mơ của mình. Cô gặp gỡ Phu Quân, một người đàn ông mộc mạc và thẳng thắn, và giữa họ xảy ra một cuộc tình duyên bất ngờ. Tuy nhiên, mối quan hệ của họ không được mọi người chấp nhận, đặc biệt là gia đình của Bạch Kiều Kiều. Bộ phim mang đến cho người xem một trải nghiệm thú vị và hài hước với nhịp độ cao trào và những khoảnh khắc xúc động. Với thời lượng 2 giờ 20 phút, người xem sẽ được theo dõi cuộc phiêu lưu của Bạch Kiều Kiều và Phu Quân, cùng với những tình huống hài hước và tình cảm sâu sắc. Bộ phim sẽ mang đến cho người xem một cảm giác thoải mái và hài lòng.",
+    "thumbnail": "/api/thumbnail/2304782666784386",
+    "coverImage": "/api/thumbnail/2304782666784386",
+    "channelName": "THỎ PHIM",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-23047826_66784386",
+        "seriesId": "series-long-23047826_66784386",
+        "partNumber": 1,
+        "title": "Son Bóng 3CE Glazy Phần 2: Thập Niên 70 - Duyên Nhầm Chốn Thôn Quê, Phu Quân Thợ Săn Của Tôi! (Full Trọn Bộ 2:20:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2304782666784386",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2304782666784386&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:20:12",
+        "thumbnail": "/api/thumbnail/2304782666784386",
+        "viewsCount": 50961,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-15174908_23606048",
     "slug": "linh-ho-tien-do-ky-phan-1-tap-dich-phe-vat-nhat-duoc-ho-lo-than-luyen--6048",
     "title": "Linh Hồ Tiên Đồ Ký | Phần 1 | Tạp Dịch Phế Vật Nhặt Được Hồ Lô Thần, Luyện Đan Vượt Mặt Thiên Tài TẠP DỊCH (Full Trọn Bộ 1:38:55)",
