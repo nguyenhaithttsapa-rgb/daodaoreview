@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17529258_39786578",
+    "slug": "mat-than-thau-thi-mot-cai-nhin-thau-suot-gia-tri-van-vat-full-tron-bo--6578",
+    "title": "MẮT THẦN THẤU THỊ: MỘT CÁI NHÌN, THẤU SUỐT GIÁ TRỊ VẠN VẬT! (Full Trọn Bộ 1:22:45)",
+    "description": "Trong một thế giới kỳ lạ, có một khả năng đặc biệt cho phép người ta biết được giá trị thực sự của mọi đồ vật chỉ bằng một cái nhìn. Nam chính sở hữu khả năng này và phải đối mặt với một cuộc sống đầy biến động. Anh ta phải quyết định làm gì để thay đổi cuộc đời mình khi biết được giá trị thực sự của mọi thứ xung quanh. Khi bước vào thế giới này, người xem sẽ được trải nghiệm một nhịp độ cao trào đầy bất ngờ. Mỗi quyết định của nam chính đều mang lại cảm xúc mạnh mẽ và tạo ra một câu chuyện đầy thú vị. Với thời lượng 1 giờ 22 phút, người xem sẽ được tận hưởng một trải nghiệm xem bản dài trọn bộ đầy hấp dẫn trên kênh Huyễn Ảnh TV.",
+    "thumbnail": "/api/thumbnail/1752925839786578",
+    "coverImage": "/api/thumbnail/1752925839786578",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-10",
+    "episodes": [
+      {
+        "id": "ep-long-17529258_39786578",
+        "seriesId": "series-long-17529258_39786578",
+        "partNumber": 1,
+        "title": "MẮT THẦN THẤU THỊ: MỘT CÁI NHÌN, THẤU SUỐT GIÁ TRỊ VẠN VẬT! (Full Trọn Bộ 1:22:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1752925839786578",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1752925839786578&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:22:45",
+        "thumbnail": "/api/thumbnail/1752925839786578",
+        "viewsCount": 30016,
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "series-long-10868848_11033890",
     "slug": "2-5-gio-nhan-duoc-cuon-sach-den-bi-an-anh-tro-thanh-nguoi-cam-kiem-bao-3890",
     "title": "2,5 Giờ - Nhận Được Cuốn Sách Đen Bí Ẩn, Anh Trở Thành Người Cầm Kiếm Bảo Vệ Thành Phố (1) | Liễu Nhược Hy (Full Trọn Bộ 2:35:30)",
