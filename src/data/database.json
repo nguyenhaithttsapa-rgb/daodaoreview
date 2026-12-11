@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10176783_10262650",
+    "slug": "review-phim-than-cach-thanh-long-tron-bo-chang-trai-thuc-tinh-than-tho-2650",
+    "title": "REVIEW PHIM : THẦN CÁCH THANH LONG.TRỌN BỘ Chàng trai thức tỉnh thần thông của mình sau 1 vụ tai nạn, anh rơi (Full Trọn Bộ 1:59:53)",
+    "description": "Trong thế giới huyền ảo, một chàng trai bất ngờ thức tỉnh thần thông của mình sau một vụ tai nạn. Anh rơi vào vực thẳm của cuộc đời và trở thành người duy nhất có khả năng thức tỉnh hệ thống Sơn Hải đảo. Chàng trai này phải đối mặt với những thử thách và nguy hiểm không ngừng, đồng thời khám phá bản thân và khả năng mới của mình. Bộ phim này mang lại một nhịp độ cao trào đầy hấp dẫn, với những cảnh chiến đấu và khám phá mới mẻ. Người xem sẽ được trải nghiệm một thế giới huyền ảo đầy màu sắc và đầy thú vị. Với thời lượng 1 giờ 59 phút, bạn sẽ không thể rời mắt khỏi màn hình khi theo dõi chàng trai này khám phá và phát triển khả năng của mình.",
+    "thumbnail": "/api/thumbnail/1017678310262650",
+    "coverImage": "/api/thumbnail/1017678310262650",
+    "channelName": "Anh Đạt Gaming",
+    "genres": [
+      "Huyền Ảo",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-10176783_10262650",
+        "seriesId": "series-long-10176783_10262650",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : THẦN CÁCH THANH LONG.TRỌN BỘ Chàng trai thức tỉnh thần thông của mình sau 1 vụ tai nạn, anh rơi (Full Trọn Bộ 1:59:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1017678310262650",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1017678310262650&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:59:53",
+        "thumbnail": "/api/thumbnail/1017678310262650",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-16698630_18074321",
     "slug": "tap-1-phim-hay-tron-bo-trai-tim-lac-nhip-phim-thuyet-minh-moi-nhat-phi-4321",
     "title": "Tập 1: Phim hay trọn bộ Trái tim lạc nhịp, phim thuyết minh mới nhất, phim AI | Thùy Link (Full Trọn Bộ 32:18)",
