@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16698630_18074321",
+    "slug": "tap-1-phim-hay-tron-bo-trai-tim-lac-nhip-phim-thuyet-minh-moi-nhat-phi-4321",
+    "title": "Tập 1: Phim hay trọn bộ Trái tim lạc nhịp, phim thuyết minh mới nhất, phim AI | Thùy Link (Full Trọn Bộ 32:18)",
+    "description": "Trong thế giới hiện đại, cuộc sống của chúng ta thường bị chi phối bởi những quy tắc và định kiến xã hội. Nhưng có một người, tên là... chưa được tiết lộ, đã có một cuộc sống hoàn toàn khác biệt. Anh ta đã sống qua nhiều thế kỷ, từng là một người trong thời cổ đại, và bây giờ, anh ta đang phải đối mặt với một cuộc sống đầy bất ngờ. Cuộc đời của anh ta đã bị đảo lộn khi anh ta bất ngờ được đưa trở lại thời cổ đại. Khi trở lại thời cổ đại, cuộc sống của anh ta đã trở nên phức tạp hơn bao giờ hết. Anh ta phải đối mặt với những người lạ lẫm, những phong tục tập quán mới mẻ, và những thử thách khó khăn. Nhưng trong khi đó, anh ta cũng đã gặp được một người phụ nữ xinh đẹp, người đã trở thành người bạn đồng hành của anh ta trong cuộc phiêu lưu này. Cuộc sống của anh ta đã trở nên thú vị hơn bao giờ hết, nhưng anh ta cũng đã phải đối mặt với những thử thách và khó khăn mới.",
+    "thumbnail": "/api/thumbnail/1669863018074321",
+    "coverImage": "/api/thumbnail/1669863018074321",
+    "channelName": "Lạc Vào Cổ Đại Khuấy Đảo Triều Đình Thuyết Minh #267.3",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-16698630_18074321",
+        "seriesId": "series-long-16698630_18074321",
+        "partNumber": 1,
+        "title": "Tập 1: Phim hay trọn bộ Trái tim lạc nhịp, phim thuyết minh mới nhất, phim AI | Thùy Link (Full Trọn Bộ 32:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1669863018074321",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669863018074321&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "32:18",
+        "thumbnail": "/api/thumbnail/1669863018074321",
+        "viewsCount": 48269,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-2am-4699112270318907",
     "slug": "full-phan-123-hai-nang-dau-xuyen-khong-ve-thap-nien-70-ca-nha-chong-khiep-so-review-tom-tat-phim-ngan-full-thuyet-minh-8907",
     "title": "Full Phần 1+2+3: Hai Nàng Dâu Xuyên Không Về Thập Niên 70, Cả Nhà Chồng Khiếp Sợ - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
@@ -16,7 +53,7 @@
     "updatedAt": "2026-12-11",
     "episodes": [
       {
-        "id": "ep-2am-4699112270318907",
+        "id": "ep-long-series-2am-46991122_70318907",
         "seriesId": "series-2am-4699112270318907",
         "partNumber": 1,
         "title": "Full Phần 1+2+3: Hai Nàng Dâu Xuyên Không Về Thập Niên 70, Cả Nhà Chồng Khiếp Sợ - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
