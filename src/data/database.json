@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11997292_09178661",
+    "slug": "serum-b3-30ml-ho-tro-lam-sang-da-duong-am-cham-soc-da-hang-ngay-vc1-mu-8661",
+    "title": "Serum B3 30ml Hỗ Trợ Làm Sáng Da Dưỡng Ẩm Chăm Sóc Da Hằng Ngày-VC1 Mùa 2: Trọng Sinh Thập Niên 70 Làm Nữ (Full Trọn Bộ 3:24:07)",
+    "description": "Bộ phim Serum B3 30ml Hỗ Trợ Làm Sáng Da Dưỡng Ẩm Chăm Sóc Da Hằng Ngày-VC1 Mùa 2: Trọng Sinh Thập Niên 70 Làm Nữ kể về câu chuyện của một công nhân nữ, vừa ra tay đã tạo ra một chiếc máy bay chấn động cả nước. Cô ta, một người phụ nữ thông minh và tài năng, đã vượt qua mọi khó khăn để trở thành một trong những nhà thiết kế máy bay hàng đầu. Tuy nhiên, sự thành công của cô ta cũng mang lại những áp lực và xung đột không thể tránh khỏi. Bộ phim này mang lại một trải nghiệm xem hấp dẫn và đầy cảm xúc. Với thời lượng 3 giờ 24 phút, người xem sẽ được chứng kiến quá trình phát triển của nhân vật chính, từ những bước đầu tiên đến sự thành công cuối cùng. Bộ phim này sẽ mang lại cho người xem một cảm giác hứng khởi và khích lệ, đồng thời cũng sẽ giúp họ suy ngẫm về tầm quan trọng của sự kiên nhẫn và nỗ lực trong việc đạt được mục tiêu.",
+    "thumbnail": "/api/thumbnail/1199729209178661",
+    "coverImage": "/api/thumbnail/1199729209178661",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-11997292_09178661",
+        "seriesId": "series-long-11997292_09178661",
+        "partNumber": 1,
+        "title": "Serum B3 30ml Hỗ Trợ Làm Sáng Da Dưỡng Ẩm Chăm Sóc Da Hằng Ngày-VC1 Mùa 2: Trọng Sinh Thập Niên 70 Làm Nữ (Full Trọn Bộ 3:24:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1199729209178661",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1199729209178661&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:24:07",
+        "thumbnail": "/api/thumbnail/1199729209178661",
+        "viewsCount": 43957,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-16039152_25110854",
     "slug": "3-5-gio-tro-choi-ac-ma-bat-dau-10-nguoi-phai-tim-ra-ke-dich-dang-an-mi-0854",
     "title": "3,5 Giờ - Trò Chơi Ác Ma Bắt Đầu, 10 Người Phải Tìm Ra Kẻ Địch Đang Ẩn Mình - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 3:32:16)",
