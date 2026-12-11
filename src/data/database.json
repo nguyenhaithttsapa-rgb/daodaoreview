@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19378849_44256788",
+    "slug": "phim-hay-tron-bo-full-bi-ban-than-trao-ao-cuoi-de-cuop-chong-co-lai-nh-6788",
+    "title": "Phim Hay Trọn Bộ Full: Bị Bạn Thân Tráo Áo Cưới Để Cướp Chồng, Cô Lại Nhặt Được Anh Chồng Có Tiền Khiến Cả (Full Trọn Bộ 3:06:10)",
+    "description": "Cô gái trẻ đã chuẩn bị cho đám cưới của mình trong nhiều tháng, nhưng mọi thứ đã trở nên hỗn loạn khi bạn thân của cô ta tráo lấy áo cưới và cướp chồng. Cô ta cảm thấy tuyệt vọng và thất vọng, nhưng một điều bất ngờ đã xảy ra khi cô ta nhặt được một người đàn ông giàu có. Người đàn ông này không chỉ có tài sản vật chất mà còn mang lại cho cô ta một cuộc sống hạnh phúc và an toàn. Nhịp độ cao trào của phim xảy ra khi người đàn ông giàu có và cô gái trẻ bắt đầu xây dựng mối quan hệ với nhau. Cảm xúc của người xem được kích thích khi họ thấy sự thay đổi trong cuộc sống của cô gái trẻ và sự hạnh phúc mà cô ta đã tìm thấy. Trải nghiệm xem bản dài trọn bộ của phim là một hành trình đầy cảm xúc và bất ngờ, khiến người xem không thể rời mắt khỏi màn hình.",
+    "thumbnail": "/api/thumbnail/1937884944256788",
+    "coverImage": "/api/thumbnail/1937884944256788",
+    "channelName": "Ếch Mần Phim Al",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-19378849_44256788",
+        "seriesId": "series-long-19378849_44256788",
+        "partNumber": 1,
+        "title": "Phim Hay Trọn Bộ Full: Bị Bạn Thân Tráo Áo Cưới Để Cướp Chồng, Cô Lại Nhặt Được Anh Chồng Có Tiền Khiến Cả (Full Trọn Bộ 3:06:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1937884944256788",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1937884944256788&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:10",
+        "thumbnail": "/api/thumbnail/1937884944256788",
+        "viewsCount": 30329,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-17342886_34746218",
     "slug": "dt-vietsub-review-phim-on-reels-full-tron-bo-2-04-06-6218",
     "title": "ĐT Vietsub - Review Phim on Reels (Full Trọn Bộ 2:04:06)",
