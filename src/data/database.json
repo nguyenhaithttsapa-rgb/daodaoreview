@@ -1,5 +1,74 @@
 [
   {
+    "id": "series-2am-2183290325603165",
+    "slug": "phim-hay-tai-sinh-thap-nien-80-mai-am-nho-hanh-phuc-do-ta-lam-chu-1-review-tom-tat-phim-ngan-full-thuyet-minh-3165",
+    "title": "PHIM HAY Tái Sinh Thập Niên 80: Mái Ấm Nhỏ, Hạnh Phúc Do Ta Làm Chủ 1. - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+    "description": "Trong thế giới của những người tái sinh, Triệu Cảnh Thành, một đại gia trẻ tuổi, đã tìm thấy cơ hội để trở lại quá khứ. Anh ta đã trở về thời đại thập niên 80, khi mà cuộc sống còn đơn giản và chưa có quá nhiều áp lực. Anh ta đã gặp được người yêu kiếp trước, Ôn Bảo Châu, và đã quyết định kết hôn với cô ta. Tuy nhiên, sự việc trở nên kỳ lạ khi bố mẹ của Triệu Cảnh Thành đã chỉ tốn 2 nghìn tệ để kết hôn cho con trai mình. Khi Triệu Cảnh Thành và Ôn Bảo Châu bắt đầu cuộc sống mới, họ đã phải đối mặt với nhiều khó khăn và thử thách. Nhưng với sự yêu thương và chăm sóc dành cho nhau, họ đã tạo nên một mái ấm nhỏ và hạnh phúc. Bộ phim \"Tái Sinh Thập Niên 80: Mái Ấm Nhỏ, Hạnh Phúc Do Ta Làm Chủ 1\" là một câu chuyện ấm áp và ngọt ngào về tình yêu và cuộc sống.",
+    "thumbnail": "/api/thumbnail/2183290325603165",
+    "channelName": "Đại Đạo Review",
+    "categories": [
+      "Phim Ngắn",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-2am-2183290325603165",
+        "seriesId": "series-2am-2183290325603165",
+        "partNumber": 1,
+        "title": "PHIM HAY Tái Sinh Thập Niên 80: Mái Ấm Nhỏ, Hạnh Phúc Do Ta Làm Chủ 1. - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=2183290325603165",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2183290325603165&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/2183290325603165",
+        "viewsCount": 25955,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "series-long-43627299_17371162",
+    "slug": "phim-hay-dinh-cao-xuyen-khong-dai-vien-dang-hoa-full-tron-bo-6-28-30-1162",
+    "title": "(PHIM HAY) - Đỉnh Cao Xuyên Không: Đại Viện Đăng Hỏa. (Full Trọn Bộ 6:28:30)",
+    "description": "Trong bộ phim \"Đỉnh Cao Xuyên Không: Đại Viện Đăng Hỏa\", chúng ta được chứng kiến cuộc phiêu lưu của một người phụ nữ đã xuyên không trở lại thời đại của mình. Vừa mới xuyên không, cô đã mang thai và được chồng cưng chiều hết mực. Tuy nhiên, sự kiện này cũng đánh dấu điểm khởi đầu cho một cuộc phiêu lưu đầy thách thức. Cô bắt đầu phát triển khả năng \"Bàn tay Vàng\" để lật ngược vận mệnh và tạo ra một thế giới mới. Bộ phim này mang lại một nhịp độ cao trào đầy hấp dẫn, với những tình huống ngạc nhiên và đầy bất ngờ. Qua đó, người xem được trải nghiệm một thế giới mới đầy tiềm năng và đầy hứa hẹn. Với thời lượng dài 6 giờ 28 phút, bộ phim này sẽ mang lại một trải nghiệm xem đầy thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/4362729917371162",
+    "coverImage": "/api/thumbnail/4362729917371162",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-43627299_17371162",
+        "seriesId": "series-long-43627299_17371162",
+        "partNumber": 1,
+        "title": "(PHIM HAY) - Đỉnh Cao Xuyên Không: Đại Viện Đăng Hỏa. (Full Trọn Bộ 6:28:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4362729917371162",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4362729917371162&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:28:30",
+        "thumbnail": "/api/thumbnail/4362729917371162",
+        "viewsCount": 3400,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-17046478_88036518",
     "slug": "xuyen-toi-thap-nien-ta-co-he-thong-diem-danh-phan-1-2-bo-nay-truoc-mat-6518",
     "title": "Xuyên Tới Thập Niên: Ta Có Hệ Thống Điểm Danh (Phần 1+2) Bộ này trước mắt chỉ có hai phần này thôi nha mấy bà (Full Trọn Bộ 7:11:26)",
