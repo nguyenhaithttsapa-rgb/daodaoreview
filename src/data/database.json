@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20821072_85832677",
+    "slug": "s1-con-duong-tan-the-sau-khi-bi-duoi-xuong-xe-toi-xay-dung-phao-dai-di-2677",
+    "title": "S1 - Con Đường Tận Thế- Sau Khi Bị Đuổi Xuống Xe, Tôi Xây Dựng Pháo Đài Di Động - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 2:17:28)",
+    "description": "Bộ phim S1 - Con Đường Tận Thế kể về một người đàn ông đã bị đuổi xuống xe sau khi bị bắt giữ. Trong hành trình đầy thử thách và nguy hiểm, anh ta quyết định xây dựng một pháo đài di động để tự vệ và tìm cách thoát khỏi tình huống khó khăn. Quá trình xây dựng pháo đài trở thành một cuộc phiêu lưu đầy thử thách và thú vị, giúp người xem theo dõi quá trình biến đổi của nhân vật chính. Nhịp độ cao trào của bộ phim đến từ những khoảnh khắc đầy hồi hộp và căng thẳng, khi nhân vật chính phải đối mặt với nguy hiểm và thử thách. Cảm xúc của người xem sẽ được kích thích khi theo dõi quá trình xây dựng pháo đài và việc nhân vật chính phải sử dụng nó để tự vệ. Với thời lượng 2 giờ 17 phút, bộ phim mang lại trải nghiệm xem đầy hấp dẫn và thú vị cho người xem.",
+    "thumbnail": "/api/thumbnail/2082107285832677",
+    "coverImage": "/api/thumbnail/2082107285832677",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-20821072_85832677",
+        "seriesId": "series-long-20821072_85832677",
+        "partNumber": 1,
+        "title": "S1 - Con Đường Tận Thế- Sau Khi Bị Đuổi Xuống Xe, Tôi Xây Dựng Pháo Đài Di Động - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 2:17:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2082107285832677",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2082107285832677&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:28",
+        "thumbnail": "/api/thumbnail/2082107285832677",
+        "viewsCount": 56167,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-20686419_67173730",
     "slug": "full-tron-bo-cuoi-truoc-yeu-sau-man-tv-full-tron-bo-3-48-28-3730",
     "title": "Full Trọn Bộ: Cưới Trước Yêu Sau | Mận TV (Full Trọn Bộ 3:48:28)",
