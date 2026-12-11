@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-93888840_8795863",
+    "slug": "phim-hay-tron-bo-noi-lai-to-duyen-phim-thuyet-minh-moi-nhat-phim-ai-ph-5863",
+    "title": "Phim hay trọn bộ Nối lại tơ duyên, phim thuyết minh mới nhất, phim AI | Phương Linh (Full Trọn Bộ 56:41)",
+    "description": "Bộ phim \"Nối lại tơ duyên\" xoay quanh cuộc sống của một nữ nhân viên văn phòng tên Linh, người đã từng yêu một người đàn ông tên Tùng trong quá khứ. Tuy nhiên, do sự khác biệt về địa vị xã hội, họ đã phải chia tay. Bây giờ, Tùng đã trở thành một tỷ phú và đã trở lại thành phố để tìm kiếm lại Linh, người mà anh ta vẫn yêu thương mãi mãi. Khi Tùng gặp lại Linh, anh ta đã cố gắng để nối lại tình yêu của họ. Tuy nhiên, Linh đã có một cuộc sống mới và một người bạn trai. Cảm xúc của hai người trở nên phức tạp khi họ phải đối mặt với những khía cạnh khác nhau của tình yêu. Bộ phim sẽ khám phá những cảm xúc sâu sắc và những biến đổi trong cuộc sống của hai người.",
+    "thumbnail": "/api/thumbnail/938888408795863",
+    "coverImage": "/api/thumbnail/938888408795863",
+    "channelName": "Phim Hay Phải Biết",
+    "genres": [
+      "Ngôn Tình Tổng Tài",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-93888840_8795863",
+        "seriesId": "series-long-93888840_8795863",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Nối lại tơ duyên, phim thuyết minh mới nhất, phim AI | Phương Linh (Full Trọn Bộ 56:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=938888408795863",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D938888408795863&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "56:41",
+        "thumbnail": "/api/thumbnail/938888408795863",
+        "viewsCount": 24510,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-11124825_04446833",
     "slug": "bao-hap-review-on-reels-full-tron-bo-2-02-36-6833",
     "title": "Bảo Hạp Review on Reels (Full Trọn Bộ 2:02:36)",
