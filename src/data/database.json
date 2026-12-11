@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-98539778_1087916",
+    "slug": "tinh-chat-cosrxthe-niacinamide-15-serum-duong-sang-da-20ml-mua-1-xuyen-7916",
+    "title": "Tinh chất CosrxThe Niacinamide 15 Serum dưỡng sáng da 20ml Mùa 1: Xuyên Không Thập Niên 70, Gả Nhầm Chồng (Full Trọn Bộ 2:13:21)",
+    "description": "Trong bộ phim \"Tinh chất CosrxThe Niacinamide 15 Serum dưỡng sáng da 20ml Mùa 1: Xuyên Không Thập Niên 70, Gả Nhầm Chồng\", chúng ta được theo dõi cuộc sống của một người phụ nữ trẻ, nghèo khó, phải kiếm tiền để thay đổi đời mình. Cô nàng quyết định trở về quá khứ để thay đổi số phận của mình và cải thiện cuộc sống trong tương lai. Tuy nhiên, trong quá trình đó, cô lại gạ nhầm chồng, dẫn đến nhiều biến cố thú vị. Bộ phim mang đến cho người xem một trải nghiệm thú vị với nhịp độ cao trào và cảm xúc mạnh mẽ. Dù chỉ xem được một phần, nhưng người xem vẫn có thể cảm nhận được sự thú vị và hấp dẫn của bộ phim. Với thời lượng dài 2 giờ 13 phút, bộ phim sẽ mang đến cho người xem một trải nghiệm đầy đủ và đáng nhớ.",
+    "thumbnail": "/api/thumbnail/985397781087916",
+    "coverImage": "/api/thumbnail/985397781087916",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-98539778_1087916",
+        "seriesId": "series-long-98539778_1087916",
+        "partNumber": 1,
+        "title": "Tinh chất CosrxThe Niacinamide 15 Serum dưỡng sáng da 20ml Mùa 1: Xuyên Không Thập Niên 70, Gả Nhầm Chồng (Full Trọn Bộ 2:13:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=985397781087916",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D985397781087916&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:21",
+        "thumbnail": "/api/thumbnail/985397781087916",
+        "viewsCount": 24452,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-18680865_54211979",
     "slug": "xuyen-toi-thap-nien-ta-co-he-thong-diem-danh-phan-3-ai-chua-xem-p1-2-t-1979",
     "title": "Xuyên Tới Thập Niên: Ta Có Hệ Thống Điểm Danh (Phần 3) Ai chưa xem P1+2 thì ghé qua đây nha: | Ô Long Cam Đào (Full Trọn Bộ 2:06:49)",
