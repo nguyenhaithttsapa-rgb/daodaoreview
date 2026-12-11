@@ -274,7 +274,7 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
   };
 });
 
-export async function getSitemapSlugsAsync(): Promise<SitemapSlugItem[]> {
+export const getSitemapSlugsAsync = cache(async (): Promise<SitemapSlugItem[]> => {
   const { R2_BUCKET } = getCloudflareEnv();
 
   if (R2_BUCKET) {
@@ -292,4 +292,135 @@ export async function getSitemapSlugsAsync(): Promise<SitemapSlugItem[]> {
   return getAllSeries()
     .filter((s) => s && s.slug)
     .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
+});
+
+function extractSlugStoryTokens(rawSlug: string): { cleanSlug: string; baseNoId: string; tokens: string[] } {
+  let decoded = rawSlug || '';
+  try {
+    decoded = decodeURIComponent(decoded);
+  } catch {
+    // Keep raw if malformed percent-encoding
+  }
+
+  const cleanSlug = decoded
+    .toLowerCase()
+    .split(/[?&]/)[0]
+    .replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, '')
+    .replace(/-{3,}/g, '--');
+
+  const baseNoId = cleanSlug
+    .replace(/--\d+$/, '')
+    .replace(/-(?:series|ep|fb|yt)-\d+$/, '')
+    .replace(/-+$/g, '');
+
+  const tokens = baseNoId
+    .split(/-+/)
+    .filter((w) => w.length >= 2 && !/^\d+$/.test(w) && !STOPWORDS.has(w));
+
+  return { cleanSlug, baseNoId, tokens };
 }
+
+/**
+ * Tự động cứu các đường dẫn /watch/[slug] bị cụt ký tự, dính ký tự thừa từ Zalo/Messenger,
+ * hoặc thuộc bản cũ đã gộp sang bản Full Trọn Bộ mới hơn.
+ * Chỉ redirect (308) khi độ khớp cốt truyện đạt ngưỡng tin cậy cao để chuẩn SEO 100%.
+ */
+export const findFuzzySlugRecoveryAsync = cache(
+  async (missingSlug: string): Promise<{ redirectSlug: string | null }> => {
+    try {
+      const target = extractSlugStoryTokens(missingSlug);
+      if (!target.cleanSlug || target.cleanSlug.length < 6) {
+        return { redirectSlug: null };
+      }
+
+      const allSlugs = await getSitemapSlugsAsync();
+      if (!allSlugs || allSlugs.length === 0) {
+        return { redirectSlug: null };
+      }
+
+      // 1. Khớp chính xác sau khi cắt bỏ ký tự rác ở đuôi (ví dụ dấu chấm, ngoặc, khoảng trắng %20)
+      for (const item of allSlugs) {
+        if (item.slug === target.cleanSlug && item.slug !== missingSlug) {
+          return { redirectSlug: item.slug };
+        }
+      }
+
+      // 2. Khớp tiền tố slug dài >= 20 ký tự (link bị cắt cụt trên MXH hoặc đổi hậu tố ID --xxxx)
+      if (target.baseNoId.length >= 20) {
+        let bestPrefixSlug: string | null = null;
+        let bestPrefixLenDiff = Infinity;
+
+        for (const item of allSlugs) {
+          const candBase = item.slug.replace(/--\d+$/, '').replace(/-+$/g, '');
+          if (candBase.length < 18) continue;
+
+          if (
+            candBase === target.baseNoId ||
+            candBase.startsWith(target.baseNoId) ||
+            (candBase.length >= 22 && target.baseNoId.startsWith(candBase))
+          ) {
+            const diff = Math.abs(candBase.length - target.baseNoId.length);
+            if (diff < bestPrefixLenDiff) {
+              bestPrefixLenDiff = diff;
+              bestPrefixSlug = item.slug;
+            }
+          }
+        }
+
+        if (bestPrefixSlug && bestPrefixSlug !== missingSlug) {
+          return { redirectSlug: bestPrefixSlug };
+        }
+      }
+
+      // 3. Khớp từ khóa cốt truyện đặc trưng (bỏ stopwords chung chung như phim, full, tron, bo, phan...)
+      if (target.tokens.length < 3) {
+        return { redirectSlug: null };
+      }
+
+      const targetSet = new Set(target.tokens);
+      const targetPrefix3 = target.tokens.slice(0, 3).join('-');
+      let bestSlug: string | null = null;
+      let bestScore = 0;
+
+      for (const item of allSlugs) {
+        const cand = extractSlugStoryTokens(item.slug);
+        if (cand.tokens.length < 3) continue;
+
+        let shared = 0;
+        const candSet = new Set(cand.tokens);
+        for (const tk of targetSet) {
+          if (candSet.has(tk)) shared++;
+        }
+        if (shared < 3) continue;
+
+        const candPrefix3 = cand.tokens.slice(0, 3).join('-');
+        const p3Match = targetPrefix3.length >= 9 && targetPrefix3 === candPrefix3;
+        const union = targetSet.size + candSet.size - shared;
+        const jaccard = union > 0 ? shared / union : 0;
+        const coverage = shared / targetSet.size;
+
+        const isStrongMatch =
+          (p3Match && shared >= 3 && (jaccard >= 0.42 || coverage >= 0.6)) ||
+          (shared >= 4 && coverage >= 0.66 && jaccard >= 0.45) ||
+          (shared >= 3 && jaccard >= 0.58);
+
+        if (!isStrongMatch) continue;
+
+        const score = (p3Match ? 0.35 : 0) + jaccard * 0.65 + coverage * 0.35 + Math.min(shared, 8) * 0.04;
+        if (score > bestScore) {
+          bestScore = score;
+          bestSlug = item.slug;
+        }
+      }
+
+      if (bestSlug && bestSlug !== missingSlug) {
+        return { redirectSlug: bestSlug };
+      }
+
+      return { redirectSlug: null };
+    } catch (err) {
+      console.error('findFuzzySlugRecoveryAsync error:', err);
+      return { redirectSlug: null };
+    }
+  }
+);

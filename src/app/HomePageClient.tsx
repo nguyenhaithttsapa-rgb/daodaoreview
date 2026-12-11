@@ -147,6 +147,20 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
   const deferredSearchQuery = useDeferredValue(searchQuery);
   const deferredCategory = useDeferredValue(activeCategory);
 
+  // Tự động nhận diện tham số tìm kiếm /?q=... (từ trang 404 hoặc Schema.org SearchAction) và /?cat=...
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const params = new URLSearchParams(window.location.search);
+    const qParam = (params.get('q') || '').trim();
+    const catParam = (params.get('cat') || '').trim();
+    if (qParam) {
+      setSearchQuery(qParam);
+    }
+    if (catParam && CATEGORIES_LIST.includes(catParam)) {
+      setActiveCategory(catParam);
+    }
+  }, []);
+
   useEffect(() => {
     if (initialSeries.length > 0) {
       setSeriesList(initialSeries);

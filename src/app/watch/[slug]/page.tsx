@@ -1,9 +1,9 @@
 import { Metadata } from 'next';
-import { getWatchPageDataAsync } from '@/lib/r2Store';
+import { findFuzzySlugRecoveryAsync, getWatchPageDataAsync } from '@/lib/r2Store';
 import VideoPlayer from '@/components/VideoPlayer';
 import AdBanner from '@/components/AdBanner';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import UserInteractions from '@/components/UserInteractions';
 import SeoArticleView from '@/components/SeoArticleView';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
@@ -79,8 +79,29 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
   const series = watchData?.series;
 
   if (!series) {
+    const recovery = await findFuzzySlugRecoveryAsync(slug);
+    if (recovery.redirectSlug && recovery.redirectSlug !== slug) {
+      const redirectedData = await getWatchPageDataAsync(recovery.redirectSlug);
+      if (redirectedData?.series) {
+        return {
+          title: buildSeoPageTitle(
+            redirectedData.series.title,
+            redirectedData.seoArticle?.headline,
+            1,
+            redirectedData.series.episodes.length
+          ),
+          alternates: {
+            canonical: `https://daodaoreview.com/watch/${redirectedData.series.slug}`,
+          },
+        };
+      }
+    }
     return {
-      title: 'Không tìm thấy phim | Đao Đao Review',
+      title: 'Khám Phá Kho Phim Đang Hot | Đao Đao Review',
+      robots: {
+        index: false,
+        follow: true,
+      },
     };
   }
 
@@ -146,6 +167,11 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
 
   const watchData = await getWatchPageDataAsync(slug);
   if (!watchData || !watchData.series) {
+    const recovery = await findFuzzySlugRecoveryAsync(slug);
+    if (recovery.redirectSlug && recovery.redirectSlug !== slug) {
+      const qs = part ? `?part=${encodeURIComponent(part)}` : '';
+      permanentRedirect(`/watch/${recovery.redirectSlug}${qs}`);
+    }
     notFound();
   }
 
