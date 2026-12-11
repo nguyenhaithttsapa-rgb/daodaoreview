@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18680865_54211979",
+    "slug": "xuyen-toi-thap-nien-ta-co-he-thong-diem-danh-phan-3-ai-chua-xem-p1-2-t-1979",
+    "title": "Xuyên Tới Thập Niên: Ta Có Hệ Thống Điểm Danh (Phần 3) Ai chưa xem P1+2 thì ghé qua đây nha: | Ô Long Cam Đào (Full Trọn Bộ 2:06:49)",
+    "description": "Bộ phim \"Xuyên Tới Thập Niên: Ta Có Hệ Thống Điểm Danh (Phần 3)\" bắt đầu khi nhân vật chính, một người đàn ông trẻ, bị mắc kẹt trong một thời gian dài. Anh ta nhớ lại cuộc sống trong quá khứ và nhận ra rằng mình có một hệ thống điểm danh để theo dõi và quản lý các mối quan hệ của mình. Tuy nhiên, một ngày nọ, anh ta phát hiện ra rằng hệ thống điểm danh của mình đã bị phá vỡ, và anh ta phải tìm cách để khôi phục lại nó. Cốt truyện của bộ phim xoay quanh nỗ lực của nhân vật chính để khôi phục lại hệ thống điểm danh của mình. Quá trình này đầy khó khăn và thử thách, và nhân vật chính phải đối mặt với nhiều thử thách và khó khăn. Nhịp độ cao trào của bộ phim tạo nên một trải nghiệm xem hấp dẫn, đầy cảm xúc và đầy suy ngẫm. Người xem sẽ được đưa vào thế giới của nhân vật chính và phải cùng anh ta vượt qua những khó khăn để đạt được mục tiêu.",
+    "thumbnail": "/api/thumbnail/1868086554211979",
+    "coverImage": "/api/thumbnail/1868086554211979",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-18680865_54211979",
+        "seriesId": "series-long-18680865_54211979",
+        "partNumber": 1,
+        "title": "Xuyên Tới Thập Niên: Ta Có Hệ Thống Điểm Danh (Phần 3) Ai chưa xem P1+2 thì ghé qua đây nha: | Ô Long Cam Đào (Full Trọn Bộ 2:06:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1868086554211979",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1868086554211979&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:49",
+        "thumbnail": "/api/thumbnail/1868086554211979",
+        "viewsCount": 1700,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-15200404_40014168",
     "slug": "tan-the-cau-sinh-goi-y-an-giup-toi-lat-nguoc-the-co-full-tron-bo-11-02-4168",
     "title": "TẬN THẾ CẦU SINH: GỢI Ý ẨN GIÚP TÔI LẬT NGƯỢC THẾ CỜ! (Full Trọn Bộ 11:02:40)",
