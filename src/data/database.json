@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11350444_19353700",
+    "slug": "phim-hay-tron-bo-full-chang-ngheo-thap-nien-80-mo-cong-xuyen-den-nam-2-3700",
+    "title": "Phim Hay Trọn Bộ Full: Chàng Nghèo Thập Niên 80 Mở Cổng Xuyên Đến Năm 2026, Buôn Rau Củ Và Gà Quê Khiến Cả (Full Trọn Bộ 3:01:55)",
+    "description": "Trong một thế giới đầy bất ngờ, chàng trai nghèo thập niên 80 đã khám phá ra một bí mật kỳ diệu. Khi mở cổng xuyên không gian, anh đã bị kéo vào một thời đại mới - năm 2026. Tình huống bất ngờ này đã khiến anh phải thích nghi với một môi trường hoàn toàn khác. Anh bắt đầu bằng việc buôn bán rau củ và gà quê, một hoạt động mà trước đây anh không bao giờ nghĩ đến. Nhịp độ cao trào của phim đã mang lại cho người xem một trải nghiệm đầy thú vị. Khi chứng kiến chàng trai nghèo thập niên 80 trở thành một doanh nhân thành công trong thời đại mới, người xem không thể không bị cuốn hút. Mặc dù phim có thời lượng lên đến 3 giờ 1 phút, nhưng nhịp độ nhanh và hấp dẫn đã khiến người xem không cảm thấy mệt mỏi.",
+    "thumbnail": "/api/thumbnail/1135044419353700",
+    "coverImage": "/api/thumbnail/1135044419353700",
+    "channelName": "Ếch Mần Phim Al",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-11350444_19353700",
+        "seriesId": "series-long-11350444_19353700",
+        "partNumber": 1,
+        "title": "Phim Hay Trọn Bộ Full: Chàng Nghèo Thập Niên 80 Mở Cổng Xuyên Đến Năm 2026, Buôn Rau Củ Và Gà Quê Khiến Cả (Full Trọn Bộ 3:01:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1135044419353700",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1135044419353700&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:01:55",
+        "thumbnail": "/api/thumbnail/1135044419353700",
+        "viewsCount": 33777,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-2am-2183290325603165",
     "slug": "phim-hay-tai-sinh-thap-nien-80-mai-am-nho-hanh-phuc-do-ta-lam-chu-1-review-tom-tat-phim-ngan-full-thuyet-minh-3165",
     "title": "PHIM HAY Tái Sinh Thập Niên 80: Mái Ấm Nhỏ, Hạnh Phúc Do Ta Làm Chủ 1. - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
@@ -16,7 +53,7 @@
     "updatedAt": "2026-12-11",
     "episodes": [
       {
-        "id": "ep-2am-2183290325603165",
+        "id": "ep-long-series-2am-21832903_25603165",
         "seriesId": "series-2am-2183290325603165",
         "partNumber": 1,
         "title": "PHIM HAY Tái Sinh Thập Niên 80: Mái Ấm Nhỏ, Hạnh Phúc Do Ta Làm Chủ 1. - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
