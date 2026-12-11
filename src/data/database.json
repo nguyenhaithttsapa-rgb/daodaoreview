@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20059888_33406371",
+    "slug": "den-luc-lao-to-ra-tay-thi-moi-chuyen-moi-that-su-bat-dau-full-tron-bo--6371",
+    "title": "Đến lúc lão tổ ra tay thì mọi chuyện mới thật sự bắt đầu! (Full Trọn Bộ 1:00:00)",
+    "description": "Bộ phim \"Đến lúc lão tổ ra tay thì mọi chuyện mới thật sự bắt đầu!\" xoay quanh cuộc đời của một nhân vật chính không được tiết lộ. Anh ta từng là một người bình thường, nhưng sau một biến cố bí ẩn, anh ta bất ngờ xuyên không về thời đại cổ xưa và trở thành một vị lão tổ hùng mạnh. Tại thời đại này, anh ta phải đối mặt với một thế giới đầy thách thức và nguy hiểm. Mọi người xung quanh đều sợ hãi và tôn kính lão tổ, nhưng anh ta lại cảm thấy không thoải mái với vai trò mới của mình. Khi anh ta cố gắng thích nghi với cuộc sống mới, anh ta bắt đầu khám phá những bí mật về quá khứ của mình và tìm kiếm cách trở về thời đại hiện đại. Quá trình tìm kiếm của anh ta đầy thử thách và thú vị, mang lại cho người xem nhiều bất ngờ và cảm xúc.",
+    "thumbnail": "/api/thumbnail/2005988833406371",
+    "coverImage": "/api/thumbnail/2005988833406371",
+    "channelName": "Elisa Mathis",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-20059888_33406371",
+        "seriesId": "series-long-20059888_33406371",
+        "partNumber": 1,
+        "title": "Đến lúc lão tổ ra tay thì mọi chuyện mới thật sự bắt đầu! (Full Trọn Bộ 1:00:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2005988833406371",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2005988833406371&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:00",
+        "thumbnail": "/api/thumbnail/2005988833406371",
+        "viewsCount": 52368,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-46585219_61138341",
     "slug": "neu-ban-dang-tim-kiem-mot-bo-phim-hoat-hinh-3d-tu-tien-hap-dan-yeu-thi-8341",
     "title": "Nếu bạn đang tìm kiếm một bộ phim hoạt hình 3D tu tiên hấp dẫn, yêu thích thế giới phim hoạt hình tiên hiệp (Full Trọn Bộ 3:05:38)",
