@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14327114_22272066",
+    "slug": "bi-hon-the-coi-la-phe-vat-huy-hon-ta-cuoi-ty-ty-nang-dich-than-dua-nan-2066",
+    "title": "BỊ HÔN THÊ COI LÀ PHẾ VẬT HỦY HÔN, TA CƯỚI TỶ TỶ NÀNG ĐÍCH THÂN ĐƯA NÀNG LÊN NGÔI NỮ ĐẾ | Luôn Vui Tươi (Full Trọn Bộ 11:21:50)",
+    "description": "Bộ phim \"Bị hôn thê coi là phế vật hủy hôn, ta cưới tỷ tỷ nàng đích thân đưa nàng lên ngôi nữ đế\" là một tác phẩm điện ảnh đầy màu sắc và hài hước. Câu chuyện xoay quanh cuộc sống của một chàng trai tên không được đề cập trong tiêu đề, người đã bị bạn gái của mình coi thường và đối xử như một kẻ phế vật. Tuy nhiên, cuộc sống của anh ta đã trở nên thú vị khi một tỷ phú trẻ tuổi đã quyết định cưới anh ta. Nhịp độ của phim tăng cao khi tỷ phú trẻ tuổi bắt đầu đưa anh ta vào một thế giới giàu có và xa hoa. Cảm xúc của người xem sẽ được đẩy đến mức tối đa khi chứng kiến cuộc sống hạnh phúc và thịnh vượng của hai nhân vật chính. Trải nghiệm xem bản dài trọn bộ 11 giờ 21 phút của bộ phim này sẽ mang lại cho người xem một cảm giác hài hước và thú vị, khiến họ không thể rời mắt khỏi màn hình.",
+    "thumbnail": "/api/thumbnail/1432711422272066",
+    "coverImage": "/api/thumbnail/1432711422272066",
+    "channelName": "Luôn Vui Tươi",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-14327114_22272066",
+        "seriesId": "series-long-14327114_22272066",
+        "partNumber": 1,
+        "title": "BỊ HÔN THÊ COI LÀ PHẾ VẬT HỦY HÔN, TA CƯỚI TỶ TỶ NÀNG ĐÍCH THÂN ĐƯA NÀNG LÊN NGÔI NỮ ĐẾ | Luôn Vui Tươi (Full Trọn Bộ 11:21:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1432711422272066",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1432711422272066&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:21:50",
+        "thumbnail": "/api/thumbnail/1432711422272066",
+        "viewsCount": 26296,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-18491690_52962206",
     "slug": "mot-giac-mong-thanh-van-mua-10-diep-linh-ba-bat-ngo-xuyen-vao-mot-tieu-2206",
     "title": "MỘT GIẤC MỘNG THANH VÂN – MÙA 10 Diệp Linh Ba bất ngờ xuyên vào một tiểu thuyết tu tiên, trở thành nữ phụ (Full Trọn Bộ 2:41:53)",
