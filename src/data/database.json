@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21947924_37753326",
+    "slug": "chi-vai-phut-dau-da-du-khien-nguoi-ta-to-mo-den-cuoi-full-tron-bo-1-00-3326",
+    "title": "Chỉ vài phút đầu đã đủ khiến người ta tò mò đến cuối! (Full Trọn Bộ 1:00:00)",
+    "description": "Bộ phim \"Chỉ vài phút đầu đã đủ khiến người ta tò mò đến cuối!\" là một tác phẩm hài hước đổi đời với yếu tố xuyên không. Cốt truyện xoay quanh một người đàn ông vô tình xuyên không trở thành một lão tổ vô địch trong một thế giới hoàn toàn khác. Anh ta đã bắt đầu cuộc hành trình khám phá và thích nghi với cuộc sống mới của mình. Tuy nhiên, cuộc sống của anh ta nhanh chóng trở nên phức tạp khi anh bắt gặp một số bí ẩn và khó khăn mà anh phải giải quyết. Cuộc phiêu lưu của anh ta mang lại một nhịp độ cao trào không ngừng nghỉ, khiến người xem phải theo dõi đến cuối cùng. Bộ phim cung cấp một trải nghiệm hài hước và thú vị, với những tình huống bất ngờ và những phản ứng hài hước của nhân vật chính. Nếu bạn đang tìm kiếm một bộ phim hài hước và thú vị, thì \"Chỉ vài phút đầu đã đủ khiến người ta tò mò đến cuối!\" chắc chắn sẽ không làm bạn thất vọng.",
+    "thumbnail": "/api/thumbnail/2194792437753326",
+    "coverImage": "/api/thumbnail/2194792437753326",
+    "channelName": "Jackie West",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-21947924_37753326",
+        "seriesId": "series-long-21947924_37753326",
+        "partNumber": 1,
+        "title": "Chỉ vài phút đầu đã đủ khiến người ta tò mò đến cuối! (Full Trọn Bộ 1:00:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2194792437753326",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2194792437753326&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:00",
+        "thumbnail": "/api/thumbnail/2194792437753326",
+        "viewsCount": 34634,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-13162680_17115325",
     "slug": "tap-3-phim-hay-tron-bo-thien-kim-xuyen-sach-phim-thuyet-minh-moi-nhat--5325",
     "title": "Tập 3: Phim hay trọn bộ Thiên kim xuyên sách , phim thuyết minh mới nhất, phim AI | Linh Linh (Full Trọn Bộ 30:20)",
