@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11124825_04446833",
+    "slug": "bao-hap-review-on-reels-full-tron-bo-2-02-36-6833",
+    "title": "Bảo Hạp Review on Reels (Full Trọn Bộ 2:02:36)",
+    "description": "Bảo Hạp Review on Reels là một bộ phim hài hước đổi đời với thể loại xuyên không. Cốt truyện xoay quanh nhân vật chính, một người đàn ông bình thường sống trong thế giới hiện đại. Anh ta bất ngờ bị rơi vào thế giới của Bảo Hạp, một thời kỳ cổ đại hào hùng. Tại đây, anh phải đối mặt với những thách thức và thử thách không thể ngờ tới. Anh phải học cách thích nghi với cuộc sống mới và tìm cách trở về thế giới hiện đại của mình. Bộ phim mang lại một nhịp độ cao trào hấp dẫn, với những khoảnh khắc hài hước và đầy bất ngờ. Người xem sẽ được trải nghiệm một hành trình đổi đời đầy thú vị và thú vị. Với thời lượng 2 giờ 2 phút, Bảo Hạp Review on Reels là một bộ phim dài đầy đủ và đáng xem. Nếu bạn đang tìm kiếm một bộ phim hài hước và thú vị, thì Bảo Hạp Review on Reels là một lựa chọn tuyệt vời.",
+    "thumbnail": "/api/thumbnail/1112482504446833",
+    "coverImage": "/api/thumbnail/1112482504446833",
+    "channelName": "Review Phim 3D Hoạt Hình Trung",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-11124825_04446833",
+        "seriesId": "series-long-11124825_04446833",
+        "partNumber": 1,
+        "title": "Bảo Hạp Review on Reels (Full Trọn Bộ 2:02:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1112482504446833",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1112482504446833&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:36",
+        "thumbnail": "/api/thumbnail/1112482504446833",
+        "viewsCount": 53457,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-20059888_33406371",
     "slug": "den-luc-lao-to-ra-tay-thi-moi-chuyen-moi-that-su-bat-dau-full-tron-bo--6371",
     "title": "Đến lúc lão tổ ra tay thì mọi chuyện mới thật sự bắt đầu! (Full Trọn Bộ 1:00:00)",
