@@ -24,7 +24,13 @@ export function useUserLibrary() {
   }, []);
 
   const saveToLocalStorage = (key: string, data: SavedItem[]) => {
-    localStorage.setItem(key, JSON.stringify(data));
+    setTimeout(() => {
+      try {
+        localStorage.setItem(key, JSON.stringify(data));
+      } catch {
+        // Ignore storage quota errors
+      }
+    }, 0);
   };
 
   const toggleFavorite = (series: Series) => {

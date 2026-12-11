@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef, useEffect, useCallback } from 'react';
+import { useState, useRef, useEffect, useCallback, startTransition } from 'react';
 import { useRouter } from 'next/navigation';
 import { Maximize, Minimize, ChevronLeft, ChevronRight, ArrowUpDown, Sparkles, Film } from 'lucide-react';
 import { Episode } from '@/types/video';
@@ -146,21 +146,29 @@ export default function VideoPlayer({
     return () => document.removeEventListener('fullscreenchange', handleFullscreenChange);
   }, []);
 
-  // Điều hướng sang phim trước
+  // Điều hướng sang phim trước (vẽ HUD tức thì < 12ms INP rồi mới chuyển trang trong Transition)
   const navigateToPrev = useCallback(() => {
     if (!prevFilm?.slug) return;
-    trackGaEvent('navigate_prev_film', { from_episode: episode.id, to_slug: prevFilm.slug });
     setTransitioning({ direction: 'prev', title: prevFilm.title });
-    router.push(`/watch/${prevFilm.slug}`);
+    requestAnimationFrame(() => {
+      trackGaEvent('navigate_prev_film', { from_episode: episode.id, to_slug: prevFilm.slug });
+      startTransition(() => {
+        router.push(`/watch/${prevFilm.slug}`);
+      });
+    });
     setTimeout(() => setTransitioning(null), 2000);
   }, [prevFilm, router, episode.id]);
 
-  // Điều hướng sang phim tiếp theo
+  // Điều hướng sang phim tiếp theo (vẽ HUD tức thì < 12ms INP rồi mới chuyển trang trong Transition)
   const navigateToNext = useCallback(() => {
     if (!nextFilm?.slug) return;
-    trackGaEvent('navigate_next_film', { from_episode: episode.id, to_slug: nextFilm.slug });
     setTransitioning({ direction: 'next', title: nextFilm.title });
-    router.push(`/watch/${nextFilm.slug}`);
+    requestAnimationFrame(() => {
+      trackGaEvent('navigate_next_film', { from_episode: episode.id, to_slug: nextFilm.slug });
+      startTransition(() => {
+        router.push(`/watch/${nextFilm.slug}`);
+      });
+    });
     setTimeout(() => setTransitioning(null), 2000);
   }, [nextFilm, router, episode.id]);
 

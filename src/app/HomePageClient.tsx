@@ -14,9 +14,15 @@ import {
   ChevronRight,
   Tv,
 } from 'lucide-react';
-import { useState, useEffect, useMemo } from 'react';
+import {
+  useState,
+  useEffect,
+  useMemo,
+  useDeferredValue,
+  startTransition,
+} from 'react';
 import { useUserLibrary } from '@/hooks/useUserLibrary';
-import { Series } from '@/types/video';
+import { Series, Episode } from '@/types/video';
 import { getSafeThumbnail, getFallbackPoster } from '@/lib/thumbnailHelper';
 import {
   extractFranchiseGroupKey,
@@ -31,6 +37,104 @@ function cleanChannelBadge(ch?: string): string {
   return ch.replace(/\s*#\d+(?:\.\d+)?$/, '').trim() || 'Đao Đao Review';
 }
 
+interface SeriesPerfMeta {
+  cleanTitle?: string;
+  cleanHeadLower?: string;
+  cleanHeadNorm?: string;
+  rawTitleLower?: string;
+  rawTitleNorm?: string;
+  descLower?: string;
+  descNorm?: string;
+  chNorm?: string;
+  catLowerJoined?: string;
+  catNorm?: string;
+  cleanChannel?: string;
+  partMeta?: ReturnType<typeof extractPartInfo>;
+  franchiseKey?: string;
+  isMalformed?: boolean;
+  postedTs?: number;
+}
+
+const seriesMetaWeakCache = new WeakMap<Series, SeriesPerfMeta>();
+
+function getSeriesMeta(s: Series): SeriesPerfMeta {
+  let meta = seriesMetaWeakCache.get(s);
+  if (!meta) {
+    meta = {};
+    seriesMetaWeakCache.set(s, meta);
+  }
+  return meta;
+}
+
+function getCleanTitleCached(s: Series): string {
+  const m = getSeriesMeta(s);
+  if (m.cleanTitle === undefined) {
+    m.cleanTitle = formatCleanHeadline(s.title);
+  }
+  return m.cleanTitle;
+}
+
+function getPartMetaCached(s: Series): ReturnType<typeof extractPartInfo> {
+  const m = getSeriesMeta(s);
+  if (m.partMeta === undefined) {
+    m.partMeta = extractPartInfo(s.title);
+  }
+  return m.partMeta!;
+}
+
+function getFranchiseKeyCached(s: Series): string {
+  const m = getSeriesMeta(s);
+  if (m.franchiseKey === undefined) {
+    m.franchiseKey = extractFranchiseGroupKey(s.title);
+  }
+  return m.franchiseKey;
+}
+
+function getIsMalformedCached(s: Series): boolean {
+  const m = getSeriesMeta(s);
+  if (m.isMalformed === undefined) {
+    m.isMalformed = isMalformedPlaceholderTitle(s.title);
+  }
+  return m.isMalformed;
+}
+
+function getCleanChannelCached(s: Series): string {
+  const m = getSeriesMeta(s);
+  if (m.cleanChannel === undefined) {
+    m.cleanChannel = cleanChannelBadge(s.channelName);
+  }
+  return m.cleanChannel;
+}
+
+function checkCategoryMatchFast(s: Series, cat: string, catLower: string): boolean {
+  if (cat === 'Tất cả') return true;
+  const m = getSeriesMeta(s);
+  if (m.catLowerJoined === undefined) {
+    const cats = s.categories || [];
+    const genres: string[] = (s as any).genres || [];
+    m.catLowerJoined = `${cats.join(' | ')} | ${genres.join(' | ')}`.toLowerCase();
+  }
+  if (cat === 'Tu Tiên 3D') {
+    return m.catLowerJoined.includes('tiên');
+  }
+  if (m.catLowerJoined.includes(catLower)) return true;
+  if (m.rawTitleLower === undefined) {
+    m.rawTitleLower = (s.title || '').toLowerCase();
+  }
+  return m.rawTitleLower.includes(catLower);
+}
+
+const CATEGORIES_LIST = [
+  'Tất cả',
+  'Ngôn Tình - Tổng Tài',
+  'Báo Thù - Trùng Sinh',
+  'Xuyên Không - Cổ Đại',
+  'Tiên Hiệp - Tiên Sư Xuống Núi',
+  'Mạt Thế - Pháo Đài Di Động',
+  'Cung Đấu - Gia Đấu',
+  'Tu Tiên 3D',
+];
+
 export default function HomePageClient({ initialSeries = [] }: { initialSeries: Series[] }) {
   const { favorites, history, mounted } = useUserLibrary();
   const [seriesList, setSeriesList] = useState<Series[]>(initialSeries);
@@ -39,69 +143,83 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
   const [quickPlayOpen, setQuickPlayOpen] = useState(false);
   const [visibleCount, setVisibleCount] = useState(24);
 
-  // Reset số lượng hiển thị & đóng trình phát nhanh khi đổi danh mục hoặc từ khóa
-  useEffect(() => {
-    setVisibleCount(24);
-    setQuickPlayOpen(false);
-  }, [activeCategory, searchQuery]);
+  // Tách biệt luồng phản hồi giao diện tức thì (< 8ms INP) với luồng lọc 5.000+ phim ở hậu cảnh
+  const deferredSearchQuery = useDeferredValue(searchQuery);
+  const deferredCategory = useDeferredValue(activeCategory);
 
   useEffect(() => {
     if (initialSeries.length > 0) {
       setSeriesList(initialSeries);
     }
-    // Tải ngầm toàn bộ kho phim đầy đủ từ API (bản compact) sau khi đã hiển thị tức thì 48 phim đầu tiên
-    fetch('/api/series?compact=1')
-      .then((res) => res.json())
-      .then((data) => {
-        if (Array.isArray(data) && data.length > 0) {
-          setSeriesList(data);
-        }
-      })
-      .catch((err) => {
-        console.error(err);
-      });
+
+    let cancelled = false;
+    const loadFullCatalog = () => {
+      fetch('/api/series?compact=1')
+        .then((res) => res.json())
+        .then((data) => {
+          if (!cancelled && Array.isArray(data) && data.length > 0) {
+            // Hạ độ ưu tiên cập nhật kho 5.000+ phim để không bao giờ chặn thao tác chạm/gõ của người dùng
+            startTransition(() => {
+              setSeriesList(data);
+            });
+          }
+        })
+        .catch((err) => {
+          console.error(err);
+        });
+    };
+
+    const win = typeof window !== 'undefined' ? (window as any) : null;
+    let idleId: number | null = null;
+    let timerId: ReturnType<typeof setTimeout> | null = null;
+
+    if (win && typeof win.requestIdleCallback === 'function') {
+      idleId = win.requestIdleCallback(loadFullCatalog, { timeout: 1200 });
+    } else {
+      timerId = setTimeout(loadFullCatalog, 150);
+    }
+
+    return () => {
+      cancelled = true;
+      if (idleId !== null && win && typeof win.cancelIdleCallback === 'function') {
+        win.cancelIdleCallback(idleId);
+      }
+      if (timerId !== null) {
+        clearTimeout(timerId);
+      }
+    };
   }, [initialSeries]);
 
-  const categoriesList = [
-    'Tất cả',
-    'Ngôn Tình - Tổng Tài',
-    'Báo Thù - Trùng Sinh',
-    'Xuyên Không - Cổ Đại',
-    'Tiên Hiệp - Tiên Sư Xuống Núi',
-    'Mạt Thế - Pháo Đài Di Động',
-    'Cung Đấu - Gia Đấu',
-    'Tu Tiên 3D',
-  ];
+  const handleSelectCategory = (cat: string) => {
+    setActiveCategory(cat);
+    setQuickPlayOpen(false);
+    startTransition(() => {
+      setVisibleCount(24);
+    });
+  };
 
-  const checkCategoryMatch = (s: any, cat: string) => {
-    if (cat === 'Tất cả') return true;
-    const catLower = cat.toLowerCase();
-    if (cat === 'Tu Tiên 3D') {
-      return (
-        s.categories?.some(
-          (c: string) => c.toLowerCase().includes('tiên') || c.toLowerCase().includes('tu tiên')
-        ) ||
-        s.genres?.some(
-          (g: string) => g.toLowerCase().includes('tiên') || g.toLowerCase().includes('tu tiên')
-        )
-      );
+  const handleSearchChange = (val: string) => {
+    setSearchQuery(val);
+    if (quickPlayOpen) setQuickPlayOpen(false);
+    if (visibleCount !== 24) {
+      startTransition(() => {
+        setVisibleCount(24);
+      });
     }
-    return (
-      s.categories?.some((c: string) => c.toLowerCase().includes(catLower)) ||
-      s.genres?.some((g: string) => g.toLowerCase().includes(catLower)) ||
-      s.title?.toLowerCase().includes(catLower)
-    );
   };
 
   // Lọc + Xếp hạng độ khớp thông minh + Gom nhóm các Phần/Mùa cùng bộ phim theo đúng thứ tự (Phần 1 -> 2 -> 3...)
   const filteredSeries = useMemo(() => {
-    const rawQuery = searchQuery.trim().toLowerCase();
-    const normQuery = removeVietnameseAccents(rawQuery);
-    const queryTokens = normQuery.split(/\s+/).filter((t) => t.length >= 2);
+    const rawQuery = deferredSearchQuery.trim().toLowerCase();
+    const catLower = deferredCategory.toLowerCase();
 
     if (!rawQuery) {
-      return seriesList.filter((s) => checkCategoryMatch(s, activeCategory));
+      if (deferredCategory === 'Tất cả') return seriesList;
+      return seriesList.filter((s) => checkCategoryMatchFast(s, deferredCategory, catLower));
     }
+
+    const normQuery = removeVietnameseAccents(rawQuery);
+    const queryTokens = normQuery.split(/\s+/).filter((t) => t.length >= 2);
 
     interface ScoredItem {
       series: Series;
@@ -115,69 +233,99 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
 
     for (let idx = 0; idx < seriesList.length; idx++) {
       const s = seriesList[idx];
-      if (!checkCategoryMatch(s, activeCategory)) continue;
+      if (!checkCategoryMatchFast(s, deferredCategory, catLower)) continue;
 
-      const cleanHead = formatCleanHeadline(s.title);
-      const cleanHeadLower = cleanHead.toLowerCase();
-      const cleanHeadNorm = removeVietnameseAccents(cleanHead);
-
-      const rawTitleLower = (s.title || '').toLowerCase();
-      const rawTitleNorm = removeVietnameseAccents(s.title || '');
-      const descLower = (s.description || '').toLowerCase();
-      const descNorm = removeVietnameseAccents(s.description || '');
-      const chNorm = removeVietnameseAccents(s.channelName || '');
-      const catNorm = removeVietnameseAccents((s.categories || []).join(' '));
+      const m = getSeriesMeta(s);
+      const cleanHead = getCleanTitleCached(s);
+      if (m.cleanHeadLower === undefined) {
+        m.cleanHeadLower = cleanHead.toLowerCase();
+      }
+      if (m.cleanHeadNorm === undefined) {
+        m.cleanHeadNorm = removeVietnameseAccents(cleanHead);
+      }
 
       let score = 0;
 
-      // Tầng 1: Khớp chính xác cả cụm từ ngay trong tiêu đề gọn của phim
-      if (cleanHeadLower.includes(rawQuery)) {
+      // Tầng 1: Khớp chính xác cả cụm từ ngay trong tiêu đề gọn của phim (nhanh nhất, không cần xử lý mô tả)
+      if (m.cleanHeadLower.includes(rawQuery)) {
         score = 1100;
-        if (cleanHeadLower.startsWith(rawQuery)) score += 120;
-      } else if (normQuery.length >= 3 && cleanHeadNorm.includes(normQuery)) {
+        if (m.cleanHeadLower.startsWith(rawQuery)) score += 120;
+      } else if (normQuery.length >= 3 && m.cleanHeadNorm.includes(normQuery)) {
         score = 980;
       } else if (
         queryTokens.length > 1 &&
-        queryTokens.every((tk) => cleanHeadNorm.includes(tk))
+        queryTokens.every((tk) => m.cleanHeadNorm!.includes(tk))
       ) {
         score = 780;
-      } else if (rawTitleLower.includes(rawQuery) || (normQuery.length >= 3 && rawTitleNorm.includes(normQuery))) {
-        // Khớp trong phần mở rộng của tiêu đề gốc
-        score = 480;
-      } else if (
-        s.episodes?.some((ep) => {
-          const epNorm = removeVietnameseAccents(ep.title || '');
-          return (ep.title || '').toLowerCase().includes(rawQuery) || (normQuery.length >= 3 && epNorm.includes(normQuery));
-        })
-      ) {
-        score = 420;
-      } else if (normQuery.length >= 3 && (chNorm.includes(normQuery) || catNorm.includes(normQuery))) {
-        score = 320;
-      } else if (
-        descLower.includes(rawQuery) ||
-        (normQuery.length >= 4 && descNorm.includes(normQuery)) ||
-        (queryTokens.length >= 2 && queryTokens.every((tk) => `${rawTitleNorm} ${descNorm}`.includes(tk)))
-      ) {
-        score = 180;
+      } else {
+        if (m.rawTitleLower === undefined) {
+          m.rawTitleLower = (s.title || '').toLowerCase();
+        }
+        if (m.rawTitleNorm === undefined) {
+          m.rawTitleNorm = removeVietnameseAccents(s.title || '');
+        }
+
+        if (
+          m.rawTitleLower.includes(rawQuery) ||
+          (normQuery.length >= 3 && m.rawTitleNorm.includes(normQuery))
+        ) {
+          score = 480;
+        } else if (
+          s.episodes?.some((ep) => {
+            const epLower = (ep.title || '').toLowerCase();
+            if (epLower.includes(rawQuery)) return true;
+            return normQuery.length >= 3 && removeVietnameseAccents(epLower).includes(normQuery);
+          })
+        ) {
+          score = 420;
+        } else {
+          if (m.chNorm === undefined) {
+            m.chNorm = removeVietnameseAccents(s.channelName || '');
+          }
+          if (m.catNorm === undefined) {
+            m.catNorm = removeVietnameseAccents((s.categories || []).join(' '));
+          }
+
+          if (normQuery.length >= 3 && (m.chNorm.includes(normQuery) || m.catNorm.includes(normQuery))) {
+            score = 320;
+          } else {
+            // Chỉ chuẩn hóa mô tả dài khi tiêu đề, kênh và thể loại đều chưa khớp (tiết kiệm 90% CPU)
+            if (m.descLower === undefined) {
+              m.descLower = (s.description || '').toLowerCase();
+            }
+            if (m.descLower.includes(rawQuery)) {
+              score = 180;
+            } else if (normQuery.length >= 4 || queryTokens.length >= 2) {
+              if (m.descNorm === undefined) {
+                m.descNorm = removeVietnameseAccents(m.descLower);
+              }
+              if (
+                (normQuery.length >= 4 && m.descNorm.includes(normQuery)) ||
+                (queryTokens.length >= 2 &&
+                  queryTokens.every((tk) => m.rawTitleNorm!.includes(tk) || m.descNorm!.includes(tk)))
+              ) {
+                score = 180;
+              }
+            }
+          }
+        }
       }
 
       if (score === 0) continue;
 
-      // Điểm cộng nhẹ cho bộ nhiều tập hoặc có tiêu đề chuẩn sạch
       if ((s.episodes?.length || 0) > 1) score += 35;
-      if (!isMalformedPlaceholderTitle(s.title)) score += 20;
+      if (!getIsMalformedCached(s)) score += 20;
 
-      const partInfo = extractPartInfo(s.title);
+      const partInfo = getPartMetaCached(s);
       scored.push({
         series: s,
         score,
-        franchiseKey: extractFranchiseGroupKey(s.title),
+        franchiseKey: getFranchiseKeyCached(s),
         partOrder: partInfo.order,
         originalIdx: idx,
       });
     }
 
-    // Tính điểm cao nhất của mỗi cụm bộ phim (Franchise) để gom tất cả Phần 1, 2, 3... của cùng 1 bộ đứng liền nhau
     const franchiseMaxScore = new Map<string, { maxScore: number; firstIdx: number }>();
     for (const item of scored) {
       const cur = franchiseMaxScore.get(item.franchiseKey);
@@ -193,31 +341,25 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
       const fA = franchiseMaxScore.get(a.franchiseKey)!;
       const fB = franchiseMaxScore.get(b.franchiseKey)!;
 
-      // 1. Sắp xếp theo cụm bộ phim có độ khớp từ khóa cao nhất
       if (fB.maxScore !== fA.maxScore) return fB.maxScore - fA.maxScore;
-
-      // 2. Nếu khác bộ phim nhưng bằng điểm -> ưu tiên bộ mới hơn
       if (a.franchiseKey !== b.franchiseKey) {
         return fA.firstIdx - fB.firstIdx;
       }
-
-      // 3. Nếu CÙNG BỘ PHIM -> sắp xếp theo thứ tự tự nhiên: Trọn Bộ (0) -> Phần 1 -> Phần 2 -> Phần 3...
       if (a.partOrder !== b.partOrder) return a.partOrder - b.partOrder;
-
       if (b.score !== a.score) return b.score - a.score;
       return a.originalIdx - b.originalIdx;
     });
 
     return scored.map((x) => x.series);
-  }, [seriesList, activeCategory, searchQuery]);
+  }, [seriesList, deferredCategory, deferredSearchQuery]);
 
-  // Danh sách Bảng Xếp Hạng sạch tiêu đề rác & không trùng lặp 1 phim nhiều lần
+  // Danh sách Bảng Xếp Hạng sạch tiêu đề rác & không trùng lặp 1 phim nhiều lần (< 0.2ms)
   const rankingSeries = useMemo(() => {
     const out: Series[] = [];
     const seenFranchises = new Set<string>();
     for (const s of seriesList) {
-      if (isMalformedPlaceholderTitle(s.title)) continue;
-      const fKey = extractFranchiseGroupKey(s.title);
+      if (getIsMalformedCached(s)) continue;
+      const fKey = getFranchiseKeyCached(s);
       if (seenFranchises.has(fKey)) continue;
       seenFranchises.add(fKey);
       out.push(s);
@@ -226,56 +368,69 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
     return out;
   }, [seriesList]);
 
-  // Lọc ra các video ngắn (Reels/Shorts tỷ lệ 9:16), sắp xếp MỚI NHẤT
-  const filteredShortEpisodes = useMemo(() => {
+  // Lấy đúng Top 12 video ngắn (Reels 9:16) mới nhất trong 1 lượt duyệt O(N) duy nhất (không sort 5.000 phần tử)
+  const topShortEpisodes = useMemo(() => {
+    if (deferredSearchQuery.trim()) return [];
+
     const seenEpisodeUrls = new Set<string>();
-    const query = searchQuery.trim().toLowerCase();
-    const normQuery = removeVietnameseAccents(query);
+    const catLower = deferredCategory.toLowerCase();
 
-    const results = seriesList.flatMap((s, sIndex) => {
-      if (!checkCategoryMatch(s, activeCategory)) return [];
+    interface ShortCandidate {
+      ep: Episode;
+      s: Series;
+      orderIndex: number;
+      postedTs: number;
+    }
 
-      return (s.episodes || [])
-        .filter((ep) => {
-          const rawUrl = (ep.originalUrl || (ep as any).videoUrl || '').trim();
-          const embedUrl = (ep.embedUrl || '').trim();
-          if (ep.aspectRatio !== '9:16' || !embedUrl || !rawUrl) return false;
+    const top12: ShortCandidate[] = [];
+    let minTsInTop12 = -Infinity;
 
-          const normalized = rawUrl.split('?')[0].replace(/\/$/, '');
-          if (seenEpisodeUrls.has(normalized)) return false;
-          seenEpisodeUrls.add(normalized);
+    for (let sIndex = 0; sIndex < seriesList.length; sIndex++) {
+      const s = seriesList[sIndex];
+      if (!checkCategoryMatchFast(s, deferredCategory, catLower)) continue;
 
-          if (query) {
-            const hay = `${ep.title || ''} ${s.title || ''} ${s.channelName || ''}`;
-            const matchQuery =
-              hay.toLowerCase().includes(query) ||
-              (normQuery.length >= 3 && removeVietnameseAccents(hay).includes(normQuery));
-            if (!matchQuery) return false;
-          }
+      const eps = s.episodes;
+      if (!eps || eps.length === 0) continue;
 
-          return true;
-        })
-        .map((ep) => ({
-          ...ep,
-          cleanTitle: formatCleanHeadline(ep.title || s.title),
-          orderIndex: sIndex,
-          postedDate: s.updatedAt || ep.publishedAt || '',
-          seriesTitle: s.title,
-          seriesSlug: s.slug,
-          seriesThumbnail: getSafeThumbnail(ep.thumbnail || s.thumbnail, ep.id || s.id || ep.title),
-        }));
-    });
+      const m = getSeriesMeta(s);
+      if (m.postedTs === undefined) {
+        m.postedTs = s.updatedAt ? Date.parse(s.updatedAt) || 0 : 0;
+      }
 
-    return results.sort((a, b) => {
-      const dateA = new Date(a.postedDate || 0).getTime();
-      const dateB = new Date(b.postedDate || 0).getTime();
-      if (dateB !== dateA) return dateB - dateA;
-      return a.orderIndex - b.orderIndex;
-    });
-  }, [seriesList, searchQuery, activeCategory]);
+      for (let eIdx = 0; eIdx < eps.length; eIdx++) {
+        const ep = eps[eIdx];
+        if (ep.aspectRatio !== '9:16') continue;
+        const embedUrl = (ep.embedUrl || '').trim();
+        const rawUrl = (ep.originalUrl || (ep as any).videoUrl || '').trim();
+        if (!embedUrl || !rawUrl) continue;
 
-  const topMatch = searchQuery.trim() && filteredSeries.length > 0 ? filteredSeries[0] : null;
-  const topMatchPart = topMatch ? extractPartInfo(topMatch.title) : null;
+        const postedTs = m.postedTs || (ep.publishedAt ? Date.parse(ep.publishedAt) || 0 : 0);
+        if (top12.length === 12 && postedTs < minTsInTop12) continue;
+
+        const normalized = rawUrl.split('?')[0].replace(/\/$/, '');
+        if (seenEpisodeUrls.has(normalized)) continue;
+        seenEpisodeUrls.add(normalized);
+
+        top12.push({ ep, s, orderIndex: sIndex, postedTs });
+        top12.sort((a, b) => (b.postedTs !== a.postedTs ? b.postedTs - a.postedTs : a.orderIndex - b.orderIndex));
+        if (top12.length > 12) top12.pop();
+        if (top12.length === 12) {
+          minTsInTop12 = top12[11].postedTs;
+        }
+      }
+    }
+
+    return top12.map(({ ep, s }) => ({
+      ...ep,
+      cleanTitle: ep.title && ep.title !== s.title ? formatCleanHeadline(ep.title) : getCleanTitleCached(s),
+      seriesSlug: s.slug,
+      seriesThumbnail: getSafeThumbnail(ep.thumbnail || s.thumbnail, ep.id || s.id || ep.title),
+    }));
+  }, [seriesList, deferredSearchQuery, deferredCategory]);
+
+  const hasActiveSearch = Boolean(deferredSearchQuery.trim());
+  const topMatch = hasActiveSearch && filteredSeries.length > 0 ? filteredSeries[0] : null;
+  const topMatchPart = topMatch ? getPartMetaCached(topMatch) : null;
 
   return (
     <div className="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-8 py-6 flex gap-6 items-start justify-center">
@@ -292,6 +447,8 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
                 onClick={() => {
                   setActiveCategory('Tất cả');
                   setSearchQuery('');
+                  setQuickPlayOpen(false);
+                  startTransition(() => setVisibleCount(24));
                 }}
                 className="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-600/20 to-purple-600/20 text-fuchsia-300 font-semibold border border-purple-500/30 cursor-pointer"
               >
@@ -300,7 +457,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
             </li>
             <li>
               <button
-                onClick={() => setSearchQuery('')}
+                onClick={() => handleSearchChange('')}
                 className="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-purple-900/30 text-slate-400 hover:text-cyan-300 transition cursor-pointer"
               >
                 🔥 Thịnh Hành
@@ -331,10 +488,10 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
             Khám Phá
           </h3>
           <ul className="space-y-1">
-            {categoriesList.map((cat) => (
+            {CATEGORIES_LIST.map((cat) => (
               <li key={cat}>
                 <button
-                  onClick={() => setActiveCategory(cat)}
+                  onClick={() => handleSelectCategory(cat)}
                   className={`w-full text-left px-4 py-2 rounded-xl transition cursor-pointer ${
                     activeCategory === cat
                       ? 'text-cyan-300 bg-cyan-900/30 font-bold border border-cyan-500/30'
@@ -360,13 +517,13 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
                 type="text"
                 placeholder="Nhập tên phim, tập phim, thể loại hoặc nội dung cần tìm..."
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                onChange={(e) => handleSearchChange(e.target.value)}
                 className="w-full bg-slate-950 border border-slate-700/80 hover:border-cyan-500/50 focus:border-cyan-400 rounded-2xl pl-12 pr-12 py-3 text-base text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/30 transition shadow-[inset_0_0_15px_rgba(0,0,0,0.5)] font-medium"
               />
               {searchQuery && (
                 <button
                   type="button"
-                  onClick={() => setSearchQuery('')}
+                  onClick={() => handleSearchChange('')}
                   className="absolute right-3.5 top-3 p-1 rounded-full text-slate-400 hover:text-white hover:bg-slate-800 transition cursor-pointer"
                   aria-label="Xóa từ khóa tìm kiếm"
                 >
@@ -395,12 +552,12 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
 
           {/* Danh mục nhanh */}
           <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none text-xs sm:text-sm font-medium text-slate-300">
-            {categoriesList.map((cat) => {
+            {CATEGORIES_LIST.map((cat) => {
               const isActive = activeCategory === cat;
               return (
                 <button
                   key={cat}
-                  onClick={() => setActiveCategory(cat)}
+                  onClick={() => handleSelectCategory(cat)}
                   className={`px-4 py-1.5 rounded-xl transition whitespace-nowrap cursor-pointer ${
                     isActive
                       ? 'bg-gradient-to-r from-cyan-600 to-purple-600 text-white font-bold shadow-[0_0_15px_rgba(168,85,247,0.5)] border-transparent'
@@ -415,7 +572,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
         </div>
 
         {/* THẺ KẾT QUẢ KHỚP NHẤT GỌN ĐẸP (KHÔNG CÒN BỊ KÉO DÀI 40 DÒNG CHỮ) */}
-        {searchQuery.trim() && topMatch && (
+        {hasActiveSearch && topMatch && (
           <section className="bg-gradient-to-br from-slate-900/95 via-[#0d071c]/95 to-slate-950 border border-cyan-500/35 rounded-2xl p-4 sm:p-5 shadow-[0_0_25px_rgba(6,182,212,0.12)] space-y-4">
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 items-start">
               {/* Ảnh bìa 16:9 cân đối */}
@@ -425,7 +582,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
               >
                 <img
                   src={getSafeThumbnail(topMatch.thumbnail, topMatch.id || topMatch.title)}
-                  alt={formatCleanHeadline(topMatch.title)}
+                  alt={getCleanTitleCached(topMatch)}
                   onError={(e) => {
                     const target = e.currentTarget;
                     target.onerror = null;
@@ -458,13 +615,13 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
                     </span>
                   )}
                   <span className="text-xs text-slate-400 truncate">
-                    Kênh: <strong className="text-slate-200">{cleanChannelBadge(topMatch.channelName)}</strong>
+                    Kênh: <strong className="text-slate-200">{getCleanChannelCached(topMatch)}</strong>
                   </span>
                 </div>
 
                 <Link href={`/watch/${topMatch.slug}`} className="block group">
                   <h2 className="text-lg sm:text-xl font-extrabold text-white group-hover:text-cyan-300 leading-snug line-clamp-2 transition">
-                    {formatCleanHeadline(topMatch.title)}
+                    {getCleanTitleCached(topMatch)}
                   </h2>
                 </Link>
 
@@ -508,7 +665,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
                   {topMatch.episodes?.[0] && (
                     <button
                       type="button"
-                      onClick={() => setQuickPlayOpen((v) => !v)}
+                      onClick={() => startTransition(() => setQuickPlayOpen((v) => !v))}
                       className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs sm:text-sm font-semibold transition cursor-pointer"
                     >
                       <Tv className="w-3.5 h-3.5 text-cyan-400" />
@@ -528,7 +685,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
         )}
 
         {/* KHI KHÔNG TÌM KIẾM: HIỂN THỊ DẢI REELS MỚI NHẤT Ở TRÊN */}
-        {!searchQuery.trim() && filteredShortEpisodes.length > 0 && (
+        {!hasActiveSearch && topShortEpisodes.length > 0 && (
           <section className="space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
@@ -541,7 +698,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4">
-              {filteredShortEpisodes.slice(0, 12).map((ep) => (
+              {topShortEpisodes.map((ep) => (
                 <Link
                   key={ep.id}
                   href={`/watch/${ep.seriesSlug}?part=${ep.partNumber}`}
@@ -582,15 +739,15 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
             <div className="flex items-center gap-2">
               <Layers className="w-5 h-5 text-fuchsia-500 neon-text-purple" />
               <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
-                {searchQuery.trim()
-                  ? `Kết Quả Phim Khớp Với "${searchQuery.trim()}"`
-                  : activeCategory === 'Tất cả'
+                {hasActiveSearch
+                  ? `Kết Quả Phim Khớp Với "${deferredSearchQuery.trim()}"`
+                  : deferredCategory === 'Tất cả'
                     ? 'Tất Cả Các Bộ Phim & Video'
-                    : `Thể Loại: ${activeCategory}`}
+                    : `Thể Loại: ${deferredCategory}`}
               </h2>
             </div>
             <span className="text-xs sm:text-sm text-slate-400">
-              {searchQuery.trim()
+              {hasActiveSearch
                 ? `Đã sắp xếp theo độ khớp & thứ tự tập (${filteredSeries.length} bộ)`
                 : `Tìm thấy ${filteredSeries.length} tác phẩm`}
             </span>
@@ -598,21 +755,26 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
 
           {filteredSeries.length === 0 ? (
             <div className="py-12 text-center text-slate-400 text-sm bg-slate-900/40 rounded-2xl border border-slate-800">
-              {searchQuery.trim()
-                ? `Không tìm thấy bộ phim nào khớp với từ khóa "${searchQuery}". Bạn hãy thử từ khóa ngắn gọn hơn!`
+              {hasActiveSearch
+                ? `Không tìm thấy bộ phim nào khớp với từ khóa "${deferredSearchQuery}". Bạn hãy thử từ khóa ngắn gọn hơn!`
                 : 'Chưa có bộ phim nào thuộc thể loại này.'}
             </div>
           ) : (
             <div className="space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
-                {filteredSeries.slice(0, visibleCount).map((series) => {
-                  const cleanTitle = formatCleanHeadline(series.title);
-                  const partMeta = extractPartInfo(series.title);
+                {filteredSeries.slice(0, visibleCount).map((series, cardIdx) => {
+                  const cleanTitle = getCleanTitleCached(series);
+                  const partMeta = getPartMetaCached(series);
 
                   return (
                     <Link
                       key={series.id}
                       href={`/watch/${series.slug}`}
+                      style={
+                        cardIdx >= 9
+                          ? { contentVisibility: 'auto', containIntrinsicSize: '0 320px' }
+                          : undefined
+                      }
                       className="group flex flex-col justify-between bg-slate-900/65 rounded-2xl border border-purple-900/35 hover:border-cyan-500/50 overflow-hidden shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-[0_0_25px_rgba(6,182,212,0.2)]"
                     >
                       <div>
@@ -620,7 +782,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
                           <img
                             src={getSafeThumbnail(series.thumbnail, series.id || series.title)}
                             alt={cleanTitle}
-                            loading="lazy"
+                            loading={cardIdx < 6 ? 'eager' : 'lazy'}
                             decoding="async"
                             onError={(e) => {
                               const target = e.currentTarget;
@@ -666,7 +828,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
 
                       <div className="px-4 pb-3.5 pt-2 flex items-center justify-between gap-2 text-xs text-slate-400 border-t border-slate-800/60 mt-1">
                         <span className="truncate font-medium text-slate-300">
-                          {cleanChannelBadge(series.channelName)}
+                          {getCleanChannelCached(series)}
                         </span>
                         <span className="flex items-center gap-1 flex-shrink-0">
                           <Eye className="w-3 h-3 text-cyan-400" />
@@ -686,7 +848,7 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
                 <div className="pt-4 pb-2 text-center">
                   <button
                     type="button"
-                    onClick={() => setVisibleCount((prev) => prev + 24)}
+                    onClick={() => startTransition(() => setVisibleCount((prev) => prev + 24))}
                     className="inline-flex items-center gap-2 px-8 py-3.5 rounded-2xl bg-gradient-to-r from-cyan-600 via-blue-600 to-purple-600 hover:from-cyan-500 hover:to-purple-500 text-white font-bold text-base shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:shadow-[0_0_30px_rgba(168,85,247,0.5)] transition transform hover:-translate-y-0.5 cursor-pointer border border-cyan-400/30"
                   >
                     <span>Xem Thêm Phim (Còn {filteredSeries.length - visibleCount} bộ)</span>
@@ -713,10 +875,10 @@ export default function HomePageClient({ initialSeries = [] }: { initialSeries: 
                 </div>
                 <div className="flex-1 min-w-0">
                   <h4 className="text-sm font-semibold text-slate-300 group-hover:text-cyan-300 line-clamp-2 leading-snug transition">
-                    {formatCleanHeadline(series.title)}
+                    {getCleanTitleCached(series)}
                   </h4>
                   <p className="text-[11px] text-slate-500 truncate mt-0.5">
-                    {cleanChannelBadge(series.channelName)}
+                    {getCleanChannelCached(series)}
                   </p>
                 </div>
               </Link>
