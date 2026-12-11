@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15200404_40014168",
+    "slug": "tan-the-cau-sinh-goi-y-an-giup-toi-lat-nguoc-the-co-full-tron-bo-11-02-4168",
+    "title": "TẬN THẾ CẦU SINH: GỢI Ý ẨN GIÚP TÔI LẬT NGƯỢC THẾ CỜ! (Full Trọn Bộ 11:02:40)",
+    "description": "Trong một thế giới sắp tận thế, thành phố của chúng ta đã biến thành một đống đổ nát. Tài nguyên ngày càng khan hiếm và việc sống sót trở thành mục tiêu duy nhất của con người. Một người phụ nữ mạnh mẽ và thông minh đã quyết định đứng lên để chống lại cuộc khủng hoảng này. Cô ấy đã tìm thấy một bí quyết bí ẩn giúp cô ấy sống sót và thậm chí còn có thể lật ngược thế cờ. Khi nhịp độ của phim tăng cao, người xem sẽ được trải nghiệm một thế giới đầy bất ngờ và nguy hiểm. Cảm xúc của người xem sẽ được đẩy đến giới hạn khi họ chứng kiến sự chiến đấu của nhân vật chính để sống sót và tạo ra một thế giới mới. Với thời lượng 11 giờ 2 phút, phim sẽ đưa người xem vào một thế giới tận thế đầy hấp dẫn và đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/1520040440014168",
+    "coverImage": "/api/thumbnail/1520040440014168",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-11",
+    "episodes": [
+      {
+        "id": "ep-long-15200404_40014168",
+        "seriesId": "series-long-15200404_40014168",
+        "partNumber": 1,
+        "title": "TẬN THẾ CẦU SINH: GỢI Ý ẨN GIÚP TÔI LẬT NGƯỢC THẾ CỜ! (Full Trọn Bộ 11:02:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1520040440014168",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1520040440014168&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:02:40",
+        "thumbnail": "/api/thumbnail/1520040440014168",
+        "viewsCount": 38706,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-15043563_74926118",
     "slug": "s1-9-5-gio-cuon-sach-rach-cua-ong-noi-khong-ngo-la-cong-phap-de-nhat-t-6118",
     "title": "S1 - 9,5 Giờ - Cuốn Sách Rách Của Ông Nội Không Ngờ Là Công Pháp Đệ Nhất Thiên Hạ - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 9:35:44)",
