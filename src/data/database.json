@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23941308_14453300",
+    "slug": "mua-2-nhat-mong-thanh-huyen-tieu-su-muoi-doan-sung-nhat-kiem-pha-cuu-t-3300",
+    "title": "Mùa 2 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai (Full Trọn Bộ 3:18:05)",
+    "description": "Trong thế giới huyền bí, Diệp Linh Lang - một cô gái bình thường - bất ngờ xuyên thời gian vào một thế giới khác, nơi cô trở thành nữ nhân vật chính trong một bộ tiểu thuyết kiếm hiệp. Tuy nhiên, không may mắn đến với cô, khi cô trở thành đối tượng của vạn kiếm xuyên tâm trong truyện. Diệp Linh Lang phải vật lộn để tồn tại trong thế giới này, đồng thời cố gắng tìm ra cách để trở về thế giới thực. Mùa 2 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên là một bộ phim hấp dẫn, với nhịp độ cao trào và những khoảnh khắc cảm xúc sâu sắc. Người xem sẽ được trải nghiệm cuộc phiêu lưu của Diệp Linh Lang, cùng với những tình huống khó khăn và thử thách mà cô phải đối mặt. Với thời lượng 3 giờ 18 phút, bộ phim này chắc chắn sẽ không khiến bạn thất vọng.",
+    "thumbnail": "/api/thumbnail/2394130814453300",
+    "coverImage": "/api/thumbnail/2394130814453300",
+    "channelName": "Bachyendon Blog - Sách truyện online",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-23941308_14453300",
+        "seriesId": "series-long-23941308_14453300",
+        "partNumber": 1,
+        "title": "Mùa 2 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai (Full Trọn Bộ 3:18:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2394130814453300",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2394130814453300&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:18:05",
+        "thumbnail": "/api/thumbnail/2394130814453300",
+        "viewsCount": 2200,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-17309679_38457923",
     "slug": "hon-don-kiem-ton-tap-35-talevique-tiep-tuc-hanh-trinh-tu-luyen-cua-die-7923",
     "title": "HỖN ĐỘN KIẾM TÔN | Tập 35 | TALEVIQUE Tiếp tục hành trình tu luyện của Diệp Lăng. (Full Trọn Bộ 54:29)",
