@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27618468_87525380",
+    "slug": "meomeo-audio-full-vo-cung-cua-ong-trum-follow-kenh-de-khong-bo-lo-bat--5380",
+    "title": "[MEOMEO AUDIO - FULL] Vợ Cưng Của Ông Trùm Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! (Full Trọn Bộ 34:32)",
+    "description": "Trong thành phố phồn hoa, một ông trùm quyền lực đang chi phối mọi mặt của xã hội. Anh ta đã xây dựng một đế chế kinh doanh khổng lồ và được mọi người kính trọng. Tuy nhiên, đằng sau sự quyền lực và giàu có đó, ông trùm có một bí mật lớn. Anh ta đã thuê một người phụ nữ để trở thành vợ cưng của mình, người này không chỉ là một người phụ nữ đẹp mà còn có một tâm hồn mạnh mẽ và độc lập. Nhưng điều gì sẽ xảy ra khi người phụ nữ này bắt đầu khám phá những bí mật của ông trùm? Khi người phụ nữ này bắt đầu khám phá những bí mật của ông trùm, cô đã phải đối mặt với một loạt những thử thách và nguy hiểm. Ông trùm sẽ làm gì khi biết được cô đang tìm hiểu những bí mật của mình? Cô sẽ có thể giữ được sự độc lập của mình hay sẽ trở thành một người phụ nữ phụ thuộc vào ông trùm?",
+    "thumbnail": "/api/thumbnail/2761846887525380",
+    "coverImage": "/api/thumbnail/2761846887525380",
+    "channelName": "MeoMeo thích nghe truyện",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-27618468_87525380",
+        "seriesId": "series-long-27618468_87525380",
+        "partNumber": 1,
+        "title": "[MEOMEO AUDIO - FULL] Vợ Cưng Của Ông Trùm Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! (Full Trọn Bộ 34:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2761846887525380",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2761846887525380&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "34:32",
+        "thumbnail": "/api/thumbnail/2761846887525380",
+        "viewsCount": 251000,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-17433143_93886820",
     "slug": "son-bong-3ce-glazy-phan-3-thu-ky-hua-xin-dung-roi-di-full-tron-bo-2-00-6820",
     "title": "Son Bóng 3CE Glazy Phần 3: Thư Ký Hứa, Xin Đừng Rời Đi! (Full Trọn Bộ 2:00:30)",
