@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-46276511_37524058",
+    "slug": "16-mua-7-nghich-giang-ho-lay-chung-sinh-lam-ban-co-noi-dung-giai-tri-h-4058",
+    "title": "[16+] Mùa 7 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp (Full Trọn Bộ 2:10:36)",
+    "description": "Mùa 7 là một bộ phim xuyên không và hài hước đổi đời, nơi võ sư giẫm lên xương. Bối cảnh của phim diễn ra trong một thế giới huyền bí, nơi võ sư đã chết nhưng vẫn còn tồn tại trong một thế giới khác. Nhân vật chính của phim là một võ sư tài năng, nhưng không may mắn, ông đã chết trong một trận chiến. Tuy nhiên, ông vẫn còn tồn tại trong một thế giới khác, nơi ông được giao nhiệm vụ bảo vệ một người phụ nữ có một sức mạnh đặc biệt. Nhịp độ của phim cao trào khi võ sư phải đối mặt với nhiều thử thách và nguy hiểm để bảo vệ người phụ nữ. Cảm xúc của người xem sẽ được mang lại khi họ chứng kiến sự khát khao sống còn của võ sư và sự hy sinh của ông để bảo vệ người phụ nữ. Trải nghiệm xem bản dài trọn bộ của phim sẽ mang lại cho người xem một cảm giác mãn nhãn và hài hước, với nhiều tình huống hài hước và hành động hấp dẫn.",
+    "thumbnail": "/api/thumbnail/4627651137524058",
+    "coverImage": "/api/thumbnail/4627651137524058",
+    "channelName": "Ken mê phim",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-46276511_37524058",
+        "seriesId": "series-long-46276511_37524058",
+        "partNumber": 1,
+        "title": "[16+] Mùa 7 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp (Full Trọn Bộ 2:10:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4627651137524058",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4627651137524058&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:10:36",
+        "thumbnail": "/api/thumbnail/4627651137524058",
+        "viewsCount": 19042,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-22173668_72460547",
     "slug": "16-mua-1-son-hai-ngu-linh-luc-noi-dung-giai-tri-hu-cau-ho-tro-boi-ai-p-0547",
     "title": "[16+] Mùa 1 | Sơn Hải Ngự Linh Lục (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi) Tại (Full Trọn Bộ 5:06:57)",
