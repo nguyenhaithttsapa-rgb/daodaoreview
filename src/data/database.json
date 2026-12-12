@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17285419_61577087",
+    "slug": "16-mua-47-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-7087",
+    "title": "[16+] MÙA 47 Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:05:36)",
+    "description": "Mùa 47 Vô Linh Chứng Đạo là một bộ phim hoạt hình 3D được thực hiện bởi kênh Ghiền Phim. Bộ phim này diễn ra tại Man Hoang Giới, nơi linh căn là một yếu tố quan trọng để trở thành một tu tiên. Nhân vật chính của bộ phim không được rõ ràng, nhưng rõ ràng là họ không có linh căn và phải đối mặt với nhiều khó khăn để đạt được mục tiêu của mình. Bộ phim mang đến cho người xem một trải nghiệm đầy đủ và hấp dẫn với thời lượng 2 giờ 5 phút. Nhịp độ cao trào của bộ phim tạo nên một cảm giác hồi hộp và thú vị, khiến người xem không thể rời mắt. Dù không có thông tin cụ thể về nhân vật chính, nhưng bộ phim hứa hẹn mang đến một câu chuyện đầy thú vị và hấp dẫn về việc trở thành một tu tiên.",
+    "thumbnail": "/api/thumbnail/1728541961577087",
+    "coverImage": "/api/thumbnail/1728541961577087",
+    "channelName": "Ghiền Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-17285419_61577087",
+        "seriesId": "series-long-17285419_61577087",
+        "partNumber": 1,
+        "title": "[16+] MÙA 47 Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:05:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1728541961577087",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1728541961577087&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:36",
+        "thumbnail": "/api/thumbnail/1728541961577087",
+        "viewsCount": 21279,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-23823437_09272086",
     "slug": "phim-hay-tron-bo-full-p2-xuyen-khong-sap-phai-xuong-nong-thon-co-cuoi--2086",
     "title": "Phim Hay Trọn Bộ Full: P2 Xuyên Không Sắp Phải Xuống Nông Thôn, Cô Cưới Quân Nhân Xuất Ngũ Được Giao 4600 Tệ (Full Trọn Bộ 2:36:35)",
