@@ -108,6 +108,7 @@ function cleanAffiliateSpam(str) {
     .replace(/Cây lau nhà tự vắt 2 ngăn/gi, ' ')
     .replace(/Kệ Để Đồ Nhà Bếp\s*/gi, '')
     .replace(/^.*?Xem Full Tại Đây\s*:\s*/gi, '')
+    .replace(/^\[?\s*TRỌN BỘ PHIM FULL HD THUYẾT MINH\s*\]?\s*Phim hay mỗi ngày cho mọi nhà\s*(?:XEM TẠI\s*:?)?\s*/gi, '')
     .replace(/Quý vị đi ngang cho em xin 1 lượt click Shopee.*?(?=\||\(Full|$)/gi, ' ')
     .replace(/Ủng hộ\s*\d*\s*lượt click Shopee.*?(?=\||\(Full|$)/gi, ' ')
     .replace(/\s+/g, ' ')
@@ -154,6 +155,7 @@ function isMusicOrTrash(text) {
     'chùa ba vàng', 'thuyết pháp', 'giảng pháp', 'kinh phật', 'đạo phật', 'niết bàn',
     'pháp thoại', 'vấn đáp phật pháp', 'lược giảng về pháp', 'chủ giảng tt.',
     'bích tọa đàm', 'diệu âm diệu ngộ', 'thích nhật từ', 'thích đạo thịnh', 'chùa khai nguyên', 'chùa giác ngộ',
+    'thời khoá', 'thời khóa', 'đạo tràng tu', 'tu tập an lạc', 'lạy phật sám hối', 'lễ phật sám hối', 'trì chú lăng nghiêm',
     'sunday service', 'sunday churc', 'cop mckeown', 'temple asokwa', 'children dedication', 'greater works crusade',
     'by my spirit', 'area zonal monthly prayers', 'worship with us',
     'bản tin tối', 'bản tin sáng', 'bản tin trưa', 'số xá', 'đảng viên và nhân dân', 'phát sóng trực tiếp (',
@@ -201,6 +203,37 @@ function slugify(text) {
     .replace(/[đĐ]/g, 'd')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
+}
+
+function buildCanonicalDedupSignature(title) {
+  const raw = String(title || '').normalize('NFKC');
+  let partKey = 'default';
+  if (/tập\s*cuối|tap\s*cuoi/i.test(raw)) {
+    partKey = 'tap:cuoi';
+  } else {
+    const pm = raw.toLowerCase().match(/\b(mùa|mua|phần|phan|tập|tap|season|part|p)\s*\.?\s*(\d+(?:\.\d+)?(?:\s*[-+–]\s*\d+)*)/i);
+    if (pm) {
+      const kind = pm[1].replace('mua', 'mùa').replace('phan', 'phần').replace('tap', 'tập').replace(/^p$/, 'phần');
+      partKey = `${kind}:${pm[2].replace(/\s+/g, '')}`;
+    } else if (/full\s*trọn\s*bộ|trọn\s*bộ/i.test(raw)) {
+      partKey = 'full';
+    }
+  }
+  const words = raw
+    .replace(/\s*\(Full Trọn Bộ[^)]*\)\s*$/i, ' ')
+    .replace(/\s*\(Nội dung giải trí[^)]*\)\s*/gi, ' ')
+    .replace(/\|[^|]*$/g, ' ')
+    .replace(/\b(?:mùa|mua|phần|phan|tập|tap|season|part)\s*\d+(?:\.\d+)?(?:\s*[-+–]\s*\d+)*/gi, ' ')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[đĐ]/g, 'd')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter((w) => w.length >= 2 && !/^(?:phim|hay|tron|bo|full|thuyet|minh|review|tom|tat|moi|nhat|hoat|hinh|3d|hd|cho|nha|xem|tai|ngay|ngan|drama|ai)$/.test(w));
+  const sig = words.join(' ').slice(0, 48).trim();
+  if (sig.length < 24 || words.length < 5) return null;
+  return `${partKey}::${sig}`;
 }
 
 function fetchBuffer(url) {
@@ -972,6 +1005,36 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
         updatedExistingSeries++;
         stats.existingSeriesLinked++;
         log(`🔗 [GHÉP TẬP MỚI VÀO BỘ ĐÃ CÓ]: Đã thêm Tập ${mergedEps.length} vào bộ "${matchHint}" (${matchedExistingSeriesList.length} mục liên kết)!`);
+      }
+
+      // Chống tạo URL trùng lặp (SEO Anti-Cannibalization): nếu đã có đúng trang cùng Tên Phim + Cùng Phần/Mùa thì gộp làm Server dự phòng trong trang đó!
+      const dedupSig = buildCanonicalDedupSignature(cleanTitle);
+      if (dedupSig) {
+        const exactCanonical = [...newIngested, ...currentDb].find(
+          (s) => buildCanonicalDedupSignature(s.title) === dedupSig
+        );
+        if (exactCanonical) {
+          const hasUrl = (exactCanonical.episodes || []).some(
+            (e) => (e.originalUrl || '').trim() === newEpisodeObj.originalUrl
+          );
+          if (!hasUrl) {
+            exactCanonical.episodes = [
+              ...(exactCanonical.episodes || []),
+              {
+                ...newEpisodeObj,
+                seriesId: exactCanonical.id,
+                partNumber: (exactCanonical.episodes?.length || 0) + 1,
+              },
+            ];
+            exactCanonical.totalEpisodes = exactCanonical.episodes.length;
+            exactCanonical.updatedAt = todayStr;
+            updatedExistingSeries++;
+            stats.existingSeriesLinked++;
+          }
+          existingVids.add(vid);
+          log(`♻️ [CHỐNG TRÙNG URL SEO]: Đã gộp bản re-up ${vid} vào URL chính "${exactCanonical.slug}" (không sinh trang trùng lặp)!`);
+          continue;
+        }
       }
 
       const enrichedSummary = await generateRichSummaryForCrawler({

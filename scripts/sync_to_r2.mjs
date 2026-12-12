@@ -7,6 +7,7 @@ const BUCKET_NAME = process.env.CLOUDFLARE_R2_BUCKET || 'daodaoreview';
 const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
 
 const DB_PATH = path.resolve('src/data/database.json');
+const REDIRECTS_PATH = path.resolve('src/data/slug_redirects.json');
 const THUMB_DIR = path.resolve('public/thumbnails');
 const MANIFEST_PATH = path.resolve('src/data/r2_sync_manifest.json');
 
@@ -160,6 +161,9 @@ async function main() {
 
   console.log('📦 Reading database.json...');
   const rawDb = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
+  const slugRedirectMap = fs.existsSync(REDIRECTS_PATH)
+    ? JSON.parse(fs.readFileSync(REDIRECTS_PATH, 'utf8'))
+    : {};
 
   // Bảo toàn 2 chiều: Tự động hợp nhất các bộ phim được thêm trực tiếp từ trang quản trị web (daodaoreview.com/admin) trên R2 về database.json cục bộ
   try {
@@ -179,6 +183,7 @@ async function main() {
             rs.id &&
             !localIds.has(rs.id) &&
             !localSlugs.has(rs.slug) &&
+            !slugRedirectMap[rs.slug] &&
             (String(rs.id).startsWith('series-2am-') || /^series-\d+/.test(String(rs.id)))
         );
 
@@ -322,11 +327,13 @@ function buildVideoSitemapXml(seriesList) {
     .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
   const sitemapStr = JSON.stringify(sitemapList);
   const videoSitemapStr = buildVideoSitemapXml(allSeries);
+  const redirectsStr = JSON.stringify(slugRedirectMap);
 
   const metaPayloads = [
     { key: 'data/home-ssr.json', body: homeSsrStr, hash: hashString(homeSsrStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/series-compact.json', body: compactStr, hash: hashString(compactStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/sitemap-slugs.json', body: sitemapStr, hash: hashString(sitemapStr), contentType: 'application/json; charset=utf-8' },
+    { key: 'data/slug-redirects.json', body: redirectsStr, hash: hashString(redirectsStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/video-sitemap.xml', body: videoSitemapStr, hash: hashString(videoSitemapStr), contentType: 'application/xml; charset=utf-8' },
   ];
 

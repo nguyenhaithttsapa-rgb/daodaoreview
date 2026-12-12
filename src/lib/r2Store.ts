@@ -4,8 +4,10 @@ import { getAllSeries, getCompactSeriesJson, getFullSeriesJson, getSeriesBySlug 
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { SeoArticle, Series } from '@/types/video';
 import bundledSeoArticles from '@/data/seo_articles.json';
+import bundledSlugRedirects from '@/data/slug_redirects.json';
 
 const LOCAL_SEO_ARTICLES = bundledSeoArticles as Record<string, SeoArticle>;
+const LOCAL_SLUG_REDIRECTS = bundledSlugRedirects as Record<string, string>;
 
 export interface HomeSsrPayload {
   initialSeries: Series[];
@@ -194,6 +196,9 @@ function buildSmartRelatedSeries(
 }
 
 export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSeriesPayload | null> => {
+  if (LOCAL_SLUG_REDIRECTS[slug] && LOCAL_SLUG_REDIRECTS[slug] !== slug) {
+    return null;
+  }
   const { R2_BUCKET } = getCloudflareEnv();
 
   if (R2_BUCKET) {
@@ -328,7 +333,16 @@ function extractSlugStoryTokens(rawSlug: string): { cleanSlug: string; baseNoId:
 export const findFuzzySlugRecoveryAsync = cache(
   async (missingSlug: string): Promise<{ redirectSlug: string | null }> => {
     try {
+      // 0. Kiểm tra bảng ánh xạ hợp nhất URL trùng lặp chuẩn SEO (O(1) deterministic 308)
+      const directMapped = LOCAL_SLUG_REDIRECTS[missingSlug];
+      if (directMapped && directMapped !== missingSlug) {
+        return { redirectSlug: directMapped };
+      }
+
       const target = extractSlugStoryTokens(missingSlug);
+      if (target.cleanSlug && LOCAL_SLUG_REDIRECTS[target.cleanSlug] && LOCAL_SLUG_REDIRECTS[target.cleanSlug] !== missingSlug) {
+        return { redirectSlug: LOCAL_SLUG_REDIRECTS[target.cleanSlug] };
+      }
       if (!target.cleanSlug || target.cleanSlug.length < 6) {
         return { redirectSlug: null };
       }
