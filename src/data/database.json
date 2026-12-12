@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15144985_13936349",
+    "slug": "thanh-le-tinh-tam-cd-xa-que-me-vo-nhiem-hai-giap-gia-dinh-cong-giao-xa-6349",
+    "title": "Thánh Lễ Tĩnh Tâm CĐ xa quê Mẹ Vô Nhiễm Hai Giáp - Gia Đình Công Giáo xa quê Hà Nội Chúa Nhật III, Mùa Vọng (Full Trọn Bộ 50:00)",
+    "description": "Trong Thánh Lễ Tĩnh Tâm CĐ xa quê Mẹ Vô Nhiễm Hai Giáp - Gia Đình Công Giáo xa quê Hà Nội Chúa Nhật III, Mùa Vọng, chúng ta được chứng kiến cuộc sống của một gia đình Công giáo xa quê Hà Nội. Họ đang chuẩn bị cho Thánh Lễ Tĩnh Tâm và chuẩn bị cho mùa Vọng. Trong bối cảnh này, chúng ta thấy được sự quan tâm và chăm sóc của các thành viên trong gia đình đối với nhau và với cộng đồng. Thánh Lễ Tĩnh Tâm CĐ xa quê Mẹ Vô Nhiễm Hai Giáp mang đến cho người xem một cảm xúc sâu sắc và trang nghiêm. Qua trải nghiệm xem bản dài trọn bộ, chúng ta sẽ được thấy được những khoảnh khắc đáng nhớ và ý nghĩa của Thánh Lễ Tĩnh Tâm. Qua đó, chúng ta sẽ hiểu thêm về giá trị của sự tin tưởng và sự gắn kết trong gia đình và cộng đồng.",
+    "thumbnail": "/api/thumbnail/1514498513936349",
+    "coverImage": "/api/thumbnail/1514498513936349",
+    "channelName": "Nhà thờ giáo xứ Hai Giáp - Cộng Đoàn Xa Quê",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-15144985_13936349",
+        "seriesId": "series-long-15144985_13936349",
+        "partNumber": 1,
+        "title": "Thánh Lễ Tĩnh Tâm CĐ xa quê Mẹ Vô Nhiễm Hai Giáp - Gia Đình Công Giáo xa quê Hà Nội Chúa Nhật III, Mùa Vọng (Full Trọn Bộ 50:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1514498513936349",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1514498513936349&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "50:00",
+        "thumbnail": "/api/thumbnail/1514498513936349",
+        "viewsCount": 37433,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-17267414_78559976",
     "slug": "phim-hay-tron-bo-vo-y-thanh-hau-phim-thuyet-minh-moi-nhat-phim-ai-vita-9976",
     "title": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI | Vitamin Sách 1988 (Full Trọn Bộ 2:11:45)",
