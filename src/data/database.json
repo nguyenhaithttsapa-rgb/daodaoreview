@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-91722588_4813471",
+    "slug": "xem-tiep-tap-2-nhe-ca-nha-dam-ngu-lua-thoang-mat-san-hang-review-phim--3471",
+    "title": "Xem tiếp tập 2 nhé cả nhà: Đầm ngủ lụa thoáng mát sẵn hàng Review phim: Xuyên Không Đến Thế Giới Yêu Ma Thức (Full Trọn Bộ 11:42:08)",
+    "description": "Trong thế giới hiện đại, cuộc sống của con người đã trở nên khá trơn tru và thiếu đi sự hứng thú. Tuy nhiên, với sự xuất hiện của một chiếc giường lụa thoáng mát sẵn hàng, mọi thứ đã bắt đầu thay đổi. Người xem sẽ được đưa đến thế giới yêu ma thức, nơi mà những bí ẩn và kỳ lạ chờ đợi ở mọi góc phố. Khi bước vào thế giới này, người xem sẽ được trải nghiệm những cảm xúc mới mẻ và thú vị. Từ những cảnh quay sinh động đến những nhân vật đầy tính cách, tất cả đều góp phần tạo nên một bộ phim đầy hấp dẫn. Với thời lượng dài 11 giờ 42 phút, người xem sẽ được khám phá từng chi tiết và bí mật của thế giới yêu ma thức.",
+    "thumbnail": "/api/thumbnail/917225884813471",
+    "coverImage": "/api/thumbnail/917225884813471",
+    "channelName": "Xuyên Không Hệ Thống Review #187",
+    "genres": [
+      "Xuyên Không",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-91722588_4813471",
+        "seriesId": "series-long-91722588_4813471",
+        "partNumber": 1,
+        "title": "Xem tiếp tập 2 nhé cả nhà: Đầm ngủ lụa thoáng mát sẵn hàng Review phim: Xuyên Không Đến Thế Giới Yêu Ma Thức (Full Trọn Bộ 11:42:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=917225884813471",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D917225884813471&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:42:08",
+        "thumbnail": "/api/thumbnail/917225884813471",
+        "viewsCount": 19964,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-14882803_89497841",
     "slug": "ca-tran-cuoi-ha-nhan-la-ke-dien-ai-ngo-han-mang-kiem-thien-ha-de-nhat--7841",
     "title": "Cả Trấn Cười Hạ Nhân Là Kẻ Điên, Ai Ngờ Hắn Mang Kiếm Thiên Hạ Đệ Nhất! Full video ở cmt | Sát Vách Lão Vương (Full Trọn Bộ 30:30)",
