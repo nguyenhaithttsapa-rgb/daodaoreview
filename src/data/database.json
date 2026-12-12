@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17433143_93886820",
+    "slug": "son-bong-3ce-glazy-phan-3-thu-ky-hua-xin-dung-roi-di-full-tron-bo-2-00-6820",
+    "title": "Son Bóng 3CE Glazy Phần 3: Thư Ký Hứa, Xin Đừng Rời Đi! (Full Trọn Bộ 2:00:30)",
+    "description": "Hứa Niệm, thư ký trưởng của tập đoàn Phó Thị, đã vô tình đi nhầm vào phòng tổng tài Phó Nghiễn sau một đêm làm việc căng thẳng. Tại đây, cô đã vô tình chứng kiến cuộc gặp gỡ bí mật giữa Phó Nghiễn và người phụ nữ khác. Điều này đã khiến Hứa Niệm cảm thấy bối rối và bất an, đồng thời tạo ra một xung đột nội tâm trong cô. Khi Hứa Niệm cố gắng tìm kiếm sự thật về cuộc gặp gỡ bí mật, cô đã phải đối mặt với nhiều thử thách và khó khăn. Cô đã phải sử dụng tất cả kỹ năng và kinh nghiệm của mình để giải quyết tình huống và bảo vệ danh dự của mình. Với nhịp độ cao trào và những tình huống bất ngờ, phim Son Bóng 3CE Glazy Phần 3: Thư Ký Hứa, Xin Đừng Rời Đi! đã mang lại cho người xem một trải nghiệm đầy bất ngờ và thú vị.",
+    "thumbnail": "/api/thumbnail/1743314393886820",
+    "coverImage": "/api/thumbnail/1743314393886820",
+    "channelName": "THỎ PHIM",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-17433143_93886820",
+        "seriesId": "series-long-17433143_93886820",
+        "partNumber": 1,
+        "title": "Son Bóng 3CE Glazy Phần 3: Thư Ký Hứa, Xin Đừng Rời Đi! (Full Trọn Bộ 2:00:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1743314393886820",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1743314393886820&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:00:30",
+        "thumbnail": "/api/thumbnail/1743314393886820",
+        "viewsCount": 55896,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-99301913_0020312",
     "slug": "full-tron-bo-toan-dan-xuyen-khong-ra-bien-lam-bac-ky-khe-uoc-rua-khong-0312",
     "title": "FULL TRỌN BỘ Toàn Dân Xuyên Không Ra Biển, Lâm Bắc Ký Khế Ước Rùa Khổng Lồ, Thức Tỉnh Hệ Thống Ngự Thú Bá Đạo (Full Trọn Bộ 2:15:41)",
