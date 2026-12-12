@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-19388933_10847629",
+    "slug": "xem-tiep-tai-p15-tap-4-nhat-kiem-truong-sinh-tu-ten-tap-dich-khong-lin-7629",
+    "title": "Xem Tiếp tại P15 -Tập 4 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch (Full Trọn Bộ 42:22)",
+    "description": "Trong thế giới huyền huyễn này, có một người tên Nhậm Khải, một nhân vật mạnh mẽ và kiên cường. Anh ta đã sống qua nhiều cuộc chiến tranh và đã chứng kiến nhiều sự kiện quan trọng. Tuy nhiên, cuộc sống của Nhậm Khải đã thay đổi hoàn toàn khi anh ta gặp một người phụ nữ bí ẩn, người đã mang lại cho anh ta một khả năng mới mẻ và mạnh mẽ. Nhưng sự xuất hiện của người phụ nữ này cũng đã khiến cho cuộc sống của Nhậm Khải trở nên phức tạp hơn, khi anh ta phải đối mặt với những kẻ thù mới và những thử thách mới. Cuộc chiến của Nhậm Khải đã trở nên gay gắt hơn khi anh ta phải đối mặt với những kẻ thù mạnh mẽ và khôn ngoan. Anh ta đã phải sử dụng tất cả khả năng và kỹ năng của mình để chiến thắng. Quá trình chiến đấu của anh ta đã trở nên hấp dẫn và đầy kịch tính, khi anh ta phải đối mặt với những thử thách mới và những kẻ thù mới.",
+    "thumbnail": "/api/thumbnail/1938893310847629",
+    "coverImage": "/api/thumbnail/1938893310847629",
+    "channelName": "Tu Tiên Truyện",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-19388933_10847629",
+        "seriesId": "series-long-19388933_10847629",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P15 -Tập 4 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch (Full Trọn Bộ 42:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1938893310847629",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1938893310847629&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "42:22",
+        "thumbnail": "/api/thumbnail/1938893310847629",
+        "viewsCount": 29955,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-17922365_78469584",
+        "seriesId": "series-long-19388933_10847629",
+        "partNumber": 2,
+        "title": "Xem Tiếp tại P15 -Tập 4 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch | Phim Hot 24h (Full Trọn Bộ 42:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1792236578469584",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1792236578469584&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "42:22",
+        "thumbnail": "/api/thumbnail/1792236578469584",
+        "viewsCount": 24346,
+        "publishedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-17885724_32232231",
     "slug": "xuyen-ve-nam-1974-vua-hong-dua-vua-doi-bau-vat-ai-ngo-ca-nha-deu-nghe--2231",
     "title": "Xuyên về năm 1974 vừa hóng dưa vừa đổi báu vật Ai ngờ cả nhà đều nghe lén được tiếng lòng của cô![FULL] . (Full Trọn Bộ 2:04:50)",
@@ -80313,14 +80364,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-12",
     "episodes": [
+      {
+        "id": "ep-long-19388933_10847629",
+        "seriesId": "series-long-17922365_78469584",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P15 -Tập 4 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch (Full Trọn Bộ 42:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1938893310847629",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1938893310847629&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "42:22",
+        "thumbnail": "/api/thumbnail/1938893310847629",
+        "viewsCount": 29955,
+        "publishedAt": "2026-12-12"
+      },
       {
         "id": "ep-long-17922365_78469584",
         "seriesId": "series-long-17922365_78469584",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Xem Tiếp tại P15 -Tập 4 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch | Phim Hot 24h (Full Trọn Bộ 42:22)",
         "originalUrl": "https://www.facebook.com/watch/?v=1792236578469584",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1792236578469584&show_text=0&autoplay=0",
