@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12896465_65834411",
+    "slug": "review-phim-tron-bo-full-phim-thai-tu-nam-trieu-ngan-nam-truoc-xuyen-k-4411",
+    "title": "Review phim trọn bộ (full phim) Thái tử Nam triều ngàn năm trước xuyên không trở thành thiếu gia thật sự 6 tuổi!! (Full Trọn Bộ 1:59:33)",
+    "description": "Trong thời kỳ Nam triều ngàn năm trước, Thái tử bị một bí ẩn kỳ lạ ảnh hưởng, khiến anh bị bắn xuyên không thời gian trở về với hiện tại. Bizarre và không thể tin được, Thái tử hiện đại hóa đã trở thành một đứa trẻ 6 tuổi, được nuôi dưỡng bởi một gia đình giàu có và được gọi là \"Thiếu gia\". Anh phải đối mặt với cuộc sống mới mẻ và thú vị này, nhưng cũng phải đối mặt với xung đột giữa bản ngã cũ và bản ngã mới. Khi xem trọn bộ phim này, bạn sẽ được trải nghiệm một cuộc phiêu lưu đầy bất ngờ và thú vị. Thái tử Nam triều đã phải thích nghi với cuộc sống mới và học cách yêu thương và được yêu thương. Cảm xúc của bạn sẽ được châm ngòi bởi những khoảnh khắc hài hước và cảm động. Với thời lượng 1 giờ 59 phút, bạn sẽ được tham gia vào một hành trình đầy thú vị và bất ngờ, giúp bạn hiểu rõ hơn về Thái tử Nam triều và cuộc phiêu lưu của anh.",
+    "thumbnail": "/api/thumbnail/1289646565834411",
+    "coverImage": "/api/thumbnail/1289646565834411",
+    "channelName": "Review Phim Full bộ",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-12896465_65834411",
+        "seriesId": "series-long-12896465_65834411",
+        "partNumber": 1,
+        "title": "Review phim trọn bộ (full phim) Thái tử Nam triều ngàn năm trước xuyên không trở thành thiếu gia thật sự 6 tuổi!! (Full Trọn Bộ 1:59:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1289646565834411",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1289646565834411&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:59:33",
+        "thumbnail": "/api/thumbnail/1289646565834411",
+        "viewsCount": 44847,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-28541017_51886145_5",
     "slug": "mua-1-ai-noi-cong-tu-an-choi-thi-khong-the-lam-trang-nguyen-full-tron--1455",
     "title": "-Mùa 1: AI NÓI CÔNG TỬ ĂN CHƠI THÌ KHÔNG THỂ LÀM TRẠNG NGUYÊN? (Full Trọn Bộ 10:30:15)",
