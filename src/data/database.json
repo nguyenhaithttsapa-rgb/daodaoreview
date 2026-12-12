@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29697816_83399650",
+    "slug": "xuyen-thanh-hoang-tu-phe-vat-phan-dien-ta-co-he-thong-cong-luoc-nu-nha-9650",
+    "title": "Xuyên Thành Hoàng Tử Phế Vật Phản Diện, Ta Có Hệ Thống Công Lược Nữ Nhân Khí Vận Chi Tử (Phần 5) | Lục Tử Huyên. (Full Trọn Bộ 2:14:59)",
+    "description": "Xuyên Thành Hoàng Tử Phế Vật Phản Diện, Ta Có Hệ Thống Công Lược Nữ Nhân Khí Vận Chi Tử (Phần 5) là một phần của bộ phim huyền huyễn với nội dung hấp dẫn. Trong thế giới này, người dân đang sống trong sự quản lý của một hệ thống công lược nữ nhân khí vận chi tử. Nhân vật chính, một người đàn ông, đã trở thành một \"phế vật\" sau khi bị đẩy khỏi vị trí cao cấp. Anh ta đã tìm thấy một hệ thống công lược nữ nhân khí vận chi tử và quyết định sử dụng nó để trở thành một \"thanh niên hoàng gia\". Dưới sự dẫn dắt của hệ thống công lược, nhân vật chính đã thực hiện một loạt các động tác khéo léo và có kế hoạch để trở thành một người đàn ông quyền lực. Cốt truyện chính xoay quanh cuộc đấu tranh của nhân vật chính để trở thành một người đàn ông quyền lực và vượt qua các thử thách trong hệ thống công lược nữ nhân khí vận chi tử.",
+    "thumbnail": "/api/thumbnail/2969781683399650",
+    "coverImage": "/api/thumbnail/2969781683399650",
+    "channelName": "Donghua 3D Đấu Phá Kịch Tính #188.4",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-29697816_83399650",
+        "seriesId": "series-long-29697816_83399650",
+        "partNumber": 1,
+        "title": "Xuyên Thành Hoàng Tử Phế Vật Phản Diện, Ta Có Hệ Thống Công Lược Nữ Nhân Khí Vận Chi Tử (Phần 5) | Lục Tử Huyên. (Full Trọn Bộ 2:14:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2969781683399650",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2969781683399650&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:14:59",
+        "thumbnail": "/api/thumbnail/2969781683399650",
+        "viewsCount": 56008,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-16693975_11481019",
     "slug": "tang-thien-canh-van-co-de-nhat-phe-tai-mua-2-full-tron-bo-6-46-36-1019",
     "title": "- Táng Thiên Cảnh - Vạn cổ đệ nhất phế tài ( mùa 2 ). (Full Trọn Bộ 6:46:36)",
@@ -27771,7 +27808,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-11006638_59551859",
@@ -176269,7 +176306,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-15483840_13970502",
@@ -198739,7 +198776,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-15483840_13970502",
