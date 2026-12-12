@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16693975_11481019",
+    "slug": "tang-thien-canh-van-co-de-nhat-phe-tai-mua-2-full-tron-bo-6-46-36-1019",
+    "title": "- Táng Thiên Cảnh - Vạn cổ đệ nhất phế tài ( mùa 2 ). (Full Trọn Bộ 6:46:36)",
+    "description": "Trong thế giới huyền huyễn của Táng Thiên Cảnh - Vạn cổ đệ nhất phế tài, chúng ta được theo dõi cuộc phiêu lưu của một người đàn ông trẻ tuổi có một khả năng đặc biệt. Anh ta có thể hồi sinh trong một thế giới khác, nơi anh ta gặp gỡ một người phụ nữ mạnh mẽ và có sức hút. Câu chuyện bắt đầu khi anh ta được đưa đến một thế giới mới, nơi anh ta phải đối mặt với những thử thách và nguy hiểm không ngừng. Nhịp độ cao trào của bộ phim này đến từ việc anh ta phải đối mặt với những kẻ thù mạnh mẽ và phải tìm cách vượt qua những thử thách khó khăn để bảo vệ người phụ nữ mà anh ta yêu mến. Bộ phim mang lại cho người xem một cảm giác hồi hộp và hồi hộp không ngừng, với những cảnh chiến đấu và những cảnh tình cảm đầy cảm động. Với thời lượng 6 giờ 46 phút, bạn sẽ được theo dõi một câu chuyện đầy hấp dẫn và đầy cảm xúc.",
+    "thumbnail": "/api/thumbnail/1669397511481019",
+    "coverImage": "/api/thumbnail/1669397511481019",
+    "channelName": "Gác Review 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-16693975_11481019",
+        "seriesId": "series-long-16693975_11481019",
+        "partNumber": 1,
+        "title": "- Táng Thiên Cảnh - Vạn cổ đệ nhất phế tài ( mùa 2 ). (Full Trọn Bộ 6:46:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1669397511481019",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1669397511481019&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:46:36",
+        "thumbnail": "/api/thumbnail/1669397511481019",
+        "viewsCount": 37626,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-23681198_17279038",
     "slug": "phan-6-xuyen-thanh-tap-dich-dau-bep-ta-tro-thanh-de-nhat-vo-phu-full-t-9038",
     "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. (Full Trọn Bộ 2:04:43)",
