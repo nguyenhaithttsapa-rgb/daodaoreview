@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21368173_26975207",
+    "slug": "tap-2-phim-hay-tron-bo-chan-long-thuc-tinh-s1-phim-thuyet-minh-moi-nha-5207",
+    "title": "Tập 2: Phim hay trọn bộ Chân long thức tỉnh S1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Hoàng Tử (Full Trọn Bộ 30:01)",
+    "description": "Trong thế giới xuyên không đầy nguy hiểm, Thành Hoàng Tử Phế Vật đã từng là một người mạnh mẽ, nhưng sau khi bị đánh bại, anh đã trở thành một người yếu đuối. Tuy nhiên, một ngày nọ, anh đã gặp được một chân long thức tỉnh, một sinh vật có sức mạnh phi thường. Chân long này đã giúp Thành Hoàng Tử Phế Vật tăng cường sức mạnh và trở thành một người mạnh mẽ hơn bao giờ hết. Nhưng điều này không đơn giản, vì đã có nhiều người khác cũng muốn sở hữu sức mạnh của chân long. Cốt truyện của tập này là một sự hỗn độn đầy bất ngờ, với nhiều cảnh chiến đấu và tình tiết bất ngờ. Mỗi bước đi của Thành Hoàng Tử Phế Vật đều mang lại một cảm giác kinh hoàng và bất ngờ. Người xem sẽ được trải nghiệm một thế giới đầy nguy hiểm và bất ngờ, với nhiều tình tiết bất ngờ và cảnh chiến đấu đầy hấp dẫn.",
+    "thumbnail": "/api/thumbnail/2136817326975207",
+    "coverImage": "/api/thumbnail/2136817326975207",
+    "channelName": "Phượng Hoàng Độc Bộ Kịch Bản Đỉnh #209",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-21368173_26975207",
+        "seriesId": "series-long-21368173_26975207",
+        "partNumber": 1,
+        "title": "Tập 2: Phim hay trọn bộ Chân long thức tỉnh S1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Hoàng Tử (Full Trọn Bộ 30:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2136817326975207",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2136817326975207&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "30:01",
+        "thumbnail": "/api/thumbnail/2136817326975207",
+        "viewsCount": 2300,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-20251055_17870950",
     "slug": "khanh-nhat-thay-lan-thu-80-sang-20-11-quy-mao-kinh-dang-thay-full-tron-0950",
     "title": "Khánh Nhật Thầy Lần Thứ 80 (Sáng - 20/11/Quý Mão) Kính dâng Thầy. (Full Trọn Bộ 31:22)",
