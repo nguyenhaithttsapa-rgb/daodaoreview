@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16661255_98544989",
+    "slug": "phan-2-bi-che-he-bong-toi-phe-vat-ta-dung-he-thong-sat-luc-tro-thanh-a-4989",
+    "title": "PHẦN 2 | BỊ CHÊ HỆ BÓNG TỐI PHẾ VẬT, TA DÙNG HỆ THỐNG SÁT LỤC TRỞ THÀNH ÁM ẢNH QUÂN VƯƠNG! (Full Trọn Bộ 2:20:34)",
+    "description": "Trong một thế giới nơi mà hệ bóng tối được xem là phế vật và những người sở hữu nó bị mọi người khinh thường, có một nhân vật chính đặc biệt. Anh ta có khả năng thức tỉnh hệ bóng tối, nhưng điều này lại khiến anh ta trở thành mục tiêu của sự chỉ trích và chế giễu. Dù vậy, anh ta vẫn quyết định sử dụng hệ thống sát lực để trở thành một hình ảnh quân vương, một biểu tượng của sức mạnh và quyền lực. Khi xem bộ phim này, bạn sẽ được trải nghiệm một cuộc phiêu lưu đầy thú vị và hài hước. Nhịp độ cao trào của bộ phim sẽ khiến bạn không thể dừng lại, và cảm xúc mang lại cho bạn sẽ là một trải nghiệm tuyệt vời. Với thời lượng 2 giờ 20 phút, bạn sẽ được tận hưởng một thế giới đầy màu sắc và sự thú vị. Hãy xem bộ phim này để biết thêm về cuộc phiêu lưu của nhân vật chính và cách anh ta trở thành một hình ảnh quân vương.",
+    "thumbnail": "/api/thumbnail/1666125598544989",
+    "coverImage": "/api/thumbnail/1666125598544989",
+    "channelName": "Review Phim Hay Mỗi Ngày",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-16661255_98544989",
+        "seriesId": "series-long-16661255_98544989",
+        "partNumber": 1,
+        "title": "PHẦN 2 | BỊ CHÊ HỆ BÓNG TỐI PHẾ VẬT, TA DÙNG HỆ THỐNG SÁT LỤC TRỞ THÀNH ÁM ẢNH QUÂN VƯƠNG! (Full Trọn Bộ 2:20:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1666125598544989",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1666125598544989&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:20:34",
+        "thumbnail": "/api/thumbnail/1666125598544989",
+        "viewsCount": 30618,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-44913537_11130720",
     "slug": "phan-6-xuyen-thanh-tap-dich-dau-bep-ta-tro-thanh-de-nhat-vo-phu-full-t-0720",
     "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. (Full Trọn Bộ 2:04:43)",
@@ -28142,7 +28179,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-19334258_20956588",
@@ -72211,7 +72248,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-11340347_49597429",
