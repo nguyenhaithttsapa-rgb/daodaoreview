@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20155546_05844108",
+    "slug": "review-phim-hong-nhan-doat-menh-tron-bo-ngay-ta-bi-bo-roi-noi-dau-duon-4108",
+    "title": "REVIEW PHIM : HỒNG NHAN ĐOẠT MỆNH.TRỌN BỘ Ngày ta bị bỏ rơi nơi đầu đường xó chợ, không ai ngờ rằng... (Full Trọn Bộ 1:35:48)",
+    "description": "Hồng Nhan Đạo Mệnh.Trọn Bộ kể câu chuyện về một người trẻ được bỏ rơi nơi đầu đường xó chợ, nhưng không ai ngờ rằng họ sẽ có một ngày ngồi trên cao, mỉm cười nhìn kẻ từng ruồng bỏ quỳ dưới chân mình. Bối cảnh phim được xây dựng trong một thế giới huyền bí, nơi mà người trẻ này phải đối mặt với nhiều thử thách và nguy hiểm. Cốt truyện của phim dần mở ra, mang lại cho người xem một trải nghiệm đầy cảm xúc. Nhịp độ cao trào của phim tạo ra một không khí đầy bất ngờ và hấp dẫn, khiến người xem không thể rời mắt. Với thời lượng 1 giờ 35 phút, Hồng Nhan Đạo Mệnh.Trọn Bộ mang lại cho người xem một trải nghiệm xem phim đầy thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/2015554605844108",
+    "coverImage": "/api/thumbnail/2015554605844108",
+    "channelName": "AĐG TV2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-20155546_05844108",
+        "seriesId": "series-long-20155546_05844108",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : HỒNG NHAN ĐOẠT MỆNH.TRỌN BỘ Ngày ta bị bỏ rơi nơi đầu đường xó chợ, không ai ngờ rằng... (Full Trọn Bộ 1:35:48)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2015554605844108",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2015554605844108&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:35:48",
+        "thumbnail": "/api/thumbnail/2015554605844108",
+        "viewsCount": 523000,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-15000898_17867928",
     "slug": "full-tron-bo-doi-mat-thau-tuong-lai-phim-top-trending-phim-top-trendin-7928",
     "title": "[Full trọn bộ] Đôi Mắt Thấu Tương Lai - Phim top trending | Phim Top Trending (Full Trọn Bộ 2:02:27)",
@@ -149490,7 +149527,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-02",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-25625280_85708980_2",
