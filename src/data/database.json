@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15000898_17867928",
+    "slug": "full-tron-bo-doi-mat-thau-tuong-lai-phim-top-trending-phim-top-trendin-7928",
+    "title": "[Full trọn bộ] Đôi Mắt Thấu Tương Lai - Phim top trending | Phim Top Trending (Full Trọn Bộ 2:02:27)",
+    "description": "Đôi mắt thấu tương lai là một bộ phim xuyên không đầy hấp dẫn, xoay quanh cuộc sống của một người phụ nữ có khả năng nhìn thấy tương lai. Cô là một chuyên gia tâm lý, nhưng không ai biết về khả năng đặc biệt của cô. Một ngày nọ, cô nhận được một cái gọi là \"đôi mắt thấu tương lai\", cho phép cô nhìn thấy tương lai của những người xung quanh. Tuy nhiên, khả năng này cũng mang lại cho cô một trọng trách lớn, đó là ngăn chặn những điều xấu xảy ra. Đôi mắt thấu tương lai là một bộ phim đầy bất ngờ, với nhiều tình tiết thú vị và hấp dẫn. Nhịp độ cao trào của phim luôn làm cho người xem phải tập trung và cảm nhận được những cảm xúc sâu sắc. Bộ phim kéo dài 2 giờ 2 phút, mang lại cho người xem một trải nghiệm đầy mãn nguyện và thú vị. Nếu bạn đang tìm kiếm một bộ phim xuyên không đầy hấp dẫn, Đôi mắt thấu tương lai chắc chắn sẽ không làm bạn thất vọng.",
+    "thumbnail": "/api/thumbnail/1500089817867928",
+    "coverImage": "/api/thumbnail/1500089817867928",
+    "channelName": "Phim Top Trending",
+    "genres": [
+      "Xuyên Không",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-15000898_17867928",
+        "seriesId": "series-long-15000898_17867928",
+        "partNumber": 1,
+        "title": "[Full trọn bộ] Đôi Mắt Thấu Tương Lai - Phim top trending | Phim Top Trending (Full Trọn Bộ 2:02:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1500089817867928",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1500089817867928&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:02:27",
+        "thumbnail": "/api/thumbnail/1500089817867928",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-94643634_4706238",
     "slug": "review-phim-tron-bo-full-phim-co-gai-bi-ep-ga-cho-thieu-gia-giau-co-nh-6238",
     "title": "Review phim trọn bộ (full phim) - Cô gái bị ép gả cho thiếu gia giàu có nhưng lại không biết đối tượng là ai (Full Trọn Bộ 2:33:01)",
