@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-23753246_93318598",
+    "slug": "tieeps-theo-tap-4-4-linh-ho-tien-duyen-pham-tran-van-dao-linh-ho-tien--8598",
+    "title": "Tieeps theo Tập 4-4 Linh Hồ Tiên Duyên, Phàm Trần Vấn Đạo Linh Hồ Tiên Duyên - Chi Phàm Trần Vấn Đạo (thường (Full Trọn Bộ 30:30)",
+    "description": "Trong thế giới huyễn ảo, một nữ kiếm sĩ có khả năng phiêu lưu qua nhiều thế giới khác nhau. Cô ấy là Linh Hồ Tiên Duyên, một người có lòng tốt và sự kiên nhẫn phi thường. Trong tập này, Linh Hồ Tiên Duyên sẽ phải đối mặt với một thử thách mới khi cô được yêu cầu đi đến thế giới của một nhà sư nổi tiếng, Phàm Trần Vấn Đạo. Nhà sư này có một bí mật đặc biệt và Linh Hồ Tiên Duyên sẽ phải tìm hiểu và giúp ông giải quyết vấn đề của mình. Tập này mang đến một nhịp độ cao trào thú vị khi Linh Hồ Tiên Duyên phải đối mặt với nhiều thử thách và nguy hiểm để giúp Phàm Trần Vấn Đạo. Cảm xúc của người xem sẽ được kích thích khi họ theo dõi hành trình phiêu lưu của nữ kiếm sĩ và sự gắn kết của cô với nhà sư. Trải nghiệm xem bản dài trọn bộ của tập này sẽ mang lại cho người xem một cảm giác thỏa mãn và mong muốn xem thêm.",
+    "thumbnail": "/api/thumbnail/2375324693318598",
+    "coverImage": "/api/thumbnail/2375324693318598",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-23753246_93318598",
+        "seriesId": "series-long-23753246_93318598",
+        "partNumber": 1,
+        "title": "Tieeps theo Tập 4-4 Linh Hồ Tiên Duyên, Phàm Trần Vấn Đạo Linh Hồ Tiên Duyên - Chi Phàm Trần Vấn Đạo (thường (Full Trọn Bộ 30:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2375324693318598",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2375324693318598&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:30",
+        "thumbnail": "/api/thumbnail/2375324693318598",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11228300_00589884",
+    "slug": "phan-2-thieu-nien-bao-dinh-co-duyen-than-bi-nghich-thien-cai-menh-full-9884",
+    "title": "[PHẦN 2] THIẾU NIÊN BẢO ĐỈNH – CƠ DUYÊN THẦN BÍ, NGHỊCH THIÊN CẢI MỆNH! (Full Trọn Bộ 14:28:03)",
+    "description": "Trong thế giới tu tiên rộng lớn, nơi cường giả và vô số cơ duyên ẩn giấu, một thiếu niên đã trở thành trung tâm của sự chú ý. Anh ta sở hữu chiếc bảo đỉnh cổ đại, một vật phẩm có sức mạnh phi thường và được nhiều người săn đuổi. Với chiếc bảo đỉnh này, thiếu niên đã trở thành mục tiêu của nhiều cường giả và tổ chức bí mật. Anh ta phải đối mặt với nguy hiểm và thử thách để bảo vệ chiếc bảo đỉnh và bản thân mình. Kịch bản phim mang đến một nhịp độ cao trào đầy hấp dẫn, với nhiều tình huống bất ngờ và chiến đấu đầy mãn nhãn. Người xem sẽ được trải nghiệm một thế giới rộng lớn và đa dạng, với nhiều nhân vật và tổ chức bí mật. Với thời lượng 14 giờ 28 phút, bộ phim này sẽ mang đến một trải nghiệm xem dài và thú vị cho người xem.",
+    "thumbnail": "/api/thumbnail/1122830000589884",
+    "coverImage": "/api/thumbnail/1122830000589884",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-11228300_00589884",
+        "seriesId": "series-long-11228300_00589884",
+        "partNumber": 1,
+        "title": "[PHẦN 2] THIẾU NIÊN BẢO ĐỈNH – CƠ DUYÊN THẦN BÍ, NGHỊCH THIÊN CẢI MỆNH! (Full Trọn Bộ 14:28:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1122830000589884",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1122830000589884&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "14:28:03",
+        "thumbnail": "/api/thumbnail/1122830000589884",
+        "viewsCount": 31868,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-18414441_57179293",
     "slug": "mua-7-kiem-tien-tro-ve-xuyen-khong-thanh-trieu-phi-phe-tai-mat-ro-so-m-9293",
     "title": "Mùa 7 | Kiếm Tiên Trở Về Xuyên không thành Triệu Phi – phế tài mặt rỗ số một thành Tinh Vẫn, hắn mở màn hành (Full Trọn Bộ 10:40:46)",
