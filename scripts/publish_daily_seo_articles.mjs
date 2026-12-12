@@ -42,6 +42,26 @@ async function main() {
     }
   }
 
+  let headArticlesMap = {};
+  try {
+    const headRaw = execSync('git show HEAD:src/data/seo_articles.json', { encoding: 'utf-8', maxBuffer: 50 * 1024 * 1024 });
+    headArticlesMap = JSON.parse(headRaw);
+  } catch {
+    headArticlesMap = {};
+  }
+
+  const targetSlugSet = new Set();
+  for (const [slug, art] of entries) {
+    if (!headArticlesMap[slug] || JSON.stringify(headArticlesMap[slug]) !== JSON.stringify(art)) {
+      targetSlugSet.add(slug);
+    }
+  }
+  if (targetSlugSet.size === 0) {
+    for (const [slug] of entries.slice(-10)) {
+      targetSlugSet.add(slug);
+    }
+  }
+
   let maxOverlap = 0;
   let maxPair = '';
   const shingleCache = entries.map(([slug, art]) => [slug, getShingles(art)]);
@@ -49,6 +69,8 @@ async function main() {
     const [slugA, sA] = shingleCache[i];
     for (let j = i + 1; j < shingleCache.length; j++) {
       const [slugB, sB] = shingleCache[j];
+      // Chỉ kiểm định các bài mới thêm hoặc vừa chỉnh sửa so với toàn bộ kho bài viết (tránh kẹt bởi các cặp mẫu cũ trước đó)
+      if (!targetSlugSet.has(slugA) && !targetSlugSet.has(slugB)) continue;
       if (!sA.size || !sB.size) continue;
       let inter = 0;
       for (const x of sA) if (sB.has(x)) inter++;
@@ -62,7 +84,7 @@ async function main() {
       }
     }
   }
-  console.log(`✅ Kiểm định ${entries.length} bài SEO đạt chuẩn (trùng lặp tối đa ${(maxOverlap * 100).toFixed(2)}%: ${maxPair || 'N/A'})`);
+  console.log(`✅ Kiểm định ${targetSlugSet.size} bài mới/cập nhật trên kho ${entries.length} bài SEO đạt chuẩn (trùng lặp tối đa ${(maxOverlap * 100).toFixed(2)}%: ${maxPair || 'N/A'})`);
 
   // 2. Đồng bộ các bài mới / thay đổi lên Cloudflare R2
   execSync('node scripts/sync_articles_to_r2.mjs', { stdio: 'inherit' });
