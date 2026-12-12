@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-99634287_6367390",
+    "slug": "da-than-co-he-thong-huong-hoa-tap-7-10-long-tieng-vu-than-gay-han-han--7390",
+    "title": "Dã Thần Có Hệ Thống Hương Hỏa – Tập 7/10 | Lồng Tiếng Vũ thần gây hạn hán chỉ vì một ván cược – ức vạn bách (Full Trọn Bộ 2:06:59)",
+    "description": "Bộ phim \"Dã Thần Có Hệ Thống Hương Hỏa\" kể câu chuyện về một người đàn ông có khả năng kiểm soát thời tiết, nhưng cũng là một người có tâm lý phức tạp. Anh ta đã tham gia một ván cược với một người khác, và đã khiến cho một vùng đất trở nên khô cằn và thiếu nước. Nhân vật chính của bộ phim phải đối mặt với hậu quả của hành động của mình và tìm cách giải quyết vấn đề. Cốt truyện của bộ phim xoay quanh việc nhân vật chính phải đối mặt với hậu quả của hành động của mình và tìm cách giải quyết vấn đề. Nhịp độ cao trào của bộ phim mang lại cho người xem những cảm xúc mạnh mẽ và căng thẳng. Trải nghiệm xem bản dài trọn bộ của bộ phim sẽ là một trải nghiệm thú vị và đầy cảm xúc, giúp người xem hiểu rõ hơn về nhân vật chính và cốt truyện của bộ phim.",
+    "thumbnail": "/api/thumbnail/996342876367390",
+    "coverImage": "/api/thumbnail/996342876367390",
+    "channelName": "Vat Suc",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-22658235_04278066",
+        "seriesId": "series-long-99634287_6367390",
+        "partNumber": 1,
+        "title": "Dã Thần Có Hệ Thống Hương Hỏa – Tập 6/10 | Lồng Tiếng Ôn thần giáng dịch, bách tính lầm than – Lâm Thanh | Vat Suc (Full Trọn Bộ 2:02:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2265823504278066",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2265823504278066&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:31",
+        "thumbnail": "/api/thumbnail/2265823504278066",
+        "viewsCount": 32309,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-99634287_6367390",
+        "seriesId": "series-long-99634287_6367390",
+        "partNumber": 2,
+        "title": "Dã Thần Có Hệ Thống Hương Hỏa – Tập 7/10 | Lồng Tiếng Vũ thần gây hạn hán chỉ vì một ván cược – ức vạn bách (Full Trọn Bộ 2:06:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=996342876367390",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D996342876367390&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:59",
+        "thumbnail": "/api/thumbnail/996342876367390",
+        "viewsCount": 28296,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-18855253_89569403",
     "slug": "s1-ong-lao-75-tuoi-xuyen-khong-den-mat-the-thuc-tinh-sieu-pham-danh-sa-9403",
     "title": "S1 - Ông Lão 75 Tuổi Xuyên Không Đến Mạt Thế, Thức Tỉnh Siêu Phàm Danh Sách - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 2:26:57)",
@@ -94200,9 +94251,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-22658235_04278066",
@@ -94217,6 +94268,20 @@
         "thumbnail": "/api/thumbnail/2265823504278066",
         "viewsCount": 32309,
         "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-99634287_6367390",
+        "seriesId": "series-long-22658235_04278066",
+        "partNumber": 2,
+        "title": "Dã Thần Có Hệ Thống Hương Hỏa – Tập 7/10 | Lồng Tiếng Vũ thần gây hạn hán chỉ vì một ván cược – ức vạn bách (Full Trọn Bộ 2:06:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=996342876367390",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D996342876367390&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:59",
+        "thumbnail": "/api/thumbnail/996342876367390",
+        "viewsCount": 28296,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
