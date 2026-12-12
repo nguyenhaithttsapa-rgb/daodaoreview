@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14320994_32133129",
+    "slug": "em-moi-ban-hang-moi-nguoi-ung-ho-em-1-click-nhe-phan-5-phe-vat-tap-dic-3129",
+    "title": "Em mới bán hàng mọi người ủng hộ em 1 Click nhé Phần 5 | Phế Vật Tạp Dịch nhặt được Hồ Lô Thần Bí, Từ Kẻ Yếu (Full Trọn Bộ 2:12:17)",
+    "description": "Bộ phim \"Em mới bán hàng mọi người ủng hộ em 1 Click nhé Phần 5\" là một phần của loạt phim Tu Chân Huyền Huyễn 3D. Câu chuyện xoay quanh cuộc sống của một người bán hàng, người này phải đối mặt với nhiều khó khăn và thách thức trong cuộc sống hàng ngày. Tuy nhiên, cuộc sống của họ đã thay đổi khi họ nhặt được một vật phẩm thần bí, mang lại cho họ một sức mạnh đặc biệt. Nhưng điều này cũng khiến họ trở thành mục tiêu của nhiều người khác, người muốn chiếm đoạt sức mạnh của họ. Khi xem bản dài trọn bộ của phim này, bạn sẽ được trải nghiệm một cuộc phiêu lưu đầy kịch tính và đầy bất ngờ. Nhịp độ cao trào của phim sẽ mang lại cho bạn một cảm giác hồi hộp và hồi hộp. Bạn sẽ phải theo dõi chặt chẽ các nhân vật và sự kiện để không bỏ lỡ bất kỳ chi tiết quan trọng nào. Với thời lượng 2 giờ 12 phút, bạn sẽ được trải nghiệm một hành trình đầy thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1432099432133129",
+    "coverImage": "/api/thumbnail/1432099432133129",
+    "channelName": "Daniel",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-14320994_32133129",
+        "seriesId": "series-long-14320994_32133129",
+        "partNumber": 1,
+        "title": "Em mới bán hàng mọi người ủng hộ em 1 Click nhé Phần 5 | Phế Vật Tạp Dịch nhặt được Hồ Lô Thần Bí, Từ Kẻ Yếu (Full Trọn Bộ 2:12:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1432099432133129",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1432099432133129&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:12:17",
+        "thumbnail": "/api/thumbnail/1432099432133129",
+        "viewsCount": 41649,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-17285419_61577087",
     "slug": "16-mua-47-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-7087",
     "title": "[16+] MÙA 47 Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:05:36)",
@@ -39097,7 +39134,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-28276002_47872964_1",
