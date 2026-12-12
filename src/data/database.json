@@ -1,5 +1,112 @@
 [
   {
+    "id": "series-long-44180045_78513515",
+    "slug": "ai-bao-cong-tu-an-choi-khong-the-do-trang-nguyen-phan-2-1-gau-beo-tv-f-3515",
+    "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 2_1 | Gấu Béo TV (Full Trọn Bộ 2:15:00)",
+    "description": "Trong phần 2_1 của bộ phim này, chúng ta được theo dõi cuộc sống của một người con trai được cha mẹ dành cho một gia đình giàu có. Tuy nhiên, anh ta lại không hề có năng lực và không thể trở thành một người con trai đáng kính. Anh ta thường xuyên tham gia vào các hoạt động phi sản xuất và không có ý định trở thành một người con trai có trách nhiệm. Điều này khiến cho gia đình giàu có trở nên bất an và lo lắng về tương lai của người con trai này. Phần 2_1 của bộ phim này mang đến một nhịp độ cao trào đầy bất ngờ, khiến người xem phải ngồi im và chờ đợi kết quả. Qua bộ phim, chúng ta có thể thấy được sự bất công và sự khác biệt giữa những người có tài năng và những người không có. Bộ phim cũng mang đến một thông điệp về tầm quan trọng của việc học hỏi và phát triển bản thân. Với thời lượng 2 giờ 15 phút, bộ phim này là một trải nghiệm xem bản dài trọn bộ mà bạn không thể bỏ qua.",
+    "thumbnail": "/api/thumbnail/4418004578513515",
+    "coverImage": "/api/thumbnail/4418004578513515",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 6,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-10876622_83663761",
+        "seriesId": "series-long-44180045_78513515",
+        "partNumber": 1,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 4 | Gấu Béo TV (Full Trọn Bộ 2:19:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1087662283663761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1087662283663761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:20",
+        "thumbnail": "/api/thumbnail/1087662283663761",
+        "viewsCount": 110800,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11078654_75205761",
+        "seriesId": "series-long-44180045_78513515",
+        "partNumber": 2,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 5 | Gấu Béo TV (Full Trọn Bộ 2:05:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1107865475205761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1107865475205761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:46",
+        "thumbnail": "/api/thumbnail/1107865475205761",
+        "viewsCount": 19300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-11554611_57131020",
+        "seriesId": "series-long-44180045_78513515",
+        "partNumber": 3,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 6 | Gấu Béo TV (Full Trọn Bộ 1:35:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1155461157131020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1155461157131020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:35:40",
+        "thumbnail": "/api/thumbnail/1155461157131020",
+        "viewsCount": 41300,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-29456796_46068098_8",
+        "seriesId": "series-long-44180045_78513515",
+        "partNumber": 4,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 7 | Gấu Béo TV (Full Trọn Bộ 2:15:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29456796460680988",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29456796460680988&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:28",
+        "thumbnail": "/api/thumbnail/29456796460680988",
+        "viewsCount": 59900,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-21500497_85717756",
+        "seriesId": "series-long-44180045_78513515",
+        "partNumber": 5,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 8 | Gấu Béo TV (Full Trọn Bộ 2:18:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2150049785717756",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2150049785717756&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:21",
+        "thumbnail": "/api/thumbnail/2150049785717756",
+        "viewsCount": 236400,
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-44180045_78513515",
+        "seriesId": "series-long-44180045_78513515",
+        "partNumber": 6,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 2_1 | Gấu Béo TV (Full Trọn Bộ 2:15:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4418004578513515",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4418004578513515&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:00",
+        "thumbnail": "/api/thumbnail/4418004578513515",
+        "viewsCount": 17000,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-23753246_93318598",
     "slug": "tieeps-theo-tap-4-4-linh-ho-tien-duyen-pham-tran-van-dao-linh-ho-tien--8598",
     "title": "Tieeps theo Tập 4-4 Linh Hồ Tiên Duyên, Phàm Trần Vấn Đạo Linh Hồ Tiên Duyên - Chi Phàm Trần Vấn Đạo (thường (Full Trọn Bộ 30:30)",
@@ -15248,9 +15355,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-10876622_83663761",
@@ -15321,6 +15428,20 @@
         "thumbnail": "/api/thumbnail/2150049785717756",
         "viewsCount": 236400,
         "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-44180045_78513515",
+        "seriesId": "series-long-21500497_85717756",
+        "partNumber": 6,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 2_1 | Gấu Béo TV (Full Trọn Bộ 2:15:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4418004578513515",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4418004578513515&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:00",
+        "thumbnail": "/api/thumbnail/4418004578513515",
+        "viewsCount": 17000,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
@@ -15378,9 +15499,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-10876622_83663761",
@@ -15451,6 +15572,20 @@
         "thumbnail": "/api/thumbnail/2150049785717756",
         "viewsCount": 236400,
         "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-44180045_78513515",
+        "seriesId": "series-long-10876622_83663761",
+        "partNumber": 6,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 2_1 | Gấu Béo TV (Full Trọn Bộ 2:15:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4418004578513515",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4418004578513515&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:00",
+        "thumbnail": "/api/thumbnail/4418004578513515",
+        "viewsCount": 17000,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
@@ -15508,9 +15643,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-10876622_83663761",
@@ -15581,6 +15716,20 @@
         "thumbnail": "/api/thumbnail/2150049785717756",
         "viewsCount": 236400,
         "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-44180045_78513515",
+        "seriesId": "series-long-29456796_46068098_8",
+        "partNumber": 6,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 2_1 | Gấu Béo TV (Full Trọn Bộ 2:15:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4418004578513515",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4418004578513515&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:00",
+        "thumbnail": "/api/thumbnail/4418004578513515",
+        "viewsCount": 17000,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
@@ -15638,9 +15787,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-10876622_83663761",
@@ -15711,6 +15860,20 @@
         "thumbnail": "/api/thumbnail/2150049785717756",
         "viewsCount": 236400,
         "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-44180045_78513515",
+        "seriesId": "series-long-11554611_57131020",
+        "partNumber": 6,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 2_1 | Gấu Béo TV (Full Trọn Bộ 2:15:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4418004578513515",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4418004578513515&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:00",
+        "thumbnail": "/api/thumbnail/4418004578513515",
+        "viewsCount": 17000,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
@@ -15768,9 +15931,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-10876622_83663761",
@@ -15841,6 +16004,20 @@
         "thumbnail": "/api/thumbnail/2150049785717756",
         "viewsCount": 236400,
         "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "ep-long-44180045_78513515",
+        "seriesId": "series-long-11078654_75205761",
+        "partNumber": 6,
+        "title": "Ai Bảo Công Tử Ăn Chơi Không Thể Đỗ Trạng Nguyên? - Phần 2_1 | Gấu Béo TV (Full Trọn Bộ 2:15:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4418004578513515",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4418004578513515&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:00",
+        "thumbnail": "/api/thumbnail/4418004578513515",
+        "viewsCount": 17000,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
