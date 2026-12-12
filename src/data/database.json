@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18855253_89569403",
+    "slug": "s1-ong-lao-75-tuoi-xuyen-khong-den-mat-the-thuc-tinh-sieu-pham-danh-sa-9403",
+    "title": "S1 - Ông Lão 75 Tuổi Xuyên Không Đến Mạt Thế, Thức Tỉnh Siêu Phàm Danh Sách - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 2:26:57)",
+    "description": "Trong thế giới hiện đại đầy ắp công nghệ và tiến bộ khoa học, có một người đàn ông 75 tuổi tên là Ông Lão. Anh ta sống một cuộc sống bình thường, không có gì đặc biệt, cho đến khi một biến cố bất ngờ xảy ra. Một ngày nọ, Ông Lão bất ngờ tỉnh dậy và phát hiện ra rằng mình đã trở thành một siêu phàm, sở hữu khả năng siêu phàm và được thêm vào danh sách những người siêu phàm. Sau khi trở thành siêu phàm, cuộc sống của Ông Lão đã thay đổi hoàn toàn. Anh ta phải đối mặt với những thử thách và nguy hiểm mới, đồng thời cũng có cơ hội khám phá và phát triển khả năng của mình. Với nhịp độ cao trào và cảm xúc mãnh liệt, người xem sẽ được trải nghiệm một hành trình đầy thú vị và bất ngờ cùng với Ông Lão.",
+    "thumbnail": "/api/thumbnail/1885525389569403",
+    "coverImage": "/api/thumbnail/1885525389569403",
+    "channelName": "Reel by Liễu Nhược Hy",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-18855253_89569403",
+        "seriesId": "series-long-18855253_89569403",
+        "partNumber": 1,
+        "title": "S1 - Ông Lão 75 Tuổi Xuyên Không Đến Mạt Thế, Thức Tỉnh Siêu Phàm Danh Sách - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 2:26:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1885525389569403",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885525389569403&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:26:57",
+        "thumbnail": "/api/thumbnail/1885525389569403",
+        "viewsCount": 30379,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-15122062_67632735",
     "slug": "mot-lan-vo-tinh-nhat-duoc-long-chau-bi-an-chang-trai-tre-da-khai-mo-du-2735",
     "title": "《 푭풖풍풍 푻풓풐̣풏 푩풐̣̂ 》 Một lần vô tình nhặt được Long Châu bí ẩn, chàng trai trẻ đã khai mở được đôi mắt thần xuyên thấu... (Full Trọn Bộ 1:36:56)",
