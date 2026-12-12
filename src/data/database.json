@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-94643634_4706238",
+    "slug": "review-phim-tron-bo-full-phim-co-gai-bi-ep-ga-cho-thieu-gia-giau-co-nh-6238",
+    "title": "Review phim trọn bộ (full phim) - Cô gái bị ép gả cho thiếu gia giàu có nhưng lại không biết đối tượng là ai (Full Trọn Bộ 2:33:01)",
+    "description": "Cô gái bị ép gả cho thiếu gia giàu có nhưng lại không biết đối tượng là ai, đó là câu chuyện thú vị trong bộ phim này. Nhân vật chính của bộ phim là một cô gái trẻ được gia đình ép buộc phải kết hôn với một thiếu gia giàu có, nhưng cô lại không biết đối tượng mà mình sắp gặp là ai. Cô chỉ biết rằng cô sẽ phải kết hôn với một người giàu có và có địa vị xã hội cao, nhưng cô lại không có bất kỳ thông tin nào về đối tượng của mình. Khi cuộc hôn nhân cận kề, cô gái trẻ bắt đầu cảm thấy lo lắng và không chắc chắn về tương lai của mình. Cô không biết liệu cô sẽ gặp được người yêu thích của mình hay không, hay liệu cô sẽ phải sống với người mà cô không biết. Bộ phim này mang đến cho người xem một câu chuyện đầy thách thức và bất ngờ, với nhiều tình tiết thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/946436344706238",
+    "coverImage": "/api/thumbnail/946436344706238",
+    "channelName": "Vita Media Review Phim Hay",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-94643634_4706238",
+        "seriesId": "series-long-94643634_4706238",
+        "partNumber": 1,
+        "title": "Review phim trọn bộ (full phim) - Cô gái bị ép gả cho thiếu gia giàu có nhưng lại không biết đối tượng là ai (Full Trọn Bộ 2:33:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=946436344706238",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D946436344706238&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:33:01",
+        "thumbnail": "/api/thumbnail/946436344706238",
+        "viewsCount": 155000,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-27618468_87525380",
     "slug": "meomeo-audio-full-vo-cung-cua-ong-trum-follow-kenh-de-khong-bo-lo-bat--5380",
     "title": "[MEOMEO AUDIO - FULL] Vợ Cưng Của Ông Trùm Follow kênh để không bỏ lỡ bất kỳ tập truyện mới nào nhé! (Full Trọn Bộ 34:32)",
