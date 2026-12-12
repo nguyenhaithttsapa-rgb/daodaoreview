@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20251055_17870950",
+    "slug": "khanh-nhat-thay-lan-thu-80-sang-20-11-quy-mao-kinh-dang-thay-full-tron-0950",
+    "title": "Khánh Nhật Thầy Lần Thứ 80 (Sáng - 20/11/Quý Mão) Kính dâng Thầy. (Full Trọn Bộ 31:22)",
+    "description": "Trong bộ phim \"Khánh Nhật Thầy Lần Thứ 80\", chúng ta được bước vào thế giới huyền bí nơi Bồ đề Phước báu phủ đầy hương thơm trọn đầy. Nhân vật chính của câu chuyện không được tiết lộ rõ ràng, nhưng rõ ràng là người này đang chuẩn bị tham gia vào một cuộc hành trình đầy thử thách. Cuộc hành trình bắt đầu khi nhân vật chính nhận được lời mời tham gia vào một sự kiện đặc biệt, một dịp để thể hiện lòng thành kính và tri ân đối với Thầy. Xung đột cốt truyện chính bắt đầu khi nhân vật chính phải đối mặt với những thử thách và khó khăn trong hành trình của mình. Bộ phim mang đến một trải nghiệm xem hấp dẫn và đầy cảm xúc với nhịp độ cao trào nhanh chóng. Người xem sẽ được theo dõi hành trình của nhân vật chính qua các thử thách và khó khăn, và cảm nhận được sự tri ân và lòng thành kính đối với Thầy.",
+    "thumbnail": "/api/thumbnail/2025105517870950",
+    "coverImage": "/api/thumbnail/2025105517870950",
+    "channelName": "Ngoạ Tùng Am",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-20251055_17870950",
+        "seriesId": "series-long-20251055_17870950",
+        "partNumber": 1,
+        "title": "Khánh Nhật Thầy Lần Thứ 80 (Sáng - 20/11/Quý Mão) Kính dâng Thầy. (Full Trọn Bộ 31:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2025105517870950",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2025105517870950&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "31:22",
+        "thumbnail": "/api/thumbnail/2025105517870950",
+        "viewsCount": 1500,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-17862700_35791279",
     "slug": "full-he-thong-mo-phong-nhan-sinh-luon-vui-tuoi-full-tron-bo-7-41-19-1279",
     "title": "FULL: Hệ Thống Mô Phỏng Nhân Sinh. | Luôn Vui Tươi (Full Trọn Bộ 7:41:19)",
@@ -37198,7 +37235,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-18268709_61770358",
