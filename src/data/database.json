@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18466114_86352575",
+    "slug": "tap-4-phim-hay-tron-bo-cuu-long-doat-dich-phim-thuyet-minh-moi-nhat-ph-2575",
+    "title": "Tập 4: Phim hay trọn bộ Cửu long đoạt đích, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Cửu Hoàng Tử (Full Trọn Bộ 30:00)",
+    "description": "Trong tập 4 của Cửu long đoạt đích Xuyên Không Thành Cửu Hoàng Tử, chúng ta được chứng kiến cuộc phiêu lưu của một vị hoàng tử mạnh mẽ và thông minh. Anh ta được biết đến với khả năng phiêu lưu phi thường và khả năng kiểm soát các năng lượng kỳ diệu. Tuy nhiên, cuộc sống của anh ta đã thay đổi hoàn toàn khi anh ta được đưa vào một thế giới khác, nơi anh ta phải đối mặt với nhiều thử thách và nguy hiểm. Tập phim này mang lại một trải nghiệm hấp dẫn và đầy cảm xúc cho người xem. Với sự kết hợp giữa hành động, cảm xúc và yếu tố kỳ diệu, Cửu long đoạt đích Xuyên Không Thành Cửu Hoàng Tử đã trở thành một bộ phim không thể bỏ qua. Mỗi cảnh quay đều được thiết kế để tạo ra một bầu không khí đầy thách thức và căng thẳng, khiến người xem cảm thấy như đang ở bên trong thế giới của vị hoàng tử.",
+    "thumbnail": "/api/thumbnail/1846611486352575",
+    "coverImage": "/api/thumbnail/1846611486352575",
+    "channelName": "Tu La Vô Địch Thuyết Minh #87.4",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-18466114_86352575",
+        "seriesId": "series-long-18466114_86352575",
+        "partNumber": 1,
+        "title": "Tập 4: Phim hay trọn bộ Cửu long đoạt đích, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Cửu Hoàng Tử (Full Trọn Bộ 30:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1846611486352575",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1846611486352575&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1846611486352575",
+        "viewsCount": 3300,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-18004296_05423640",
     "slug": "xem-full-tai-yt-ha-lao-luc-xuyen-khong-thanh-son-tac-ta-lai-bi-ep-than-3640",
     "title": "Xem Full tại YT - Hà Lão Lục Xuyên Không Thành Sơn Tặc - Ta Lại Bị Ép Thành Hoàng Đế Mọi người nếu thấy Video (Full Trọn Bộ 1:27:17)",
@@ -107186,7 +107223,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-11682729_78977129",
@@ -107223,7 +107260,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-16577656_12758185",
