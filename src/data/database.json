@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25910118_64749824",
+    "slug": "phim-hay-tron-bo-12-tieng-full-bi-me-nuoi-vu-oan-ep-xuong-nong-thon-nh-9824",
+    "title": "Phim Hay Trọn Bộ 12 Tiếng Full: Bị Mẹ Nuôi Vu Oan, Ép Xuống Nông Thôn Nhưng Cô Lại Dựng Nên Cả Cơ Nghiệp Nhờ (Full Trọn Bộ 12:03:00)",
+    "description": "Cô gái trẻ bị mẹ nuôi vu oan và ép xuống nông thôn, nơi cô phải đối mặt với một cuộc sống khó khăn và cô đơn. Mẹ nuôi của cô có vẻ như không quan tâm đến cuộc sống của cô và chỉ muốn cô rời đi để cô có thể tận hưởng cuộc sống giàu có. Cô gái trẻ cảm thấy bị bỏ rơi và phải tự mình tìm kiếm sự tự do và hạnh phúc. Dưới sự áp bức của cuộc sống nông thôn, cô gái trẻ đã tìm cách để xây dựng lại cuộc sống của mình và thậm chí còn dựng lên một cơ nghiệp vững mạnh. Quá trình này không hề dễ dàng, nhưng cô gái trẻ đã chứng minh được khả năng và ý chí của mình. Nhìn lại quá trình này, người xem có thể cảm thấy được truyền cảm hứng và động viên bởi sự kiên trì và nỗ lực của cô gái trẻ.",
+    "thumbnail": "/api/thumbnail/2591011864749824",
+    "coverImage": "/api/thumbnail/2591011864749824",
+    "channelName": "Ếch Mần Phim Al",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-25910118_64749824",
+        "seriesId": "series-long-25910118_64749824",
+        "partNumber": 1,
+        "title": "Phim Hay Trọn Bộ 12 Tiếng Full: Bị Mẹ Nuôi Vu Oan, Ép Xuống Nông Thôn Nhưng Cô Lại Dựng Nên Cả Cơ Nghiệp Nhờ (Full Trọn Bộ 12:03:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2591011864749824",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2591011864749824&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "12:03:00",
+        "thumbnail": "/api/thumbnail/2591011864749824",
+        "viewsCount": 44775,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-14849576_00277075",
     "slug": "11-tieng-ruoi-phan-1-2-mot-dem-nhan-nham-hai-kiep-thang-tram-toi-khong-7075",
     "title": "(11 TIẾNG RƯỠI - Phần 1 -2) - Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa! (Full Trọn Bộ 11:26:17)",
