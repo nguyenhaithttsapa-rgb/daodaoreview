@@ -1,5 +1,114 @@
 [
   {
+    "id": "series-2am-trongsinhcoc17",
+    "slug": "trong-sinh-thanh-coc-thuc-tinh-than-thong-thon-thien-tron-bo-phan-1-7-7910",
+    "title": "Trọng Sinh Thành Cóc – Thức Tỉnh Thần Thông Thôn Thiên (Trọn Bộ Phần 1–7 Full Thuyết Minh)",
+    "description": "Trọng Sinh Thành Cóc – Thức Tỉnh Thần Thông Thôn Thiên (Trọn Bộ Phần 1 đến Phần 7) kể về nam chính bất ngờ xuyên không trọng sinh vào thân xác một con cóc ghẻ yếu ớt giữa thế giới tu tiên tàn khốc, suýt bị nữ tu bắt làm nguyên liệu luyện đan. Ngay khoảnh khắc sinh tử, hắn thức tỉnh thần thông nghịch thiên Thôn Thiên Thần Thông kết hợp khả năng sao chép linh thạch và thôn phệ vạn vật để đột phá yêu khí. Từ một tiểu yêu nơi Hắc Phong Sơn, cóc yêu từng bước thu phục hổ thú Nhị Cáp, kết nghĩa huynh đệ, nghiền ép các tông môn chính đạo và tranh đoạt chí bảo thượng cổ để bước lên đỉnh cao Yêu Vương. Bộ phim đã được tổng hợp đầy đủ từ Phần 1 đến Phần 7 với hơn 14 giờ thuyết minh liền mạch chất lượng cao không quảng cáo tại Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/VzND3tAZRgY",
+    "coverImage": "/api/thumbnail/VzND3tAZRgY",
+    "channelName": "Vũ Hades & Tổng Hợp AI 3D",
+    "genres": [
+      "Tu Tiên 3D",
+      "Hoạt Hình 3D",
+      "Báo Thù - Trùng Sinh"
+    ],
+    "categories": [
+      "Tu Tiên 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 6,
+    "totalViews": 1269500,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-yt-VzND3tAZRgY",
+        "seriesId": "series-2am-trongsinhcoc17",
+        "partNumber": 1,
+        "title": "Phần 1 | Trọng Sinh Thành Cóc Yêu, Sở Hữu Bàn Tay Vàng & Bắt Đầu Con Đường Nghịch Thiên",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:25:06",
+        "originalUrl": "https://www.youtube.com/watch?v=VzND3tAZRgY",
+        "embedUrl": "https://www.youtube.com/embed/VzND3tAZRgY?rel=0&iv_load_policy=3&modestbranding=1",
+        "thumbnail": "/api/thumbnail/VzND3tAZRgY",
+        "viewsCount": 245000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-yt-AhUYZ2rv2M4",
+        "seriesId": "series-2am-trongsinhcoc17",
+        "partNumber": 2,
+        "title": "Phần 2 | Trọng Sinh Thành Cóc – Thức Tỉnh Thần Thông Thôn Thiên (Yêu Vương Quật Khởi)",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:47:04",
+        "originalUrl": "https://www.youtube.com/watch?v=AhUYZ2rv2M4",
+        "embedUrl": "https://www.youtube.com/embed/AhUYZ2rv2M4?rel=0&iv_load_policy=3&modestbranding=1",
+        "thumbnail": "/api/thumbnail/AhUYZ2rv2M4",
+        "viewsCount": 198000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-yt-gxoKYgtQufg",
+        "seriesId": "series-2am-trongsinhcoc17",
+        "partNumber": 3,
+        "title": "Phần 3 | Trọng Sinh Thành Cóc Yêu – Sao Chép Linh Thạch & Con Đường Nghịch Thiên",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:31:54",
+        "originalUrl": "https://www.youtube.com/watch?v=gxoKYgtQufg",
+        "embedUrl": "https://www.youtube.com/embed/gxoKYgtQufg?rel=0&iv_load_policy=3&modestbranding=1",
+        "thumbnail": "/api/thumbnail/gxoKYgtQufg",
+        "viewsCount": 176000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-yt-46jHtAYq5lQ",
+        "seriesId": "series-2am-trongsinhcoc17",
+        "partNumber": 4,
+        "title": "Phần 1+2+3 (Bản Gộp Marathon 7h47p) | Trọng Sinh Thành Cóc – Thôn Phệ Vạn Vật Đạp Đỉnh Ma Đạo",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "7:47:41",
+        "originalUrl": "https://www.youtube.com/watch?v=46jHtAYq5lQ",
+        "embedUrl": "https://www.youtube.com/embed/46jHtAYq5lQ?rel=0&iv_load_policy=3&modestbranding=1",
+        "thumbnail": "/api/thumbnail/46jHtAYq5lQ",
+        "viewsCount": 312000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-yt-_7J4-SMJtsA",
+        "seriesId": "series-2am-trongsinhcoc17",
+        "partNumber": 5,
+        "title": "Phần 4 – 7 (Trọn Bộ 6h11p) | Trọng Sinh Thành Cóc – Thức Tỉnh Thần Thông Thôn Thiên",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "6:11:03",
+        "originalUrl": "https://www.youtube.com/watch?v=_7J4-SMJtsA",
+        "embedUrl": "https://www.youtube.com/embed/_7J4-SMJtsA?rel=0&iv_load_policy=3&modestbranding=1",
+        "thumbnail": "/api/thumbnail/_7J4-SMJtsA",
+        "viewsCount": 289000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-fb-1823241785579791",
+        "seriesId": "series-2am-trongsinhcoc17",
+        "partNumber": 6,
+        "title": "Phần 6 (Chính Chủ Vũ Hades) | Trọng Sinh Thành Cóc – Thức Tỉnh Thần Thông Thôn Thiên",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:10:45",
+        "originalUrl": "https://www.facebook.com/vu.hades.2025/videos/1823241785579791/",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fvu.hades.2025%2Fvideos%2F1823241785579791%2F&show_text=0&autoplay=0",
+        "thumbnail": "/api/thumbnail/1823241785579791",
+        "viewsCount": 49500,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-16731515_54281843",
     "slug": "tinh-chat-anua-pdrn-hyaluronic-acid-capsule-100-serum-phuc-hoi-cang-bo-1843",
     "title": "Tinh chất Anua PDRN Hyaluronic Acid Capsule 100 Serum phục hồi căng bóng da 30ml Kiếp Trước Phụ Bạc Vợ Câm (Full Trọn Bộ 4:36:18)",
