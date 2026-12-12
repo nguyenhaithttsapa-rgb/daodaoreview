@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16299075_48465215",
+    "slug": "lao-to-vua-tro-ve-nhung-ke-tung-gay-chuyen-bat-dau-run-roi-full-tron-b-5215",
+    "title": "Lão tổ vừa trở về, những kẻ từng gây chuyện bắt đầu run rồi! (Full Trọn Bộ 1:00:00)",
+    "description": "Trong thế giới huyền huyễn này, Lão Tổ là một vị thần quyền lực đã qua đời và trở về thế gian. Khi Lão Tổ trở về, những kẻ từng gây chuyện và xâm phạm trật tự của thế giới bắt đầu run rẩy. Lão Tổ đã trải qua nhiều thử thách và đã trở nên mạnh mẽ hơn bao giờ hết. Tuy nhiên, không ai biết được lý do tại sao Lão Tổ lại trở về thế gian và mục đích của ông ta. Khi xem trọn bộ Xuyên Không Trở Thành Lão Tổ Vô Địch, Mở Bát Liền Nhận Ngay Tu Vi Đại Đế, Cứu Vớt Gia Tộc, bạn sẽ được trải nghiệm một câu chuyện đầy hấp dẫn và thú vị. Với nhịp độ cao trào và những cảnh chiến đấu nảy lửa, bộ phim sẽ mang lại cho bạn cảm giác hồi hộp và kích thích. Hãy theo dõi Lão Tổ và những nhân vật khác trong bộ phim để biết được kết quả cuối cùng của cuộc chiến giữa Lão Tổ và những kẻ xâm phạm trật tự của thế giới.",
+    "thumbnail": "/api/thumbnail/1629907548465215",
+    "coverImage": "/api/thumbnail/1629907548465215",
+    "channelName": "New Anime 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-16299075_48465215",
+        "seriesId": "series-long-16299075_48465215",
+        "partNumber": 1,
+        "title": "Lão tổ vừa trở về, những kẻ từng gây chuyện bắt đầu run rồi! (Full Trọn Bộ 1:00:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1629907548465215",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1629907548465215&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:00",
+        "thumbnail": "/api/thumbnail/1629907548465215",
+        "viewsCount": 53847,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-21600230_18218157",
     "slug": "tap-cuoi-phim-hay-tron-bo-van-le-vuong-phim-thuyet-minh-moi-nhat-phim--8157",
     "title": "Tập Cuối: Phim hay trọn bộ Vân lệ vương, phim thuyết minh mới nhất, phim AI Từ một cô gái bị h ã m h ạ i, Nam (Full Trọn Bộ 37:13)",
@@ -42147,7 +42184,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17889286_09128971",
