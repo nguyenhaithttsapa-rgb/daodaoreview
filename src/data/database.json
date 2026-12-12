@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-95586100_0710752",
+    "slug": "xuyen-khong-bi-ep-ban-chau-gai-kich-hoat-he-thong-san-sam-cuu-cha-danh-0752",
+    "title": "XUYÊN KHÔNG BỊ ÉP BÁN CHÁU GÁI, KÍCH HOẠT HỆ THỐNG SĂN SÂM CỨU CHA ĐÁNH BẠI CƯỜNG HÀO | Anthony Henry Holmes (Full Trọn Bộ 2:53:10)",
+    "description": "Bộ phim Xuyên Không Bị Ép Bán Châu Gái, Kích Hoạt Hệ Thống Săn Sâm Cứu Cha Đánh Bại Cường Hao là một tác phẩm thuộc thể loại Tu Chân Huyền Huyễn 3D. Cốt truyện xoay quanh nhân vật chính, một chàng trai mạnh mẽ và kiên cường, bị cha đánh đập và chinh phục bởi một người đàn ông mạnh mẽ và hung hãn. Biến cố mở đầu là cuộc chiến giữa cha và con trai, khiến cho cuộc sống của chàng trai trở nên đầy thách thức. Nhịp độ cao trào của bộ phim diễn ra khi chàng trai quyết định tìm kiếm sự giúp đỡ từ một hệ thống chuyên nghiệp, có khả năng săn sâm và cứu người. Cảm xúc mà bộ phim mang lại cho người xem là sự phấn khích và hứng thú khi theo dõi cuộc phiêu lưu đầy bất ngờ của nhân vật chính. Trải nghiệm xem bản dài trọn bộ của bộ phim Xuyên Không Bị Ép Bán Châu Gái, Kích Hoạt Hệ Thống Săn Sâm Cứu Cha Đánh Bại Cường Hao sẽ là một trải nghiệm thú vị và đầy hấp dẫn.",
+    "thumbnail": "/api/thumbnail/955861000710752",
+    "coverImage": "/api/thumbnail/955861000710752",
+    "channelName": "Cuồng Phim Ai",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-95586100_0710752",
+        "seriesId": "series-long-95586100_0710752",
+        "partNumber": 1,
+        "title": "XUYÊN KHÔNG BỊ ÉP BÁN CHÁU GÁI, KÍCH HOẠT HỆ THỐNG SĂN SÂM CỨU CHA ĐÁNH BẠI CƯỜNG HÀO | Anthony Henry Holmes (Full Trọn Bộ 2:53:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=955861000710752",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D955861000710752&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:53:10",
+        "thumbnail": "/api/thumbnail/955861000710752",
+        "viewsCount": 36784,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-18591663_08637089",
     "slug": "son-bong-3ce-glazy-lip-phan-8-nhoc-lac-lac-den-roi-be-cung-nghich-ngom-7089",
     "title": "Son Bóng 3CE Glazy Lip Phần 8: Nhóc Lạc Lạc Đến Rồi - Bé Cưng Nghịch Ngợm Và Ông Bố Đại Lão! | THỎ PHIM (Full Trọn Bộ 2:08:24)",
