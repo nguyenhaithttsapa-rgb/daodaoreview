@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-46295387_20635237",
+    "slug": "mua-1-lac-vao-ngoi-chua-ta-di-ca-nhom-kinh-hoang-phat-hien-bi-mat-sau--5237",
+    "title": "[Mùa 1] Lạc Vào Ngôi Chùa Tà Dị, Cả Nhóm Kinh Hoàng Phát Hiện Bí Mật Sau Tượng Phật ️Khăn giấy vệ sinh treo (Full Trọn Bộ 39:32)",
+    "description": "Bộ phim \"Lạc Vào Ngôi Chùa Tà Dị\" kể câu chuyện về một nhóm người trẻ tuổi quyết định khám phá một ngôi chùa cổ truyền thống, nơi có lịch sử và bí mật sâu kín. Nhóm người này bao gồm những người có tính cách khác biệt, từ người dám mạo hiểm đến người yêu khám phá. Khi họ lạc vào ngôi chùa, họ bắt đầu khám phá những bí mật và hiện tượng kỳ lạ. Khi họ khám phá sâu hơn, nhóm người trẻ tuổi phát hiện ra những bí mật bất ngờ sau tượng Phật. Cảm giác bất ngờ và kinh hoàng lan truyền trong nhóm khi họ phát hiện ra những điều không thể tin được. Bộ phim mang lại cảm giác bất ngờ và kinh hoàng cho người xem, tạo nên một trải nghiệm xem phim thú vị và khó quên.",
+    "thumbnail": "/api/thumbnail/4629538720635237",
+    "coverImage": "/api/thumbnail/4629538720635237",
+    "channelName": "Những thước phim đặc sắc",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-46295387_20635237",
+        "seriesId": "series-long-46295387_20635237",
+        "partNumber": 1,
+        "title": "[Mùa 1] Lạc Vào Ngôi Chùa Tà Dị, Cả Nhóm Kinh Hoàng Phát Hiện Bí Mật Sau Tượng Phật ️Khăn giấy vệ sinh treo (Full Trọn Bộ 39:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4629538720635237",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4629538720635237&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:32",
+        "thumbnail": "/api/thumbnail/4629538720635237",
+        "viewsCount": 36736,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-49025850_5686312",
     "slug": "ngao-the-chi-vuong-tap-1-top-tien-hiep-hay-mc-thu-le-chon-bo-truyen-da-6312",
     "title": "Ngạo thế chi vương Tập 1 | Top Tiên Hiệp Hay | Mc Thu Lệ Chọn Bộ Truyện : Đăng Ký Kênh : THÔNG TIN TRUYỆN (Full Trọn Bộ 1:05:48)",
