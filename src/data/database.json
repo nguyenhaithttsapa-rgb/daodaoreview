@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17267414_78559976",
+    "slug": "phim-hay-tron-bo-vo-y-thanh-hau-phim-thuyet-minh-moi-nhat-phim-ai-vita-9976",
+    "title": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI | Vitamin Sách 1988 (Full Trọn Bộ 2:11:45)",
+    "description": "Bộ phim \"Vô ý thành hậu\" kể về cuộc sống của một người phụ nữ có tên không rõ ràng, vốn là một người phụ nữ bình thường. Tuy nhiên, cuộc sống của cô ấy đã thay đổi khi cô ấy vô tình trở thành người vợ của một tổng tài bá đạo. Cuộc sống của cô ấy bỗng trở nên sang trọng và giàu có, nhưng cô ấy cũng phải đối mặt với những áp lực và xung đột trong cuộc hôn nhân mới của mình. Khi xem bộ phim này, người xem sẽ được trải nghiệm một câu chuyện đầy bất ngờ và đầy thú vị. Với thời lượng 2 giờ 11 phút, người xem sẽ được theo dõi cuộc sống của nhân vật chính một cách chi tiết và sâu sắc. Bộ phim mang đến cho người xem một cảm giác hứng thú và tò mò, khiến người xem không thể rời mắt khỏi màn hình.",
+    "thumbnail": "/api/thumbnail/1726741478559976",
+    "coverImage": "/api/thumbnail/1726741478559976",
+    "channelName": "Vitamin Sách 1988",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-17267414_78559976",
+        "seriesId": "series-long-17267414_78559976",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI | Vitamin Sách 1988 (Full Trọn Bộ 2:11:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1726741478559976",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1726741478559976&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:11:45",
+        "thumbnail": "/api/thumbnail/1726741478559976",
+        "viewsCount": 18285,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-10822685_98011688",
     "slug": "phim-hay-tron-bo-chuyen-bay-phim-thuyet-minh-moi-nhat-phim-ai-meo-ke-t-1688",
     "title": "Phim hay trọn bộ Chuyến bay, phim thuyết minh mới nhất, phim AI | Mèo Kể Truyện (Full Trọn Bộ 49:10)",
