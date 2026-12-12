@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-33165233_18538266",
+    "slug": "tron-bo-xem-tai-day-lao-gia-bi-nhot-10-van-nam-victoria-claire-nguyen--8266",
+    "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Lão Già Bị Nhốt 10 Vạn Năm | Victoria Claire Nguyen (Full Trọn Bộ 1:57:52)",
+    "description": "Trong bộ phim \"Lão Già Bị Nhốt 10 Vạn Năm\", chúng ta được theo dõi câu chuyện của một người lão già đã sống qua hàng nghìn năm. Anh ta đã chứng kiến lịch sử phát triển của nhân loại, từ thời cổ đại đến hiện đại. Tuy nhiên, trong một biến cố bất ngờ, người lão già này bị nhốt vào một thế giới khác, nơi thời gian chảy chậm lại và anh ta phải đối mặt với những thử thách mới. Khi xem bộ phim này, bạn sẽ được trải nghiệm một hành trình đầy cảm xúc và thú vị. Với thời lượng 1 giờ 57 phút, bộ phim mang đến cho người xem một cảm giác đầy đủ và sâu sắc. Mỗi cảnh đều được xây dựng một cách chi tiết và hấp dẫn, giúp bạn không thể rời mắt khỏi màn hình. Với sự kết hợp giữa hài hước và cảm xúc, bộ phim \"Lão Già Bị Nhốt 10 Vạn Năm\" sẽ mang đến cho bạn một trải nghiệm xem phim đáng nhớ.",
+    "thumbnail": "/api/thumbnail/3316523318538266",
+    "coverImage": "/api/thumbnail/3316523318538266",
+    "channelName": "Victoria Claire Nguyen",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-33165233_18538266",
+        "seriesId": "series-long-33165233_18538266",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Lão Già Bị Nhốt 10 Vạn Năm | Victoria Claire Nguyen (Full Trọn Bộ 1:57:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3316523318538266",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3316523318538266&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:57:52",
+        "thumbnail": "/api/thumbnail/3316523318538266",
+        "viewsCount": 44477,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-22115072_43134632",
     "slug": "be-con-tu-tren-troi-roi-xuong-ong-bo-bim-sua-mo-tiem-phat-tai-mua-3-fu-4632",
     "title": "Bé Con Từ Trên Trời Rơi Xuống, Ông Bố Bỉm Sữa Mở Tiệm Phát Tài - Mùa 3. (Full Trọn Bộ 2:28:13)",
@@ -104156,7 +104193,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-36735681_79457341",
