@@ -1,5 +1,210 @@
 [
   {
+    "id": "series-long-17156429_32863135",
+    "slug": "phan-41-nhat-kiem-truong-sinh-tu-ten-tap-dich-khong-linh-can-ta-dung-t-3135",
+    "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+    "description": "Trong thế giới huyền ảo, nơi mà tu luyện và thần thông đã trở thành phần không thể thiếu của cuộc sống, NHẤT KIẾM TRƯỜNG SINH lại tiếp tục hé mở những bí mật chưa từng được biết đến. Nhân vật chính của bộ phim này là một người mạnh mẽ, quyết tâm và đầy khát vọng, người đã chọn con đường tu luyện để trở thành một trong những vị thần mạnh nhất. Tuy nhiên, trên con đường này, họ phải đối mặt với những thử thách và nguy hiểm khôn lường, bao gồm cả những người bạn đồng hành không trung thực và những kẻ thù đáng gờm. Khi bước vào thế giới huyền ảo, người xem sẽ được trải nghiệm một hành trình đầy cảm xúc và hồi hộp. Với thời lượng 2 giờ 13 phút, bộ phim này hứa hẹn sẽ mang lại cho người xem một trải nghiệm xem phim đầy đủ và thú vị. Mỗi cảnh quay đều được thiết kế để tạo ra một không khí huyền bí và hấp dẫn, giúp người xem bị lôi cuốn vào thế giới huyền ảo này.",
+    "thumbnail": "/api/thumbnail/1715642932863135",
+    "coverImage": "/api/thumbnail/1715642932863135",
+    "channelName": "Sống Và Suy Ngẫm",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 13,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-17206798_39140319",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 1,
+        "title": "Phần 17 | Nhất kiếm Trường Sinh: Từ Tên Tạp Dịch Không Linh Căn, Ta Có Tàn Kiếm Nghịch Chuyển Mệnh. | Tu Tiên Review (Full Trọn Bộ 2:39:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1720679839140319",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1720679839140319&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:39:21",
+        "thumbnail": "/api/thumbnail/1720679839140319",
+        "viewsCount": 2000,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-28642362_03969905",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 2,
+        "title": "Phần 19| Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Brylee Edwards (Full Trọn Bộ 2:21:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2864236203969905",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2864236203969905&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:21:40",
+        "thumbnail": "/api/thumbnail/2864236203969905",
+        "viewsCount": 21050,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-16830259_00499197",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 3,
+        "title": "Phần 23 | Nhất Kiếm Trường Sinh:Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Brylee Edwards (Full Trọn Bộ 2:47:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1683025900499197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1683025900499197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:47:01",
+        "thumbnail": "/api/thumbnail/1683025900499197",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-19931706_98051311",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 4,
+        "title": "Phần 28 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Brylee Edwards (Full Trọn Bộ 3:00:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1993170698051311",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1993170698051311&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:00:55",
+        "thumbnail": "/api/thumbnail/1993170698051311",
+        "viewsCount": 37462,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-15805397_63518016",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 5,
+        "title": "Phần 29 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Brylee Edwards (Full Trọn Bộ 2:28:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1580539763518016",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1580539763518016&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:28:42",
+        "thumbnail": "/api/thumbnail/1580539763518016",
+        "viewsCount": 1700,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-26065933_33109598",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 6,
+        "title": "Phần 30 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Brylee Edwards (Full Trọn Bộ 2:16:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2606593333109598",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2606593333109598&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:25",
+        "thumbnail": "/api/thumbnail/2606593333109598",
+        "viewsCount": 2300,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-10758106_18385655",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 7,
+        "title": "Phần 31 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Brylee Edwards (Full Trọn Bộ 2:14:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1075810618385655",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1075810618385655&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:14:41",
+        "thumbnail": "/api/thumbnail/1075810618385655",
+        "viewsCount": 57841,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-16688122_28014619",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 8,
+        "title": "Phần 33 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Brylee Edwards (Full Trọn Bộ 2:18:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1668812228014619",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1668812228014619&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:04",
+        "thumbnail": "/api/thumbnail/1668812228014619",
+        "viewsCount": 2200,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-45128525_45709739",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 9,
+        "title": "Phần 34(FULL) | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Hoàng Hữu Hiệp (Full Trọn Bộ 2:07:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4512852545709739",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4512852545709739&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:07:36",
+        "thumbnail": "/api/thumbnail/4512852545709739",
+        "viewsCount": 1600,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-20079303_90576125",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 10,
+        "title": "Phần 35 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh | Trần Thị Mỹ (Full Trọn Bộ 2:01:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2007930390576125",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2007930390576125&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:28",
+        "thumbnail": "/api/thumbnail/2007930390576125",
+        "viewsCount": 20694,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-10822824_67853004",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 11,
+        "title": "Phần 39 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tuyệt Tác Donghua (Full Trọn Bộ 2:49:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1082282467853004",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082282467853004&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:49:21",
+        "thumbnail": "/api/thumbnail/1082282467853004",
+        "viewsCount": 1100,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-17156429_32863135",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-17156429_32863135",
+        "partNumber": 13,
+        "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:12:32",
+        "thumbnail": "/api/thumbnail/1598754098245595",
+        "viewsCount": 22000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-14787532_53716052",
     "slug": "tron-bo-mua-4-den-mua-6-tieu-su-muoi-an-cuu-pham-than-dan-nhu-keo-dau--6052",
     "title": "[Trọn Bộ Mùa 4 đến mùa 6] Tiểu Sư Muội Ăn Cửu Phẩm Thần Đan Như Kẹo Đậu, Cưỡi Thôn Thiên Lang Xông Thẳng Ma (Full Trọn Bộ 6:32:16)",
@@ -16269,9 +16474,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -16428,9 +16633,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-20079303_90576125",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-20079303_90576125",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -29246,9 +29465,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -29405,9 +29624,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-17206798_39140319",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-17206798_39140319",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -45483,9 +45716,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -45642,9 +45875,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-26065933_33109598",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-26065933_33109598",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -45674,9 +45921,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -45833,9 +46080,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-16830259_00499197",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-16830259_00499197",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -45865,9 +46126,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -46024,9 +46285,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-15805397_63518016",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-15805397_63518016",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -46056,9 +46331,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -46215,9 +46490,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-10758106_18385655",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-10758106_18385655",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -64749,9 +65038,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -64908,9 +65197,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-15987540_98245595",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-15987540_98245595",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -85395,9 +85698,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -85554,9 +85857,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-19931706_98051311",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-19931706_98051311",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -87223,9 +87540,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -87382,9 +87699,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-10822824_67853004",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-10822824_67853004",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -100852,9 +101183,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -101011,9 +101342,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-16688122_28014619",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-16688122_28014619",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -113921,9 +114266,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -114080,9 +114425,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-45128525_45709739",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-45128525_45709739",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
@@ -159668,9 +160027,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-17206798_39140319",
@@ -159827,9 +160186,23 @@
         "publishedAt": "2026-11-26"
       },
       {
-        "id": "ep-long-15987540_98245595",
+        "id": "ep-long-17156429_32863135",
         "seriesId": "series-long-28642362_03969905",
         "partNumber": 12,
+        "title": "Phần 41 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1715642932863135",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1715642932863135&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:13:56",
+        "thumbnail": "/api/thumbnail/1715642932863135",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-15987540_98245595",
+        "seriesId": "series-long-28642362_03969905",
+        "partNumber": 13,
         "title": "Phần 43 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. | Tu Tiên Truyện (Full Trọn Bộ 2:12:32)",
         "originalUrl": "https://www.facebook.com/watch/?v=1598754098245595",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1598754098245595&show_text=0&autoplay=0",
