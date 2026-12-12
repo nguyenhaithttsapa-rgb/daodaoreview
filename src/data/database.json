@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11768493_01460839",
+    "slug": "phan-1-be-gai-la-hien-than-cua-ky-lan-may-man-full-tron-bo-2-59-09-0839",
+    "title": "Phần 1: Bé Gái Là Hiện Thân Của Kỳ Lân May Mắn! (Full Trọn Bộ 2:59:09)",
+    "description": "Trong một thế giới huyền bí, Hoàng hậu đã có một bí mật bất ngờ. Con gái của bà, một bé gái xinh đẹp, lại chính là hiện thân của kỳ lân may mắn. Sở hữu năng lực nhìn thấy tương lai, bé gái này đã trở thành tâm điểm chú ý của mọi người. Tuy nhiên, không ai biết được rằng, bé gái này còn có một năng lực đặc biệt khác - khả năng nhìn thấy những âm mưu đen tối đang âm thầm diễn ra trong hoàng cung. Khi xem bộ phim này, bạn sẽ được trải nghiệm một hành trình đầy bất ngờ và thú vị. Với nhịp độ cao trào và những cảnh quay 3D ấn tượng, bạn sẽ được đưa vào thế giới huyền bí này và khám phá những bí mật bất ngờ. Bộ phim này sẽ mang lại cho bạn những cảm xúc mạnh mẽ và đầy bất ngờ, khiến bạn không thể rời mắt khỏi màn hình.",
+    "thumbnail": "/api/thumbnail/1176849301460839",
+    "coverImage": "/api/thumbnail/1176849301460839",
+    "channelName": "Thiên Đạo 3D Võ Thần Kịch Tính #285.2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-11768493_01460839",
+        "seriesId": "series-long-11768493_01460839",
+        "partNumber": 1,
+        "title": "Phần 1: Bé Gái Là Hiện Thân Của Kỳ Lân May Mắn! (Full Trọn Bộ 2:59:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1176849301460839",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1176849301460839&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:59:09",
+        "thumbnail": "/api/thumbnail/1176849301460839",
+        "viewsCount": 15000,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-21368173_26975207",
     "slug": "tap-2-phim-hay-tron-bo-chan-long-thuc-tinh-s1-phim-thuyet-minh-moi-nha-5207",
     "title": "Tập 2: Phim hay trọn bộ Chân long thức tỉnh S1, phim thuyết minh mới nhất, phim AI Xuyên Không Thành Hoàng Tử (Full Trọn Bộ 30:01)",
