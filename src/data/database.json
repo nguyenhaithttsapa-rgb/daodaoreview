@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17777427_57271934",
+    "slug": "16-mua-3-nguoi-choi-khong-phan-hoi-bach-thap-giang-lam-toan-cau-kich-h-1934",
+    "title": "[16+] Mùa 3 | Người Chơi Không Phản Hồi Bạch Tháp giáng lâm, toàn cầu kích hoạt chế độ phụ bản. (Full Trọn Bộ 2:57:25)",
+    "description": "Mùa 3 là một bộ phim hành động và phiêu lưu dựa trên một trò chơi điện tử nổi tiếng. Bộ phim xoay quanh nhân vật Trịnh Tuần, người đã trói định hệ thống mô phỏng vô hạn của trò chơi. Tuy nhiên, trong một biến cố bất ngờ, Trịnh Tuần buộc phải cày ải tân thủ hàng nghìn lần, chờ đợi đến khi một sự kiện quan trọng xảy ra. Điều này đã đặt anh ta vào một thế giới mới, nơi anh phải đối mặt với những thử thách và nguy hiểm không ngừng. Bộ phim này mang lại một trải nghiệm xem hấp dẫn và đầy kịch tính. Với thời lượng 2 giờ 57 phút, người xem sẽ được theo dõi hành trình của Trịnh Tuần trong một thế giới đầy bất ngờ và nguy hiểm. Cảm xúc và nhịp độ cao trào của bộ phim sẽ khiến người xem không thể rời mắt. Một trải nghiệm xem bản dài trọn bộ sẽ mang lại cho người xem một cảm giác đầy thách thức và chiến thắng.",
+    "thumbnail": "/api/thumbnail/1777742757271934",
+    "coverImage": "/api/thumbnail/1777742757271934",
+    "channelName": "Mễ Lạc Review (Kênh Chính)",
+    "genres": [
+      "Donghua 3D & Tu Tiên Full",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-17777427_57271934",
+        "seriesId": "series-long-17777427_57271934",
+        "partNumber": 1,
+        "title": "[16+] Mùa 3 | Người Chơi Không Phản Hồi Bạch Tháp giáng lâm, toàn cầu kích hoạt chế độ phụ bản. (Full Trọn Bộ 2:57:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1777742757271934",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1777742757271934&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:57:25",
+        "thumbnail": "/api/thumbnail/1777742757271934",
+        "viewsCount": 2400,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-13939425_02608685",
     "slug": "phan-1-4-xuyen-khong-thuc-tinh-kiem-linh-can-nhung-ta-that-su-khong-mu-8685",
     "title": "Phần 1-4 - Xuyên Không Thức Tỉnh Kiếm Linh Căn, Nhưng Ta Thật Sự Không Muốn Tu Tiên. | Phim Hay Sướng Nhá (Full Trọn Bộ 8:03:33)",
