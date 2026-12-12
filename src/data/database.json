@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-11360795_69245204",
+    "slug": "mot-giac-mong-thanh-van-mua-10-diep-linh-ba-bat-ngo-xuyen-vao-mot-tieu-5204",
+    "title": "MỘT GIẤC MỘNG THANH VÂN – MÙA 10 Diệp Linh Ba bất ngờ xuyên vào một tiểu thuyết tu tiên, trở thành nữ phụ (Full Trọn Bộ 2:41:53)",
+    "description": "Trong thế giới tu tiên huyền bí, Diệp Linh Ba, một cô gái trẻ, bất ngờ xuyên qua không gian và thời gian, trở thành một nhân vật phụ trong một tiểu thuyết cổ điển. Cô sớm phát hiện ra rằng mình đã trở thành \"nữ pháo hôi\" có kết cục bi thảm, bị vạn kiếm xuyên tâm. Đau khổ và tức giận, Diệp Linh Ba quyết định thay đổi vận mệnh của mình. Câu chuyện trở nên thú vị và hấp dẫn khi Diệp Linh Ba bắt đầu tìm cách thay đổi số phận của mình. Với sự kiên nhẫn và quyết tâm, cô bắt đầu học hỏi và rèn luyện các kỹ năng mới, dần dần thay đổi số phận của mình. Bộ phim mang đến một trải nghiệm xem thú vị, với các cảnh hành động nhanh chóng và các tình tiết bất ngờ. Với thời lượng 2 giờ 41 phút, bạn sẽ bị thu hút vào thế giới tu tiên huyền bí và không thể rời mắt khỏi màn hình.",
+    "thumbnail": "/api/thumbnail/1136079569245204",
+    "coverImage": "/api/thumbnail/1136079569245204",
+    "channelName": "Donghua 3D Linh Kiếm Cực Phẩm 3D #237.4",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-11360795_69245204",
+        "seriesId": "series-long-11360795_69245204",
+        "partNumber": 1,
+        "title": "MỘT GIẤC MỘNG THANH VÂN – MÙA 10 Diệp Linh Ba bất ngờ xuyên vào một tiểu thuyết tu tiên, trở thành nữ phụ (Full Trọn Bộ 2:41:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1136079569245204",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1136079569245204&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:41:53",
+        "thumbnail": "/api/thumbnail/1136079569245204",
+        "viewsCount": 20810,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-18491690_52962206",
+        "seriesId": "series-long-11360795_69245204",
+        "partNumber": 2,
+        "title": "MỘT GIẤC MỘNG THANH VÂN – MÙA 10 Diệp Linh Ba bất ngờ xuyên vào một tiểu thuyết tu tiên, trở thành nữ phụ (Full Trọn Bộ 2:41:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1849169052962206",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1849169052962206&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:41:53",
+        "thumbnail": "/api/thumbnail/1849169052962206",
+        "viewsCount": 54584,
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
     "id": "series-long-20821072_85832677",
     "slug": "s1-con-duong-tan-the-sau-khi-bi-duoi-xuong-xe-toi-xay-dung-phao-dai-di-2677",
     "title": "S1 - Con Đường Tận Thế- Sau Khi Bị Đuổi Xuống Xe, Tôi Xây Dựng Pháo Đài Di Động - Lan Lắc Review | Liễu Nhược Hy (Full Trọn Bộ 2:17:28)",
@@ -423,14 +474,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "episodes": [
+      {
+        "id": "ep-long-11360795_69245204",
+        "seriesId": "series-long-18491690_52962206",
+        "partNumber": 1,
+        "title": "MỘT GIẤC MỘNG THANH VÂN – MÙA 10 Diệp Linh Ba bất ngờ xuyên vào một tiểu thuyết tu tiên, trở thành nữ phụ (Full Trọn Bộ 2:41:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1136079569245204",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1136079569245204&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:41:53",
+        "thumbnail": "/api/thumbnail/1136079569245204",
+        "viewsCount": 20810,
+        "publishedAt": "2026-12-12"
+      },
       {
         "id": "ep-long-18491690_52962206",
         "seriesId": "series-long-18491690_52962206",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "MỘT GIẤC MỘNG THANH VÂN – MÙA 10 Diệp Linh Ba bất ngờ xuyên vào một tiểu thuyết tu tiên, trở thành nữ phụ (Full Trọn Bộ 2:41:53)",
         "originalUrl": "https://www.facebook.com/watch/?v=1849169052962206",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1849169052962206&show_text=0&autoplay=0",
