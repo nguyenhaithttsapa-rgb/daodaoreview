@@ -8,30 +8,37 @@ process.on('unhandledRejection', (reason) => {
   console.log(`⚠️ [EXISTING UPDATER UNHANDLED REJECTION]: ${reason?.message || reason}`);
 });
 
+function runScriptOnce(scriptPath, args = []) {
+  return new Promise((resolve) => {
+    const child = spawn(process.execPath, [scriptPath, ...args], {
+      stdio: 'inherit',
+      env: process.env,
+    });
+    child.on('exit', (code, signal) => {
+      console.log(`[SUPERVISOR] ${scriptPath} kết thúc (Code: ${code}, Signal: ${signal}).`);
+      resolve();
+    });
+    child.on('error', (err) => {
+      console.error(`[SUPERVISOR] Lỗi khởi chạy ${scriptPath}: ${err.message}`);
+      resolve();
+    });
+  });
+}
+
 async function loop() {
   console.log(`================================================================================`);
-  console.log(`🛡️ [EXISTING EPISODES & CHANNELS SUPERVISOR] CÀO TẬP MỚI CHO CÁC TẬP & KÊNH ĐÃ CÓ`);
+  console.log(`🛡️ [SUPERVISOR] CÀO TẬP MỚI + TUẦN TRA TỰ PHỤC HỒI VIDEO CŨ (DEAD-VIDEO DOCTOR)`);
   console.log(`================================================================================\n`);
 
   while (true) {
-    console.log(`[SUPERVISOR] Đang chạy tiến trình cào tập mới (scripts/crawl_new_episodes_existing.mjs)...`);
-    const child = spawn(process.execPath, ['scripts/crawl_new_episodes_existing.mjs'], {
-      stdio: 'inherit'
-    });
+    console.log(`[SUPERVISOR] 🩺 Đang tuần tra sức khỏe 60 video cũ (scripts/dead_video_doctor.mjs)...`);
+    await runScriptOnce('scripts/dead_video_doctor.mjs', ['--batch=60']);
 
-    await new Promise((resolve) => {
-      child.on('exit', (code, signal) => {
-        console.log(`[SUPERVISOR] Tiến trình kết thúc (Code: ${code}, Signal: ${signal}).`);
-        resolve();
-      });
-      child.on('error', (err) => {
-        console.error(`[SUPERVISOR] Lỗi khởi chạy: ${err.message}`);
-        resolve();
-      });
-    });
+    console.log(`[SUPERVISOR] 🚀 Đang chạy tiến trình cào tập mới (scripts/crawl_new_episodes_existing.mjs)...`);
+    await runScriptOnce('scripts/crawl_new_episodes_existing.mjs');
 
-    console.log(`[SUPERVISOR] Tự động tiếp tục sau 5 giây...\n`);
-    await new Promise(r => setTimeout(r, 5000));
+    console.log(`[SUPERVISOR] Tự động tiếp tục chu kỳ mới sau 5 giây...\n`);
+    await new Promise((r) => setTimeout(r, 5000));
   }
 }
 

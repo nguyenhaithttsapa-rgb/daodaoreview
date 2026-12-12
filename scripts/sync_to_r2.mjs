@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
+import { buildHubsIndex, buildEdgeSearchIndex } from './lib_hub_builder.mjs';
 
 const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '48777b1a8744f7681cd7e137985d181e';
 const BUCKET_NAME = process.env.CLOUDFLARE_R2_BUCKET || 'daodaoreview';
@@ -8,6 +9,7 @@ const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
 
 const DB_PATH = path.resolve('src/data/database.json');
 const REDIRECTS_PATH = path.resolve('src/data/slug_redirects.json');
+const SEO_ARTICLES_PATH = path.resolve('src/data/seo_articles.json');
 const THUMB_DIR = path.resolve('public/thumbnails');
 const MANIFEST_PATH = path.resolve('src/data/r2_sync_manifest.json');
 
@@ -216,14 +218,23 @@ async function main() {
 
   const allSeries = normalizeSeriesList(rawDb);
   const totalSeries = allSeries.length;
-  console.log(`🎬 Loaded ${totalSeries} series.`);
+  const seoArticlesMap = fs.existsSync(SEO_ARTICLES_PATH)
+    ? JSON.parse(fs.readFileSync(SEO_ARTICLES_PATH, 'utf8'))
+    : {};
+  console.log(`🎬 Loaded ${totalSeries} series & ${Object.keys(seoArticlesMap).length} SEO articles.`);
 
-  // 1. Build home-ssr.json
+  // 0. Build Hubs Index (Franchise Hubs) & Lightweight Edge Search Index
+  const hubsIndex = buildHubsIndex(allSeries);
+  const hubsIndexStr = JSON.stringify(hubsIndex);
+  const edgeSearchIndex = buildEdgeSearchIndex(allSeries);
+  const edgeSearchIndexStr = JSON.stringify(edgeSearchIndex);
+
+  // 1. Build home-ssr.json (kèm sẵn Top 12 Reels, Top 12 Hệ Liệt và Tổng số phim để Trang Chủ tải 0 KB JSON ngầm!)
   const initialSeries = allSeries.slice(0, 48).map((s) => ({
     id: s.id,
     slug: s.slug,
     title: s.title,
-    description: s.description ? s.description.slice(0, 120) : '',
+    description: s.description ? s.description.slice(0, 130) : '',
     thumbnail: s.thumbnail,
     channelName: s.channelName,
     categories: s.categories || [],
@@ -237,7 +248,23 @@ async function main() {
     slug: s.slug,
     title: (s.title || '').slice(0, 90),
   }));
-  const homeSsrStr = JSON.stringify({ initialSeries, seoLinks });
+  const featuredHubs = hubsIndex.franchises.slice(0, 12).map((h) => ({
+    hubSlug: h.hubSlug,
+    title: h.title,
+    partCount: h.partCount,
+    totalEpisodes: h.totalEpisodes,
+    totalDurationLabel: h.totalDurationLabel,
+    thumbnail: h.thumbnail,
+    primaryCategorySlug: h.primaryCategorySlug,
+  }));
+  const initialShortEpisodes = edgeSearchIndex.topShorts.slice(0, 12);
+  const homeSsrStr = JSON.stringify({
+    initialSeries,
+    seoLinks,
+    totalCatalogCount: totalSeries,
+    initialShortEpisodes,
+    featuredHubs,
+  });
 
   // 2. Build series-compact.json
   const compactList = allSeries.map((s) => {
@@ -331,6 +358,8 @@ function buildVideoSitemapXml(seriesList) {
 
   const metaPayloads = [
     { key: 'data/home-ssr.json', body: homeSsrStr, hash: hashString(homeSsrStr), contentType: 'application/json; charset=utf-8' },
+    { key: 'data/hubs-index.json', body: hubsIndexStr, hash: hashString(hubsIndexStr), contentType: 'application/json; charset=utf-8' },
+    { key: 'data/search-index.json', body: edgeSearchIndexStr, hash: hashString(edgeSearchIndexStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/series-compact.json', body: compactStr, hash: hashString(compactStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/sitemap-slugs.json', body: sitemapStr, hash: hashString(sitemapStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/slug-redirects.json', body: redirectsStr, hash: hashString(redirectsStr), contentType: 'application/json; charset=utf-8' },
@@ -481,6 +510,8 @@ function buildVideoSitemapXml(seriesList) {
       validIndex: i,
       totalSeries,
       relatedSeries: precomputedRelated,
+      seoArticle: seoArticlesMap[s.slug] || null,
+      franchiseHub: hubsIndex.slugToHub[s.slug] || null,
     };
   }
 

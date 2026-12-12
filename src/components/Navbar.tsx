@@ -1,12 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { Film, PlusCircle, Flame } from 'lucide-react';
+import { BookOpen, Flame, Heart, Sparkles } from 'lucide-react';
 
 export default function Navbar() {
-
   return (
-    <header className="sticky top-0 z-50 bg-[#05010a]/60 backdrop-blur-xl border-b border-purple-900/40 text-slate-100 shadow-[0_4px_30px_rgba(168,85,247,0.15)]">
+    <header className="sticky top-0 z-50 bg-[#05010a]/75 backdrop-blur-xl border-b border-purple-900/40 text-slate-100 shadow-[0_4px_30px_rgba(168,85,247,0.15)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2.5 group flex-shrink-0">
@@ -18,14 +17,42 @@ export default function Navbar() {
               DaoDao<span className="text-white drop-shadow-md">Review</span>
             </span>
             <span className="block text-[10px] text-cyan-200/70 uppercase tracking-widest font-semibold">
-              3D Anime & Truyện Hay
+              3D Anime &amp; Truyện Hay
             </span>
           </div>
         </Link>
 
-
-
-        
+        {/* Quick SEO Pillar Navigation */}
+        <nav className="flex items-center gap-1.5 sm:gap-2.5 overflow-x-auto scrollbar-none">
+          <Link
+            href="/bo-phim"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/35 text-cyan-300 text-xs sm:text-sm font-bold whitespace-nowrap transition"
+          >
+            <BookOpen className="w-3.5 h-3.5 text-cyan-400" />
+            <span>Hệ Liệt Trọn Bộ</span>
+          </Link>
+          <Link
+            href="/the-loai/tu-tien-3d"
+            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-900/25 hover:bg-purple-900/45 border border-purple-500/25 text-slate-200 hover:text-fuchsia-300 text-xs sm:text-sm font-semibold whitespace-nowrap transition"
+          >
+            <Sparkles className="w-3.5 h-3.5 text-fuchsia-400" />
+            <span>Tu Tiên 3D</span>
+          </Link>
+          <Link
+            href="/the-loai/mat-the-phao-dai-di-dong"
+            className="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-900/25 hover:bg-purple-900/45 border border-purple-500/25 text-slate-200 hover:text-amber-300 text-xs sm:text-sm font-semibold whitespace-nowrap transition"
+          >
+            <Flame className="w-3.5 h-3.5 text-amber-400" />
+            <span>Mạt Thế</span>
+          </Link>
+          <Link
+            href="/favorites"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-pink-300 text-xs sm:text-sm font-semibold whitespace-nowrap transition"
+          >
+            <Heart className="w-3.5 h-3.5 text-pink-400" />
+            <span className="hidden sm:inline">Tủ Phim</span>
+          </Link>
+        </nav>
       </div>
     </header>
   );

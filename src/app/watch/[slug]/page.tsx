@@ -9,7 +9,8 @@ import SeoArticleView from '@/components/SeoArticleView';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { countWords, enrichMovieSummary } from '@/lib/summaryEnricher';
 import { formatCleanHeadline } from '@/lib/titleFormatter';
-import { Play, Share2, ThumbsUp, ChevronRight, ChevronLeft, CheckCircle2, Bookmark, Sparkles } from 'lucide-react';
+import { getCategoryHubByLabel } from '@/lib/hubConfig';
+import { Play, Share2, ThumbsUp, ChevronRight, ChevronLeft, CheckCircle2, Bookmark, Sparkles, BookOpen } from 'lucide-react';
 
 interface WatchPageProps {
   params: Promise<{ slug: string }>;
@@ -178,6 +179,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
   const { series, prevSeries, nextSeries, validIndex, totalSeries } = watchData;
   const relatedSeries = watchData.relatedSeries || [];
   const seoArticle = watchData.seoArticle || null;
+  const franchiseHub = watchData.franchiseHub || null;
 
   const requestedPart = part ? parseInt(part, 10) : 1;
   const currentEpisode =
@@ -229,20 +231,41 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
     },
     {
       '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Trang chủ',
-          item: 'https://daodaoreview.com/',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: series.title,
-          item: `https://daodaoreview.com/watch/${series.slug}`,
-        },
-      ],
+      itemListElement: franchiseHub
+        ? [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Trang chủ',
+              item: 'https://daodaoreview.com/',
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: `Trọn Bộ ${franchiseHub.title}`,
+              item: `https://daodaoreview.com/bo-phim/${franchiseHub.hubSlug}`,
+            },
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: cleanDisplayTitle(series.title),
+              item: `https://daodaoreview.com/watch/${series.slug}`,
+            },
+          ]
+        : [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Trang chủ',
+              item: 'https://daodaoreview.com/',
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: cleanDisplayTitle(series.title),
+              item: `https://daodaoreview.com/watch/${series.slug}`,
+            },
+          ],
     },
   ];
 
@@ -298,12 +321,23 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
       {/* Breadcrumb Navigation */}
       <div className="flex items-center gap-2 text-sm text-slate-400 mb-4 overflow-hidden text-ellipsis whitespace-nowrap">
         <Link href="/" className="hover:text-white transition">Trang chủ</Link>
-        <ChevronRight className="w-3.5 h-3.5" />
-        <Link href={`/watch/${series.slug}`} className="hover:text-white transition font-medium text-slate-300">
-          {series.title}
+        {franchiseHub && (
+          <>
+            <ChevronRight className="w-3.5 h-3.5 flex-shrink-0" />
+            <Link
+              href={`/bo-phim/${franchiseHub.hubSlug}`}
+              className="hover:text-cyan-300 transition font-semibold text-cyan-400/90"
+            >
+              Trọn Bộ {franchiseHub.title}
+            </Link>
+          </>
+        )}
+        <ChevronRight className="w-3.5 h-3.5 flex-shrink-0" />
+        <Link href={`/watch/${series.slug}`} className="hover:text-white transition font-medium text-slate-300 truncate">
+          {cleanDisplayTitle(series.title)}
         </Link>
-        <ChevronRight className="w-3.5 h-3.5" />
-        <span className="text-cyan-400 neon-text-blue font-semibold">Tập {currentEpisode.partNumber}</span>
+        <ChevronRight className="w-3.5 h-3.5 flex-shrink-0" />
+        <span className="text-cyan-400 neon-text-blue font-semibold flex-shrink-0">Tập {currentEpisode.partNumber}</span>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -464,12 +498,28 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
                     </p>
                   ));
               })()}
-              <div className="flex flex-wrap gap-2 pt-1">
-                {series.categories.map((cat) => (
-                  <span key={cat} className="text-sm px-2.5 py-1 rounded-md bg-purple-900/30 border border-purple-500/20 text-fuchsia-400 font-medium">
-                    #{cat}
-                  </span>
-                ))}
+              <div className="flex flex-wrap items-center gap-2 pt-1">
+                {franchiseHub && (
+                  <Link
+                    href={`/bo-phim/${franchiseHub.hubSlug}`}
+                    className="inline-flex items-center gap-1.5 text-sm px-3 py-1 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 font-bold transition"
+                  >
+                    <BookOpen className="w-3.5 h-3.5" />
+                    <span>Mục Lục Trọn Bộ {franchiseHub.title} ({franchiseHub.partCount} Phần)</span>
+                  </Link>
+                )}
+                {series.categories.map((cat) => {
+                  const catHub = getCategoryHubByLabel(cat);
+                  return (
+                    <Link
+                      key={cat}
+                      href={catHub ? `/the-loai/${catHub.slug}` : `/the-loai/tu-tien-3d`}
+                      className="text-sm px-2.5 py-1 rounded-md bg-purple-900/30 hover:bg-purple-800/50 border border-purple-500/20 hover:border-fuchsia-400/50 text-fuchsia-400 font-medium transition"
+                    >
+                      #{cat}
+                    </Link>
+                  );
+                })}
               </div>
             </div>
 

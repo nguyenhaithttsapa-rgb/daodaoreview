@@ -1,6 +1,7 @@
 import HomePageClient from './HomePageClient';
 import Link from 'next/link';
 import { getHomeDataAsync } from '@/lib/r2Store';
+import { CATEGORY_HUBS } from '@/lib/hubConfig';
 
 // Bật bộ nhớ đệm 60 giây để máy chủ phản hồi trong chớp mắt
 export const revalidate = 60;
@@ -15,7 +16,8 @@ export default async function Home() {
         url: 'https://daodaoreview.com/',
         name: 'Dao Dao Review',
         alternateName: 'Đao Đao Review Anime 3D',
-        description: 'Trang tổng hợp video review, tóm tắt hoạt hình 3D tu tiên, huyền huyễn, anime và phim ngắn trọn bộ chất lượng cao không quảng cáo.',
+        description:
+          'Trang tổng hợp video review, tóm tắt hoạt hình 3D tu tiên, huyền huyễn, anime và phim ngắn trọn bộ chất lượng cao không quảng cáo.',
         inLanguage: 'vi-VN',
         potentialAction: {
           '@type': 'SearchAction',
@@ -38,11 +40,17 @@ export default async function Home() {
 
   let initialSeries: any[] = [];
   let seoLinks: { slug: string; title: string }[] = [];
+  let totalCatalogCount = 0;
+  let initialShortEpisodes: any[] = [];
+  let featuredHubs: any[] = [];
 
   try {
     const homeData = await getHomeDataAsync();
     initialSeries = homeData.initialSeries || [];
     seoLinks = homeData.seoLinks || [];
+    totalCatalogCount = homeData.totalCatalogCount || initialSeries.length;
+    initialShortEpisodes = homeData.initialShortEpisodes || [];
+    featuredHubs = homeData.featuredHubs || [];
   } catch (err) {
     console.error('Failed to read db:', err);
   }
@@ -53,10 +61,30 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }}
       />
-      <h1 className="sr-only">Đao Đao Review Anime 3D - Tóm Tắt & Phân Tích Hoạt Hình Tiên Hiệp Trung Quốc</h1>
-      <HomePageClient initialSeries={initialSeries} />
-      <nav aria-label="Danh mục phim mới cập nhật" className="sr-only">
+      <h1 className="sr-only">
+        Đao Đao Review Anime 3D - Tóm Tắt &amp; Phân Tích Hoạt Hình Tiên Hiệp Trung Quốc
+      </h1>
+      <HomePageClient
+        initialSeries={initialSeries}
+        totalCatalogCount={totalCatalogCount}
+        initialShortEpisodes={initialShortEpisodes}
+        featuredHubs={featuredHubs}
+      />
+      <nav aria-label="Danh mục chuyên mục và phim mới cập nhật" className="sr-only">
         <ul>
+          <li>
+            <Link href="/bo-phim">Tổng Hợp Hệ Liệt Phim Dài Kỳ Trọn Bộ</Link>
+          </li>
+          {CATEGORY_HUBS.map((cat) => (
+            <li key={cat.slug}>
+              <Link href={`/the-loai/${cat.slug}`}>{cat.seoTitle}</Link>
+            </li>
+          ))}
+          {featuredHubs.map((hub: any) => (
+            <li key={hub.hubSlug}>
+              <Link href={`/bo-phim/${hub.hubSlug}`}>Trọn Bộ {hub.title}</Link>
+            </li>
+          ))}
           {seoLinks.map((item) => (
             <li key={item.slug}>
               <Link href={`/watch/${item.slug}`}>{item.title}</Link>

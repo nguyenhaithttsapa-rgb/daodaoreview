@@ -3,15 +3,51 @@ import { getCloudflareEnv } from '@/lib/cfEnv';
 import { getAllSeries, getCompactSeriesJson, getFullSeriesJson, getSeriesBySlug } from '@/lib/store';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { SeoArticle, Series } from '@/types/video';
-import bundledSeoArticles from '@/data/seo_articles.json';
+import {
+  CATEGORY_HUBS,
+  FranchiseHubEntry,
+  HubsIndexPayload,
+  getCategoryHubByLabel,
+  getCategoryHubBySlug,
+} from '@/lib/hubConfig';
+import {
+  extractFranchiseGroupKey,
+  extractPartInfo,
+  formatCleanHeadline,
+  isMalformedPlaceholderTitle,
+  removeVietnameseAccents,
+} from '@/lib/titleFormatter';
 import bundledSlugRedirects from '@/data/slug_redirects.json';
 
-const LOCAL_SEO_ARTICLES = bundledSeoArticles as Record<string, SeoArticle>;
 const LOCAL_SLUG_REDIRECTS = bundledSlugRedirects as Record<string, string>;
+
+export interface ShortEpisodeCard {
+  id: string;
+  partNumber: number;
+  cleanTitle: string;
+  viewsCount: number;
+  seriesSlug: string;
+  seriesThumbnail: string;
+  categories?: string[];
+  rawTitleLower?: string;
+}
+
+export interface FeaturedHubCard {
+  hubSlug: string;
+  title: string;
+  partCount: number;
+  totalEpisodes: number;
+  totalDurationLabel: string;
+  thumbnail: string;
+  primaryCategorySlug: string;
+}
 
 export interface HomeSsrPayload {
   initialSeries: Series[];
   seoLinks: { slug: string; title: string }[];
+  totalCatalogCount?: number;
+  initialShortEpisodes?: ShortEpisodeCard[];
+  featuredHubs?: FeaturedHubCard[];
 }
 
 export interface WatchSeriesPayload {
@@ -22,11 +58,62 @@ export interface WatchSeriesPayload {
   totalSeries: number;
   relatedSeries?: Series[];
   seoArticle?: SeoArticle | null;
+  franchiseHub?: { hubSlug: string; title: string; partCount: number } | null;
 }
 
 export interface SitemapSlugItem {
   slug: string;
   updatedAt?: string;
+}
+
+export interface EdgeSearchRecord {
+  id: string;
+  slug: string;
+  title: string;
+  description: string;
+  thumbnail: string;
+  channelName: string;
+  categories: string[];
+  totalEpisodes: number;
+  totalViews: number;
+  updatedAt?: string;
+  duration: string;
+  aspectRatio: string;
+  embedUrl: string;
+  partBadge?: string | null;
+  partOrder: number;
+  franchiseKey: string;
+  normHead: string;
+  normExtra: string;
+}
+
+export interface EdgeSearchIndexPayload {
+  totalCount: number;
+  topShorts: ShortEpisodeCard[];
+  records: EdgeSearchRecord[];
+}
+
+// Bộ đệm RAM trên từng Cloudflare Worker Isolate (60 giây TTL) -> 0ms truy vấn lặp lại!
+let isolateHubsCache: { ts: number; data: HubsIndexPayload } | null = null;
+let isolateSearchCache: { ts: number; data: EdgeSearchIndexPayload } | null = null;
+let localDevSeoArticlesCache: Record<string, SeoArticle> | null = null;
+
+async function getLocalDevSeoArticle(slug: string): Promise<SeoArticle | null> {
+  if (!localDevSeoArticlesCache) {
+    try {
+      const fs = await import('fs');
+      const path = await import('path');
+      const p = path.resolve(process.cwd(), 'src/data/seo_articles.json');
+      if (fs.existsSync(p)) {
+        localDevSeoArticlesCache = JSON.parse(fs.readFileSync(p, 'utf8'));
+      } else {
+        localDevSeoArticlesCache = {};
+      }
+    } catch {
+      localDevSeoArticlesCache = {};
+    }
+  }
+  return localDevSeoArticlesCache?.[slug] || null;
 }
 
 export async function getHomeDataAsync(): Promise<HomeSsrPayload> {
@@ -41,7 +128,7 @@ export async function getHomeDataAsync(): Promise<HomeSsrPayload> {
     } catch (err) {
       console.error('R2 getHomeDataAsync error:', err);
     }
-    return { initialSeries: [], seoLinks: [] };
+    return { initialSeries: [], seoLinks: [], totalCatalogCount: 0 };
   }
 
   const all = getAllSeries();
@@ -49,7 +136,7 @@ export async function getHomeDataAsync(): Promise<HomeSsrPayload> {
     id: s.id,
     slug: s.slug,
     title: s.title,
-    description: s.description ? s.description.slice(0, 120) : '',
+    description: s.description ? s.description.slice(0, 130) : '',
     thumbnail: getSafeThumbnail(s.thumbnail || s.coverImage, s.id || s.title),
     channelName: s.channelName,
     categories: s.categories || [],
@@ -78,7 +165,271 @@ export async function getHomeDataAsync(): Promise<HomeSsrPayload> {
     title: (s.title || '').slice(0, 90),
   }));
 
-  return { initialSeries, seoLinks };
+  const hubs = await getHubsIndexAsync();
+  const featuredHubs = hubs.franchises.slice(0, 12).map((h) => ({
+    hubSlug: h.hubSlug,
+    title: h.title,
+    partCount: h.partCount,
+    totalEpisodes: h.totalEpisodes,
+    totalDurationLabel: h.totalDurationLabel,
+    thumbnail: h.thumbnail,
+    primaryCategorySlug: h.primaryCategorySlug,
+  }));
+
+  return {
+    initialSeries,
+    seoLinks,
+    totalCatalogCount: all.length,
+    featuredHubs,
+  };
+}
+
+export async function getHubsIndexAsync(): Promise<HubsIndexPayload> {
+  const now = Date.now();
+  if (isolateHubsCache && now - isolateHubsCache.ts < 60000) {
+    return isolateHubsCache.data;
+  }
+
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (R2_BUCKET) {
+    try {
+      const obj = await R2_BUCKET.get('data/hubs-index.json');
+      if (obj) {
+        const data = await obj.json<HubsIndexPayload>();
+        isolateHubsCache = { ts: now, data };
+        return data;
+      }
+    } catch (err) {
+      console.error('R2 getHubsIndexAsync error:', err);
+    }
+    return { franchises: [], slugToHub: {} };
+  }
+
+  // Local dev fallback
+  try {
+    const mod = await import('../../scripts/lib_hub_builder.mjs');
+    const data = mod.buildHubsIndex(getAllSeries()) as HubsIndexPayload;
+    isolateHubsCache = { ts: now, data };
+    return data;
+  } catch {
+    return { franchises: [], slugToHub: {} };
+  }
+}
+
+export async function getFranchiseHubBySlugAsync(hubSlug: string): Promise<FranchiseHubEntry | null> {
+  const hubs = await getHubsIndexAsync();
+  return hubs.franchises.find((f) => f.hubSlug === hubSlug) || null;
+}
+
+export async function getEdgeSearchIndexAsync(): Promise<EdgeSearchIndexPayload> {
+  const now = Date.now();
+  if (isolateSearchCache && now - isolateSearchCache.ts < 60000) {
+    return isolateSearchCache.data;
+  }
+
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (R2_BUCKET) {
+    try {
+      const obj = await R2_BUCKET.get('data/search-index.json');
+      if (obj) {
+        const data = await obj.json<EdgeSearchIndexPayload>();
+        isolateSearchCache = { ts: now, data };
+        return data;
+      }
+    } catch (err) {
+      console.error('R2 getEdgeSearchIndexAsync error:', err);
+    }
+    return { totalCount: 0, topShorts: [], records: [] };
+  }
+
+  // Local dev fallback
+  const all = getAllSeries();
+  const records: EdgeSearchRecord[] = all.map((s: any) => {
+    const cleanTitle = formatCleanHeadline(s.title);
+    const partMeta = extractPartInfo(s.title);
+    const ep0 = s.episodes?.[0];
+    const cleanChannel = (s.channelName || 'Đao Đao Review').replace(/\s*#\d+(?:\.\d+)?$/, '').trim();
+    return {
+      id: s.id,
+      slug: s.slug,
+      title: cleanTitle,
+      description: (s.description || '').slice(0, 130),
+      thumbnail: getSafeThumbnail(s.thumbnail || s.coverImage, s.id || s.title),
+      channelName: cleanChannel,
+      categories: (s.categories || []).slice(0, 3),
+      totalEpisodes: s.totalEpisodes || s.episodes?.length || 1,
+      totalViews: s.totalViews || ep0?.viewsCount || 15000,
+      updatedAt: s.updatedAt,
+      duration: ep0?.duration || '',
+      aspectRatio: ep0?.aspectRatio || '16:9',
+      embedUrl: ep0?.embedUrl || '',
+      partBadge: partMeta.badge,
+      partOrder: partMeta.order,
+      franchiseKey: extractFranchiseGroupKey(s.title),
+      normHead: removeVietnameseAccents(cleanTitle),
+      normExtra: removeVietnameseAccents(
+        `${cleanChannel} ${(s.categories || []).join(' ')} ${(s.description || '').slice(0, 120)}`
+      ),
+    };
+  });
+
+  const data: EdgeSearchIndexPayload = { totalCount: records.length, topShorts: [], records };
+  isolateSearchCache = { ts: now, data };
+  return data;
+}
+
+function recordMatchesCategory(rec: EdgeSearchRecord, catInput: string): boolean {
+  if (!catInput || catInput === 'Tất cả') return true;
+  const hubDef = getCategoryHubBySlug(catInput) || getCategoryHubByLabel(catInput);
+  const hay = `${rec.categories.join(' ')} ${rec.title}`.toLowerCase();
+  if (hubDef) {
+    return hubDef.keywords.some((kw) => hay.includes(kw));
+  }
+  return hay.includes(catInput.toLowerCase());
+}
+
+export function searchRecordToClientSeries(rec: EdgeSearchRecord): Series {
+  return {
+    id: rec.id,
+    slug: rec.slug,
+    title: rec.title,
+    description: rec.description,
+    thumbnail: rec.thumbnail,
+    channelName: rec.channelName,
+    categories: rec.categories,
+    totalEpisodes: rec.totalEpisodes,
+    totalViews: rec.totalViews,
+    updatedAt: rec.updatedAt || '',
+    episodes: rec.embedUrl
+      ? [
+          {
+            id: `ep-${rec.id}`,
+            seriesId: rec.id,
+            title: rec.title,
+            partNumber: 1,
+            platform: rec.embedUrl.includes('youtube') ? 'youtube' : 'facebook',
+            aspectRatio: (rec.aspectRatio === '9:16' ? '9:16' : '16:9') as '9:16' | '16:9',
+            duration: rec.duration,
+            viewsCount: rec.totalViews,
+            originalUrl: '',
+            embedUrl: rec.embedUrl,
+            publishedAt: rec.updatedAt || '',
+            thumbnail: rec.thumbnail,
+          },
+        ]
+      : [],
+  };
+}
+
+export async function queryEdgeSearchAsync(opts: {
+  q?: string;
+  cat?: string;
+  offset?: number;
+  limit?: number;
+}): Promise<{
+  total: number;
+  items: Series[];
+  topShorts: ShortEpisodeCard[];
+}> {
+  const index = await getEdgeSearchIndexAsync();
+  const rawQuery = (opts.q || '').trim().toLowerCase();
+  const cat = (opts.cat || 'Tất cả').trim();
+  const offset = Math.max(0, opts.offset || 0);
+  const limit = Math.min(96, Math.max(1, opts.limit || 36));
+
+  if (!rawQuery) {
+    const matched =
+      cat === 'Tất cả'
+        ? index.records
+        : index.records.filter((r) => recordMatchesCategory(r, cat));
+
+    const shortMatched =
+      offset === 0
+        ? (index.topShorts || [])
+            .filter((sh) => {
+              if (cat === 'Tất cả') return true;
+              const hubDef = getCategoryHubBySlug(cat) || getCategoryHubByLabel(cat);
+              const hay = `${(sh.categories || []).join(' ')} ${sh.rawTitleLower || sh.cleanTitle.toLowerCase()}`;
+              return hubDef ? hubDef.keywords.some((kw) => hay.includes(kw)) : hay.includes(cat.toLowerCase());
+            })
+            .slice(0, 12)
+        : [];
+
+    return {
+      total: matched.length,
+      items: matched.slice(offset, offset + limit).map(searchRecordToClientSeries),
+      topShorts: shortMatched,
+    };
+  }
+
+  const normQuery = removeVietnameseAccents(rawQuery);
+  const queryTokens = normQuery.split(/\s+/).filter((t) => t.length >= 2);
+
+  interface ScoredRec {
+    rec: EdgeSearchRecord;
+    score: number;
+    idx: number;
+  }
+
+  const scored: ScoredRec[] = [];
+  for (let idx = 0; idx < index.records.length; idx++) {
+    const rec = index.records[idx];
+    if (!recordMatchesCategory(rec, cat)) continue;
+
+    const headLower = rec.title.toLowerCase();
+    let score = 0;
+
+    if (headLower.includes(rawQuery)) {
+      score = 1100;
+      if (headLower.startsWith(rawQuery)) score += 120;
+    } else if (normQuery.length >= 3 && rec.normHead.includes(normQuery)) {
+      score = 980;
+    } else if (queryTokens.length > 1 && queryTokens.every((tk) => rec.normHead.includes(tk))) {
+      score = 780;
+    } else if (rec.description.toLowerCase().includes(rawQuery)) {
+      score = 340;
+    } else if (normQuery.length >= 3 && rec.normExtra.includes(normQuery)) {
+      score = 260;
+    } else if (
+      queryTokens.length >= 2 &&
+      queryTokens.every((tk) => rec.normHead.includes(tk) || rec.normExtra.includes(tk))
+    ) {
+      score = 190;
+    }
+
+    if (score === 0) continue;
+    if (rec.totalEpisodes > 1) score += 35;
+    if (!isMalformedPlaceholderTitle(rec.title)) score += 20;
+
+    scored.push({ rec, score, idx });
+  }
+
+  const franchiseMax = new Map<string, { maxScore: number; firstIdx: number }>();
+  for (const item of scored) {
+    const cur = franchiseMax.get(item.rec.franchiseKey);
+    if (!cur || item.score > cur.maxScore) {
+      franchiseMax.set(item.rec.franchiseKey, {
+        maxScore: item.score,
+        firstIdx: cur ? Math.min(cur.firstIdx, item.idx) : item.idx,
+      });
+    }
+  }
+
+  scored.sort((a, b) => {
+    const fA = franchiseMax.get(a.rec.franchiseKey)!;
+    const fB = franchiseMax.get(b.rec.franchiseKey)!;
+    if (fB.maxScore !== fA.maxScore) return fB.maxScore - fA.maxScore;
+    if (a.rec.franchiseKey !== b.rec.franchiseKey) return fA.firstIdx - fB.firstIdx;
+    if (a.rec.partOrder !== b.rec.partOrder) return a.rec.partOrder - b.rec.partOrder;
+    if (b.score !== a.score) return b.score - a.score;
+    return a.idx - b.idx;
+  });
+
+  return {
+    total: scored.length,
+    items: scored.slice(offset, offset + limit).map((x) => searchRecordToClientSeries(x.rec)),
+    topShorts: [],
+  };
 }
 
 export async function getSeriesApiPayloadAsync(isCompact: boolean): Promise<BodyInit> {
@@ -204,10 +555,9 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
   if (R2_BUCKET) {
     try {
       const shardKey = getSlugShardKey(slug);
-      const [shardObj, homeObj, articleObj] = await Promise.all([
+      const [shardObj, homeObj] = await Promise.all([
         R2_BUCKET.get(shardKey),
         R2_BUCKET.get('data/home-ssr.json'),
-        R2_BUCKET.get(`articles/${slug}.json`).catch(() => null),
       ]);
 
       let detail: WatchSeriesPayload | null = null;
@@ -223,14 +573,17 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
       }
       if (!detail) return null;
 
-      let seoArticle: SeoArticle | null = LOCAL_SEO_ARTICLES[slug] || null;
-      if (articleObj) {
-        try {
-          seoArticle = await articleObj.json<SeoArticle>();
-        } catch {}
+      let seoArticle: SeoArticle | null = detail.seoArticle || null;
+      if (!seoArticle) {
+        const articleObj = await R2_BUCKET.get(`articles/${slug}.json`).catch(() => null);
+        if (articleObj) {
+          try {
+            seoArticle = await articleObj.json<SeoArticle>();
+          } catch {}
+        }
       }
 
-      const home = homeObj ? await homeObj.json<HomeSsrPayload>() : { initialSeries: [] };
+      const home = homeObj ? await homeObj.json<HomeSsrPayload>() : { initialSeries: [], seoLinks: [] };
       const relatedSeries = buildSmartRelatedSeries(
         detail.series,
         detail.relatedSeries,
@@ -259,6 +612,7 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
   const prevSeries = allSeries[(validIndex - 1 + totalSeries) % totalSeries];
   const nextSeries = allSeries[(validIndex + 1) % totalSeries];
   const relatedSeries = buildSmartRelatedSeries(series, undefined, allSeries);
+  const hubs = await getHubsIndexAsync();
 
   return {
     series,
@@ -275,7 +629,8 @@ export const getWatchPageDataAsync = cache(async (slug: string): Promise<WatchSe
     validIndex,
     totalSeries,
     relatedSeries,
-    seoArticle: LOCAL_SEO_ARTICLES[slug] || null,
+    seoArticle: await getLocalDevSeoArticle(slug),
+    franchiseHub: hubs.slugToHub[slug] || null,
   };
 });
 
@@ -325,22 +680,20 @@ function extractSlugStoryTokens(rawSlug: string): { cleanSlug: string; baseNoId:
   return { cleanSlug, baseNoId, tokens };
 }
 
-/**
- * Tự động cứu các đường dẫn /watch/[slug] bị cụt ký tự, dính ký tự thừa từ Zalo/Messenger,
- * hoặc thuộc bản cũ đã gộp sang bản Full Trọn Bộ mới hơn.
- * Chỉ redirect (308) khi độ khớp cốt truyện đạt ngưỡng tin cậy cao để chuẩn SEO 100%.
- */
 export const findFuzzySlugRecoveryAsync = cache(
   async (missingSlug: string): Promise<{ redirectSlug: string | null }> => {
     try {
-      // 0. Kiểm tra bảng ánh xạ hợp nhất URL trùng lặp chuẩn SEO (O(1) deterministic 308)
       const directMapped = LOCAL_SLUG_REDIRECTS[missingSlug];
       if (directMapped && directMapped !== missingSlug) {
         return { redirectSlug: directMapped };
       }
 
       const target = extractSlugStoryTokens(missingSlug);
-      if (target.cleanSlug && LOCAL_SLUG_REDIRECTS[target.cleanSlug] && LOCAL_SLUG_REDIRECTS[target.cleanSlug] !== missingSlug) {
+      if (
+        target.cleanSlug &&
+        LOCAL_SLUG_REDIRECTS[target.cleanSlug] &&
+        LOCAL_SLUG_REDIRECTS[target.cleanSlug] !== missingSlug
+      ) {
         return { redirectSlug: LOCAL_SLUG_REDIRECTS[target.cleanSlug] };
       }
       if (!target.cleanSlug || target.cleanSlug.length < 6) {
@@ -352,14 +705,12 @@ export const findFuzzySlugRecoveryAsync = cache(
         return { redirectSlug: null };
       }
 
-      // 1. Khớp chính xác sau khi cắt bỏ ký tự rác ở đuôi (ví dụ dấu chấm, ngoặc, khoảng trắng %20)
       for (const item of allSlugs) {
         if (item.slug === target.cleanSlug && item.slug !== missingSlug) {
           return { redirectSlug: item.slug };
         }
       }
 
-      // 2. Khớp tiền tố slug dài >= 20 ký tự (link bị cắt cụt trên MXH hoặc đổi hậu tố ID --xxxx)
       if (target.baseNoId.length >= 20) {
         let bestPrefixSlug: string | null = null;
         let bestPrefixLenDiff = Infinity;
@@ -386,7 +737,6 @@ export const findFuzzySlugRecoveryAsync = cache(
         }
       }
 
-      // 3. Khớp từ khóa cốt truyện đặc trưng (bỏ stopwords chung chung như phim, full, tron, bo, phan...)
       if (target.tokens.length < 3) {
         return { redirectSlug: null };
       }
@@ -438,3 +788,5 @@ export const findFuzzySlugRecoveryAsync = cache(
     }
   }
 );
+
+export { CATEGORY_HUBS };
