@@ -1,5 +1,84 @@
 [
   {
+    "id": "series-long-17379707_04160306",
+    "slug": "xem-tiep-tai-p2-tap-2-phieu-mieu-phong-bay-nam-tu-luyen-the-den-sieu-t-0306",
+    "title": "Xem Tiếp tại P2 - Tập 2 | PHIÊU MIỂU PHONG | Bảy Năm Từ Luyện Thể Đến Siêu Thoát Hồng Trần, Nhất Niệm Hóa Vạn (Full Trọn Bộ 1:17:11)",
+    "description": "Trong thế giới huyền bí, nơi mà các loài vật đều có thể trở thành một phần của vạn vật, Phiêu Miêu Phong đã trải qua 7 năm để luyện thể và đạt được siêu thoát hồng trần. Cô đã trở thành một trong những người mạnh nhất trong thế giới này, với khả năng hóa vạn vật và diệt vạn vật. Tuy nhiên, cuộc sống của cô đã trở nên yên bình và thiếu đi sự thách thức. Khi một thế lực mạnh mẽ xuất hiện, Phiêu Miêu Phong đã phải đối mặt với một thử thách mới. Cô phải sử dụng tất cả kỹ năng và khả năng của mình để bảo vệ thế giới và những người thân yêu của mình. Với nhịp độ cao trào và các cảnh chiến đấu đầy hấp dẫn, bộ phim này sẽ mang lại cho người xem một trải nghiệm xem phim tuyệt vời. Dù bạn là fan của thể loại huyền huyễn hay không, bộ phim này chắc chắn sẽ không làm bạn thất vọng.",
+    "thumbnail": "/api/thumbnail/1737970704160306",
+    "coverImage": "/api/thumbnail/1737970704160306",
+    "channelName": "Donghua 3D Vạn Cổ Marathon #148.5",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-10743247_64960845",
+        "seriesId": "series-long-17379707_04160306",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P2 - Tập 1 | DIỆP TRƯỜNG SINH | Nhờ Cơ Duyên Thương Linh Căn Như Ta Sau 30 Năm Bước Lên Tiên Lộ. | Tu Tiên Truyện (Full Trọn Bộ 1:11:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1074324764960845",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1074324764960845&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:11:03",
+        "thumbnail": "/api/thumbnail/1074324764960845",
+        "viewsCount": 50752,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-97278175_2487866",
+        "seriesId": "series-long-17379707_04160306",
+        "partNumber": 2,
+        "title": "Xem Tiếp tại P2 - Tập 1 | THÁI CỔ THÁP CHỦ | Huyết Mạch Thái Cổ Thức Tỉnh Được Phệ Thần Tháp Truyền Thừa. | Linh Đan Travel (Full Trọn Bộ 30:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=972781752487866",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D972781752487866&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:41",
+        "thumbnail": "/api/thumbnail/972781752487866",
+        "viewsCount": 33732,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-16228727_29229524",
+        "seriesId": "series-long-17379707_04160306",
+        "partNumber": 3,
+        "title": "Xem Tiếp tại P2 - Tập 1 | VẠN CỔ TRƯỜNG SINH | Hệ Thống Xuất Hiện Sau 8000 Năm Trấn Áp Cửu Đại Cấm Địa Thọ | Linh Đan Travel (Full Trọn Bộ 33:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1622872729229524",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1622872729229524&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "33:12",
+        "thumbnail": "/api/thumbnail/1622872729229524",
+        "viewsCount": 28319,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-17379707_04160306",
+        "seriesId": "series-long-17379707_04160306",
+        "partNumber": 4,
+        "title": "Xem Tiếp tại P2 - Tập 2 | PHIÊU MIỂU PHONG | Bảy Năm Từ Luyện Thể Đến Siêu Thoát Hồng Trần, Nhất Niệm Hóa Vạn (Full Trọn Bộ 1:17:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1737970704160306",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1737970704160306&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:17:11",
+        "thumbnail": "/api/thumbnail/1737970704160306",
+        "viewsCount": 34177,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-14450532_14234926",
     "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-4926",
     "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
@@ -150179,9 +150258,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-10743247_64960845",
@@ -150224,6 +150303,20 @@
         "thumbnail": "/api/thumbnail/1622872729229524",
         "viewsCount": 28319,
         "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-17379707_04160306",
+        "seriesId": "series-long-10743247_64960845",
+        "partNumber": 4,
+        "title": "Xem Tiếp tại P2 - Tập 2 | PHIÊU MIỂU PHONG | Bảy Năm Từ Luyện Thể Đến Siêu Thoát Hồng Trần, Nhất Niệm Hóa Vạn (Full Trọn Bộ 1:17:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1737970704160306",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1737970704160306&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:17:11",
+        "thumbnail": "/api/thumbnail/1737970704160306",
+        "viewsCount": 34177,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
@@ -154985,9 +155078,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-10743247_64960845",
@@ -155030,6 +155123,20 @@
         "thumbnail": "/api/thumbnail/1622872729229524",
         "viewsCount": 28319,
         "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-17379707_04160306",
+        "seriesId": "series-long-97278175_2487866",
+        "partNumber": 4,
+        "title": "Xem Tiếp tại P2 - Tập 2 | PHIÊU MIỂU PHONG | Bảy Năm Từ Luyện Thể Đến Siêu Thoát Hồng Trần, Nhất Niệm Hóa Vạn (Full Trọn Bộ 1:17:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1737970704160306",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1737970704160306&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:17:11",
+        "thumbnail": "/api/thumbnail/1737970704160306",
+        "viewsCount": 34177,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
@@ -159130,9 +159237,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-12",
     "episodes": [
       {
         "id": "ep-long-10743247_64960845",
@@ -159175,6 +159282,20 @@
         "thumbnail": "/api/thumbnail/1622872729229524",
         "viewsCount": 28319,
         "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-17379707_04160306",
+        "seriesId": "series-long-16228727_29229524",
+        "partNumber": 4,
+        "title": "Xem Tiếp tại P2 - Tập 2 | PHIÊU MIỂU PHONG | Bảy Năm Từ Luyện Thể Đến Siêu Thoát Hồng Trần, Nhất Niệm Hóa Vạn (Full Trọn Bộ 1:17:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1737970704160306",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1737970704160306&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:17:11",
+        "thumbnail": "/api/thumbnail/1737970704160306",
+        "viewsCount": 34177,
+        "publishedAt": "2026-12-12"
       }
     ]
   },
