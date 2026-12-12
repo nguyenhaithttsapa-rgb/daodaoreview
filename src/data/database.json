@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14891659_86515619",
+    "slug": "8-4-trieu-luot-xem-23k-cam-xuc-truyen-hinh-truc-tiep-chinh-phuc-cu-ly--5619",
+    "title": "8,4 triệu lượt xem · 23K cảm xúc | TRUYỀN HÌNH TRỰC TIẾP: CHINH PHỤC CỰ LY 42KM, 21KM, 10KM – KHÍ THẾ TRIỆU (Full Trọn Bộ 4:36:04)",
+    "description": "Truyện phim xoay quanh cuộc đua giữa các vận động viên trong ba cự ly quan trọng: 42km, 21km và 10km. Vấn đề đặt ra là làm thế nào để vượt qua những thử thách khắc nghiệt và giành chiến thắng trong cuộc đua này. Các vận động viên phải có sự chuẩn bị kỹ lưỡng và tinh thần chiến đấu cao để có thể hoàn thành nhiệm vụ. Cuộc đua trở nên hấp dẫn và đầy kịch tính khi các vận động viên phải đối mặt với những khó khăn và thử thách không ngừng. Dưới sự dẫn dắt của những huấn luyện viên tài năng, các vận động viên đã thể hiện được khả năng và tinh thần chiến đấu của mình. Cuộc đua trở thành một cuộc chiến tâm lý và thể chất giữa các vận động viên, mang đến cho người xem một trải nghiệm đầy kịch tính và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1489165986515619",
+    "coverImage": "/api/thumbnail/1489165986515619",
+    "channelName": "Techcombank Việt Nam",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-14891659_86515619",
+        "seriesId": "series-long-14891659_86515619",
+        "partNumber": 1,
+        "title": "8,4 triệu lượt xem · 23K cảm xúc | TRUYỀN HÌNH TRỰC TIẾP: CHINH PHỤC CỰ LY 42KM, 21KM, 10KM – KHÍ THẾ TRIỆU (Full Trọn Bộ 4:36:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1489165986515619",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1489165986515619&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:36:04",
+        "thumbnail": "/api/thumbnail/1489165986515619",
+        "viewsCount": 42623,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-14146114_54032130",
     "slug": "tap-5-phim-hay-tron-bo-thieu-nu-than-co-phim-thuyet-minh-moi-nhat-phim-2130",
     "title": "Tập 5: Phim hay trọn bộ Thiếu nữ thần cơ, phim thuyết minh mới nhất, phim AI | Mr1987 (Full Trọn Bộ 30:02)",
