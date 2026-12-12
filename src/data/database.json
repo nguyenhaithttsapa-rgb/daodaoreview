@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27568507_68103557",
+    "slug": "phan-1-thieu-nien-bao-dinh-co-duyen-than-bi-nghich-thien-cai-menh-full-3557",
+    "title": "[PHẦN 1] THIẾU NIÊN BẢO ĐỈNH – CƠ DUYÊN THẦN BÍ, NGHỊCH THIÊN CẢI MỆNH! (Full Trọn Bộ 14:32:58)",
+    "description": "Trong thế giới tu tiên rộng lớn, nơi cường giả vi tôn và vô số cơ duyên ẩn giấu, một thiếu niên trẻ với một chiếc bảo đỉnh cổ đại đã được gửi đến để tìm kiếm một con đường cho tương lai. Bảo đỉnh này không chỉ là một biểu tượng của quyền lực mà còn chứa đựng những bí mật và sức mạnh không thể lường trước. Thiếu niên này không có ý định trở thành cường giả, nhưng cuộc sống của mình đã được định đoạt bởi chiếc bảo đỉnh này. Cuộc phiêu lưu đầy bất ngờ và nguy hiểm của thiếu niên này đã bắt đầu. Với sự hỗ trợ của chiếc bảo đỉnh, anh ta đã phải đối mặt với những thử thách và nguy hiểm từ mọi phía. Qua hành trình dài đầy khó khăn, thiếu niên này đã phải học hỏi và phát triển để trở thành một người mạnh mẽ hơn. Cảm xúc và trải nghiệm mà bộ phim mang lại cho người xem sẽ không thể bỏ qua.",
+    "thumbnail": "/api/thumbnail/2756850768103557",
+    "coverImage": "/api/thumbnail/2756850768103557",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-27568507_68103557",
+        "seriesId": "series-long-27568507_68103557",
+        "partNumber": 1,
+        "title": "[PHẦN 1] THIẾU NIÊN BẢO ĐỈNH – CƠ DUYÊN THẦN BÍ, NGHỊCH THIÊN CẢI MỆNH! (Full Trọn Bộ 14:32:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2756850768103557",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2756850768103557&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "14:32:58",
+        "thumbnail": "/api/thumbnail/2756850768103557",
+        "viewsCount": 35085,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-11360795_69245204",
     "slug": "mot-giac-mong-thanh-van-mua-10-diep-linh-ba-bat-ngo-xuyen-vao-mot-tieu-5204",
     "title": "MỘT GIẤC MỘNG THANH VÂN – MÙA 10 Diệp Linh Ba bất ngờ xuyên vào một tiểu thuyết tu tiên, trở thành nữ phụ (Full Trọn Bộ 2:41:53)",
