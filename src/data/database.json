@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10822685_98011688",
+    "slug": "phim-hay-tron-bo-chuyen-bay-phim-thuyet-minh-moi-nhat-phim-ai-meo-ke-t-1688",
+    "title": "Phim hay trọn bộ Chuyến bay, phim thuyết minh mới nhất, phim AI | Mèo Kể Truyện (Full Trọn Bộ 49:10)",
+    "description": "Bộ phim \"Chuyến bay\" là một tác phẩm trọng sinh đầy cảm xúc, xoay quanh cuộc sống của những người phi công và nhân viên trên máy bay. Nhân vật chính của phim là một phi công trẻ đầy tài năng và kinh nghiệm, nhưng lại phải đối mặt với những thử thách và khó khăn trong công việc. Cuộc sống của anh bắt đầu thay đổi khi một biến cố bất ngờ xảy ra trên chuyến bay do anh lái. Nhịp độ cao trào của phim đến từ những khoảnh khắc đầy cảm xúc và căng thẳng, khi nhân vật chính phải đối mặt với những quyết định khó khăn và những tình huống bất ngờ. Bộ phim mang lại cho người xem một trải nghiệm đầy cảm xúc và thú vị, với những cảnh quay đẹp mắt và diễn xuất ấn tượng. Nếu bạn đang tìm kiếm một bộ phim trọng sinh đầy cảm xúc, \"Chuyến bay\" là một lựa chọn tuyệt vời.",
+    "thumbnail": "/api/thumbnail/1082268598011688",
+    "coverImage": "/api/thumbnail/1082268598011688",
+    "channelName": "Mèo Kể Truyện",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-10822685_98011688",
+        "seriesId": "series-long-10822685_98011688",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Chuyến bay, phim thuyết minh mới nhất, phim AI | Mèo Kể Truyện (Full Trọn Bộ 49:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1082268598011688",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082268598011688&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "49:10",
+        "thumbnail": "/api/thumbnail/1082268598011688",
+        "viewsCount": 55678,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-20155546_05844108",
     "slug": "review-phim-hong-nhan-doat-menh-tron-bo-ngay-ta-bi-bo-roi-noi-dau-duon-4108",
     "title": "REVIEW PHIM : HỒNG NHAN ĐOẠT MỆNH.TRỌN BỘ Ngày ta bị bỏ rơi nơi đầu đường xó chợ, không ai ngờ rằng... (Full Trọn Bộ 1:35:48)",
