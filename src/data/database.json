@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19339836_57979724",
+    "slug": "mua-5-nhat-mong-thanh-huyen-doan-sung-tieu-su-muoi-nhat-kiem-huy-thien-9724",
+    "title": "Mùa 5 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 3:00:37)",
+    "description": "Mùa 5 của loạt phim Nhất Mộng Thanh Huyền đã mở đầu một cách bất ngờ với tuyên bố của Tiểu sư muội tại đại hội thu đồ. Anh ta đã công khai một chọi mười, một sự kiện mà không ai có thể ngờ tới. Cả Thiên Linh Phủ đều sững sờ trước tuyên bố này và không thể đoán được kết quả cuối cùng. Điều này đã tạo ra một làn sóng bất ổn và sự tò mò trong lòng mọi người. Kết quả của cuộc một chọi mười này đã mang lại cho người xem một trải nghiệm đầy bất ngờ và hồi hộp. Mỗi bước ngoặt đều khiến chúng ta cảm thấy như đang được đẩy vào một thế giới đầy bất ngờ và thú vị. Với thời lượng 3 giờ trọn vẹn, người xem sẽ được tận hưởng một hành trình đầy hấp dẫn và cảm xúc. Mỗi khoảnh khắc đều được xây dựng một cách tinh tế và đầy đủ, tạo ra một trải nghiệm xem phim tuyệt vời.",
+    "thumbnail": "/api/thumbnail/1933983657979724",
+    "coverImage": "/api/thumbnail/1933983657979724",
+    "channelName": "Nữ Cường Đoàn Sủng Full Mùa #160.2",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-19339836_57979724",
+        "seriesId": "series-long-19339836_57979724",
+        "partNumber": 1,
+        "title": "Mùa 5 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 3:00:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1933983657979724",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1933983657979724&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:00:37",
+        "thumbnail": "/api/thumbnail/1933983657979724",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-22252317_01661514",
     "slug": "hay-cho-minh-xin-1-follow-nhe-full-tron-bo-7-57-12-1514",
     "title": "Hãy Cho Mình Xin 1 Follow Nhé! (Full Trọn Bộ 7:57:12)",
