@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14712829_77919379",
+    "slug": "ban-full-tap-2-nhe-ca-nha-dam-ngu-lua-thoang-mat-san-hang-review-phim--9379",
+    "title": "Bản full tập 2 nhé cả nhà: Đầm ngủ lụa thoáng mát sẵn hàng REVIEW PHIM: Xuyên Không Đến Tu Tiên Giới Thức (Full Trọn Bộ 16:20:27)",
+    "description": "Trong thế giới hiện đại, cuộc sống của chúng ta thường bị ràng buộc bởi luật lệ và quy tắc. Nhưng có một nơi, nơi mà những điều đó không còn tồn tại. Đó là thế giới của Tu Tiên Giới Thức, nơi mà những người có thể sống một cuộc sống hoàn toàn khác. Trong bộ phim \"Xuyên Không Đến Tu Tiên Giới Thức\", chúng ta được theo dõi cuộc hành trình của một người đàn ông thông thường, người đã được chuyển đến thế giới này qua một sự kiện bất ngờ. Anh ta phải thích nghi với một thế giới hoàn toàn mới, nơi mà mọi thứ đều khác biệt so với cuộc sống thực tế của mình. Bộ phim này mang lại một trải nghiệm xem phim thú vị và đầy bất ngờ. Với thời lượng dài 16 giờ 20 phút, người xem sẽ được theo dõi một câu chuyện đầy đủ và sâu sắc. Mỗi tập phim đều mang lại một sự bất ngờ mới, khiến người xem không thể rời mắt.",
+    "thumbnail": "/api/thumbnail/1471282977919379",
+    "coverImage": "/api/thumbnail/1471282977919379",
+    "channelName": "Tạ Review",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-14712829_77919379",
+        "seriesId": "series-long-14712829_77919379",
+        "partNumber": 1,
+        "title": "Bản full tập 2 nhé cả nhà: Đầm ngủ lụa thoáng mát sẵn hàng REVIEW PHIM: Xuyên Không Đến Tu Tiên Giới Thức (Full Trọn Bộ 16:20:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1471282977919379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1471282977919379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "16:20:27",
+        "thumbnail": "/api/thumbnail/1471282977919379",
+        "viewsCount": 34504,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-14312357_69176122",
     "slug": "tron-bo-xem-tai-day-he-thong-bat-lam-quan-thanh-liem-madison-marie-agu-6122",
     "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Hệ Thống Bắt Làm Quan Thanh Liêm | Madison Marie Aguilar (Full Trọn Bộ 2:41:32)",
