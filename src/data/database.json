@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11610206_83054598",
+    "slug": "full-bo-01-249-xuyen-thanh-hai-dua-phao-hoi-mang-no-1-ty-te-doi-ban-th-4598",
+    "title": "[Full Bộ 01-249] Xuyên Thành Hai Đứa Pháo Hôi Mang Nợ 1 Tỷ Tệ: Đôi Bạn Thân Bắt Tay Lật Ngược Ván Bài, Vả (Full Trọn Bộ 3:19:30)",
+    "description": "Trong thế giới đầy tham vọng và cạnh tranh, hai người bạn thân thiết quyết định thay đổi số phận của mình. Họ quyết định xuyên thời gian để trở thành người giàu có và có vị thế trong xã hội. Mục tiêu của họ là trở thành tỷ phú và có được mọi thứ mà họ mong muốn. Tuy nhiên, cuộc phiêu lưu của họ cũng mang lại nhiều khó khăn và thử thách. Cuộc phiêu lưu của hai người bạn thân thiết trở nên hấp dẫn và đầy màu sắc khi họ bắt tay lật ngược ván bài và vả sưng mặt tiểu thư trà xanh. Mỗi bước đi của họ đều mang lại cảm xúc và trải nghiệm mới mẻ. Với thời lượng dài 3 giờ 19 phút, người xem sẽ được tận hưởng một trải nghiệm đầy màu sắc và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1161020683054598",
+    "coverImage": "/api/thumbnail/1161020683054598",
+    "channelName": "Mẹ Đơn Thân Ngược Sủng Full Marathon #247.2",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-11610206_83054598",
+        "seriesId": "series-long-11610206_83054598",
+        "partNumber": 1,
+        "title": "[Full Bộ 01-249] Xuyên Thành Hai Đứa Pháo Hôi Mang Nợ 1 Tỷ Tệ: Đôi Bạn Thân Bắt Tay Lật Ngược Ván Bài, Vả (Full Trọn Bộ 3:19:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1161020683054598",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1161020683054598&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:19:30",
+        "thumbnail": "/api/thumbnail/1161020683054598",
+        "viewsCount": 6100,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-98437514_7840026",
     "slug": "phim-hay-tron-bo-10-tieng-full-xuyen-khong-thanh-nam-sinh-150kg-chang--0026",
     "title": "Phim Hay Trọn Bộ 10 Tiếng Full: Xuyên Không Thành Nam Sinh 150kg, Chàng Trai Giảm Nửa Ký Nhận 100 Triệu Khiến (Full Trọn Bộ 10:39:04)",
