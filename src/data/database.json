@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-22303116_54428472",
+    "slug": "xem-tiep-tai-p5-tap-1-ma-chu-u-minh-gioi-nho-he-thong-phan-dien-vo-dic-8472",
+    "title": "Xem Tiếp tại P5 - Tập 1 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 1:16:27)",
+    "description": "Trong thế giới hiện đại đầy rẫy những nguy hiểm, một hệ thống phản diện vô địch đã được thiết lập để thống trị mọi thứ. Chu Khung Ta, một người có tài năng đặc biệt, đã trở thành tâm điểm của hệ thống này. Anh ta đã được nhắm mục tiêu bởi những người có sức mạnh phi thường và đã phải sống một cuộc sống đầy nguy hiểm. Nhịp độ cao trào của bộ phim \"Xem Tiếp tại P5\" tập 1 mang lại cho người xem một trải nghiệm đầy thú vị và đầy bất ngờ. Mỗi cảnh quay đều được thiết kế để tạo ra một cảm giác đầy hồi hộp và bất an. Với thời lượng 1 giờ 16 phút, người xem sẽ được theo dõi một câu chuyện đầy rẫy những biến động và những bí ẩn.",
+    "thumbnail": "/api/thumbnail/2230311654428472",
+    "coverImage": "/api/thumbnail/2230311654428472",
+    "channelName": "Lạc Vào Cổ Đại",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-22303116_54428472",
+        "seriesId": "series-long-22303116_54428472",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P5 - Tập 1 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 1:16:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2230311654428472",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2230311654428472&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:16:27",
+        "thumbnail": "/api/thumbnail/2230311654428472",
+        "viewsCount": 54337,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-13628663_69357677",
+        "seriesId": "series-long-22303116_54428472",
+        "partNumber": 2,
+        "title": "Xem Tiếp tại P5 - Tập 2 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo | Review Phim (Full Trọn Bộ 1:20:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1362866369357677",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1362866369357677&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:20:18",
+        "thumbnail": "/api/thumbnail/1362866369357677",
+        "viewsCount": 1100,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-13339707_75387241",
+        "seriesId": "series-long-22303116_54428472",
+        "partNumber": 3,
+        "title": "Xem Tiếp tại P5 - Tập 2 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có | Hóng Phim (Full Trọn Bộ 1:21:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1333970775387241",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1333970775387241&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:21:46",
+        "thumbnail": "/api/thumbnail/1333970775387241",
+        "viewsCount": 53539,
+        "publishedAt": "2026-11-03"
+      }
+    ]
+  },
+  {
     "id": "series-long-11205789_90820474",
     "slug": "xuyen-khong-mat-the-ta-so-huu-he-thong-tich-tru-nghich-tap-doi-doi-pha-0474",
     "title": "Xuyên Không Mạt Thế: Ta Sở Hữu Hệ Thống Tích Trữ, Nghịch Tập Đổi Đời Phần 4 | FULL Cảm ơn bạn đã xem phim (Full Trọn Bộ 5:14:23)",
@@ -79922,14 +79987,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-12",
     "episodes": [
+      {
+        "id": "ep-long-22303116_54428472",
+        "seriesId": "series-long-13628663_69357677",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P5 - Tập 1 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 1:16:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2230311654428472",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2230311654428472&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:16:27",
+        "thumbnail": "/api/thumbnail/2230311654428472",
+        "viewsCount": 54337,
+        "publishedAt": "2026-12-12"
+      },
       {
         "id": "ep-long-13628663_69357677",
         "seriesId": "series-long-13628663_69357677",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Xem Tiếp tại P5 - Tập 2 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo | Review Phim (Full Trọn Bộ 1:20:18)",
         "originalUrl": "https://www.facebook.com/watch/?v=1362866369357677",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1362866369357677&show_text=0&autoplay=0",
@@ -79943,7 +80022,7 @@
       {
         "id": "ep-long-13339707_75387241",
         "seriesId": "series-long-13628663_69357677",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Xem Tiếp tại P5 - Tập 2 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có | Hóng Phim (Full Trọn Bộ 1:21:46)",
         "originalUrl": "https://www.facebook.com/watch/?v=1333970775387241",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1333970775387241&show_text=0&autoplay=0",
@@ -129814,14 +129893,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-03",
+    "updatedAt": "2026-12-12",
     "episodes": [
+      {
+        "id": "ep-long-22303116_54428472",
+        "seriesId": "series-long-13339707_75387241",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P5 - Tập 1 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 1:16:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2230311654428472",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2230311654428472&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:16:27",
+        "thumbnail": "/api/thumbnail/2230311654428472",
+        "viewsCount": 54337,
+        "publishedAt": "2026-12-12"
+      },
       {
         "id": "ep-long-13628663_69357677",
         "seriesId": "series-long-13339707_75387241",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Xem Tiếp tại P5 - Tập 2 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo | Review Phim (Full Trọn Bộ 1:20:18)",
         "originalUrl": "https://www.facebook.com/watch/?v=1362866369357677",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1362866369357677&show_text=0&autoplay=0",
@@ -129835,7 +129928,7 @@
       {
         "id": "ep-long-13339707_75387241",
         "seriesId": "series-long-13339707_75387241",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Xem Tiếp tại P5 - Tập 2 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có | Hóng Phim (Full Trọn Bộ 1:21:46)",
         "originalUrl": "https://www.facebook.com/watch/?v=1333970775387241",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1333970775387241&show_text=0&autoplay=0",
