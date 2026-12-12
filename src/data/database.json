@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16865281_82840843",
+    "slug": "16-mua-7-cao-vu-toi-tro-thanh-vo-gia-toan-he-noi-dung-giai-tri-hu-cau--0843",
+    "title": "[16+] Mùa 7 | Cao Vũ: Tôi Trở Thành Võ Giả Toàn Hệ (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả (Full Trọn Bộ 4:06:49)",
+    "description": "Bộ phim \"Mùa 7\" lấy bối cảnh tại một thế giới song song, nơi nhân loại phải bước vào một cuộc chiến khốc liệt để tồn tại. Nhân vật chính của bộ phim này không được tiết lộ trong mô tả gốc, nhưng có thể đoán rằng họ là một người mạnh mẽ và quyết tâm. Cuộc chiến bắt đầu khi một biến cố lớn xảy ra, khiến cho nhân loại phải đối mặt với một kẻ thù mạnh mẽ và đáng sợ. Xung đột cốt truyện chính của bộ phim này rõ ràng là cuộc chiến giữa nhân loại và kẻ thù, và nó sẽ diễn ra trên nhiều mặt trận khác nhau. Cuộc chiến trong \"Mùa 7\" sẽ mang lại cho người xem một trải nghiệm hấp dẫn và đầy cảm xúc. Với thời lượng dài 4 giờ 6 phút, bộ phim này sẽ đưa người xem vào một thế giới đầy màu sắc và xung đột. Nhịp độ cao trào của bộ phim sẽ khiến người xem cảm thấy hồi hộp và muốn biết kết quả của cuộc chiến.",
+    "thumbnail": "/api/thumbnail/1686528182840843",
+    "coverImage": "/api/thumbnail/1686528182840843",
+    "channelName": "Tiên Đế Vô Hạn Tiền Phim Dài #125.5",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-16865281_82840843",
+        "seriesId": "series-long-16865281_82840843",
+        "partNumber": 1,
+        "title": "[16+] Mùa 7 | Cao Vũ: Tôi Trở Thành Võ Giả Toàn Hệ (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả (Full Trọn Bộ 4:06:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1686528182840843",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1686528182840843&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:06:49",
+        "thumbnail": "/api/thumbnail/1686528182840843",
+        "viewsCount": 45052,
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-86487264_6500274",
     "slug": "review-phim-tron-bo-he-thong-chem-gio-duoc-dat-mua-nhieu-nhat-thung-60-0274",
     "title": "Review Phim trọn Bộ- Hệ Thống Chém Gió - Được Đặt Mua Nhiều Nhất Thùng 600 chiếc khẩu trang 5D Monji cao cấp (Full Trọn Bộ 2:58:32)",
