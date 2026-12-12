@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-14708197_61859917",
+    "slug": "full-5-tieng-mua-1-2-tieu-su-muoi-duoc-ca-tong-mon-cung-chieu-mot-kiem-9917",
+    "title": "《Full 5 Tiếng - Mùa 1 & 2》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:24:13)",
+    "description": "Trong thế giới tu tiên huyền bí, Diệp Linh Lang, một người phụ nữ bình thường, bất ngờ xuyên thời gian vào một thế giới khác. Cô trở thành một tiểu sư muội, một học trò của một vị đại sư tu tiên. Tuy nhiên, Diệp Linh Lang lại có một số đặc điểm khiến cô trở nên đặc biệt trong mắt các thành viên của tông môn. Cô không chỉ có khả năng học hỏi nhanh chóng mà còn có một tính cách mạnh mẽ và quyết đoán. Khi Diệp Linh Lang trở thành một người được yêu thích và tôn trọng trong tông môn, cô cũng phải đối mặt với nhiều thử thách và nguy hiểm. Cô phải đối phó với những kẻ thù muốn hủy diệt tông môn và bảo vệ bạn bè của mình. Với sự giúp đỡ của các thành viên trong tông môn, Diệp Linh Lang phải sử dụng tất cả khả năng và tài năng của mình để bảo vệ tông môn và trở thành một tiểu sư muội thật sự.",
+    "thumbnail": "/api/thumbnail/1470819761859917",
+    "coverImage": "/api/thumbnail/1470819761859917",
+    "channelName": "Tiểu Ly Review",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-12",
+    "episodes": [
+      {
+        "id": "ep-long-14708197_61859917",
+        "seriesId": "series-long-14708197_61859917",
+        "partNumber": 1,
+        "title": "《Full 5 Tiếng - Mùa 1 & 2》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:24:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1470819761859917",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1470819761859917&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:24:13",
+        "thumbnail": "/api/thumbnail/1470819761859917",
+        "viewsCount": 30669,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-16303342_84856672",
+        "seriesId": "series-long-14708197_61859917",
+        "partNumber": 2,
+        "title": "《Full 5 Tiếng - Mùa 7 & 8》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:44:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1630334284856672",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1630334284856672&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:44:51",
+        "thumbnail": "/api/thumbnail/1630334284856672",
+        "viewsCount": 40000,
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "ep-long-19367767_84150584",
+        "seriesId": "series-long-14708197_61859917",
+        "partNumber": 3,
+        "title": "《Full 5 Tiếng - Mùa 9 & 10》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột | Hột Xoàn Săn Phim (Full Trọn Bộ 5:39:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1936776784150584",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1936776784150584&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:39:47",
+        "thumbnail": "/api/thumbnail/1936776784150584",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-95586100_0710752",
     "slug": "xuyen-khong-bi-ep-ban-chau-gai-kich-hoat-he-thong-san-sam-cuu-cha-danh-0752",
     "title": "XUYÊN KHÔNG BỊ ÉP BÁN CHÁU GÁI, KÍCH HOẠT HỆ THỐNG SĂN SÂM CỨU CHA ĐÁNH BẠI CƯỜNG HÀO | Anthony Henry Holmes (Full Trọn Bộ 2:53:10)",
@@ -10249,14 +10314,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
+      {
+        "id": "ep-long-14708197_61859917",
+        "seriesId": "series-long-16303342_84856672",
+        "partNumber": 1,
+        "title": "《Full 5 Tiếng - Mùa 1 & 2》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:24:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1470819761859917",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1470819761859917&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:24:13",
+        "thumbnail": "/api/thumbnail/1470819761859917",
+        "viewsCount": 30669,
+        "publishedAt": "2026-12-12"
+      },
       {
         "id": "ep-long-16303342_84856672",
         "seriesId": "series-long-16303342_84856672",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "《Full 5 Tiếng - Mùa 7 & 8》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:44:51)",
         "originalUrl": "https://www.facebook.com/watch/?v=1630334284856672",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1630334284856672&show_text=0&autoplay=0",
@@ -10270,7 +10349,7 @@
       {
         "id": "ep-long-19367767_84150584",
         "seriesId": "series-long-16303342_84856672",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "《Full 5 Tiếng - Mùa 9 & 10》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột | Hột Xoàn Săn Phim (Full Trọn Bộ 5:39:47)",
         "originalUrl": "https://www.facebook.com/watch/?v=1936776784150584",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1936776784150584&show_text=0&autoplay=0",
@@ -62347,14 +62426,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "episodes": [
+      {
+        "id": "ep-long-14708197_61859917",
+        "seriesId": "series-long-19367767_84150584",
+        "partNumber": 1,
+        "title": "《Full 5 Tiếng - Mùa 1 & 2》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:24:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1470819761859917",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1470819761859917&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:24:13",
+        "thumbnail": "/api/thumbnail/1470819761859917",
+        "viewsCount": 30669,
+        "publishedAt": "2026-12-12"
+      },
       {
         "id": "ep-long-16303342_84856672",
         "seriesId": "series-long-19367767_84150584",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "《Full 5 Tiếng - Mùa 7 & 8》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột Xoàn (Full Trọn Bộ 5:44:51)",
         "originalUrl": "https://www.facebook.com/watch/?v=1630334284856672",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1630334284856672&show_text=0&autoplay=0",
@@ -62368,7 +62461,7 @@
       {
         "id": "ep-long-19367767_84150584",
         "seriesId": "series-long-19367767_84150584",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "《Full 5 Tiếng - Mùa 9 & 10》Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa | Reel Hột | Hột Xoàn Săn Phim (Full Trọn Bộ 5:39:47)",
         "originalUrl": "https://www.facebook.com/watch/?v=1936776784150584",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1936776784150584&show_text=0&autoplay=0",
