@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12040690_68867461",
+    "slug": "phan-5-cu-nga-dinh-menh-giup-ke-no-co-bac-thanh-dai-gia-the-gioi-phim--7461",
+    "title": "Phần 5 : Cú Ngã Định Mệnh Giúp Kẻ Nợ Cờ Bạc Thành Đại Gia! | Thế giới phim hay (Full Trọn Bộ 4:55:54)",
+    "description": "Bộ phim \"Phần 5 : Cú Ngã Định Mệnh Giúp Kẻ Nợ Cờ Bạc Thành Đại Gia!\" là một tác phẩm điện ảnh hấp dẫn, mang đến cho người xem một câu chuyện đầy xung đột và cảm xúc. Bối cảnh của phim diễn ra trong một thế giới đầy bất công và cạnh tranh khốc liệt, nơi mà những người yếu đuối và không may mắn thường bị đẩy đến biên giới nghèo khổ. Nhân vật chính của phim là một người đàn ông có tên là..., người đã phải đối mặt với một số khó khăn và thách thức lớn trong cuộc sống. Đến một thời điểm nào đó, cuộc sống của nhân vật chính đã thay đổi hoàn toàn khi anh ta gặp một người bạn tốt, người đã giúp anh ta thoát khỏi cảnh nghèo khổ và trở thành một đại gia giàu có. Tuy nhiên, sự giúp đỡ này cũng mang lại nhiều vấn đề và khó khăn khác, khiến nhân vật chính phải đối mặt với một số quyết định khó khăn và đầy cảm xúc.",
+    "thumbnail": "/api/thumbnail/1204069068867461",
+    "coverImage": "/api/thumbnail/1204069068867461",
+    "channelName": "Thế giới phim hay",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-12040690_68867461",
+        "seriesId": "series-long-12040690_68867461",
+        "partNumber": 1,
+        "title": "Phần 5 : Cú Ngã Định Mệnh Giúp Kẻ Nợ Cờ Bạc Thành Đại Gia! | Thế giới phim hay (Full Trọn Bộ 4:55:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1204069068867461",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1204069068867461&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "4:55:54",
+        "thumbnail": "/api/thumbnail/1204069068867461",
+        "viewsCount": 2200,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-17308346_95336013",
     "slug": "lo-duyen-noi-thon-que-chong-tho-san-cua-toi-phan-3-tap1-ec-game-online-6013",
     "title": "LỠ DUYÊN NƠI THÔN QUÊ – CHỒNG THỢ SĂN CỦA TÔI | PHẦN 3-tập1 | EC Game Online (Full Trọn Bộ 1:13:16)",
