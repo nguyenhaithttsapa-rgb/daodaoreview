@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11050876_65920913",
+    "slug": "tron-bo-2h42p-full-thuyet-minh-xuyen-khong-dai-minh-gap-hoang-de-vi-ha-0913",
+    "title": "TRỌN BỘ 2H42P FULL THUYẾT MINH: XUYÊN KHÔNG ĐẠI MINH — GẶP HOÀNG ĐẾ VI HÀNH, HIẾN KẾ CỨU THÁI TỬ PHI & VỰC DẬY GIANG SƠN! (Full Trọn Bộ 2:42:13)",
+    "description": "Bộ phim \"2H42P FULL THUYẾT MINH: XUYÊN KHÔNG ĐẠI MINH — GẶP HOÀNG ĐẾ VI HÀNH, HIẾN KẾ CỨU THÁI TỬ PHI & VỰC DẬY GIANG SƠN!\" là một câu chuyện hài hước về xuyên không. Chàng trai hiện đại bất ngờ xuyên không về thời Minh và tình cờ gặp một người bạn bất ngờ. Vào thời đại đó, cuộc sống vô cùng khác biệt và đầy thách thức. Chàng trai phải thích nghi với môi trường mới và tìm cách trở về thời hiện đại. Cốt truyện phim xoay quanh cuộc phiêu lưu của chàng trai xuyên không. Anh ta phải đối mặt với nhiều thử thách và khó khăn trong quá trình thích nghi với thời đại mới. Đồng thời, anh ta cũng phải tìm cách giải quyết các vấn đề về tình cảm và gia đình. Nhịp độ phim nhanh chóng và đầy bất ngờ, mang lại cho người xem nhiều cảm xúc thú vị. Với thời lượng 2 giờ 42 phút, phim cung cấp một trải nghiệm xem hấp dẫn và đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/1105087665920913",
+    "coverImage": "/api/thumbnail/1105087665920913",
+    "channelName": "Cục Bột Nhỏ Làm Hoàng Đế Thuyết Minh #90.3",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-11050876_65920913",
+        "seriesId": "series-long-11050876_65920913",
+        "partNumber": 1,
+        "title": "TRỌN BỘ 2H42P FULL THUYẾT MINH: XUYÊN KHÔNG ĐẠI MINH — GẶP HOÀNG ĐẾ VI HÀNH, HIẾN KẾ CỨU THÁI TỬ PHI & VỰC DẬY GIANG SƠN! (Full Trọn Bộ 2:42:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1105087665920913",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1105087665920913&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:42:13",
+        "thumbnail": "/api/thumbnail/1105087665920913",
+        "viewsCount": 55743,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-15483625_60430998",
     "slug": "tap-2-phim-hay-tron-bo-3-nam-pha-cuc-phim-thuyet-minh-moi-nhat-phim-ai-0998",
     "title": "Tập 2: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Thùy Link (Full Trọn Bộ 31:04)",
