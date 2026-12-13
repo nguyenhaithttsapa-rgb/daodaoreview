@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-81733427_4307777",
+    "slug": "full-tron-bo-thai-tu-xuyen-khong-vao-cau-be-6-tuoi-nho-vao-tri-tue-va--7777",
+    "title": "[ FULL TRỌN BỘ ] Thái tử xuyên không vào cậu bé 6 tuổi nhờ vào trí tuệ và khả năng phi phàm mà cậu khiến mọi (Full Trọn Bộ 42:26)",
+    "description": "Trong thế giới huyền bí này, Thái tử - một người có khả năng phi phàm và trí tuệ vượt trội - đã xuyên không vào cơ thể của một cậu bé 6 tuổi. Cậu bé này ban đầu chỉ là một đứa trẻ vô tội vạ, nhưng sau khi Thái tử nhập vào cơ thể, cậu đã trở thành một người có khả năng và thông minh vượt trội. Cậu khiến mọi người phải nể phục với trí tuệ và khả năng phi phàm của mình. Khi xem bộ phim này, bạn sẽ được trải nghiệm một câu chuyện đầy bất ngờ và thú vị. Thái tử và cậu bé 6 tuổi sẽ phải đối mặt với nhiều thử thách và khó khăn, nhưng với trí tuệ và khả năng phi phàm của mình, họ sẽ tìm ra cách giải quyết mọi vấn đề. Bộ phim này sẽ mang lại cho bạn cảm giác phấn khích và thú vị, và bạn sẽ không thể chờ đợi để xem phần tiếp theo.",
+    "thumbnail": "/api/thumbnail/817334274307777",
+    "coverImage": "/api/thumbnail/817334274307777",
+    "channelName": "Donghua 3D Đấu Phá Kịch Tính #188.4",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-81733427_4307777",
+        "seriesId": "series-long-81733427_4307777",
+        "partNumber": 1,
+        "title": "[ FULL TRỌN BỘ ] Thái tử xuyên không vào cậu bé 6 tuổi nhờ vào trí tuệ và khả năng phi phàm mà cậu khiến mọi (Full Trọn Bộ 42:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=817334274307777",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D817334274307777&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "42:26",
+        "thumbnail": "/api/thumbnail/817334274307777",
+        "viewsCount": 39796,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-29441073_25555183_7",
     "slug": "full-phan-12-tu-bao-bon-sinh-tu-nghich-menh-ha-binh-sinh-tu-mot-tap-di-1837",
     "title": "FULL PHẦN 12 - TỤ BẢO BỒN - SINH TỬ NGHỊCH MỆNH Hạ Bình Sinh từ một tạp dịch tạp linh căn dựa vào... (Full Trọn Bộ 5:37:03)",
@@ -37764,7 +37801,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-16992197_95065468",
@@ -39338,7 +39375,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14065654_97648845",
