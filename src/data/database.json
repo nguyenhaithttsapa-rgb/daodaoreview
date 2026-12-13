@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29441073_25555183_7",
+    "slug": "full-phan-12-tu-bao-bon-sinh-tu-nghich-menh-ha-binh-sinh-tu-mot-tap-di-1837",
+    "title": "FULL PHẦN 12 - TỤ BẢO BỒN - SINH TỬ NGHỊCH MỆNH Hạ Bình Sinh từ một tạp dịch tạp linh căn dựa vào... (Full Trọn Bộ 5:37:03)",
+    "description": "Bộ phim \"Phần 12 - Tụ Bảo Bồn - Sinh Tử Ngịch Mệnh\" là một phần của loạt phim \"Tụ Bảo Tiên Bồn Series\" trên kênh Mễ Lạc Review. Cốt truyện xoay quanh Hạ Bình, một tạp dịch tạp linh căn, người sinh ra từ một nguồn năng lượng đặc biệt. Hạ Bình có khả năng tồn tại và phát triển trong nhiều thế giới khác nhau, tạo ra một cuộc sống đa dạng và thú vị. Tuy nhiên, cuộc sống của Hạ Bình không được yên bình khi một số thế giới bắt đầu có những biến động lớn, ảnh hưởng đến sự tồn tại của anh. Bộ phim mang đến cho người xem một trải nghiệm hấp dẫn với nhịp độ cao trào, đầy bất ngờ. Với thời lượng 5 giờ 37 phút, người xem sẽ được khám phá nhiều thế giới khác nhau, gặp gỡ nhiều nhân vật thú vị và trải nghiệm những cảm xúc mạnh mẽ. Bộ phim không chỉ là một câu chuyện về cuộc sống của Hạ Bình, mà còn là một cuộc phiêu lưu đầy bất ngờ và thú vị.",
+    "thumbnail": "/api/thumbnail/29441073255551837",
+    "coverImage": "/api/thumbnail/29441073255551837",
+    "channelName": "Mễ Lạc Review (Tụ Bảo Tiên Bồn Series)",
+    "genres": [
+      "Huyền Huyễn Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-29441073_25555183_7",
+        "seriesId": "series-long-29441073_25555183_7",
+        "partNumber": 1,
+        "title": "FULL PHẦN 12 - TỤ BẢO BỒN - SINH TỬ NGHỊCH MỆNH Hạ Bình Sinh từ một tạp dịch tạp linh căn dựa vào... (Full Trọn Bộ 5:37:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29441073255551837",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29441073255551837&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:37:03",
+        "thumbnail": "/api/thumbnail/29441073255551837",
+        "viewsCount": 37268,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-17214974_79689997",
     "slug": "xuyen-khong-thanh-toi-phu-theo-chong-den-bien-quan-khai-hoang-nuoi-ra--9997",
     "title": "XUYÊN KHÔNG THÀNH TỘI PHỤ: THEO CHỒNG ĐẾN BIÊN QUAN, KHAI HOANG NUÔI RA CHIẾN THẦN! (PHẦN 4) (Full Trọn Bộ 54:48)",
