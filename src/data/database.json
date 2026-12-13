@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18193590_42626506",
+    "slug": "phim-moi-bien-phe-lieu-thanh-bau-vat-nang-luc-thanh-loc-van-vat-neu-co-6506",
+    "title": "PHIM MỚI: BIẾN PHẾ LIỆU THÀNH BÁU VẬT – NĂNG LỰC THANH LỌC VẠN VẬT Nếu có khả năng biến mọi món đồ cũ nát (Full Trọn Bộ 3:43:33)",
+    "description": "Trong thế giới mà mọi thứ đều có thể được tái chế và biến đổi, Lâm Phong sở hữu một năng lực đặc biệt - khả năng biến mọi món đồ cũ nát thành đồ mới tinh. Anh ta không chỉ sử dụng năng lực này để trở nên giàu có, mà còn muốn tìm ra bí quyết để trở thành người mạnh mẽ và tự tin. Tuy nhiên, với sự xuất hiện của một người phụ nữ bí ẩn, năng lực của Lâm Phong trở nên nguy hiểm hơn bao giờ hết. Năng lực của Lâm Phong đã trở thành một công cụ để anh ta thực hiện những điều bất thường, nhưng cũng mang lại cho anh ta một cơ hội để trở thành người mạnh mẽ và tự tin. Tuy nhiên, với sự xuất hiện của người phụ nữ bí ẩn, Lâm Phong phải đối mặt với một thử thách mới - sử dụng năng lực của mình một cách khôn ngoan và không bị ảnh hưởng bởi những người xung quanh.",
+    "thumbnail": "/api/thumbnail/1819359042626506",
+    "coverImage": "/api/thumbnail/1819359042626506",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-18193590_42626506",
+        "seriesId": "series-long-18193590_42626506",
+        "partNumber": 1,
+        "title": "PHIM MỚI: BIẾN PHẾ LIỆU THÀNH BÁU VẬT – NĂNG LỰC THANH LỌC VẠN VẬT Nếu có khả năng biến mọi món đồ cũ nát (Full Trọn Bộ 3:43:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1819359042626506",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1819359042626506&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:43:33",
+        "thumbnail": "/api/thumbnail/1819359042626506",
+        "viewsCount": 27784,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-22187447_38726026",
     "slug": "trong-sinh-bao-thu-ta-lai-mang-thai-con-cua-nhiep-chinh-vuong-full-tro-6026",
     "title": "Trọng Sinh Báo Thù, Ta Lại Mang Thai Con Của Nhiếp Chính Vương! (Full Trọn Bộ 1:09:42)",
