@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17160171_49934681",
+    "slug": "mua-1-tien-lo-ky-duyen-tron-bo-set-do-ngu-lua-ren-cuc-xinh-tang-kem-ph-4681",
+    "title": "Mùa 1 : Tiên Lộ Kỳ Duyên Trọn bộ: Set đồ ngủ lụa ren cực xinh + Tặng kèm phụ kiện | Hồ Ngọc (Full Trọn Bộ 5:17:58)",
+    "description": "Trong mùa 1 của Tiên Lộ Kỳ Duyên, chúng ta được đưa đến một thế giới huyền ảo nơi mà các nhân vật chính phải đối mặt với một cuộc sống đầy rẫy những thử thách. Cô chủ nhân Tiên Lộ, một người phụ nữ mạnh mẽ và thông minh, đã bị đưa đến một thế giới khác sau khi chết. Cô phải học cách thích nghi với cuộc sống mới và tìm cách trở về thế giới của mình. Tuy nhiên, cô sớm phát hiện ra rằng mình đã bị đưa đến một thế giới nơi mà các nhân vật khác nhau đều có những khả năng và kỹ năng đặc biệt. Cuộc phiêu lưu của Tiên Lộ trở nên hấp dẫn hơn khi cô gặp gỡ những nhân vật khác nhau, mỗi người đều có những câu chuyện và bí mật riêng. Cô phải đối mặt với những thử thách và nguy hiểm, đồng thời cũng phải học cách yêu thương và tin tưởng những người xung quanh.",
+    "thumbnail": "/api/thumbnail/1716017149934681",
+    "coverImage": "/api/thumbnail/1716017149934681",
+    "channelName": "Lữ Quán Review",
+    "genres": [
+      "Huyền Huyễn Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-17160171_49934681",
+        "seriesId": "series-long-17160171_49934681",
+        "partNumber": 1,
+        "title": "Mùa 1 : Tiên Lộ Kỳ Duyên Trọn bộ: Set đồ ngủ lụa ren cực xinh + Tặng kèm phụ kiện | Hồ Ngọc (Full Trọn Bộ 5:17:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1716017149934681",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1716017149934681&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:17:58",
+        "thumbnail": "/api/thumbnail/1716017149934681",
+        "viewsCount": 47196,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-28795033_12352906_0",
     "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-9060",
     "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
