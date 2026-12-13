@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-30123138_32477058",
+    "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-7058",
+    "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+    "description": "Trong thế giới huyền bí, nơi mà ngũ linh căn được coi là tài nguyên quý giá nhất, một người phụ nữ bí ẩn có tên là Áo Thun Nữ Thắt đã quyết định sử dụng tài năng của mình để luyện chế một loại phế dược có khả năng bảo vệ khỏi những kẻ muốn đánh cắp ngũ linh căn. Cô đã gặp gỡ một số người có tài năng và khả năng đặc biệt, trong đó có Thần Thụ, người có khả năng tạo ra những thứ kỳ diệu. Tuy nhiên, mối quan hệ giữa họ đã trở nên phức tạp khi có một kẻ thù mạnh mẽ xuất hiện, người có ý định đánh cắp ngũ linh căn của họ. Phần 4 của bộ phim này là một phần của một câu chuyện dài và phức tạp, nơi mà các nhân vật phải đối mặt với nhiều thử thách và nguy hiểm. Với thời lượng 2 giờ 20 phút, bộ phim này mang lại một trải nghiệm xem hấp dẫn và đầy đủ.",
+    "thumbnail": "/api/thumbnail/3012313832477058",
+    "coverImage": "/api/thumbnail/3012313832477058",
+    "channelName": "Mộ Dung Tuyết. hồng",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-30123138_32477058",
+        "seriesId": "series-long-30123138_32477058",
+        "partNumber": 1,
+        "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3012313832477058",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3012313832477058&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:20:36",
+        "thumbnail": "/api/thumbnail/3012313832477058",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-28494152_22360379_1",
     "slug": "mua-30-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-fu-3791",
     "title": "Mùa 30 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:11:03)",
@@ -30832,7 +30869,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -36781,7 +36818,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -74380,7 +74417,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -106211,7 +106248,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
