@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16993636_67811993",
+    "slug": "mua-22-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-fu-1993",
+    "title": "Mùa 22 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:04:25)",
+    "description": "Man Hoang Giới là nơi linh căn trở thành thước đo quyền lực tối thượng. Tại đây, không có linh căn đồng nghĩa với việc suốt đời chịu sự áp bức. Tuy nhiên, một số người có khả năng tu tiên mà không có linh căn, khiến cho họ trở thành những \"người ngoài vòng pháp luật\". Một trong số đó chính là nhân vật chính, người đã sống sót sau một cuộc chiến ác liệt và phải đối mặt với những nguy hiểm khổng lồ. Đến khi gặp được một người bạn đồng hành, cuộc sống của nhân vật chính đã có những thay đổi đáng kể. Nhịp độ cao trào của bộ phim này đến từ những trận chiến đầy kịch tính và những tình huống bất ngờ. Người xem sẽ được trải nghiệm một thế giới huyền huyễn đầy màu sắc và sự kiện thú vị.",
+    "thumbnail": "/api/thumbnail/1699363667811993",
+    "coverImage": "/api/thumbnail/1699363667811993",
+    "channelName": "Tu Tiên 3D Thôn Phệ Review Chi Tiết #124.2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-16993636_67811993",
+        "seriesId": "series-long-16993636_67811993",
+        "partNumber": 1,
+        "title": "Mùa 22 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:04:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1699363667811993",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1699363667811993&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:04:25",
+        "thumbnail": "/api/thumbnail/1699363667811993",
+        "viewsCount": 18000,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-23981610_14291693",
     "slug": "phan-41-tro-tan-cuu-chau-tap-01-133-lu-quan-review-full-tron-bo-2-00-1-1693",
     "title": "Phần 41 | Tro Tàn Cửu Châu (Tập 01 - 133) | Lữ Quán Review (Full Trọn Bộ 2:00:10)",
@@ -28657,7 +28694,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -34421,7 +34458,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -41916,7 +41953,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -44098,7 +44135,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -45418,7 +45455,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -50487,7 +50524,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -51014,7 +51051,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -58379,7 +58416,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -59054,7 +59091,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -60155,7 +60192,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -61819,7 +61856,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -62346,7 +62383,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -70000,7 +70037,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -72177,7 +72214,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -75501,7 +75538,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -78999,7 +79036,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -81040,7 +81077,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -100066,7 +100103,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -100593,7 +100630,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -102073,7 +102110,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -102600,7 +102637,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -107962,7 +107999,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -119376,7 +119413,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -126897,7 +126934,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -138057,7 +138094,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -139328,7 +139365,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -147348,7 +147385,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -163655,7 +163692,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -164182,7 +164219,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -170647,7 +170684,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -189484,7 +189521,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -216283,7 +216320,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -224126,7 +224163,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -227562,7 +227599,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -228089,7 +228126,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -228857,7 +228894,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
