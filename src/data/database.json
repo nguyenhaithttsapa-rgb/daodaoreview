@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12070946_41987790",
+    "slug": "phim-hay-5-tieng-day-full-p4-huy-hon-ke-boi-bac-thien-kim-trong-sinh-d-7790",
+    "title": "Phim hay 5 tiếng đây 藍 Full: P4 Hủy Hôn Kẻ Bội Bạc, Thiên Kim Trọng Sinh Đưa Gia Tộc Hóa Rồng. | Mẹ Bỉm Mê Phim 3 (Full Trọn Bộ 5:07:00)",
+    "description": "Trong thế giới huyền thoại, nơi những người có năng lực đặc biệt được gọi là \"Kim Trọng\", cuộc sống của các gia đình thường bị chi phối bởi những ràng buộc và kỳ vọng. Phim \"P4 Hủy Hôn Kẻ Bội Bạc, Thiên Kim Trọng Sinh Đưa Gia Tộc Hóa Rồng\" kể câu chuyện về một gia đình có người con trai là Kim Trọng, người có khả năng đặc biệt và được xem là một trong những người mạnh nhất trong gia tộc. Tuy nhiên, cuộc sống của Kim Trọng không phải lúc nào cũng dễ dàng, khi anh phải đối mặt với sự kỳ vọng và áp lực từ gia đình và xã hội. Khi Kim Trọng quyết định kết hôn với một người phụ nữ có năng lực đặc biệt, cuộc sống của gia đình anh bắt đầu thay đổi. Phim mang đến một nhịp độ cao trào đầy bất ngờ, khi các nhân vật phải đối mặt với những thử thách và khó khăn không chỉ về mặt cá nhân mà còn về mặt gia đình và xã hội.",
+    "thumbnail": "/api/thumbnail/1207094641987790",
+    "coverImage": "/api/thumbnail/1207094641987790",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-12070946_41987790",
+        "seriesId": "series-long-12070946_41987790",
+        "partNumber": 1,
+        "title": "Phim hay 5 tiếng đây 藍 Full: P4 Hủy Hôn Kẻ Bội Bạc, Thiên Kim Trọng Sinh Đưa Gia Tộc Hóa Rồng. | Mẹ Bỉm Mê Phim 3 (Full Trọn Bộ 5:07:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1207094641987790",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1207094641987790&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:07:00",
+        "thumbnail": "/api/thumbnail/1207094641987790",
+        "viewsCount": 32031,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-21920209_48190190",
     "slug": "full-phan-4-xuyen-ve-thap-nien-chong-ngoc-hoa-ra-la-lao-dai-meo-me-phi-0190",
     "title": "Full Phần 4: Xuyên Về Thập Niên Chồng Ngốc Hóa Ra Là Lão Đại | Meo Mê Phim (Full Trọn Bộ 1:11:14)",
