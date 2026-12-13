@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13760498_68916339",
+    "slug": "phan-26-nhat-kiem-truong-sinh-tap-dich-khong-linh-can-ta-dung-tan-kiem-6339",
+    "title": "Phần 26 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:17:19)",
+    "description": "Trong Phần 26 của Nhất Kiếm Trường Sinh, chúng ta được tiếp tục theo dõi cuộc phiêu lưu của nhân vật chính trong thế giới huyền bí. Câu chuyện bắt đầu khi một biến cố bất ngờ xảy ra, làm thay đổi hoàn toàn cuộc sống của các nhân vật. Tạp dịch không linh căn, một thực thể mạnh mẽ và nguy hiểm, đã xuất hiện và đang gây ra sự hỗn loạn trong thế giới này. Nhân vật chính, với khả năng đặc biệt và quyết tâm bảo vệ bạn bè, đã phải đối mặt với thử thách này. Nhịp độ cao trào của phim mang lại cho người xem một cảm giác hồi hộp và hồi hộp không ngừng. Quá trình xem bản dài trọn bộ 2 giờ 17 phút là một trải nghiệm thú vị và đầy đủ. Dưới sự hướng dẫn của kênh Brylee Edwards, chúng ta sẽ được khám phá sâu hơn về thế giới huyền bí và cuộc phiêu lưu của nhân vật chính. Hãy sẵn sàng để theo dõi Phần 26 của Nhất Kiếm Trường Sinh và khám phá những bí mật ẩn sâu trong thế giới này.",
+    "thumbnail": "/api/thumbnail/1376049868916339",
+    "coverImage": "/api/thumbnail/1376049868916339",
+    "channelName": "Brylee Edwards",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-13760498_68916339",
+        "seriesId": "series-long-13760498_68916339",
+        "partNumber": 1,
+        "title": "Phần 26 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:17:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1376049868916339",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1376049868916339&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:19",
+        "thumbnail": "/api/thumbnail/1376049868916339",
+        "viewsCount": 5000,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-89562024_6697632",
     "slug": "phan-9-than-tuong-ha-nhan-nac-ca-tam-anh-lan-lu-bo-vo-dich-tam-quoc-ha-7632",
     "title": "Phần 9 | Thần Tướng Hà Nhân - Nắc Cả Tam Anh Lẫn Lữ Bố Vô Địch Tam Quốc | Hà Nhân Vietsub Mọi người nếu thấy (Full Trọn Bộ 50:25)",
@@ -6194,7 +6231,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -8002,7 +8039,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -18349,7 +18386,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14472706_60791816",
@@ -22534,7 +22571,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14472706_60791816",
@@ -22877,7 +22914,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -35850,7 +35887,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -52069,7 +52106,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -52316,7 +52353,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -52563,7 +52600,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -52810,7 +52847,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -71536,7 +71573,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -88615,7 +88652,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -92113,7 +92150,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -93997,7 +94034,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -102948,7 +102985,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -107580,7 +107617,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -120668,7 +120705,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
@@ -146687,7 +146724,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14472706_60791816",
@@ -146780,7 +146817,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14472706_60791816",
@@ -165754,7 +165791,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14472706_60791816",
@@ -165958,7 +165995,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-19388933_10847629",
