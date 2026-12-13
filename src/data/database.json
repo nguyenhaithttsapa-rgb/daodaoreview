@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25366881_93502377",
+    "slug": "phan-6-xuyen-thanh-tap-dich-dau-bep-ta-tro-thanh-de-nhat-vo-phu-full-t-2377",
+    "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. (Full Trọn Bộ 2:04:43)",
+    "description": "Trong phần 6 của bộ phim \"Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu\", chúng ta được đưa vào thế giới huyền bí nơi mà những người có khả năng đặc biệt đang tồn tại. Nhân vật chính của chúng ta, mặc áo thun nữ thắt eo ôm, có khả năng xuyên thấu vào thế giới này. Khi đến đây, họ đã trở thành một trong những người mạnh nhất và bắt đầu cuộc hành trình để trở thành đệ nhất võ phu. Phần 6 của bộ phim này mang lại cho người xem một trải nghiệm đầy đủ với thời lượng 2 giờ 4 phút. Nhịp độ cao trào của bộ phim này tạo nên một cảm xúc mãnh liệt và hấp dẫn, khiến người xem không thể rời mắt. Với những cảnh chiến đấu đầy kịch tính và những tình huống bất ngờ, bộ phim này sẽ mang lại cho bạn một trải nghiệm xem phim tuyệt vời.",
+    "thumbnail": "/api/thumbnail/2536688193502377",
+    "coverImage": "/api/thumbnail/2536688193502377",
+    "channelName": "Lục Tử Huyên. náo",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-25366881_93502377",
+        "seriesId": "series-long-25366881_93502377",
+        "partNumber": 1,
+        "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. (Full Trọn Bộ 2:04:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2536688193502377",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2536688193502377&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:04:43",
+        "thumbnail": "/api/thumbnail/2536688193502377",
+        "viewsCount": 56236,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-23204151_48779678",
     "slug": "thuc-tinh-tien-the-hanh-trinh-tu-tien-di-gioi-mua-1-2-mot-khi-tien-the-9678",
     "title": "️ THỨC TỈNH TIÊN THỂ – HÀNH TRÌNH TU TIÊN DỊ GIỚI | MÙA 1–2 ️ Một khi Tiên Thể thức tỉnh, vận mệnh nghịch (Full Trọn Bộ 4:01:28)",
@@ -27284,7 +27321,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -52996,7 +53033,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -53475,7 +53512,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -145854,7 +145891,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
