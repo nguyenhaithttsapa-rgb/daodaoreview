@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12104690_78213895",
+    "slug": "son-bong-3ce-glazy-phan-5-han-the-duong-gia-dung-my-thuc-vuc-day-ca-nh-3895",
+    "title": "Son Bóng 3CE Glazy Phần 5: Hãn Thê Đương Gia - Dùng Mỹ Thực Vực Dậy Cả Nhà! (Full Trọn Bộ 2:15:24)",
+    "description": "Tô Niệm, một đầu bếp tài năng thời hiện đại, sống một cuộc sống bình thường với gia đình. Tuy nhiên, bất ngờ xảy ra khi cô xuyên không trở thành người trong một thế giới hoàn toàn khác. Cô bắt đầu cuộc hành trình mới với người chồng của mình, vốn là một người đàn ông quyền lực và nghiêm khắc. Xung đột bắt đầu khi Tô Niệm cố gắng thích nghi với cuộc sống mới và làm việc với chồng để tạo ra một gia đình hạnh phúc. Nhịp độ cao trào của phim mang lại cho người xem một trải nghiệm đầy cảm xúc và thú vị. Qua hành trình của Tô Niệm, khán giả được chứng kiến sự thay đổi và phát triển của nhân vật, cũng như sự thay đổi trong cuộc sống gia đình. Với thời lượng 2 giờ 15 phút, người xem sẽ được theo dõi từng bước của Tô Niệm trong cuộc sống mới, từ những khó khăn ban đầu đến sự thăng hoa và thành công cuối cùng.",
+    "thumbnail": "/api/thumbnail/1210469078213895",
+    "coverImage": "/api/thumbnail/1210469078213895",
+    "channelName": "THỎ PHIM",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-12104690_78213895",
+        "seriesId": "series-long-12104690_78213895",
+        "partNumber": 1,
+        "title": "Son Bóng 3CE Glazy Phần 5: Hãn Thê Đương Gia - Dùng Mỹ Thực Vực Dậy Cả Nhà! (Full Trọn Bộ 2:15:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1210469078213895",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1210469078213895&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:15:24",
+        "thumbnail": "/api/thumbnail/1210469078213895",
+        "viewsCount": 43549,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-17280378_55393924",
     "slug": "full-phim-be-gai-dat-meo-cam-di-tim-cha-ty-phu-khong-ngo-vach-tran-am--3924",
     "title": "[Full Phim] Bé Gái Dắt Mèo Cam Đi Tìm Cha Tỷ Phú, Không Ngờ Vạch Trần Âm Mưu Kinh Hoàng ️Khăn giấy vệ sinh (Full Trọn Bộ 1:25:12)",
