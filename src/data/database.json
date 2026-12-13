@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17308346_95336013",
+    "slug": "lo-duyen-noi-thon-que-chong-tho-san-cua-toi-phan-3-tap1-ec-game-online-6013",
+    "title": "LỠ DUYÊN NƠI THÔN QUÊ – CHỒNG THỢ SĂN CỦA TÔI | PHẦN 3-tập1 | EC Game Online (Full Trọn Bộ 1:13:16)",
+    "description": "Bộ phim \"Lỡ Duyên Nơi Thôn Quê – Chồng Thợ Săn Của Tôi\" là một tác phẩm trọng sinh đầy cảm xúc, khám phá cuộc sống và tình yêu của những người dân vùng quê. Nhân vật chính của bộ phim là một cô gái trẻ, đã kết hôn với một người đàn ông có nghề thợ săn. Cuộc sống của họ tuy bình dị nhưng không thiếu những khó khăn và thử thách. Khi chồng của cô bị thương trong một vụ tai nạn, cô gái trẻ đã phải đối mặt với những khó khăn và thách thức mới. Cô phải cố gắng chăm sóc chồng mình và tìm cách vượt qua những thử thách trong cuộc sống. Bộ phim khám phá sâu sắc tình yêu và sự kiên nhẫn của cô gái trẻ, cũng như những khó khăn và thử thách mà cô phải đối mặt. Nhịp độ cao trào của bộ phim mang lại cho người xem những cảm xúc mạnh mẽ và sâu sắc.",
+    "thumbnail": "/api/thumbnail/1730834695336013",
+    "coverImage": "/api/thumbnail/1730834695336013",
+    "channelName": "EC Game Online",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-17308346_95336013",
+        "seriesId": "series-long-17308346_95336013",
+        "partNumber": 1,
+        "title": "LỠ DUYÊN NƠI THÔN QUÊ – CHỒNG THỢ SĂN CỦA TÔI | PHẦN 3-tập1 | EC Game Online (Full Trọn Bộ 1:13:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1730834695336013",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730834695336013&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:13:16",
+        "thumbnail": "/api/thumbnail/1730834695336013",
+        "viewsCount": 46124,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-12104690_78213895",
     "slug": "son-bong-3ce-glazy-phan-5-han-the-duong-gia-dung-my-thuc-vuc-day-ca-nh-3895",
     "title": "Son Bóng 3CE Glazy Phần 5: Hãn Thê Đương Gia - Dùng Mỹ Thực Vực Dậy Cả Nhà! (Full Trọn Bộ 2:15:24)",
