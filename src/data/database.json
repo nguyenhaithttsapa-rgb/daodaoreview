@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10404129_45068417",
+    "slug": "cung-ban-than-xuyen-toi-thap-nien-70-bia-do-dan-nghich-tap-p2-bo-nay-h-8417",
+    "title": "Cùng Bạn Thân Xuyên Tới Thập Niên 70: Bia Đỡ Đạn Nghịch Tập (P2) Bộ này hiện có 2 phần, phần 3 sắp lên nhưng (Full Trọn Bộ 2:24:11)",
+    "description": "Bộ phim Cùng Bạn Thân Xuyên Tới Thập Niên 70: Bia Đỡ Đạn Nghịch Tập (P2) lấy bối cảnh trong một nhóm bạn thân đã gắn bó từ thời trẻ. Họ đã trải qua nhiều thử thách và biến cố trong cuộc sống, nhưng mối quan hệ của họ vẫn không bị ảnh hưởng. Tuy nhiên, một sự kiện bất ngờ xảy ra, khiến họ phải đối mặt với những thử thách mới. Một trong số họ đã quyết định tham gia vào một hoạt động nguy hiểm, khiến cả nhóm phải đứng lên bảo vệ. Cảnh phim trở nên căng thẳng và đầy kịch tính khi nhóm bạn thân phải đối mặt với những khó khăn và thử thách. Mỗi nhân vật đều phải thể hiện bản thân và chứng minh sự tin tưởng của người khác. Bộ phim mang lại cho người xem một trải nghiệm đầy cảm xúc và căng thẳng, khiến họ không thể rời mắt khỏi màn hình. Với thời lượng 2 giờ 24 phút, bộ phim hứa hẹn sẽ mang lại một trải nghiệm xem hấp dẫn và đầy ấn tượng.",
+    "thumbnail": "/api/thumbnail/1040412945068417",
+    "coverImage": "/api/thumbnail/1040412945068417",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-10404129_45068417",
+        "seriesId": "series-long-10404129_45068417",
+        "partNumber": 1,
+        "title": "Cùng Bạn Thân Xuyên Tới Thập Niên 70: Bia Đỡ Đạn Nghịch Tập (P2) Bộ này hiện có 2 phần, phần 3 sắp lên nhưng (Full Trọn Bộ 2:24:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1040412945068417",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1040412945068417&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:24:11",
+        "thumbnail": "/api/thumbnail/1040412945068417",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-18193590_42626506",
     "slug": "phim-moi-bien-phe-lieu-thanh-bau-vat-nang-luc-thanh-loc-van-vat-neu-co-6506",
     "title": "PHIM MỚI: BIẾN PHẾ LIỆU THÀNH BÁU VẬT – NĂNG LỰC THANH LỌC VẠN VẬT Nếu có khả năng biến mọi món đồ cũ nát (Full Trọn Bộ 3:43:33)",
