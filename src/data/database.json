@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23924952_58173507",
+    "slug": "phan-cuoi-mot-dem-nhan-nham-hai-kiep-thang-tram-toi-khong-boi-tiep-nua-3507",
+    "title": "(Phần cuối) - Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa! (Full Trọn Bộ 5:01:34)",
+    "description": "Bộ phim \"Phần cuối - Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa!\" kể câu chuyện của Giang Ly Mạt và Chiêm Yến Thâm, một cặp đôi đã có kế hoạch kết hôn. Tuy nhiên, cuộc sống của họ đã thay đổi khi Giang Ly Mạt quyết định hủy bỏ hôn ước sau một đêm nhận nhầm. Đây là cơ hội để cô ấy làm lại cuộc đời và thoát khỏi mối quan hệ không hạnh phúc. Dưới sự dẫn dắt của đạo diễn tài năng, bộ phim đã tạo ra một nhịp độ cao trào hấp dẫn, khiến người xem không thể rời mắt. Cảm xúc của nhân vật được thể hiện một cách chân thực, khiến người xem dễ dàng đồng cảm và trải nghiệm cùng họ. Với thời lượng 5 giờ 1 phút, bộ phim là một trải nghiệm không thể bỏ qua.",
+    "thumbnail": "/api/thumbnail/2392495258173507",
+    "coverImage": "/api/thumbnail/2392495258173507",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-23924952_58173507",
+        "seriesId": "series-long-23924952_58173507",
+        "partNumber": 1,
+        "title": "(Phần cuối) - Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa! (Full Trọn Bộ 5:01:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2392495258173507",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2392495258173507&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:01:34",
+        "thumbnail": "/api/thumbnail/2392495258173507",
+        "viewsCount": 2200,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-26161942_42197881",
     "slug": "xem-tiep-tap-2-o-day-dam-ngu-lua-thoang-mat-san-hang-review-phim-xuyen-7881",
     "title": "▶️ Xem tiếp tập 2 ở đây: Đầm ngủ lụa thoáng mát sẵn hàng REVIEW PHIM: Xuyên Không Đến Tu Tiên Giới Thức Tỉnh (Full Trọn Bộ 16:20:27)",
