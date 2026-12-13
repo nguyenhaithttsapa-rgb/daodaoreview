@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-28539649_76232800_6",
+    "slug": "phan-3-chu-thien-dau-gia-hanh-he-thong-dau-gia-hoan-tra-gap-tram-lan-l-8006",
+    "title": "Phần 3 | CHƯ THIÊN ĐẤU GIÁ HÀNH | Hệ Thống Đấu Giá Hoàn Trả Gấp Trăm Lần, Lâm Thiên Ta Náo Loạn Tu Tiên Giới. (Full Trọn Bộ 2:14:31)",
+    "description": "Lâm Thiên, một người bình thường, bất ngờ rơi vào thế giới tu tiên sau khi nhặt được một chiếc túi kỳ lạ. Trong thế giới này, mọi thứ đều được tính toán và đánh giá theo giá trị, và người ta có thể mua bán các tài nguyên và kỹ năng. Lâm Thiên, với sự may mắn bất ngờ, đã trở thành một nhân vật quan trọng trong thế giới này. Khi hệ thống đấu giá hoàn trả gấp trăm lần được kích hoạt, Lâm Thiên đã tận dụng cơ hội này để trở thành một người giàu có và mạnh mẽ. Tuy nhiên, sự giàu có và quyền lực cũng mang lại những thử thách và thách thức mới. Lâm Thiên phải đối mặt với những kẻ muốn tranh giành quyền lực và tài nguyên, và phải tìm cách để bảo vệ bản thân và những người thân yêu của mình. Với nhịp độ cao trào và sự hài hước, phim đã mang lại cho người xem một trải nghiệm xem phim thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/28539649762328006",
+    "coverImage": "/api/thumbnail/28539649762328006",
+    "channelName": "Linh Đan Travel",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-14505583_53626273",
+        "seriesId": "series-long-28539649_76232800_6",
+        "partNumber": 1,
+        "title": "Tập 1 | CHƯ THIÊN ĐẤU GIÁ HÀNH | Hệ Thống Đấu Giá Hoàn Trả Gấp Trăm Lần, Lâm Thiên Ta Náo | Linh Đan Travel (Full Trọn Bộ 1:03:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1450558353626273",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1450558353626273&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:03:09",
+        "thumbnail": "/api/thumbnail/1450558353626273",
+        "viewsCount": 8300,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-28539649_76232800_6",
+        "seriesId": "series-long-28539649_76232800_6",
+        "partNumber": 2,
+        "title": "Phần 3 | CHƯ THIÊN ĐẤU GIÁ HÀNH | Hệ Thống Đấu Giá Hoàn Trả Gấp Trăm Lần, Lâm Thiên Ta Náo Loạn Tu Tiên Giới. (Full Trọn Bộ 2:14:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=28539649762328006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28539649762328006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:14:31",
+        "thumbnail": "/api/thumbnail/28539649762328006",
+        "viewsCount": 31000,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-36316695_46990973",
     "slug": "mua-6-nhat-mong-thanh-huyen-tieu-su-muoi-doan-sung-nhat-kiem-pha-cuu-t-0973",
     "title": "Mùa 6 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai (Full Trọn Bộ 3:10:42)",
@@ -139508,9 +139559,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-14505583_53626273",
@@ -139525,6 +139576,20 @@
         "thumbnail": "/api/thumbnail/1450558353626273",
         "viewsCount": 8300,
         "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-28539649_76232800_6",
+        "seriesId": "series-long-14505583_53626273",
+        "partNumber": 2,
+        "title": "Phần 3 | CHƯ THIÊN ĐẤU GIÁ HÀNH | Hệ Thống Đấu Giá Hoàn Trả Gấp Trăm Lần, Lâm Thiên Ta Náo Loạn Tu Tiên Giới. (Full Trọn Bộ 2:14:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=28539649762328006",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28539649762328006&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:14:31",
+        "thumbnail": "/api/thumbnail/28539649762328006",
+        "viewsCount": 31000,
+        "publishedAt": "2026-12-13"
       }
     ]
   },
