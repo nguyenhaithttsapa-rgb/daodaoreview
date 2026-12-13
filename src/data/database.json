@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-12023133_75394020",
+    "slug": "phan-1-2-phieu-mieu-tong-he-thong-vo-han-hop-thanh-dai-de-tong-mon-cua-4020",
+    "title": "Phần 1-2 | Phiêu Miểu Tông - Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên | Phàm Nhân (Full Trọn Bộ 6:13:56)",
+    "description": "Trong thế giới huyền bí của Phiêu Miểu Tông, nơi mà các thế lực mạnh mẽ như ngọn lửa đang chờ đợi một người sẽ thống trị. Nhân vật chính của câu chuyện là một người có khả năng phiêu lưu vô biên, với bản năng phiêu lưu và lòng kiên cường không thể chinh phục. Một biến cố bất ngờ đã xảy ra, khi người này nhận được một thư mời từ người bạn thân, mời đến tham dự một cuộc họp quan trọng. Tuy nhiên, người bạn thân này đã biến mất một cách bí ẩn, khiến cho nhân vật chính phải đi tìm kiếm. Sau khi bắt đầu cuộc phiêu lưu, nhân vật chính đã phải đối mặt với nhiều thử thách và nguy hiểm. Cô đã khám phá được nhiều bí mật về bản thân và về thế giới huyền bí. Câu chuyện đã trở nên thú vị và đầy bất ngờ, khiến cho người xem không thể rời mắt. Với nhịp độ cao trào và những tình tiết bất ngờ, Phiêu Miểu Tông đã mang lại cho người xem một trải nghiệm xem phim tuyệt vời.",
+    "thumbnail": "/api/thumbnail/1202313375394020",
+    "coverImage": "/api/thumbnail/1202313375394020",
+    "channelName": "Phim Hot 24h",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-12023133_75394020",
+        "seriesId": "series-long-12023133_75394020",
+        "partNumber": 1,
+        "title": "Phần 1-2 | Phiêu Miểu Tông - Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên | Phàm Nhân (Full Trọn Bộ 6:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1202313375394020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1202313375394020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:13:56",
+        "thumbnail": "/api/thumbnail/1202313375394020",
+        "viewsCount": 31000,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "series-long-17635801_34824700",
+    "slug": "phan-3-phieu-mieu-tong-he-thong-vo-han-hop-thanh-dai-de-tong-mon-cua-t-4700",
+    "title": "Phần 3 - Phiêu Miểu Tông- Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên. | Tu Tiên Review (Full Trọn Bộ 2:58:47)",
+    "description": "Trong Phần 3 - Phiêu Miểu Tông, chúng ta sẽ được chứng kiến một thế giới huyền bí và kỳ diệu nơi mà các vị thần và các thế lực khác nhau đang chiến đấu cho quyền lực. Nhân vật chính, Tông Môn, là một người có sức mạnh vô biên và đã trở thành đại đế của Phiêu Miểu Tông. Tuy nhiên, cuộc sống của Tông Môn không phải lúc nào cũng dễ dàng, ông phải đối mặt với những kẻ thù đáng gờm và phải sử dụng tất cả sức mạnh của mình để bảo vệ lãnh thổ và quyền lực của mình. Phần 3 - Phiêu Miểu Tông mang lại một nhịp độ cao trào nhanh chóng và đầy đủ cảm xúc, với các cảnh chiến đấu đầy màu sắc và các nhân vật phức tạp. Với thời lượng 2 giờ 58 phút, bạn sẽ được trải nghiệm một thế giới huyền bí và kỳ diệu, cùng với các nhân vật và câu chuyện đầy thú vị. Hãy xem phim này để biết thêm về cuộc sống của Tông Môn và những kẻ thù đáng gờm của ông.",
+    "thumbnail": "/api/thumbnail/1763580134824700",
+    "coverImage": "/api/thumbnail/1763580134824700",
+    "channelName": "Phim Hot 24h",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-17635801_34824700",
+        "seriesId": "series-long-17635801_34824700",
+        "partNumber": 1,
+        "title": "Phần 3 - Phiêu Miểu Tông- Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên. | Tu Tiên Review (Full Trọn Bộ 2:58:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1763580134824700",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1763580134824700&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:58:47",
+        "thumbnail": "/api/thumbnail/1763580134824700",
+        "viewsCount": 1500,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-16993636_67811993",
     "slug": "mua-22-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-fu-1993",
     "title": "Mùa 22 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:04:25)",
@@ -104015,7 +104089,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-10618911_79626606",
