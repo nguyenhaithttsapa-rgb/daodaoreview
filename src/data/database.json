@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14032234_95100955",
+    "slug": "mua-1-4-khai-cuc-diem-danh-lien-vo-dich-an-the-dai-de-diem-danh-vo-dic-0955",
+    "title": "[MÙA 1-4 | KHAI CỤC ĐIỂM DANH LIỀN VÔ ĐỊCH] ẨN THẾ ĐẠI ĐẾ ĐIỂM DANH VÔ ĐỊCH: BỊ ÉP THU ĐỒ, TIỆN TAY NÉM RÁC (Full Trọn Bộ 9:08:04)",
+    "description": "Trong thế giới huyền bí nơi các vị thần và ma quỷ tồn tại, một nhân vật bí ẩn được biết đến với danh hiệu \"Đệ tử đánh nat thánh địa\" đã bắt đầu hành trình của mình. Anh ta là một ẩn sĩ sống tại một ngôi đền cổ, nơi anh ta đã dành cả đời để tích lũy kinh nghiệm và sức mạnh. Tuy nhiên, cuộc sống bình yên của anh ta đã bị phá vỡ khi anh ta bị ép buộc phải thu thập các vật phẩm quý giá và thực hiện các nhiệm vụ nguy hiểm. Nhịp độ cao trào của bộ phim này mang lại cho người xem một trải nghiệm đầy thách thức và hấp dẫn. Với thời lượng 9 giờ 8 phút, người xem sẽ được chứng kiến hành trình đầy đủ của nhân vật chính, từ việc vượt qua các thử thách khó khăn đến việc khám phá thế giới huyền bí. Bộ phim này sẽ mang lại cho người xem một cảm giác đầy thách thức và hứng thú, đồng thời giúp họ hiểu thêm về thế giới huyền bí và các vị thần, ma quỷ trong đó.",
+    "thumbnail": "/api/thumbnail/1403223495100955",
+    "coverImage": "/api/thumbnail/1403223495100955",
+    "channelName": "Đậu hero review",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-14032234_95100955",
+        "seriesId": "series-long-14032234_95100955",
+        "partNumber": 1,
+        "title": "[MÙA 1-4 | KHAI CỤC ĐIỂM DANH LIỀN VÔ ĐỊCH] ẨN THẾ ĐẠI ĐẾ ĐIỂM DANH VÔ ĐỊCH: BỊ ÉP THU ĐỒ, TIỆN TAY NÉM RÁC (Full Trọn Bộ 9:08:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1403223495100955",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1403223495100955&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:08:04",
+        "thumbnail": "/api/thumbnail/1403223495100955",
+        "viewsCount": 24171,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-14707203_21327198",
     "slug": "tron-bo-phim-full-hd-thuyet-minh-xem-tap-tiep-theo-xem-tai-tieu-de-xuy-7198",
     "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Xem tập tiếp theo XEM TẠI: Tiêu đề: Xuyên Không Hồng Hoang, Tu Luyện Vạn (Full Trọn Bộ 2:27:16)",
