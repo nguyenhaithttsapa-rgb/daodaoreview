@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25987462_07314244",
+    "slug": "full-bien-thanh-meo-cung-cua-sep-toi-moi-biet-han-tham-thuong-minh-me--4244",
+    "title": "Full: Biến Thành Mèo Cưng Của Sếp, Tôi Mới Biết Hắn Thầm Thương Mình | Mẹ Bỉm Mê Phim 3 (Full Trọn Bộ 49:20)",
+    "description": "Trong bộ phim \"Biến Thành Mèo Cưng Của Sếp, Tôi Mới Biết Hắn Thầm Thương Mình\", nhân vật chính là một người phụ nữ có một công việc ổn định làm trợ lý cho một vị sếp quyền lực và nổi tiếng. Cô ấy sống một cuộc sống bình thường, với một người sếp nghiêm khắc và không có sự gần gũi. Tuy nhiên, mọi thứ thay đổi khi cô ấy phát hiện ra rằng người sếp của mình có một mặt khác mà cô ấy không hề biết trước đây. Khi người sếp bắt đầu thể hiện sự quan tâm và yêu thương với nhân vật chính, cô ấy phải đối mặt với một xung đột khó khăn. Cô ấy không biết cách phản ứng và liệu có thể chấp nhận tình cảm của người sếp hay không. Bộ phim đưa người xem vào một thế giới đầy cảm xúc và thú vị, nơi nhân vật chính phải đưa ra lựa chọn quan trọng về tương lai của mình.",
+    "thumbnail": "/api/thumbnail/2598746207314244",
+    "coverImage": "/api/thumbnail/2598746207314244",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-25987462_07314244",
+        "seriesId": "series-long-25987462_07314244",
+        "partNumber": 1,
+        "title": "Full: Biến Thành Mèo Cưng Của Sếp, Tôi Mới Biết Hắn Thầm Thương Mình | Mẹ Bỉm Mê Phim 3 (Full Trọn Bộ 49:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2598746207314244",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2598746207314244&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "49:20",
+        "thumbnail": "/api/thumbnail/2598746207314244",
+        "viewsCount": 26028,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-11758940_31809940",
     "slug": "linh-ho-tien-duyen-p2-10-da-len-song-full-tron-bo-38-54-9940",
     "title": "LINH HỒ TIỀN DUYÊN – P2.10 ĐÃ LÊN SÓNG! (Full Trọn Bộ 38:54)",
@@ -4583,7 +4620,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-11099320_71842074",
