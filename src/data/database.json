@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23298683_07863264",
+    "slug": "phan-4-hoi-ket-xuyen-khong-thanh-tieu-dao-vuong-mot-tay-khuay-dao-trie-3264",
+    "title": "PHẦN 4 - HỒI KẾT | XUYÊN KHÔNG THÀNH TIÊU DAO VƯƠNG MỘT TAY KHUẤY ĐẢO TRIỀU ĐÌNH Xuyên không thành Tiêu Dao (Full Trọn Bộ 4:08:47)",
+    "description": "Trong thế giới của Xuyên không thành Tiêu Dao Vương, Lý An chỉ muốn sống một cuộc sống bình yên, nhưng cuộc đời của cô lại bị cuốn vào vòng xoáy quyền mưu triều đình. Cô là một người có năng lực và thông minh, nhưng lại không có bất kỳ quyền lực hay địa vị nào trong triều đình. Điều này khiến cô trở thành mục tiêu của nhiều người muốn chiếm đoạt quyền lực. Cuộc sống của Lý An trở nên phức tạp khi cô phải đối mặt với nhiều thử thách và nguy hiểm. Cô phải sử dụng tất cả khả năng và trí tuệ của mình để bảo vệ bản thân và đạt được mục tiêu của mình. Trong suốt hành trình của mình, Lý An đã chứng minh được sự mạnh mẽ và thông minh của mình, và đã tạo ra một câu chuyện đầy hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/2329868307863264",
+    "coverImage": "/api/thumbnail/2329868307863264",
+    "channelName": "Phản Xuyên Khuấy Đảo Triều Đình Full Tập #194.3",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-23298683_07863264",
+        "seriesId": "series-long-23298683_07863264",
+        "partNumber": 1,
+        "title": "PHẦN 4 - HỒI KẾT | XUYÊN KHÔNG THÀNH TIÊU DAO VƯƠNG MỘT TAY KHUẤY ĐẢO TRIỀU ĐÌNH Xuyên không thành Tiêu Dao (Full Trọn Bộ 4:08:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2329868307863264",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2329868307863264&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:08:47",
+        "thumbnail": "/api/thumbnail/2329868307863264",
+        "viewsCount": 8600,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-23924952_58173507",
     "slug": "phan-cuoi-mot-dem-nhan-nham-hai-kiep-thang-tram-toi-khong-boi-tiep-nua-3507",
     "title": "(Phần cuối) - Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa! (Full Trọn Bộ 5:01:34)",
@@ -38271,7 +38308,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-18130366_20036407",
