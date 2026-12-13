@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16369224_88475996",
+    "slug": "full-phan-13-van-yeu-do-luc-khuong-nguyet-so-khuong-nguyet-so-sau-mot--5996",
+    "title": "FULL PHẦN 13 - VẠN YÊU ĐỒ LỤC - KHƯƠNG NGUYỆT SƠ Khương Nguyệt Sơ sau một lần tỉnh lại bất ngờ xu... (Full Trọn Bộ 4:47:25)",
+    "description": "Khương Nguyệt Sơ sau một lần tỉnh lại bất ngờ xuất hiện trong một thế giới hoàn toàn lạ với mình. Cô không nhớ rõ cách mình đến nơi này và cũng không biết mình là ai. Mọi thứ đều rất mơ hồ và không có chút liên quan gì đến cuộc sống trước đây của cô. Cô bắt đầu khám phá và tìm kiếm thông tin về bản thân mình, nhưng mọi thứ đều rất khó khăn và phức tạp. Sau một thời gian dài tìm kiếm, Khương Nguyệt Sơ đã bắt đầu nhận ra rằng mình có một mối liên hệ sâu sắc với thế giới này. Cô đã tìm thấy một số dấu hiệu và bằng chứng cho thấy mình có một vị trí quan trọng trong thế giới này. Cảm giác về bản thân mình đã dần trở nên rõ ràng hơn và Khương Nguyệt Sơ đã bắt đầu một cuộc hành trình để khám phá và tìm kiếm sự thật về bản thân mình.",
+    "thumbnail": "/api/thumbnail/1636922488475996",
+    "coverImage": "/api/thumbnail/1636922488475996",
+    "channelName": "Vạn Giới Hoa Ngữ",
+    "genres": [
+      "Hoạt Hình 3D Hot",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-16369224_88475996",
+        "seriesId": "series-long-16369224_88475996",
+        "partNumber": 1,
+        "title": "FULL PHẦN 13 - VẠN YÊU ĐỒ LỤC - KHƯƠNG NGUYỆT SƠ Khương Nguyệt Sơ sau một lần tỉnh lại bất ngờ xu... (Full Trọn Bộ 4:47:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1636922488475996",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1636922488475996&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:47:25",
+        "thumbnail": "/api/thumbnail/1636922488475996",
+        "viewsCount": 44581,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-28539649_76232800_6",
     "slug": "phan-3-chu-thien-dau-gia-hanh-he-thong-dau-gia-hoan-tra-gap-tram-lan-l-8006",
     "title": "Phần 3 | CHƯ THIÊN ĐẤU GIÁ HÀNH | Hệ Thống Đấu Giá Hoàn Trả Gấp Trăm Lần, Lâm Thiên Ta Náo Loạn Tu Tiên Giới. (Full Trọn Bộ 2:14:31)",
@@ -48477,7 +48514,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-40459643_42696748_8",
@@ -68302,7 +68339,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-40459643_42696748_8",
