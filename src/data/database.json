@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-28000105_73302113_6",
+    "slug": "phim-moi-tron-bo-ngay-me-chong-phai-xin-loi-con-dau-phim-tam-ly-gia-di-1136",
+    "title": "[Phim Mới Trọn Bộ] Ngày Mẹ Chồng Phải Xin Lỗi Con Dâu Phim Tâm Lý Gia Đình Việt Nam ️Khăn giấy cao cấp treo (Full Trọn Bộ 44:20)",
+    "description": "Bộ phim \"Ngày Mẹ Chồng Phải Xin Lỗi Con Dâu\" là một tác phẩm tâm lý gia đình Việt Nam. Câu chuyện xoay quanh cuộc sống của một cô dâu trẻ và mẹ chồng cô, hai người có quan điểm sống hoàn toàn khác biệt. Cuộc sống gia đình trở nên bế tắc khi mẹ chồng và cô dâu không thể tìm được điểm chung, khiến cho chồng của cô dâu phải đứng giữa hai người để giải quyết mâu thuẫn. Cuộc sống gia đình trở nên căng thẳng và đầy bất ngờ khi mẹ chồng phải xin lỗi con dâu. Câu chuyện từ đó trở nên thú vị và đầy bất ngờ, mang đến cho người xem một trải nghiệm xem phim đầy hấp dẫn. Nhịp độ cao trào của bộ phim khiến cho người xem không thể rời mắt, cảm xúc của người xem được đẩy đến mức tối đa khi phải theo dõi những biến cố bất ngờ xảy ra trong cuộc sống gia đình.",
+    "thumbnail": "/api/thumbnail/28000105733021136",
+    "coverImage": "/api/thumbnail/28000105733021136",
+    "channelName": "Tiểu Ly Review",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-28000105_73302113_6",
+        "seriesId": "series-long-28000105_73302113_6",
+        "partNumber": 1,
+        "title": "[Phim Mới Trọn Bộ] Ngày Mẹ Chồng Phải Xin Lỗi Con Dâu Phim Tâm Lý Gia Đình Việt Nam ️Khăn giấy cao cấp treo (Full Trọn Bộ 44:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=28000105733021136",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D28000105733021136&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "44:20",
+        "thumbnail": "/api/thumbnail/28000105733021136",
+        "viewsCount": 42450,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-23396741_73488220",
     "slug": "nghich-giang-ho-lay-thuong-sinh-lam-ban-co-mua-10-animo-full-tron-bo-2-8220",
     "title": "Nghịch Giang Hồ: Lấy Thương Sinh Làm Bàn Cờ – Mùa 10 | Animơ (Full Trọn Bộ 2:12:10)",
