@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21920209_48190190",
+    "slug": "full-phan-4-xuyen-ve-thap-nien-chong-ngoc-hoa-ra-la-lao-dai-meo-me-phi-0190",
+    "title": "Full Phần 4: Xuyên Về Thập Niên Chồng Ngốc Hóa Ra Là Lão Đại | Meo Mê Phim (Full Trọn Bộ 1:11:14)",
+    "description": "Phần 4: Xuyên Về Thập Niên Chồng Ngốc Hóa Ra Là Lão Đại là một bộ phim ngắn đầy cảm xúc và hài hước. Câu chuyện xoay quanh cuộc sống của một cô vợ trẻ đang phải đối mặt với một chồng già ngốc nghếch. Mặc dù đã trải qua nhiều năm chung sống, chồng cô vẫn còn giữ được phong độ của một chàng trai trẻ, nhưng sự trẻ trung và năng động của anh ấy đã trở thành một nguồn gây phiền nhiễu cho vợ. Vợ chồng họ thường xuyên xảy ra mâu thuẫn và tranh cãi, khiến cuộc sống gia đình trở nên căng thẳng. Tuy nhiên, khi một sự kiện bất ngờ xảy ra, cả hai vợ chồng phải đối mặt với thực tế và tìm cách giải quyết mâu thuẫn của mình. Bộ phim ngắn này mang lại cho người xem một trải nghiệm thú vị và hài hước, với nhịp độ cao trào và cảm xúc sâu sắc.",
+    "thumbnail": "/api/thumbnail/2192020948190190",
+    "coverImage": "/api/thumbnail/2192020948190190",
+    "channelName": "Meo Mê Phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-21920209_48190190",
+        "seriesId": "series-long-21920209_48190190",
+        "partNumber": 1,
+        "title": "Full Phần 4: Xuyên Về Thập Niên Chồng Ngốc Hóa Ra Là Lão Đại | Meo Mê Phim (Full Trọn Bộ 1:11:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2192020948190190",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2192020948190190&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:11:14",
+        "thumbnail": "/api/thumbnail/2192020948190190",
+        "viewsCount": 53523,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-16421681_60505923",
     "slug": "phim-hay-tron-bo-full-xuyen-khong-ve-vung-nui-lanh-am-35-do-nang-co-kh-5923",
     "title": "Phim Hay Trọn Bộ Full: Xuyên Không Về Vùng Núi Lạnh Âm 35 Độ, Nàng Có Kho Vật Tư Vô Tận Trong Khi Cả Làng Đói (Full Trọn Bộ 2:13:18)",
