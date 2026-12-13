@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17214974_79689997",
+    "slug": "xuyen-khong-thanh-toi-phu-theo-chong-den-bien-quan-khai-hoang-nuoi-ra--9997",
+    "title": "XUYÊN KHÔNG THÀNH TỘI PHỤ: THEO CHỒNG ĐẾN BIÊN QUAN, KHAI HOANG NUÔI RA CHIẾN THẦN! (PHẦN 4) (Full Trọn Bộ 54:48)",
+    "description": "Trong phần 4 của loạt phim \"Xuyên Không Thành Tội Phụ\", chúng ta sẽ theo chân một người đàn ông phiêu lưu và đầy tham vọng. Anh ta đã xuyên không trở thành một tội phụ bị đày đến vùng biên ải khắc nghiệt. Bối cảnh của bộ phim là một thế giới hùng vĩ và đầy thử thách, nơi người ta phải chiến đấu để tồn tại. Nhân vật chính của chúng ta đã phải đối mặt với nhiều khó khăn và thử thách trong cuộc hành trình của mình. Nhịp độ cao trào của bộ phim này sẽ mang lại cho người xem những cảm xúc mạnh mẽ và đầy bất ngờ. Chúng ta sẽ được chứng kiến những chiến lược và kỹ năng của nhân vật chính trong việc khai hoang và nuôi dưỡng một thế giới mới. Với thời lượng 54 phút, bộ phim này sẽ mang lại cho người xem một trải nghiệm đầy hấp dẫn và đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/1721497479689997",
+    "coverImage": "/api/thumbnail/1721497479689997",
+    "channelName": "Chiến Thần Thử Lòng Full Mùa #101.3",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-17214974_79689997",
+        "seriesId": "series-long-17214974_79689997",
+        "partNumber": 1,
+        "title": "XUYÊN KHÔNG THÀNH TỘI PHỤ: THEO CHỒNG ĐẾN BIÊN QUAN, KHAI HOANG NUÔI RA CHIẾN THẦN! (PHẦN 4) (Full Trọn Bộ 54:48)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1721497479689997",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1721497479689997&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "54:48",
+        "thumbnail": "/api/thumbnail/1721497479689997",
+        "viewsCount": 44371,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-17465855_66831770",
     "slug": "cuong-review-hh3d-on-reels-full-tron-bo-1-44-24-1770",
     "title": "Cương Review HH3D on Reels (Full Trọn Bộ 1:44:24)",
