@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-21579293_35048624",
+    "slug": "dao-mo-but-ky-2-no-hai-tiem-sa-tap-25-explore-with-the-note-noi-dung-p-8624",
+    "title": "Đạo Mộ Bút Ký 2_Nộ Hải Tiềm Sa–Tập 25-Explore With The Note Nội Dung Phim: Sau khi sống sót thoát khỏi Thất (Full Trọn Bộ 42:18)",
+    "description": "Sau khi sống sót thoát khỏi Thất Linh Tỗ Vương cung, Ngô Tà cùng Vương Bàn Tử và A Ninh tiếp tục hành trình khám phá những bí mật sâu kín của thế giới huyền bí. Cùng nhau, họ đã khám phá nhiều điều bí ẩn và nguy hiểm, nhưng vẫn chưa thể hiểu rõ về nguồn gốc của mình và mối liên hệ giữa họ. Trong tập 25 của series \"Đạo Mộ Bút Ký 2\", chúng ta sẽ được theo dõi hành trình của Ngô Tà và các bạn cùng hành trình khi họ khám phá những điều bí ẩn mới. Cùng với sự hỗ trợ của nhau, họ sẽ phải đối mặt với những thử thách và nguy hiểm mới, và điều này sẽ dẫn đến những phát hiện thú vị và bất ngờ.",
+    "thumbnail": "/api/thumbnail/2157929335048624",
+    "coverImage": "/api/thumbnail/2157929335048624",
+    "channelName": "Phim hay Vlog",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-13",
+    "episodes": [
+      {
+        "id": "ep-long-17917200_98462197",
+        "seriesId": "series-long-21579293_35048624",
+        "partNumber": 1,
+        "title": "Đạo Mộ Bút Ký 2_Nộ Hải Tiềm Sa–Tập 16-Explore With The Note Nội Dung Phim: Sau khi sống sót thoát khỏi Thất | Phim Hay TV (Full Trọn Bộ 44:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1791720098462197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1791720098462197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "44:03",
+        "thumbnail": "/api/thumbnail/1791720098462197",
+        "viewsCount": 25968,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-24486456_05563812",
+        "seriesId": "series-long-21579293_35048624",
+        "partNumber": 2,
+        "title": "Đạo Mộ Bút Ký 2_Nộ Hải Tiềm Sa–Tập 23-Explore With The Note Nội Dung Phim: Sau khi sống sót thoát khỏi Thất | Phim Hay TV (Full Trọn Bộ 43:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2448645605563812",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2448645605563812&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "43:25",
+        "thumbnail": "/api/thumbnail/2448645605563812",
+        "viewsCount": 21668,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-21579293_35048624",
+        "seriesId": "series-long-21579293_35048624",
+        "partNumber": 3,
+        "title": "Đạo Mộ Bút Ký 2_Nộ Hải Tiềm Sa–Tập 25-Explore With The Note Nội Dung Phim: Sau khi sống sót thoát khỏi Thất (Full Trọn Bộ 42:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2157929335048624",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2157929335048624&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "42:18",
+        "thumbnail": "/api/thumbnail/2157929335048624",
+        "viewsCount": 25198,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-11994967_21551030",
     "slug": "review-phim-he-thong-noi-loan-tron-bo-adg-review-full-tron-bo-2-11-55-1030",
     "title": "REVIEW PHIM : HỆ THỐNG NỔI LOẠN.TRỌN BỘ | AĐG Review (Full Trọn Bộ 2:11:55)",
@@ -122695,9 +122760,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-17917200_98462197",
@@ -122726,6 +122791,20 @@
         "thumbnail": "/api/thumbnail/2448645605563812",
         "viewsCount": 21668,
         "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-21579293_35048624",
+        "seriesId": "series-long-24486456_05563812",
+        "partNumber": 3,
+        "title": "Đạo Mộ Bút Ký 2_Nộ Hải Tiềm Sa–Tập 25-Explore With The Note Nội Dung Phim: Sau khi sống sót thoát khỏi Thất (Full Trọn Bộ 42:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2157929335048624",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2157929335048624&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "42:18",
+        "thumbnail": "/api/thumbnail/2157929335048624",
+        "viewsCount": 25198,
+        "publishedAt": "2026-12-13"
       }
     ]
   },
@@ -166710,9 +166789,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-13",
     "episodes": [
       {
         "id": "ep-long-17917200_98462197",
@@ -166741,6 +166820,20 @@
         "thumbnail": "/api/thumbnail/2448645605563812",
         "viewsCount": 21668,
         "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-21579293_35048624",
+        "seriesId": "series-long-17917200_98462197",
+        "partNumber": 3,
+        "title": "Đạo Mộ Bút Ký 2_Nộ Hải Tiềm Sa–Tập 25-Explore With The Note Nội Dung Phim: Sau khi sống sót thoát khỏi Thất (Full Trọn Bộ 42:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2157929335048624",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2157929335048624&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "42:18",
+        "thumbnail": "/api/thumbnail/2157929335048624",
+        "viewsCount": 25198,
+        "publishedAt": "2026-12-13"
       }
     ]
   },
