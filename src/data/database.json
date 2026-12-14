@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-33400719_76382893",
+    "slug": "phim-hay-4-tieng-day-full-xuyen-khong-thanh-thien-kim-bi-danh-trao-co--2893",
+    "title": "Phim hay 4 tiếng đây 藍 Full: Xuyên Không Thành Thiên Kim Bị Đánh Tráo, Cô Mang Túi Không Gian Về Quê Rồi (Full Trọn Bộ 4:28:14)",
+    "description": "Phim \"Xuyên Không Thành Thiên Kim Bị Đánh Tráo, Cô Mang Túi Không Gian Về Quê Rồi\" là một tác phẩm điện ảnh dài 4 giờ 28 phút, do kênh Ếch Mần Phim Al thực hiện. Cốt truyện xoay quanh nhân vật chính, Thành Thiên Kim, người bất ngờ bị đánh tráo và mang đến một túi không gian. Điều này khiến cô phải đối mặt với một loạt biến cố và xung đột không thể lường trước. Khi Thành Thiên Kim cố gắng tìm hiểu nguyên nhân và mục đích đằng sau sự việc này, cô bắt đầu khám phá thế giới không gian mới mẻ và đầy bất ngờ. Với sự hỗ trợ của những người bạn mới, cô phải đối mặt với những thử thách và nguy hiểm, đồng thời khám phá bản thân và tìm kiếm sự thật. Nhịp độ cao trào của phim sẽ mang lại cho người xem một trải nghiệm đầy cảm xúc và bất ngờ.",
+    "thumbnail": "/api/thumbnail/3340071976382893",
+    "coverImage": "/api/thumbnail/3340071976382893",
+    "channelName": "Ếch Mần Phim Al",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-33400719_76382893",
+        "seriesId": "series-long-33400719_76382893",
+        "partNumber": 1,
+        "title": "Phim hay 4 tiếng đây 藍 Full: Xuyên Không Thành Thiên Kim Bị Đánh Tráo, Cô Mang Túi Không Gian Về Quê Rồi (Full Trọn Bộ 4:28:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3340071976382893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3340071976382893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "4:28:14",
+        "thumbnail": "/api/thumbnail/3340071976382893",
+        "viewsCount": 18201,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-14453387_77346404",
     "slug": "full-tuong-ngu-voi-trai-bao-de-tra-thu-ai-de-la-chu-ruot-hon-phu-cu-da-6404",
     "title": "Full: Tưởng Ngủ Với Trai Bao Để Trả Thù, Ai Dè Là Chú Ruột Hôn Phu Cũ Đã Nhăm Nhe Cướp Dâu Từ Lâu Về Sủng (Full Trọn Bộ 1:27:23)",
