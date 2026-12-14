@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20219151_05397825",
+    "slug": "17-luot-chia-se-phim-hay-tron-bo-moi-nhat-luong-duyen-moi-phim-co-tran-7825",
+    "title": "17 lượt chia sẻ | Phim hay trọn bộ mới nhất Lương duyên mới phim cổ trang Trung quốc | Mèo Rì Viu (Full Trọn Bộ 2:25:41)",
+    "description": "Trong phim cổ trang Trung Quốc \"Lương duyên mới\", chúng ta được chứng kiến cuộc sống của các quý tộc thời phong kiến Trung Quốc. Cốt truyện xoay quanh nhân vật chính là một cô gái xinh đẹp và thông minh, người được một vị hoàng tử trọng sinh để trở thành người kế vị ngai vàng. Tuy nhiên, cuộc sống không dễ dàng như vậy, cô phải đối mặt với nhiều thử thách và khó khăn khi phải học cách trở thành một người kế vị. Khi bắt đầu, nhân vật chính phải đối mặt với sự không đồng tình từ các thành viên trong hoàng tộc, đồng thời phải học cách vượt qua những khó khăn và thử thách để trở thành một người kế vị thực sự. Quá trình này không chỉ giúp cô trở thành một người mạnh mẽ hơn, mà còn giúp cô tìm ra được sự tự do và hạnh phúc thực sự.",
+    "thumbnail": "/api/thumbnail/2021915105397825",
+    "coverImage": "/api/thumbnail/2021915105397825",
+    "channelName": "Phim hay này",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-20219151_05397825",
+        "seriesId": "series-long-20219151_05397825",
+        "partNumber": 1,
+        "title": "17 lượt chia sẻ | Phim hay trọn bộ mới nhất Lương duyên mới phim cổ trang Trung quốc | Mèo Rì Viu (Full Trọn Bộ 2:25:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2021915105397825",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2021915105397825&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:25:41",
+        "thumbnail": "/api/thumbnail/2021915105397825",
+        "viewsCount": 22000,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-52127426_3911342",
     "slug": "2-2-trieu-luot-xem-25k-cam-xuc-review-phim-tron-bo-full-phim-chu-oi-em-1342",
     "title": "2,2 triệu lượt xem · 25K cảm xúc | Review phim trọn bộ (full phim) - Chú Ơi, Em Yêu Anh | Người phụ nữ nhận (Full Trọn Bộ 2:50:53)",
