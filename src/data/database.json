@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11493165_54026739",
+    "slug": "full-toi-mang-thai-con-cua-thieu-gia-quan-doi-roi-bo-tron-full-banh-cu-6739",
+    "title": "[FULL] TÔI MANG THAI CON CỦA THIẾU GIA QUÂN ĐỘI RỒI BỎ TRỐN - FULL Bánh Cuốn Radio | FULL Bánh Cuốn Radio (Full Trọn Bộ 30:57)",
+    "description": "Bộ phim \"Tôi mang thai con của thiếu gia quân đội rồi bỏ trốn\" bắt đầu khi một thiếu gia quân đội bất ngờ nhận được tin rằng mình đã có một đứa con ngoài hôn nhân. Mặc dù ban đầu không thể chấp nhận thực tế này, nhưng sau đó anh quyết định nhận con và trở thành người cha. Anh bắt đầu cuộc hành trình tìm kiếm mẹ của con mình, nhưng không biết rằng cuộc tìm kiếm này sẽ đưa anh đến những trải nghiệm và cảm xúc sâu sắc. Nhịp độ cao trào của bộ phim đến từ việc thiếu gia quân đội phải đối mặt với nhiều thử thách và khó khăn trong cuộc tìm kiếm. Anh phải vật lộn để hiểu được cảm xúc của bản thân và chấp nhận trách nhiệm mới của mình. Qua bộ phim, người xem sẽ được trải nghiệm cảm xúc và sự đồng cảm với nhân vật chính, đồng thời cũng được khám phá những vấn đề sâu sắc về tình yêu, trách nhiệm và sự trưởng thành.",
+    "thumbnail": "/api/thumbnail/1149316554026739",
+    "coverImage": "/api/thumbnail/1149316554026739",
+    "channelName": "FULL Bánh Cuốn Radio",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-11493165_54026739",
+        "seriesId": "series-long-11493165_54026739",
+        "partNumber": 1,
+        "title": "[FULL] TÔI MANG THAI CON CỦA THIẾU GIA QUÂN ĐỘI RỒI BỎ TRỐN - FULL Bánh Cuốn Radio | FULL Bánh Cuốn Radio (Full Trọn Bộ 30:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1149316554026739",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1149316554026739&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:57",
+        "thumbnail": "/api/thumbnail/1149316554026739",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-44831281_48565608",
     "slug": "phim-hay-tron-bo-chi-y-ca-phim-thuyet-minh-moi-nhat-phim-ai-ca-phe-dan-5608",
     "title": "Phim hay trọn bộ Chi ý ca, phim thuyết minh mới nhất, phim AI | Cà Phê Đắng (Full Trọn Bộ 1:08:37)",
