@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14112394_75417272",
+    "slug": "hai-xiu-cuoi-khum-an-com-dung-coi-kieu-kien-thiet-to-tra-full-tron-bo--7272",
+    "title": "(HÀI XỈU, CƯỜI KHÙM, ĂN CƠM ĐỪNG COI) - Kiều Kiến Thiết Tô Trà. (Full Trọn Bộ 2:14:59)",
+    "description": "Ở bối cảnh miền biển idyllic, Kiều Kiến Thiết, một chàng quân nhân đầy lòng nhân ái, đã cứu mạng một thiếu nữ tên Tô Trà nơi bờ sông. Điều này đã tạo nên một mối duyên giữa hai người. Tuy nhiên, xung đột cốt truyện bắt đầu khi Kiều Kiến Thiết nhận ra rằng mình đang bị cuốn vào một thế giới phức tạp, nơi những người phụ nữ như Tô Trà không phải lúc nào cũng dễ chịu và sẵn sàng nhường chỗ cho tình yêu. Đoạn phim này mang lại một nhịp độ cao trào đầy kịch tính, khi Kiều Kiến Thiết phải đối mặt với những thử thách và khó khăn trong mối quan hệ của mình. Trải nghiệm xem bản dài trọn bộ của phim này sẽ mang lại cho người xem một cảm giác hồi hộp và tò mò, khi họ theo dõi cuộc phiêu lưu đầy bất ngờ của Kiều Kiến Thiết và Tô Trà.",
+    "thumbnail": "/api/thumbnail/1411239475417272",
+    "coverImage": "/api/thumbnail/1411239475417272",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-14112394_75417272",
+        "seriesId": "series-long-14112394_75417272",
+        "partNumber": 1,
+        "title": "(HÀI XỈU, CƯỜI KHÙM, ĂN CƠM ĐỪNG COI) - Kiều Kiến Thiết Tô Trà. (Full Trọn Bộ 2:14:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1411239475417272",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1411239475417272&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:14:59",
+        "thumbnail": "/api/thumbnail/1411239475417272",
+        "viewsCount": 4000,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-46476329_38886435",
     "slug": "16-phim-moi-cuc-cuon-thien-dao-sup-do-ta-tu-pham-nhan-nghich-thien-den-6435",
     "title": "[16+] Phim mới cực cuốn: THIÊN ĐẠO SỤP ĐỔ, TA TỪ PHÀM NHÂN NGHỊCH THIÊN ĐẾN ĐỈNH CAO TU TIÊN G... (Full Trọn Bộ 17:55:26)",
