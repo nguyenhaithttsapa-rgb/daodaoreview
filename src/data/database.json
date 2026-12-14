@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-52127426_3911342",
+    "slug": "2-2-trieu-luot-xem-25k-cam-xuc-review-phim-tron-bo-full-phim-chu-oi-em-1342",
+    "title": "2,2 triệu lượt xem · 25K cảm xúc | Review phim trọn bộ (full phim) - Chú Ơi, Em Yêu Anh | Người phụ nữ nhận (Full Trọn Bộ 2:50:53)",
+    "description": "Bộ phim \"Chú Ơi, Em Yêu Anh\" xoay quanh câu chuyện của một người phụ nữ dám đứng lên bảo vệ bản thân trước sự áp bức của chồng yêu của Tổng Tài. Cô quyết định làm lại cuộc đời mình và tìm kiếm tình yêu thực sự. Tuy nhiên, hành động của cô đã khiến cho Tổng Tài trở nên giận dữ và quyết tâm trả thù. Người phụ nữ này phải đối mặt với nguy hiểm và thử thách để bảo vệ bản thân và tìm kiếm hạnh phúc. Trải nghiệm xem bộ phim này là một cuộc phiêu lưu đầy cảm xúc. Với thời lượng 2 giờ 50 phút, người xem sẽ được theo dõi các biến cố xảy ra trong cuộc đời của nhân vật chính. Bộ phim mang lại cho người xem cảm giác hồi hộp và lo lắng khi theo dõi sự phát triển của câu chuyện. Cảm xúc và hành động của nhân vật chính sẽ khiến người xem không thể rời mắt khỏi màn hình.",
+    "thumbnail": "/api/thumbnail/521274263911342",
+    "coverImage": "/api/thumbnail/521274263911342",
+    "channelName": "Vita Media Review Phim Hay",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-52127426_3911342",
+        "seriesId": "series-long-52127426_3911342",
+        "partNumber": 1,
+        "title": "2,2 triệu lượt xem · 25K cảm xúc | Review phim trọn bộ (full phim) - Chú Ơi, Em Yêu Anh | Người phụ nữ nhận (Full Trọn Bộ 2:50:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=521274263911342",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D521274263911342&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:50:53",
+        "thumbnail": "/api/thumbnail/521274263911342",
+        "viewsCount": 948000,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-15326198_85457664",
     "slug": "phan-1-tieu-su-muoi-dang-yeu-full-bo-vay-ngu-ren-lua-mem-min-kem-phu-k-7664",
     "title": "Phần 1: Tiểu sư muội đáng yêu Full bộ: Váy ngủ ren lụa mềm mịn + Kèm phụ kiện | Patrick (Full Trọn Bộ 2:04:36)",
