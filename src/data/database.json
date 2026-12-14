@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-43038925_66576547",
+    "slug": "full-phan-10-14-gio-tap-2-pho-ma-tran-quoc-dai-han-chinh-thuc-duoc-tha-6547",
+    "title": "FULL PHẦN 10 ( 14 Giờ ) Tập 2 - PHÒ MÃ TRẤN QUỐC Đại Hán chính thức được thành lập, Quý Bình An t... (Full Trọn Bộ 3:37:11)",
+    "description": "Bộ phim \"PHẦN 10 ( 14 Giờ ) Tập 2 - PHÒ MÃ TRẤN QUỐC Đại Hán chính thức được thành lập, Quý Bình An t...\" là một phần của loạt phim huyền huyễn và thần thoại. Cốt truyện xoay quanh việc thành lập Đại Hán, một đế quốc hùng mạnh trong lịch sử Trung Quốc. Quý Bình An, một nhân vật chính, phải đối mặt với nhiều thử thách và khó khăn khi tham gia vào quá trình xây dựng và phát triển của đế quốc này. Đoạn phim này mang lại cho người xem một trải nghiệm đầy cảm xúc và nhịp độ cao trào. Người xem sẽ được theo dõi hành trình của Quý Bình An và các nhân vật khác trong quá trình xây dựng Đại Hán. Với thời lượng 3 giờ 37 phút, bộ phim này hứa hẹn sẽ mang lại một trải nghiệm xem đầy đủ và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/4303892566576547",
+    "coverImage": "/api/thumbnail/4303892566576547",
+    "channelName": "Sammi Review",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-43038925_66576547",
+        "seriesId": "series-long-43038925_66576547",
+        "partNumber": 1,
+        "title": "FULL PHẦN 10 ( 14 Giờ ) Tập 2 - PHÒ MÃ TRẤN QUỐC Đại Hán chính thức được thành lập, Quý Bình An t... (Full Trọn Bộ 3:37:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4303892566576547",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4303892566576547&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:37:11",
+        "thumbnail": "/api/thumbnail/4303892566576547",
+        "viewsCount": 21276,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-18386107_77376476",
     "slug": "tong-tai-lanh-lung-tuong-co-chi-la-bac-si-quen-ko-ngo-moi-lan-co-bat-m-6476",
     "title": "Tổng tài lạnh lùng tưởng cô chỉ là bác sĩ quèn,ko ngờ mỗi lần cô bắt mạch là tim anh mất kiểm soát | Movie Xàm (Full Trọn Bộ 3:23:26)",
@@ -19012,7 +19049,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-14",
     "episodes": [
       {
         "id": "ep-long-14161122_64019106",
@@ -118490,7 +118527,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-14",
     "episodes": [
       {
         "id": "ep-long-14200551_06947095",
@@ -154701,7 +154738,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-14",
     "episodes": [
       {
         "id": "ep-long-14200551_06947095",
@@ -163629,7 +163666,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-14",
     "episodes": [
       {
         "id": "ep-long-14200551_06947095",
