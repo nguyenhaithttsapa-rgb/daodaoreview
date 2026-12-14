@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17751567_83577797",
+    "slug": "phim-moi-su-thua-gia-hoc-tai-hoa-tu-tieu-nguoi-khac-gap-chuyen-tam-lin-7797",
+    "title": "PHIM MỚI: SƯ THỪA GIA HỌC – TAI HỌA TỰ TIÊU Người khác gặp chuyện tâm linh thì sợ hãi, còn nàng lại bình thản (Full Trọn Bộ 3:24:29)",
+    "description": "Trong bộ phim Sư Thừa Gia Học - Tai Họa Tự Tiêu, chúng ta được gặp gỡ một nhân vật đặc biệt, một người phụ nữ bình thản và mạnh mẽ. Cô ấy có một bản lĩnh gia truyền, được truyền lại từ thế hệ trước, giúp cô ấy đối mặt với những thế lực huyền bí. Mọi người thường sợ hãi khi gặp chuyện tâm linh, nhưng cô ấy lại không hề lo lắng. Cô ấy sẵn sàng đối mặt với những nguy hiểm và thử thách, để bảo vệ bản thân và những người xung quanh. Khi xem bộ phim này, bạn sẽ được trải nghiệm một hành trình đầy thách thức và nguy hiểm. Nhịp độ cao trào của bộ phim sẽ khiến bạn cảm thấy hồi hộp và bất ngờ. Cô nhân vật chính sẽ phải đối mặt với những thế lực huyền bí và phải sử dụng tất cả bản lĩnh của mình để bảo vệ mình. Với thời lượng 3 giờ 24 phút, bạn sẽ được trải nghiệm một hành trình đầy cảm xúc và bất ngờ.",
+    "thumbnail": "/api/thumbnail/1775156783577797",
+    "coverImage": "/api/thumbnail/1775156783577797",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-17751567_83577797",
+        "seriesId": "series-long-17751567_83577797",
+        "partNumber": 1,
+        "title": "PHIM MỚI: SƯ THỪA GIA HỌC – TAI HỌA TỰ TIÊU Người khác gặp chuyện tâm linh thì sợ hãi, còn nàng lại bình thản (Full Trọn Bộ 3:24:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1775156783577797",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1775156783577797&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:24:29",
+        "thumbnail": "/api/thumbnail/1775156783577797",
+        "viewsCount": 53291,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-19340345_07760713",
     "slug": "sieu-hay-xuyen-toi-70-nu-phu-ac-doc-nghich-tap-thanh-doan-sung-bo-nay--0713",
     "title": "[Siêu Hay] Xuyên Tới 70: Nữ Phụ Ác Độc Nghịch Tập Thành Đoàn Sủng Bộ này hay lắm nha mấy bà, mới full phần 1 (Full Trọn Bộ 2:09:06)",
