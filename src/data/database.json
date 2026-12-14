@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-39562235_75008931_3",
+    "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-9313",
+    "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+    "description": "Trong thế giới huyền bí, nơi mà các loại thảo mộc và thực vật có sức mạnh phi thường, một nhóm người có khả năng sử dụng thần dược đã trở thành những người có quyền lực nhất. Tuy nhiên, trong một thế giới đầy rẫy những kẻ xấu, họ không thể tránh khỏi sự đe dọa. Phim Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan là một cuộc phiêu lưu đầy rẫy những biến cố và xung đột. Cốt truyện chính xoay quanh cuộc đấu tranh của những người có khả năng sử dụng thần dược chống lại những kẻ xấu muốn chiếm lấy quyền lực. Với thời lượng 2 giờ 20 phút, phim mang lại một trải nghiệm xem đầy hấp dẫn và cảm xúc.",
+    "thumbnail": "/api/thumbnail/39562235750089313",
+    "coverImage": "/api/thumbnail/39562235750089313",
+    "channelName": "Tô Uyển Nhi. đồng",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-39562235_75008931_3",
+        "seriesId": "series-long-39562235_75008931_3",
+        "partNumber": 1,
+        "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=39562235750089313",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D39562235750089313&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:20:36",
+        "thumbnail": "/api/thumbnail/39562235750089313",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-11534571_90639948",
     "slug": "tu-bao-tien-bon-tap-linh-can-moi-la-trum-cuoi-phan-18-02-ameesha-patel-9948",
     "title": "Tụ bảo tiên bồn Tạp linh căn mới là trùm cuối (Phần 18) - 02 | Ameesha Patel (Full Trọn Bộ 1:42:14)",
@@ -31868,7 +31905,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-14",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -37817,7 +37854,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-14",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -75416,7 +75453,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-14",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -107247,7 +107284,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-14",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
