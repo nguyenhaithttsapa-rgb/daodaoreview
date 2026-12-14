@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18453483_86456433",
+    "slug": "xuyen-khong-thuc-tinh-he-thong-tram-sat-ke-dich-chi-can-xuoc-da-ta-lie-6433",
+    "title": "XUYÊN KHÔNG THỨC TỈNH HỆ THỐNG TRẢM SÁT, KẺ ĐỊCH CHỈ CẦN XƯỚC DA TA LIỀN MỘT KIẾM DIỆT SÁT | Võ Bích Quỳnh (Full Trọn Bộ 2:04:15)",
+    "description": "Bộ phim \"Xuyên Không Thức Tỉnh Hệ Thống Trả Mát, Kẻ Địch Chỉ Cần Xước Da Ta Liền Một Kiếm Diệt Sát\" là một tác phẩm thuộc thể loại Nữ Cường & Trọng Sinh Báo Thù. Câu chuyện xoay quanh nhân vật chính, một người phụ nữ mạnh mẽ và quyết tâm, đang tìm kiếm cách để trả thù cho người thân của mình đã bị hại bởi một kẻ thù đáng ghét. Kẻ thù này chỉ cần xước da người khác là có thể khiến họ chết ngay lập tức, tạo ra một hệ thống trả thù đáng sợ. Nhịp độ cao trào của bộ phim diễn ra khi nhân vật chính quyết định hành động để tiêu diệt kẻ thù. Cảm xúc mang lại cho người xem là sự bất an và hồi hộp khi chờ đợi kết quả của cuộc đối đầu giữa hai nhân vật chính. Bộ phim kéo dài 2 giờ 4 phút, mang lại một trải nghiệm xem đầy hấp dẫn và mãn nhãn cho người xem.",
+    "thumbnail": "/api/thumbnail/1845348386456433",
+    "coverImage": "/api/thumbnail/1845348386456433",
+    "channelName": "Võ Bích Quỳnh",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-18453483_86456433",
+        "seriesId": "series-long-18453483_86456433",
+        "partNumber": 1,
+        "title": "XUYÊN KHÔNG THỨC TỈNH HỆ THỐNG TRẢM SÁT, KẺ ĐỊCH CHỈ CẦN XƯỚC DA TA LIỀN MỘT KIẾM DIỆT SÁT | Võ Bích Quỳnh (Full Trọn Bộ 2:04:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1845348386456433",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1845348386456433&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:04:15",
+        "thumbnail": "/api/thumbnail/1845348386456433",
+        "viewsCount": 51170,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-16832977_19098481",
     "slug": "review-phim-tron-bo-full-phim-co-gai-lao-cong-duoc-tong-tai-nhin-trung-8481",
     "title": "Review phim trọn bộ (full phim) - Cô gái lao công được tổng tài nhìn trúng, và chỉ sau một đêm bỗng vịt hóa (Full Trọn Bộ 1:56:55)",
