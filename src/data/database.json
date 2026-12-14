@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19340345_07760713",
+    "slug": "sieu-hay-xuyen-toi-70-nu-phu-ac-doc-nghich-tap-thanh-doan-sung-bo-nay--0713",
+    "title": "[Siêu Hay] Xuyên Tới 70: Nữ Phụ Ác Độc Nghịch Tập Thành Đoàn Sủng Bộ này hay lắm nha mấy bà, mới full phần 1 (Full Trọn Bộ 2:09:06)",
+    "description": "Bộ phim [Siêu Hay] Xuyên Tới 70: Nữ Phụ Ác Độc Nghịch Tập Thành Đoàn Sủng xoay quanh cuộc sống của một cô gái trẻ, người đã trải qua nhiều khó khăn và thử thách trong cuộc đời. Cô đã quyết định bước vào một thế giới mới, nơi cô phải đối mặt với những thử thách và nguy hiểm không thể lường trước. Cô đã gặp được một người đàn ông, người đã trở thành người bạn thân thiết và cũng là người mà cô yêu mến. Cuộc sống của cô trở nên thú vị và đầy màu sắc khi cô bắt đầu khám phá thế giới này. Cô đã phải đối mặt với nhiều khó khăn và thử thách, nhưng cô cũng đã tìm thấy sự tự do và hạnh phúc. Bộ phim mang đến cho người xem một trải nghiệm thú vị và đầy màu sắc, với những cảnh quay đẹp và diễn xuất tuyệt vời. Người xem sẽ bị thu hút bởi cuộc sống của cô gái trẻ và những thử thách mà cô phải đối mặt.",
+    "thumbnail": "/api/thumbnail/1934034507760713",
+    "coverImage": "/api/thumbnail/1934034507760713",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-19340345_07760713",
+        "seriesId": "series-long-19340345_07760713",
+        "partNumber": 1,
+        "title": "[Siêu Hay] Xuyên Tới 70: Nữ Phụ Ác Độc Nghịch Tập Thành Đoàn Sủng Bộ này hay lắm nha mấy bà, mới full phần 1 (Full Trọn Bộ 2:09:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1934034507760713",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1934034507760713&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:09:06",
+        "thumbnail": "/api/thumbnail/1934034507760713",
+        "viewsCount": 100500,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-21303739_80977505",
     "slug": "phan-5-bi-ban-than-cuop-cong-cuu-mang-con-bi-chong-huy-hoai-gia-dinh-c-7505",
     "title": "Phần 5: Bị Bạn Thân Cướp Công Cứu Mạng, Còn Bị Chồng Hủy Hoại Gia Đình, Cô Trọng Sinh Báo Thù! | Thế giới phim hay (Full Trọn Bộ 2:16:55)",
