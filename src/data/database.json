@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16832977_19098481",
+    "slug": "review-phim-tron-bo-full-phim-co-gai-lao-cong-duoc-tong-tai-nhin-trung-8481",
+    "title": "Review phim trọn bộ (full phim) - Cô gái lao công được tổng tài nhìn trúng, và chỉ sau một đêm bỗng vịt hóa (Full Trọn Bộ 1:56:55)",
+    "description": "Cô gái lao công được tổng tài nhìn trúng, và chỉ sau một đêm bỗng vịt hóa, một câu chuyện về sự thay đổi kỳ lạ của một người phụ nữ. Cô gái lao công này từng là một người bình thường, làm việc chăm chỉ và sống một cuộc sống đơn giản. Tuy nhiên, khi được tổng tài nhìn trúng, cô gái lao công này đã trải qua một đêm đầy bất ngờ. Cô trở nên xinh đẹp và rạng ngời, nhưng cũng có một bên khác, một bên mà chỉ có thể được gọi là \"vịt hóa\". Đến một lúc, cô gái lao công này đã trở thành một người phụ nữ khác hẳn. Cô trở nên kiêu ngạo và tự phụ, chỉ biết nghĩ về bản thân mình. Cô đã thay đổi hoàn toàn, và không còn là người phụ nữ đơn giản mà trước đây từng là. Câu chuyện này đã mang lại cho người xem một trải nghiệm đầy bất ngờ và thú vị, với một nhịp độ cao trào đầy hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1683297719098481",
+    "coverImage": "/api/thumbnail/1683297719098481",
+    "channelName": "Vita media Tomahawk",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-16832977_19098481",
+        "seriesId": "series-long-16832977_19098481",
+        "partNumber": 1,
+        "title": "Review phim trọn bộ (full phim) - Cô gái lao công được tổng tài nhìn trúng, và chỉ sau một đêm bỗng vịt hóa (Full Trọn Bộ 1:56:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1683297719098481",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1683297719098481&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:56:55",
+        "thumbnail": "/api/thumbnail/1683297719098481",
+        "viewsCount": 33000,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-15756148_93564074",
     "slug": "review-full-tron-bo-thap-nien-70-dua-vao-cau-con-trai-dang-yeu-nhat-ra-4074",
     "title": "Review Full Trọn Bộ - THẬP NIÊN 70 DỰA VÀO CẬU CON TRAI ĐÁNG YÊU NHẶT RÁC NUÔI TÔI | Dưa Rớt Xuống Phim (Full Trọn Bộ 1:58:25)",
