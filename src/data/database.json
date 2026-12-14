@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21303739_80977505",
+    "slug": "phan-5-bi-ban-than-cuop-cong-cuu-mang-con-bi-chong-huy-hoai-gia-dinh-c-7505",
+    "title": "Phần 5: Bị Bạn Thân Cướp Công Cứu Mạng, Còn Bị Chồng Hủy Hoại Gia Đình, Cô Trọng Sinh Báo Thù! | Thế giới phim hay (Full Trọn Bộ 2:16:55)",
+    "description": "Trong Phần 5: Bị Bạn Thân Cướp Công Cứu Mạng, Còn Bị Chồng Hủy Hoại Gia Đình, Cô Trọng Sinh Báo Thù!, chúng ta được gặp lại nhân vật chính - một người phụ nữ đã phải đối mặt với một loạt các thử thách và khó khăn trong cuộc sống. Bối cảnh phim được đặt trong một thế giới đầy bất ổn và nguy hiểm, nơi mà bất kỳ ai cũng có thể trở thành kẻ thù. Biến cố mở đầu của phim là sự kiện đáng kinh ngạc khi bạn thân của người phụ nữ chính đã cướp công cuộc cứu mạng của cô. Điều này đã khiến cho cuộc sống của người phụ nữ trở nên phức tạp và đầy thách thức. Phim tiếp tục theo dõi quá trình hồi phục và phục hồi của người phụ nữ, đồng thời cũng khám phá ra những bí mật và sự thật về chồng của cô. Nhịp độ cao trào của phim tạo ra một trải nghiệm xem phim đầy hấp dẫn và căng thẳng.",
+    "thumbnail": "/api/thumbnail/2130373980977505",
+    "coverImage": "/api/thumbnail/2130373980977505",
+    "channelName": "Thế giới phim hay",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-21303739_80977505",
+        "seriesId": "series-long-21303739_80977505",
+        "partNumber": 1,
+        "title": "Phần 5: Bị Bạn Thân Cướp Công Cứu Mạng, Còn Bị Chồng Hủy Hoại Gia Đình, Cô Trọng Sinh Báo Thù! | Thế giới phim hay (Full Trọn Bộ 2:16:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2130373980977505",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2130373980977505&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:55",
+        "thumbnail": "/api/thumbnail/2130373980977505",
+        "viewsCount": 26931,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-22424533_36699344",
     "slug": "full-phan-3-cuoi-truoc-yeu-sau-ong-trum-co-chap-nuong-chieu-vo-meo-me--9344",
     "title": "Full Phần 3: Cưới Trước Yêu Sau: Ông Trùm Cố Chấp Nuông Chiều Vợ | Meo Mê Phim (Full Trọn Bộ 2:07:52)",
