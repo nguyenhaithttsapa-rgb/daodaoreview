@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17247861_96032291",
+    "slug": "torriden-chinh-hang-xit-duong-cang-bong-dive-in-chua-hyaluronic-acid-1-2291",
+    "title": "[Torriden Chính hãng] Xịt dưỡng căng bóng DIVE IN chứa Hyaluronic Acid, 120ml, Mist Xuyên Không Về Năm 1980 (Full Trọn Bộ 2:04:00)",
+    "description": "Trong một ngày bình thường của năm 1980, một người đàn ông tỉnh dậy và tìm thấy một bé gái bỏ rơi ở gần đó. Anh quyết định nhận con này và chăm sóc cho đến khi tìm được người cha của bé. Tuy nhiên, cuộc sống của anh và bé gái dần trở nên phức tạp khi họ bắt đầu khám phá những bí mật xung quanh việc bỏ rơi bé gái. Cốt truyện xoay quanh việc người đàn ông phải đối mặt với những thách thức và khó khăn khi chăm sóc một bé gái không thuộc về mình. Anh phải tìm kiếm sự giúp đỡ từ những người xung quanh và cố gắng tìm ra chân lý về việc bỏ rơi bé gái. Bộ phim này sẽ mang lại cho người xem một trải nghiệm sâu sắc và cảm xúc về tình yêu thương và trách nhiệm của một người với con người.",
+    "thumbnail": "/api/thumbnail/1724786196032291",
+    "coverImage": "/api/thumbnail/1724786196032291",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-14",
+    "episodes": [
+      {
+        "id": "ep-long-17247861_96032291",
+        "seriesId": "series-long-17247861_96032291",
+        "partNumber": 1,
+        "title": "[Torriden Chính hãng] Xịt dưỡng căng bóng DIVE IN chứa Hyaluronic Acid, 120ml, Mist Xuyên Không Về Năm 1980 (Full Trọn Bộ 2:04:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1724786196032291",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1724786196032291&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:04:00",
+        "thumbnail": "/api/thumbnail/1724786196032291",
+        "viewsCount": 5300,
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "series-long-30042858_71533901_8",
     "slug": "full-xuyen-sach-ve-thap-nien-70-co-gai-mo-khoa-he-thong-nong-trai-lam--9018",
     "title": "Full: Xuyên Sách Về Thập Niên 70, Cô Gái Mở Khóa Hệ Thống Nông Trại Làm Giàu Phần 2 | Ếch Mần Phim Al (Full Trọn Bộ 2:32:54)",
