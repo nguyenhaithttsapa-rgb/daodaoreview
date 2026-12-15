@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11842165_57334356",
+    "slug": "phan-2-ra-roi-ca-nha-oiiii-ra-2-ngay-roi-ma-lu-bu-qua-gio-moi-dich-xon-4356",
+    "title": "Phần 2 ra rồi cả nhà ơiiii, ra 2 ngày rồi mà lu bu quá giờ mới dịch xong, mọi người thông cảm nhaaaaa. (Full Trọn Bộ 6:30:38)",
+    "description": "Trong Phần 2 của bộ phim, bối cảnh vẫn diễn ra ở một thành phố hiện đại đầy bí ẩn và ma thuật. Nhân vật chính, một chiến binh tài năng, đã phải đối mặt với một kẻ thù mới và mạnh mẽ hơn. Kẻ thù này đã gây ra một biến cố lớn, khiến cho thành phố rơi vào tình trạng hỗn loạn và nguy hiểm. Chiến binh phải sử dụng tất cả kỹ năng và sức mạnh của mình để bảo vệ thành phố và người dân. Phần 2 của bộ phim đã mang lại một trải nghiệm xem tuyệt vời, với đồ họa đẹp và nhịp độ cao trào nhanh chóng. Người xem sẽ được chứng kiến những trận chiến激烈 và những cảnh quay đầy ma thuật. Với thời lượng 6 giờ 30 phút, người xem sẽ đượcimmers vào thế giới của bộ phim và cảm nhận được cảm xúc mạnh mẽ. Đừng bỏ qua Phần 2 của bộ phim này, mọi người.",
+    "thumbnail": "/api/thumbnail/1184216557334356",
+    "coverImage": "/api/thumbnail/1184216557334356",
+    "channelName": "Lu Review",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-11842165_57334356",
+        "seriesId": "series-long-11842165_57334356",
+        "partNumber": 1,
+        "title": "Phần 2 ra rồi cả nhà ơiiii, ra 2 ngày rồi mà lu bu quá giờ mới dịch xong, mọi người thông cảm nhaaaaa. (Full Trọn Bộ 6:30:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1184216557334356",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1184216557334356&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:30:38",
+        "thumbnail": "/api/thumbnail/1184216557334356",
+        "viewsCount": 4500,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-23859419_52197810",
     "slug": "xuyen-ve-dai-duong-mo-tiem-nho-cong-chua-ngay-ngay-ghe-khach-an-chuc-h-7810",
     "title": "Xuyên Về Đại Đường Mở Tiệm Nhỏ, Công Chúa Ngày Ngày Ghé, Khách Ăn Chực Hóa Ra Là Hoàng Đế! (Full Trọn Bộ 2:11:38)",
