@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23859419_52197810",
+    "slug": "xuyen-ve-dai-duong-mo-tiem-nho-cong-chua-ngay-ngay-ghe-khach-an-chuc-h-7810",
+    "title": "Xuyên Về Đại Đường Mở Tiệm Nhỏ, Công Chúa Ngày Ngày Ghé, Khách Ăn Chực Hóa Ra Là Hoàng Đế! (Full Trọn Bộ 2:11:38)",
+    "description": "Trong thời đại Đại Đường, anh chàng này chỉ muốn mở một tiệm nhỏ yên ổn buôn bán. Tuy nhiên, cuộc sống của anh đã thay đổi hoàn toàn khi công chúa bắt đầu ghé quán của anh mỗi ngày. Ban đầu, anh chỉ muốn tận hưởng sự yên bình, nhưng công chúa lại mang đến cho anh những điều không thể ngờ tới. Anh bắt đầu cảm thấy không thoải mái khi công chúa luôn đến quán của mình, và anh phải đối mặt với những khó khăn trong việc duy trì mối quan hệ giữa mình và công chúa. Khi công chúa tiếp tục đến quán của anh, anh bắt đầu cảm thấy bối rối và khó khăn trong việc đối mặt với tình huống này. Anh phải tìm cách để giữ cho quán của mình yên ổn, nhưng cũng không thể đẩy công chúa ra ngoài. Cuộc sống của anh đã trở nên phức tạp và đầy thách thức. Với nhịp độ cao trào và cảm xúc sâu sắc, bộ phim này mang lại cho người xem một trải nghiệm đáng nhớ.",
+    "thumbnail": "/api/thumbnail/2385941952197810",
+    "coverImage": "/api/thumbnail/2385941952197810",
+    "channelName": "Phim ngắn hay",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-23859419_52197810",
+        "seriesId": "series-long-23859419_52197810",
+        "partNumber": 1,
+        "title": "Xuyên Về Đại Đường Mở Tiệm Nhỏ, Công Chúa Ngày Ngày Ghé, Khách Ăn Chực Hóa Ra Là Hoàng Đế! (Full Trọn Bộ 2:11:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2385941952197810",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2385941952197810&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:11:38",
+        "thumbnail": "/api/thumbnail/2385941952197810",
+        "viewsCount": 22585,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-28164438_05186490",
     "slug": "review-full-bo-tien-y-ngan-nam-chang-trai-tre-lai-co-the-thi-trien-y-t-6490",
     "title": "Review full bộ - Tiên Y Ngàn Năm: Chàng trai trẻ lại có thể thi triển y thuật đẳng cấp y tiên, khiến Bát tộc (Full Trọn Bộ 2:16:08)",
@@ -184861,7 +184898,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-15",
     "episodes": [
       {
         "id": "ep-long-90297205_9096229",
