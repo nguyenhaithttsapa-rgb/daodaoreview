@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18822838_86274960",
+    "slug": "review-phim-moi-nhat-ten-phim-ke-thua-kiem-than-mot-nhanh-dao-hoa-tram-4960",
+    "title": "REVIEW PHIM MỚI NHẤT Tên phim: Kế Thừa Kiếm Thần: Một Nhành Đào Hoa Trảm Vạn Địch (Phần 2) Hành trình kịch (Full Trọn Bộ 2:02:06)",
+    "description": "Trong thế giới võ hiệp đầy sóng gió, kế thừa của Kiếm Thần là một nhân vật đầy tiềm năng và quyền lực. Anh ta phải đối mặt với nhiều thách thức và thử thách khi cố gắng bảo vệ quyền lực và danh dự của gia đình mình. Đàn em của Kiếm Thần, vốn được xem là người thừa kế hợp pháp, lại càng thêm nguy hiểm khi bắt đầu rình rập và đe dọa đến quyền lực của anh ta. Mối thù giữa hai người trở nên ngày càng sâu sắc, tạo nên một cuộc đua giữa quyền lực và danh dự. Cuộc hành trình kịch tính của Kế Thừa Kiếm Thần tiếp tục diễn ra với nhịp độ cao trào, mang lại cho người xem những cảm xúc mãnh liệt và bất ngờ. Với thời lượng 2 giờ 2 phút, bộ phim hứa hẹn mang lại một trải nghiệm xem đầy hấp dẫn và kịch tính. Những cảnh chiến đấu mãn nhãn, những tình huống bất ngờ và những nhân vật phức tạp sẽ khiến người xem không thể rời mắt.",
+    "thumbnail": "/api/thumbnail/1882283886274960",
+    "coverImage": "/api/thumbnail/1882283886274960",
+    "channelName": "Giao Giao Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-18822838_86274960",
+        "seriesId": "series-long-18822838_86274960",
+        "partNumber": 1,
+        "title": "REVIEW PHIM MỚI NHẤT Tên phim: Kế Thừa Kiếm Thần: Một Nhành Đào Hoa Trảm Vạn Địch (Phần 2) Hành trình kịch (Full Trọn Bộ 2:02:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1882283886274960",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1882283886274960&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:06",
+        "thumbnail": "/api/thumbnail/1882283886274960",
+        "viewsCount": 2800,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-11882206_04071877",
     "slug": "phan-3-pas-1-tieu-su-muoi-la-nu-phu-su-manh-nhat-tien-gioi-full-bo-set-1877",
     "title": "Phần 3 ( pas: 1 ): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới Full bộ: Set đồ ngủ lụa ren cực xinh + Tặng (Full Trọn Bộ 2:30:54)",
