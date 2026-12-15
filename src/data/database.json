@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12191970_63990944",
+    "slug": "o-o-du-quan-trieu-trieu-pho-minh-nguyet-tram-tu-ma-thu-nguyen-full-tro-0944",
+    "title": "️ 《 퐅퐔퐋퐋 퐓퐑Ọ퐍 퐁Ộ 》Dữ Quân Triêu Triêu Phó Minh Nguyệt - Trầm Tư, Mã Thu Nguyên. (Full Trọn Bộ 2:55:01)",
+    "description": "Bộ phim \"Dữ Quân Triêu Triêu Phó Minh Nguyệt - Trầm Tư, Mã Thu Nguyên\" là một tác phẩm thuộc thể loại Đô Thị Thần Hào & Hệ Thống. Cốt truyện xoay quanh cuộc sống của Trầm Tư, một người mạnh mẽ và quyết đoán, và Mã Thu Nguyên, một cô gái trẻ đầy tham vọng. Khi Trầm Tư và Mã Thu Nguyên gặp gỡ, họ đã tạo ra một cặp đôi đầy sức hút và xung đột. Xung đột này bắt đầu khi Trầm Tư quyết định trở thành phó chủ tịch công ty của Mã Thu Nguyên, dẫn đến sự bất đồng và mâu thuẫn giữa hai người. Nhịp độ cao trào của bộ phim này là một trong những điểm hấp dẫn nhất. Với thời lượng 2 giờ 55 phút, người xem sẽ được trải nghiệm một hành trình đầy cảm xúc và đầy thách thức. Bộ phim này sẽ mang lại cho người xem một cảm giác hồi hộp và bất ngờ, đồng thời cũng sẽ giúp họ hiểu rõ hơn về bản thân và cuộc sống của mình.",
+    "thumbnail": "/api/thumbnail/1219197063990944",
+    "coverImage": "/api/thumbnail/1219197063990944",
+    "channelName": "Phim Ngắn Hay Mỗi Ngày",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-12191970_63990944",
+        "seriesId": "series-long-12191970_63990944",
+        "partNumber": 1,
+        "title": "️ 《 퐅퐔퐋퐋 퐓퐑Ọ퐍 퐁Ộ 》Dữ Quân Triêu Triêu Phó Minh Nguyệt - Trầm Tư, Mã Thu Nguyên. (Full Trọn Bộ 2:55:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1219197063990944",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1219197063990944&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:55:01",
+        "thumbnail": "/api/thumbnail/1219197063990944",
+        "viewsCount": 47283,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-18822838_86274960",
     "slug": "review-phim-moi-nhat-ten-phim-ke-thua-kiem-than-mot-nhanh-dao-hoa-tram-4960",
     "title": "REVIEW PHIM MỚI NHẤT Tên phim: Kế Thừa Kiếm Thần: Một Nhành Đào Hoa Trảm Vạn Địch (Phần 2) Hành trình kịch (Full Trọn Bộ 2:02:06)",
