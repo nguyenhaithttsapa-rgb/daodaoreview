@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11855414_47506586",
+    "slug": "full-phan-2-xuyen-thanh-trang-nguyen-tim-chet-bac-yen-dan-hai-muoi-van-6586",
+    "title": "FULL Phần 2 - XUYÊN THÀNH TRẠNG NGUYÊN TÌM CHẾT Bắc Yên dẫn hai mươi vạn thiết kỵ áp sát Đại Càn,... (Full Trọn Bộ 6:13:17)",
+    "description": "Trong Phần 2 - Xuyên Thành Tráng Nguyên Tìm Chết, Bắc Yên đang dẫn đầu hai mươi vạn thiết kỵ tiến sát Đại Càn. Nhân vật chính của câu chuyện đang đối mặt với một quyết định khó khăn, phải lựa chọn giữa việc bảo vệ đất nước và theo đuổi niềm tin của mình. Xung đột cốt truyện chính bắt đầu khi nhân vật chính phải đối mặt với một số vấn đề lớn, bao gồm việc bảo vệ đất nước và bảo vệ người mình yêu. Cốt truyện của Phần 2 - Xuyên Thành Tráng Nguyên Tìm Chết mang lại cho người xem một trải nghiệm đầy cảm xúc và thú vị. Nhịp độ cao trào của phim tạo ra một bầu không khí căng thẳng và hồi hộp, khiến người xem không thể rời mắt. Với thời lượng 6 giờ 13 phút, người xem sẽ được tận hưởng một trải nghiệm xem phim đầy đủ và thú vị.",
+    "thumbnail": "/api/thumbnail/1185541447506586",
+    "coverImage": "/api/thumbnail/1185541447506586",
+    "channelName": "Nguyễn Thanh Yến",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-11855414_47506586",
+        "seriesId": "series-long-11855414_47506586",
+        "partNumber": 1,
+        "title": "FULL Phần 2 - XUYÊN THÀNH TRẠNG NGUYÊN TÌM CHẾT Bắc Yên dẫn hai mươi vạn thiết kỵ áp sát Đại Càn,... (Full Trọn Bộ 6:13:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1185541447506586",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1185541447506586&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:13:17",
+        "thumbnail": "/api/thumbnail/1185541447506586",
+        "viewsCount": 49040,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-23647418_27431999",
     "slug": "sinh-ra-da-vo-dich-ta-khien-he-thong-phai-khiep-so-cre-tieu-soi-hajiyu-1999",
     "title": "Sinh Ra Đã Vô Địch, Ta Khiến Hệ Thống Phải Khiếp Sợ Cre : Tiểu Sói Hajiyue | AI Hoạt Hình 3D (Full Trọn Bộ 2:30:32)",
