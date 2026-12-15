@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18951877_81646448",
+    "slug": "xuyen-khong-bi-troi-he-thong-ta-ac-than-dong-van-dao-cang-lam-viec-xau-6448",
+    "title": "Xuyên không bị trói hệ thống tà ác, thần đồng văn đạo càng làm việc xấu càng vang danh thiên hạ - full phần 1-5. (Full Trọn Bộ 17:31:29)",
+    "description": "Trong thế giới văn đạo ở nước Đại Lương, âu dương trùng thiên bất ngờ bị xâm chiếm bởi hệ thống tà ác. Một người tên không rõ ràng đến từ thế giới khác và xuyên không vào thế giới văn đạo. Anh ta là một thần đồng văn đạo, nhưng điều đặc biệt là càng làm việc xấu càng vang danh thiên hạ. Cậu ta trở thành một nhân vật nổi tiếng và được mọi người yêu mến. Khi xem phim, bạn sẽ được trải nghiệm một hành trình đầy cảm xúc và hài hước. Nhịp độ cao trào của phim sẽ mang lại cho bạn những khoảnh khắc bất ngờ và thú vị. Với thời lượng dài 17 giờ 31 phút, bạn sẽ được chiêm ngưỡng những kịch bản hài hước và thú vị. Cảm giác được xem một bộ phim dài và thú vị sẽ khiến bạn không thể dừng lại.",
+    "thumbnail": "/api/thumbnail/1895187781646448",
+    "coverImage": "/api/thumbnail/1895187781646448",
+    "channelName": "Xuyên Không Khuấy Đảo Triều Đình Xem Cười Xỉu #259",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-18951877_81646448",
+        "seriesId": "series-long-18951877_81646448",
+        "partNumber": 1,
+        "title": "Xuyên không bị trói hệ thống tà ác, thần đồng văn đạo càng làm việc xấu càng vang danh thiên hạ - full phần 1-5. (Full Trọn Bộ 17:31:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1895187781646448",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1895187781646448&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "17:31:29",
+        "thumbnail": "/api/thumbnail/1895187781646448",
+        "viewsCount": 53984,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-11722414_62206674",
     "slug": "phan-5-mot-dem-nhan-nham-hai-kiep-thang-tram-toi-khong-boi-tiep-nua-fu-6674",
     "title": "(Phần 5) - Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa! (Full Trọn Bộ 2:15:38)",
