@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29638760_40679995",
+    "slug": "tap-1-16-xem-ngay-bo-phim-hoat-hinh-trung-quoc-cuc-cuon-bi-phan-boi-ta-9995",
+    "title": "️ Tập 1: [16+] Xem ngay bộ phim hoạt hình Trung Quốc cực cuốn: Bị Phản Bội, Ta Thức Tỉnh Hệ Thống Vô Th... (Tập 2) (Full Trọn Bộ 8:26:35)",
+    "description": "Bộ phim hoạt hình Trung Quốc \"Bị Phản Bội, Ta Thức Tỉnh Hệ Thống Vô Thể\" là một câu chuyện hấp dẫn xoay quanh cuộc sống của một người đàn ông vô cùng thông minh và tài năng. Anh ta đã sống trong một thế giới ảo, được thiết kế để trở thành một nhà thần y có sức mạnh phi thường. Tuy nhiên, cuộc sống của anh ta đã bị đảo lộn khi anh bị phản bội bởi những người thân yêu và bị đẩy vào thế giới thực. Cuộc phiêu lưu của anh ta bắt đầu khi anh phải đối mặt với những thử thách khó khăn và nguy hiểm. Với khả năng thần y và trí tuệ sắc sảo, anh ta đã tìm cách vượt qua mọi khó khăn và khám phá ra bí mật về thế giới thực. Bộ phim mang đến cho người xem một trải nghiệm thú vị và đầy màu sắc, với nhịp độ cao trào và cảm xúc sâu sắc. Với thời lượng 8 giờ 26 phút, bộ phim này sẽ mang lại cho bạn một trải nghiệm xem phim dài và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/2963876040679995",
+    "coverImage": "/api/thumbnail/2963876040679995",
+    "channelName": "Matilda",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-29638760_40679995",
+        "seriesId": "series-long-29638760_40679995",
+        "partNumber": 1,
+        "title": "️ Tập 1: [16+] Xem ngay bộ phim hoạt hình Trung Quốc cực cuốn: Bị Phản Bội, Ta Thức Tỉnh Hệ Thống Vô Th... (Tập 2) (Full Trọn Bộ 8:26:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2963876040679995",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2963876040679995&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:26:35",
+        "thumbnail": "/api/thumbnail/2963876040679995",
+        "viewsCount": 42688,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-13059614_88393618",
     "slug": "ec-game-online-on-reels-full-tron-bo-2-57-41-3618",
     "title": "EC Game Online on Reels (Full Trọn Bộ 2:57:41)",
