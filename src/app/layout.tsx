@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
@@ -117,11 +118,13 @@ export default function RootLayout({
           <footer className="border-t border-purple-900/50 bg-[#0a0514]/80 backdrop-blur py-8 text-center text-xs text-purple-300/60">
             <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
               <p>© 2026 Dao Dao Review. Trang tổng hợp video nhúng trực tiếp từ các nền tảng mạng xã hội.</p>
-              <div className="flex gap-4">
-                <span className="hover:text-cyan-400 cursor-pointer transition-colors">Điều khoản</span>
-                <span className="hover:text-cyan-400 cursor-pointer transition-colors">Chính sách bản quyền DMCA</span>
-                <span className="hover:text-cyan-400 cursor-pointer transition-colors">Liên hệ quảng cáo</span>
-              </div>
+              <nav aria-label="Thông tin pháp lý và liên hệ" className="flex flex-wrap justify-center gap-4">
+                <Link href="/about" className="hover:text-cyan-400 transition-colors">Giới thiệu</Link>
+                <Link href="/privacy-policy" className="hover:text-cyan-400 transition-colors">Chính sách bảo mật</Link>
+                <Link href="/terms" className="hover:text-cyan-400 transition-colors">Điều khoản</Link>
+                <Link href="/dmca" className="hover:text-cyan-400 transition-colors">Bản quyền DMCA</Link>
+                <Link href="/contact" className="hover:text-cyan-400 transition-colors">Liên hệ</Link>
+              </nav>
             </div>
           </footer>
         </div>
