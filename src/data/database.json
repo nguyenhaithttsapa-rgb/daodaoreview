@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-42553807_08093985",
+    "slug": "tron-bo-10-nam-nhan-nhuc-giau-than-phan-ngay-bao-ve-me-nuoi-toi-tro-th-3985",
+    "title": "Trọn bộ : 10 Năm Nhẫn Nhục Giấu Thân Phận, Ngày Bảo Vệ Mẹ Nuôi Tôi Trở Thành Thiếu Soái! | Thế giới phim hay (Full Trọn Bộ 1:47:03)",
+    "description": "Bộ phim \"10 Năm Nhẫn Nhục Giấu Thân Phận, Ngày Bảo Vệ Mẹ Nuôi Tôi Trở Thành Thiếu Soái!\" kể câu chuyện về một chàng trai trẻ đã phải chịu đựng những khó khăn và thử thách trong cuộc sống. Anh đã phải giấu giếm thân phận thực sự của mình và đối mặt với những nguy hiểm để bảo vệ mẹ nuôi. Xung đột cốt truyện chính bắt đầu khi anh nhận được tin tức về việc mình sắp trở thành thiếu soái, nhưng điều này lại đặt anh vào một vị trí khó khăn giữa việc bảo vệ mẹ nuôi và thực hiện nghĩa vụ của mình. Bản phim dài 1 giờ 47 phút mang lại một nhịp độ cao trào hấp dẫn và đầy cảm xúc. Người xem sẽ được trải nghiệm một hành trình đầy thách thức và thử thách của nhân vật chính, đồng thời được chứng kiến sự phát triển và trưởng thành của anh. Mỗi khung hình đều chứa đựng một câu chuyện riêng và mang lại một cảm giác gần gũi, chân thực với người xem.",
+    "thumbnail": "/api/thumbnail/4255380708093985",
+    "coverImage": "/api/thumbnail/4255380708093985",
+    "channelName": "Thế giới phim hay",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-42553807_08093985",
+        "seriesId": "series-long-42553807_08093985",
+        "partNumber": 1,
+        "title": "Trọn bộ : 10 Năm Nhẫn Nhục Giấu Thân Phận, Ngày Bảo Vệ Mẹ Nuôi Tôi Trở Thành Thiếu Soái! | Thế giới phim hay (Full Trọn Bộ 1:47:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4255380708093985",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4255380708093985&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:47:03",
+        "thumbnail": "/api/thumbnail/4255380708093985",
+        "viewsCount": 27498,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-10155374_62071767_6",
     "slug": "chi-can-de-danh-200-mot-thang-ban-se-vo-cung-bat-ngo-voi-so-tien-lon-c-7676",
     "title": "Chỉ cần để dành 200$ một tháng ...Bạn sẽ vô cùng bất ngờ với số tiền lớn có được ..!! (Full Trọn Bộ 1:04:48)",
