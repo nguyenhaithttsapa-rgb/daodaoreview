@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11722414_62206674",
+    "slug": "phan-5-mot-dem-nhan-nham-hai-kiep-thang-tram-toi-khong-boi-tiep-nua-fu-6674",
+    "title": "(Phần 5) - Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa! (Full Trọn Bộ 2:15:38)",
+    "description": "Bộ phim \"Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa!\" bắt đầu bằng câu chuyện của Giang Ly Mạt và Chiêm Yến Thâm, một cặp đôi có hôn ước nhưng lại không thực sự yêu thương nhau. Một đêm nhận nhầm, hai người đã quyết định hủy bỏ hôn ước và bắt đầu cuộc sống mới. Sau khi hủy bỏ hôn ước, cuộc sống của Giang Ly Mạt và Chiêm Yến Thâm đã trải qua nhiều thăng trầm. Họ đã gặp gỡ những người mới và khám phá những điều mới mẻ. Trong quá trình đó, họ đã phải đối mặt với nhiều thử thách và khó khăn. Bộ phim đã mang đến một câu chuyện đầy cảm xúc và thú vị, giúp người xem trải nghiệm được những cảm xúc khác nhau.",
+    "thumbnail": "/api/thumbnail/1172241462206674",
+    "coverImage": "/api/thumbnail/1172241462206674",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-11722414_62206674",
+        "seriesId": "series-long-11722414_62206674",
+        "partNumber": 1,
+        "title": "(Phần 5) - Một Đêm Nhận Nhầm, Hai Kiếp Thăng Trầm, Tôi Không Bồi Tiếp Nữa! (Full Trọn Bộ 2:15:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1172241462206674",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1172241462206674&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:38",
+        "thumbnail": "/api/thumbnail/1172241462206674",
+        "viewsCount": 30231,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-15257758_46393592",
     "slug": "full-1-64-he-thong-lao-to-vo-dich-diep-huu-tai-sinh-danh-bai-moi-cuong-3592",
     "title": "FULL 1-64 | HỆ THỐNG LÃO TỔ VÔ ĐỊCH – DIỆP HƯU TÁI SINH, ĐÁNH BẠI MỌI CƯỜNG GIẢ! (Full Trọn Bộ 6:08:42)",
