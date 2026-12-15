@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-45923519_81023773",
+    "slug": "100ml-serum-vitamin-c-lam-trang-duong-am-va-lam-cham-lao-hoa-da-tinh-c-3773",
+    "title": "[100ml] Serum Vitamin C Làm Trắng, Dưỡng Ẩm Và Làm Chậm Lão Hoá Da Tinh chất dưỡng trắng sáng da (Full Trọn Bộ 3:53:21)",
+    "description": "Bộ phim [100ml] Serum Vitamin C Làm Trắng, Dưỡng Ẩm Và Làm Chậm Lão Hoá Da Tinh chất dưỡng trắng sáng da là một tác phẩm điện ảnh theo thể loại phim ngắn, phim dài full và review tóm tắt. Cốt truyện xoay quanh một người đàn ông đã trải qua thập niên 70, khi đó anh bị chị gái trọng sinh và phải đối mặt với những biến cố không mong muốn. Anh đã trải qua một thời gian khó khăn, nhưng cuối cùng anh đã tìm thấy sự tự tin và hạnh phúc. Nhịp độ cao trào của bộ phim này đến từ việc khám phá lại quá khứ của nhân vật chính, giúp người xem hiểu rõ hơn về những trải nghiệm và cảm xúc mà nhân vật đã trải qua. Bộ phim mang lại cảm xúc sâu sắc và chân thực, giúp người xem có thể hình dung ra được những khó khăn và thách thức mà nhân vật đã phải đối mặt.",
+    "thumbnail": "/api/thumbnail/4592351981023773",
+    "coverImage": "/api/thumbnail/4592351981023773",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-45923519_81023773",
+        "seriesId": "series-long-45923519_81023773",
+        "partNumber": 1,
+        "title": "[100ml] Serum Vitamin C Làm Trắng, Dưỡng Ẩm Và Làm Chậm Lão Hoá Da Tinh chất dưỡng trắng sáng da (Full Trọn Bộ 3:53:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4592351981023773",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4592351981023773&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:53:21",
+        "thumbnail": "/api/thumbnail/4592351981023773",
+        "viewsCount": 37595,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-42553807_08093985",
     "slug": "tron-bo-10-nam-nhan-nhuc-giau-than-phan-ngay-bao-ve-me-nuoi-toi-tro-th-3985",
     "title": "Trọn bộ : 10 Năm Nhẫn Nhục Giấu Thân Phận, Ngày Bảo Vệ Mẹ Nuôi Tôi Trở Thành Thiếu Soái! | Thế giới phim hay (Full Trọn Bộ 1:47:03)",
