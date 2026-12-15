@@ -18,14 +18,14 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://daodaoreview.com'),
-  title: "Dao Dao Review - Thế Giới Review Phim Hoạt Hình 3D & Truyện Tranh Đỉnh Cao",
-  description: "Trang tổng hợp video review, tóm tắt hoạt hình 3D tu tiên, huyền huyễn, anime và truyện tranh chất lượng cao hoàn toàn không quảng cáo khó chịu.",
+  title: "Dao Dao Review - Chuyên Trang Review, Tóm Tắt & Phân Tích Phim Hoạt Hình 3D",
+  description: "Chuyên trang review, tóm tắt cốt truyện và phân tích chuyên sâu hoạt hình 3D tiên hiệp, huyền huyễn, anime và phim ngắn đặc sắc với hệ thống mục lục đầy đủ theo mùa.",
   keywords: ["Dao Dao Review", "daodaoreview", "hoạt hình 3D", "tu tiên", "anime", "truyện tranh", "review phim", "tóm tắt phim", "đấu phá thương khung", "phàm nhân tu tiên"],
   authors: [{ name: "Dao Dao Review" }],
   creator: "Dao Dao Review",
   openGraph: {
-    title: "Dao Dao Review - Thế Giới Review Phim Hoạt Hình 3D & Truyện Tranh Đỉnh Cao",
-    description: "Trải nghiệm giải trí tinh gọn, đỉnh cao và hoàn toàn miễn phí. Đồ họa chuẩn điện ảnh, tóm tắt tinh gọn không quảng cáo.",
+    title: "Dao Dao Review - Chuyên Trang Review, Tóm Tắt & Phân Tích Phim Hoạt Hình 3D",
+    description: "Khám phá kho bài review, tóm tắt cốt truyện và phân tích hệ liệt hoạt hình 3D tiên hiệp, phim ngắn đặc sắc được biên mục khoa học.",
     url: "https://daodaoreview.com",
     siteName: "Dao Dao Review",
     images: [
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dao Dao Review - Thế Giới Review Phim Hoạt Hình 3D & Truyện Tranh Đỉnh Cao",
-    description: "Trải nghiệm giải trí tinh gọn, đỉnh cao và hoàn toàn miễn phí. Không quảng cáo rác.",
+    title: "Dao Dao Review - Chuyên Trang Review, Tóm Tắt & Phân Tích Phim Hoạt Hình 3D",
+    description: "Chuyên trang review, tóm tắt cốt truyện và phân tích hoạt hình 3D tiên hiệp & phim ngắn đặc sắc.",
     images: ["https://daodaoreview.com/og-image.jpg"],
   },
   alternates: {
@@ -108,12 +108,15 @@ export default function RootLayout({
         <div className="relative z-0 flex flex-col min-h-screen">
           <Navbar />
           <main className="flex-1">{children}</main>
-          <div data-ttv-deeplink="v2" style={{ margin: '20px auto', maxWidth: '780px', padding: '14px 18px', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', fontSize: '14px', lineHeight: 1.65, color: '#334155' }}>
-            🎮 <strong>Giải trí &amp; Tối ưu PC Gaming:</strong> Tham khảo thêm{' '}
-            <a href="https://thuthuatviet.com/gaming-giai-tri/cach-tinh-cong-suat-nguon-psu-va-chong-nghen-co-chai-cpu-gpu/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 600, textDecoration: 'underline' }}>cách tính công suất nguồn PSU và kiểm tra nghẽn cổ chai PC</a> •{' '}
-            <a href="https://thuthuatviet.com/gaming-giai-tri/huong-dan-toi-uu-card-onboard-intel-uhd-choi-game-khong-lag/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 600, textDecoration: 'underline' }}>cách tối ưu card onboard Intel UHD tăng 20–30 FPS không lag</a> •{' '}
-            <a href="https://thuthuatviet.com/gaming-giai-tri/mot-so-meo-tang-fps-trong-khi-choi-game-tren-laptop/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 600, textDecoration: 'underline' }}>mẹo tăng FPS và giảm giật lag khi chơi game trên laptop</a> •{' '}
-            <a href="https://thuthuatviet.com/gaming-giai-tri/uu-va-nhuoc-diem-cua-viec-choi-game-tren-trinh-gia-lap/" target="_blank" rel="noopener" style={{ color: '#059669', fontWeight: 600, textDecoration: 'underline' }}>kinh nghiệm chọn và tối ưu trình giả lập game trên PC</a> trên <strong>Thủ Thuật Việt</strong>.
+          <div
+            data-ttv-deeplink="v2"
+            className="mx-auto my-6 max-w-4xl px-5 py-3.5 rounded-2xl bg-[#0c0618]/90 border border-purple-800/45 text-xs sm:text-sm leading-relaxed text-slate-300 shadow-[0_0_20px_rgba(168,85,247,0.08)]"
+          >
+            🎮 <strong className="text-cyan-300">Chuyên mục Đối tác Công nghệ &amp; Cấu hình Giải trí 3D:</strong> Tham khảo thêm{' '}
+            <a href="https://thuthuatviet.com/gaming-giai-tri/cach-tinh-cong-suat-nguon-psu-va-chong-nghen-co-chai-cpu-gpu/" target="_blank" rel="noopener" className="text-cyan-400 hover:text-cyan-300 font-semibold underline decoration-cyan-500/40">cách tính công suất nguồn PSU và kiểm tra nghẽn cổ chai PC</a> •{' '}
+            <a href="https://thuthuatviet.com/gaming-giai-tri/huong-dan-toi-uu-card-onboard-intel-uhd-choi-game-khong-lag/" target="_blank" rel="noopener" className="text-cyan-400 hover:text-cyan-300 font-semibold underline decoration-cyan-500/40">cách tối ưu card onboard Intel UHD tăng 20–30 FPS không lag</a> •{' '}
+            <a href="https://thuthuatviet.com/gaming-giai-tri/mot-so-meo-tang-fps-trong-khi-choi-game-tren-laptop/" target="_blank" rel="noopener" className="text-cyan-400 hover:text-cyan-300 font-semibold underline decoration-cyan-500/40">mẹo tăng FPS và giảm giật lag khi chơi game trên laptop</a> •{' '}
+            <a href="https://thuthuatviet.com/gaming-giai-tri/uu-va-nhuoc-diem-cua-viec-choi-game-tren-trinh-gia-lap/" target="_blank" rel="noopener" className="text-cyan-400 hover:text-cyan-300 font-semibold underline decoration-cyan-500/40">kinh nghiệm chọn và tối ưu trình giả lập game trên PC</a> trên <strong className="text-slate-200">Thủ Thuật Việt</strong>.
           </div>
           <footer className="border-t border-purple-900/50 bg-[#0a0514]/80 backdrop-blur py-8 text-center text-xs text-purple-300/60">
             <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">

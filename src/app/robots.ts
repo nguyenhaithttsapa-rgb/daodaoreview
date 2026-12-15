@@ -1,16 +1,21 @@
-import { MetadataRoute } from 'next'
+import { MetadataRoute } from 'next';
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
+        userAgent: ['Mediapartners-Google', 'AdsBot-Google', 'Google-Display-Ads-Bot'],
+        allow: '/',
+        disallow: ['/admin/'],
+      },
+      {
         userAgent: '*',
-        allow: ['/', '/api/series', '/api/thumbnail/', '/llms.txt'],
-        disallow: ['/admin/'], // Chỉ chặn trang quản trị, mở /api/series & /api/thumbnail/ cho Googlebot & Bingbot render dữ liệu & ảnh bìa
+        allow: ['/', '/api/series', '/api/search', '/api/thumbnail/', '/llms.txt'],
+        disallow: ['/admin/'],
       },
       {
         userAgent: ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'PerplexityBot', 'Google-Extended'],
-        allow: ['/', '/watch/', '/llms.txt', '/sitemap.xml', '/video-sitemap.xml'],
+        allow: ['/', '/watch/', '/bo-phim/', '/the-loai/', '/llms.txt', '/sitemap.xml', '/video-sitemap.xml'],
         disallow: ['/admin/'],
       },
     ],
@@ -18,5 +23,5 @@ export default function robots(): MetadataRoute.Robots {
       'https://daodaoreview.com/sitemap.xml',
       'https://daodaoreview.com/video-sitemap.xml',
     ],
-  }
+  };
 }

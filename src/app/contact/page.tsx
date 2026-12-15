@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Mail, ChevronRight, Globe, Shield } from 'lucide-react';
+import ContactForm from '@/components/ContactForm';
 
 export const metadata: Metadata = {
   title: 'Liên Hệ & Hợp Tác | Đao Đao Review',
@@ -58,6 +59,8 @@ export default function ContactPage() {
             </p>
           </div>
         </div>
+
+        <ContactForm />
 
         <div className="p-4 rounded-xl bg-purple-950/25 border border-purple-500/20 flex items-center gap-3 text-sm">
           <Globe className="w-5 h-5 text-cyan-400 flex-shrink-0" />

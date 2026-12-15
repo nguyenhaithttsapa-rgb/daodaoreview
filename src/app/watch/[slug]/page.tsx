@@ -5,12 +5,14 @@ import AdBanner from '@/components/AdBanner';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import UserInteractions from '@/components/UserInteractions';
+import WatchActionButtons from '@/components/WatchActionButtons';
 import SeoArticleView from '@/components/SeoArticleView';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { countWords, enrichMovieSummary } from '@/lib/summaryEnricher';
+import { buildDynamicSeoArticle, computeEditorialScores } from '@/lib/editorialArticleBuilder';
 import { formatCleanHeadline } from '@/lib/titleFormatter';
 import { getCategoryHubByLabel } from '@/lib/hubConfig';
-import { Play, Share2, ThumbsUp, ChevronRight, ChevronLeft, CheckCircle2, Bookmark, Sparkles, BookOpen } from 'lucide-react';
+import { Play, ChevronRight, ChevronLeft, CheckCircle2, Sparkles, BookOpen, Award, ShieldCheck } from 'lucide-react';
 
 interface WatchPageProps {
   params: Promise<{ slug: string }>;
@@ -123,7 +125,7 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
     ? watchData.seoArticle.metaDescription
     : rawDesc.length >= 110
       ? rawDesc
-      : `${rawDesc || cleanDisplayTitle(series.title)} - Xem trọn bộ thuyết minh chất lượng cao (${currentEpisode?.duration || 'Full'}) kênh ${series.channelName} hoàn toàn không quảng cáo tại Đao Đao Review.`;
+      : `${rawDesc || cleanDisplayTitle(series.title)} - Bài review, tóm tắt cốt truyện và đánh giá chi tiết (${currentEpisode?.duration || 'Full'}) kênh ${series.channelName} tại Đao Đao Review.`;
   const pageDesc = enrichedDesc.slice(0, 158);
   const canonicalUrl = `https://daodaoreview.com/watch/${series.slug}`;
   const safeThumb = getSafeThumbnail(series.thumbnail, series.id || series.title);
@@ -178,13 +180,20 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
 
   const { series, prevSeries, nextSeries, validIndex, totalSeries } = watchData;
   const relatedSeries = watchData.relatedSeries || [];
-  const seoArticle = watchData.seoArticle || null;
   const franchiseHub = watchData.franchiseHub || null;
 
   const requestedPart = part ? parseInt(part, 10) : 1;
   const currentEpisode =
     series.episodes.find((ep) => ep.partNumber === requestedPart) ||
     series.episodes[0];
+
+  const seoArticle =
+    watchData.seoArticle || buildDynamicSeoArticle(series, currentEpisode, franchiseHub);
+  const editorialScores = computeEditorialScores(
+    series.slug,
+    series.episodes.length,
+    currentEpisode?.duration
+  );
 
   const nextEpisode = series.episodes.find(
     (ep) => ep.partNumber === (currentEpisode?.partNumber || 1) + 1
@@ -398,14 +407,14 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
               </Link>
             </div>
 
-            {/* Chỉ dẫn cử chỉ vuốt thông minh */}
-            <div className="flex items-center justify-between px-3.5 py-2 rounded-xl bg-purple-950/20 border border-purple-500/20 text-xs text-slate-400">
+            {/* Chỉ dẫn cử chỉ vuốt thông minh & Minh bạch nguồn nhúng */}
+            <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-purple-950/20 border border-purple-500/20 text-xs text-slate-400">
               <div className="flex items-center gap-2 text-cyan-400">
                 <Sparkles className="w-4 h-4 animate-pulse" />
-                <span>Vuốt màn hình (lên/xuống hoặc sang trái/phải) để chuyển phim</span>
+                <span>Video minh họa nhúng công khai từ {currentEpisode.platform === 'youtube' ? 'YouTube' : 'Facebook'} • Hỗ trợ vuốt đổi bài review</span>
               </div>
               <span className="text-slate-400 font-mono text-[11px] bg-purple-900/40 px-2 py-0.5 rounded border border-purple-500/20">
-                Phim {validIndex + 1}/{totalSeries}
+                Bài #{validIndex + 1}/{totalSeries}
               </span>
             </div>
           </div>
@@ -455,19 +464,51 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
                 </div>
               </div>
 
-              <div className="flex items-center gap-2 text-sm font-semibold">
-                <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-900/30 hover:bg-cyan-900/40 border border-purple-500/20 hover:border-cyan-500/40 hover:shadow-[0_0_10px_rgba(6,182,212,0.3)] text-slate-200 transition">
-                  <ThumbsUp className="w-4 h-4 text-cyan-400 neon-text-blue" />
-                  <span>Thích</span>
-                </button>
-                <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-900/30 hover:bg-cyan-900/40 border border-purple-500/20 hover:border-cyan-500/40 hover:shadow-[0_0_10px_rgba(6,182,212,0.3)] text-slate-200 transition">
-                  <Bookmark className="w-4 h-4 text-fuchsia-400" />
-                  <span>Theo dõi</span>
-                </button>
-                <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-900/30 hover:bg-cyan-900/40 border border-purple-500/20 hover:border-cyan-500/40 hover:shadow-[0_0_10px_rgba(6,182,212,0.3)] text-slate-200 transition">
-                  <Share2 className="w-4 h-4" />
-                  <span>Chia sẻ</span>
-                </button>
+              <WatchActionButtons series={series} episodeId={currentEpisode.id} />
+            </div>
+
+            {/* Khung Chấm Điểm Đánh Giá Biên Tập & Tín Hiệu Tác Giả E-E-A-T */}
+            <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-[#0e0720]/90 via-[#0a0514]/90 to-slate-950 border border-cyan-500/25 space-y-3.5">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="flex items-center gap-2.5">
+                  <div className="w-9 h-9 rounded-xl bg-cyan-500/15 border border-cyan-500/35 flex items-center justify-center">
+                    <Award className="w-5 h-5 text-cyan-400" />
+                  </div>
+                  <div>
+                    <div className="text-sm font-bold text-white flex items-center gap-1.5">
+                      <span>Đánh Giá Bởi Ban Biên Tập Đao Đao Review</span>
+                      <ShieldCheck className="w-4 h-4 text-emerald-400" />
+                    </div>
+                    <div className="text-xs text-slate-400">
+                      Chuyên mục phân tích cốt truyện &amp; thẩm định nội dung •{' '}
+                      <Link href="/about" className="text-cyan-400 hover:underline">
+                        Tiêu chuẩn biên tập
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="px-3.5 py-1.5 rounded-xl bg-cyan-950/70 border border-cyan-500/40 text-center">
+                  <span className="text-xs text-cyan-300 font-semibold mr-1.5">Điểm tổng kết:</span>
+                  <strong className="text-base font-extrabold text-amber-300">
+                    {editorialScores.overall}/10
+                  </strong>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-3 gap-2.5 text-xs">
+                <div className="p-2.5 rounded-xl bg-slate-900/75 border border-purple-900/40 flex items-center justify-between">
+                  <span className="text-slate-400">Kịch bản</span>
+                  <strong className="text-cyan-300">{editorialScores.plot}/10</strong>
+                </div>
+                <div className="p-2.5 rounded-xl bg-slate-900/75 border border-purple-900/40 flex items-center justify-between">
+                  <span className="text-slate-400">Hình ảnh</span>
+                  <strong className="text-fuchsia-300">{editorialScores.visuals}/10</strong>
+                </div>
+                <div className="p-2.5 rounded-xl bg-slate-900/75 border border-purple-900/40 flex items-center justify-between">
+                  <span className="text-slate-400">Nhịp phim</span>
+                  <strong className="text-emerald-300">{editorialScores.pacing}/10</strong>
+                </div>
               </div>
             </div>
 
@@ -523,8 +564,8 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
               </div>
             </div>
 
-            {/* Bài phân tích chuyên sâu chuẩn SEO (chỉ hiển thị với các bộ phim đã có bài độc bản) */}
-            {seoArticle && <SeoArticleView article={seoArticle} />}
+            {/* Bài phân tích & bình luận chuyên sâu phủ 100% toàn bộ trang phim */}
+            <SeoArticleView article={seoArticle} />
 
           </div>
         </div>

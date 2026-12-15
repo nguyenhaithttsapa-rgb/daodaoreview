@@ -109,6 +109,34 @@ export function getCategoryHubByLabel(label: string): CategoryHubDef | undefined
   );
 }
 
+export function inferPrimaryCategorySlug(series: {
+  title?: string;
+  categories?: string[];
+  genres?: string[];
+}): string {
+  const titleLower = String(series.title || '').toLowerCase();
+  const hay = `${(series.categories || []).join(' ')} ${(series.genres || []).join(' ')} ${titleLower}`.toLowerCase();
+
+  if (/(mạt thế|tận thế|xác sống|zombie|tích trữ vật tư|pháo đài|cực hàn)/.test(hay)) {
+    return 'mat-the-phao-dai-di-dong';
+  }
+  if (
+    /(tu tiên|linh căn|thai châu|chứng đạo|kiếm tôn|ma chủ|càn khôn|tụ bảo tiên bồn|mục thần ký|đấu phá|tiên nghịch|lưu ly tông)/.test(
+      titleLower
+    )
+  ) {
+    return 'tu-tien-3d';
+  }
+  if (/(tiên hiệp|tiên sư|lão tổ|sư muội|sư huynh|thanh huyền|xuống núi|đế tộc)/.test(titleLower)) {
+    return 'tien-hiep-tien-su-xuong-nui';
+  }
+  for (const hub of CATEGORY_HUBS) {
+    if (hub.slug === 'tu-tien-3d') continue;
+    if (hub.keywords.some((kw) => hay.includes(kw))) return hub.slug;
+  }
+  return 'tu-tien-3d';
+}
+
 export interface FranchiseHubLiteItem {
   id: string;
   slug: string;

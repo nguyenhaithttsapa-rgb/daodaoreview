@@ -17,7 +17,7 @@ export default async function Home() {
         name: 'Dao Dao Review',
         alternateName: 'Đao Đao Review Anime 3D',
         description:
-          'Trang tổng hợp video review, tóm tắt hoạt hình 3D tu tiên, huyền huyễn, anime và phim ngắn trọn bộ chất lượng cao không quảng cáo.',
+          'Chuyên trang review, tóm tắt cốt truyện và phân tích chuyên sâu hoạt hình 3D tu tiên, huyền huyễn, anime và phim ngắn đặc sắc.',
         inLanguage: 'vi-VN',
         potentialAction: {
           '@type': 'SearchAction',
