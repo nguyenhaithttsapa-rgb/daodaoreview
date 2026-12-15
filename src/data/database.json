@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18711962_74637552",
+    "slug": "the-gioi-di-bien-giang-lam-ta-cuoi-xe-dap-tam-cay-gay-dung-con-duong-s-7552",
+    "title": "THẾ GIỚI DỊ BIẾN GIÁNG LÂM – TA CƯỠI XE ĐẠP TÀM CÀY GÂY DỰNG CON ĐƯỜNG SINH TỒN! (MÙA 3) (Full Trọn Bộ 2:28:02)",
+    "description": "Trong thế giới ngày càng khốc liệt, một bí mật kinh hoàng đã được tiết lộ. Trong đó, một nhóm người bí ẩn đã tạo ra một con đường sinh tồn, nơi những người yếu đuối có thể tồn tại. Nhưng để đến được con đường đó, họ phải vượt qua những thử thách khắc nghiệt và nguy hiểm. Nhân vật chính của chúng ta, một người trẻ tuổi với lòng dũng cảm và quyết tâm, đã quyết định tham gia vào cuộc hành trình này. Cuộc hành trình đầy thử thách này sẽ mang lại cho người xem những khoảnh khắc hồi hộp và bất ngờ. Với thời lượng dài 2 giờ 28 phút, người xem sẽ được trải nghiệm một thế giới huyền bí và đầy nguy hiểm. Những cảnh chiến đấu激烈 và những tình huống bất ngờ sẽ giữ người xem trong trạng thái căng thẳng và thú vị.",
+    "thumbnail": "/api/thumbnail/1871196274637552",
+    "coverImage": "/api/thumbnail/1871196274637552",
+    "channelName": "Thế Giới Donghua",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-15",
+    "episodes": [
+      {
+        "id": "ep-long-18711962_74637552",
+        "seriesId": "series-long-18711962_74637552",
+        "partNumber": 1,
+        "title": "THẾ GIỚI DỊ BIẾN GIÁNG LÂM – TA CƯỠI XE ĐẠP TÀM CÀY GÂY DỰNG CON ĐƯỜNG SINH TỒN! (MÙA 3) (Full Trọn Bộ 2:28:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1871196274637552",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1871196274637552&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:28:02",
+        "thumbnail": "/api/thumbnail/1871196274637552",
+        "viewsCount": 44331,
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "series-long-20811893_52502151",
     "slug": "phim-moi-2026-danh-cap-hoang-quyen-tap-12-phim-co-trang-pha-an-trung-q-2151",
     "title": "Phim Mới 2026 ĐÁNH CẮP HOÀNG QUYỀN - Tập 12 Phim Cổ Trang Phá Án Trung Quốc Mới Hay Nhất 2026 Áo polo chữ nổi (Full Trọn Bộ 1:24:06)",
