@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29856972_39727415_4",
+    "slug": "full-phan-2-gap-anh-la-dinh-menh-meo-me-phim-full-tron-bo-2-52-35-4154",
+    "title": "Full Phần 2: Gặp Anh Là Định Mệnh | Meo Mê Phim (Full Trọn Bộ 2:52:35)",
+    "description": "Trong Phần 2: Gặp Anh Là Định Mệnh, bối cảnh được đặt tại một thành phố hiện đại với nhiều người trẻ đang tìm kiếm tình yêu và hạnh phúc. Nhân vật chính, một cô gái trẻ có cảm giác không ổn định trong cuộc sống của mình, quyết định thử nghiệm một ứng dụng hẹn hò mới. Khi gặp một chàng trai handsome và quyến rũ, cô cảm thấy như đã tìm thấy người bạn đồng hành lý tưởng. Tuy nhiên, mối quan hệ của họ nhanh chóng trở nên phức tạp khi họ khám phá ra những bí mật và vấn đề sâu sắc trong cuộc sống của nhau. Khi nhịp độ cao trào, người xem sẽ được trải nghiệm một câu chuyện đầy đủ về tình yêu, sự tin tưởng và sự đánh giá lại của nhân vật chính. Qua đó, chúng ta sẽ được khám phá sâu sắc hơn về bản chất của tình yêu và sự gắn kết giữa hai người.",
+    "thumbnail": "/api/thumbnail/29856972397274154",
+    "coverImage": "/api/thumbnail/29856972397274154",
+    "channelName": "Meo Mê Phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-29856972_39727415_4",
+        "seriesId": "series-long-29856972_39727415_4",
+        "partNumber": 1,
+        "title": "Full Phần 2: Gặp Anh Là Định Mệnh | Meo Mê Phim (Full Trọn Bộ 2:52:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29856972397274154",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29856972397274154&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:52:35",
+        "thumbnail": "/api/thumbnail/29856972397274154",
+        "viewsCount": 56916,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-16570402_52829060",
     "slug": "full-7-tieng-xuyen-thanh-cha-nat-ruou-ta-san-ban-nuoi-2-con-giua-nam-m-9060",
     "title": "full 7 tiếng ::::: Xuyên Thành Cha Nát Rượu, Ta Săn Bắn Nuôi 2 Con Giữa Năm Mất Mùa! | Luôn Vui Tươi (Full Trọn Bộ 7:24:49)",
