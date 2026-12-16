@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-32839899_45130604",
+    "slug": "mua-1-mua-3-giac-tinh-thap-dien-diem-la-ta-chinh-la-hong-tan-quy-tien--0604",
+    "title": "Mùa 1 - Mùa 3 | Giác Tỉnh Thập Điện Diêm La, Ta Chính Là Hồng Tán Quỷ Tiên Dị năng giả Giang Diêm thức tỉnh (Full Trọn Bộ 11:01:27)",
+    "description": "Trong thế giới Diêm La, nơi mà ma quỷ và người dân sống cùng nhau, Giang Diêm là một người đàn ông có khả năng đặc biệt. Anh ta có thể cảm nhận được năng lượng của các ma quỷ và sử dụng nó để trở thành một trong những người mạnh mẽ nhất. Tuy nhiên, cuộc sống của Giang Diêm đã thay đổi hoàn toàn khi anh ta thức tỉnh được một phần của năng lượng thần thánh. Bây giờ, anh ta phải đối mặt với những thử thách mới và quyết định liệu mình có muốn trở thành một người mạnh mẽ hơn hay không. Khi trở thành một trong những người mạnh mẽ nhất, Giang Diêm đã nhận được Thập Phương Quỷ Lệnh, một công cụ mạnh mẽ giúp anh ta kiểm soát và thống lĩnh tất cả các ma quỷ ở Diêm La. Với sức mạnh mới này, Giang Diêm đã trở thành một biểu tượng của sợ hãi và tôn trọng. Dù vậy, cuộc sống của anh ta vẫn còn nhiều thử thách và quyết định quan trọng đang chờ đợi.",
+    "thumbnail": "/api/thumbnail/3283989945130604",
+    "coverImage": "/api/thumbnail/3283989945130604",
+    "channelName": "Bánhbao Vietsub",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-32839899_45130604",
+        "seriesId": "series-long-32839899_45130604",
+        "partNumber": 1,
+        "title": "Mùa 1 - Mùa 3 | Giác Tỉnh Thập Điện Diêm La, Ta Chính Là Hồng Tán Quỷ Tiên Dị năng giả Giang Diêm thức tỉnh (Full Trọn Bộ 11:01:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3283989945130604",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3283989945130604&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:01:27",
+        "thumbnail": "/api/thumbnail/3283989945130604",
+        "viewsCount": 3200,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-34052342_03018727",
     "slug": "phan-7-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-8727",
     "title": "Phần 7 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:53:25)",
@@ -26892,7 +26929,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-14762561_54625034",
