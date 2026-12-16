@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15061200_98260459",
+    "slug": "thap-nien-70-trong-sinh-cung-chong-lam-giau-phan-2-ec-game-online-full-0459",
+    "title": "Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 2. | EC Game Online (Full Trọn Bộ 1:58:52)",
+    "description": "Trong Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 2, chúng ta được theo dõi cuộc sống của một cô gái trẻ được trọng sinh trở lại thời đại hiện đại. Cô được tái sinh vào thế kỷ 21, nhưng lại không nhớ rõ quá khứ trước đó. Cô bắt đầu cuộc sống mới của mình, nhưng không may lại gặp phải một số khó khăn trong việc thích nghi với cuộc sống hiện đại. Cuộc sống của cô dần dần thay đổi khi cô gặp được một người bạn thân thiết và sau đó là người chồng tương lai. Cuộc sống của cô dần dần trở nên hạnh phúc và giàu có khi cô và chồng cùng nhau kinh doanh và tạo ra một đế chế kinh doanh lớn. Tuy nhiên, cuộc sống của cô cũng không phải lúc nào cũng dễ dàng, khi cô phải đối mặt với những khó khăn và thử thách trong việc giữ gìn tình yêu và sự thành công. Dù vậy, người xem sẽ được thưởng thức một câu chuyện đầy hấp dẫn và cảm xúc trong suốt thời gian xem phim.",
+    "thumbnail": "/api/thumbnail/1506120098260459",
+    "coverImage": "/api/thumbnail/1506120098260459",
+    "channelName": "EC Game Online",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-15061200_98260459",
+        "seriesId": "series-long-15061200_98260459",
+        "partNumber": 1,
+        "title": "Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 2. | EC Game Online (Full Trọn Bộ 1:58:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1506120098260459",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1506120098260459&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:58:52",
+        "thumbnail": "/api/thumbnail/1506120098260459",
+        "viewsCount": 40714,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-11772942_11549830",
     "slug": "phan-2-toi-mo-nha-hang-o-the-gioi-quy-di-giua-mot-the-gioi-day-ray-nhu-9830",
     "title": "[PHẦN 2] TÔI MỞ NHÀ HÀNG Ở THẾ GIỚI QUỶ DỊ Giữa một thế giới đầy rẫy những sinh vật kỳ bí và nguy hiểm, nam (Full Trọn Bộ 2:21:51)",
