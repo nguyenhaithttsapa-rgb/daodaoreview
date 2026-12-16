@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14284730_19273308",
+    "slug": "mua-10-ta-nhat-duoc-mot-ke-mu-han-vac-quan-tai-tram-chu-than-khan-giay-3308",
+    "title": "mùa 10 ta nhặt được một kẻ mù, hắn vác quan tài trảm chư thần Khăn giấy cao cấp treo tường TopGia Tiểu hạ 10 (Full Trọn Bộ 1:53:36)",
+    "description": "Bộ phim \"Mùa 10 Ta Nhặt được Một Kẻ Mù\" bắt đầu bằng một biến cố bất ngờ khi một người mù bất ngờ xuất hiện và vác quan tài đi khắp nơi, gây bất an cho người dân. Người mù này có một khả năng đặc biệt là có thể trảm chư thần, khiến cho mọi người cảm thấy sợ hãi và không biết phải đối mặt như thế nào. Câu chuyện xoay quanh việc một người bình thường phải đối mặt với một kẻ mù có khả năng siêu nhiên và phải tìm cách giải quyết vấn đề này. Bộ phim mang đến một nhịp độ cao trào đầy bất ngờ và thú vị, khiến cho người xem phải theo dõi đến cuối cùng. Cảm xúc của người xem sẽ được đẩy đến cực điểm khi họ phải đối mặt với những tình huống bất ngờ và khó giải quyết. Với thời lượng 1 giờ 53 phút, bộ phim này sẽ mang đến một trải nghiệm xem đầy hấp dẫn và thú vị cho người xem.",
+    "thumbnail": "/api/thumbnail/1428473019273308",
+    "coverImage": "/api/thumbnail/1428473019273308",
+    "channelName": "Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-14284730_19273308",
+        "seriesId": "series-long-14284730_19273308",
+        "partNumber": 1,
+        "title": "mùa 10 ta nhặt được một kẻ mù, hắn vác quan tài trảm chư thần Khăn giấy cao cấp treo tường TopGia Tiểu hạ 10 (Full Trọn Bộ 1:53:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1428473019273308",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1428473019273308&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:53:36",
+        "thumbnail": "/api/thumbnail/1428473019273308",
+        "viewsCount": 20152,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-17250090_02664614",
     "slug": "minh-dang-lai-full-phan-1-nhe-full-tron-bo-8-34-10-4614",
     "title": "Mình đăng lại full phần 1 nhé. (Full Trọn Bộ 8:34:10)",
@@ -60099,7 +60136,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-18532469_69005700",
@@ -107545,7 +107582,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-18532469_69005700",
@@ -133138,7 +133175,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-18532469_69005700",
@@ -197308,7 +197345,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-82798920_3231899",
