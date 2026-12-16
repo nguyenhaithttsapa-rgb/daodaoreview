@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13371094_05276242",
+    "slug": "tron-bo-co-thanh-hoa-bat-ngo-xuyen-khong-ve-thoi-co-dai-dung-luc-nan-d-6242",
+    "title": "Trọn Bộ: Cố Thanh Hòa bất ngờ xuyên không về thời cổ đại đúng lúc nạn đói hoành hành. (Full Trọn Bộ 1:50:17)",
+    "description": "Cố Thanh Hòa, một người phụ nữ hiện đại, bất ngờ bị kéo về thời cổ đại khi nạn đói hoành hành. Cô trở thành một người phụ nữ nông thôn vô danh, bị chồng ruồng bỏ và phải chăm sóc hai đứa trẻ tội nghiệp một mình. Cô phải đối mặt với hoàn cảnh khó khăn và thử thách, từ việc tìm kiếm thức ăn cho gia đình đến việc chống lại sự bất công và bạo lực trong xã hội thời cổ đại. Trong hành trình vượt qua khó khăn, Cố Thanh Hòa thể hiện sự mạnh mẽ và kiên cường. Cô trở thành một người phụ nữ đầy ý chí và quyết tâm, sẵn sàng đấu tranh cho quyền lợi và tự do của bản thân và những người xung quanh. Qua phim, người xem sẽ được trải nghiệm một câu chuyện đầy cảm xúc và ý nghĩa, với những hình ảnh đẹp và những nhân vật đầy tính cách.",
+    "thumbnail": "/api/thumbnail/1337109405276242",
+    "coverImage": "/api/thumbnail/1337109405276242",
+    "channelName": "Reel by Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-13371094_05276242",
+        "seriesId": "series-long-13371094_05276242",
+        "partNumber": 1,
+        "title": "Trọn Bộ: Cố Thanh Hòa bất ngờ xuyên không về thời cổ đại đúng lúc nạn đói hoành hành. (Full Trọn Bộ 1:50:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1337109405276242",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1337109405276242&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:50:17",
+        "thumbnail": "/api/thumbnail/1337109405276242",
+        "viewsCount": 29613,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-26272049_61040599",
     "slug": "phim-hay-tron-bo-9-full-gia-ngoc-3-nam-the-tu-bi-day-ra-bien-cuong-nhu-0599",
     "title": "Phim Hay Trọn Bộ 9 Full:Giả Ngốc 3 Năm, Thế Tử Bị Đày Ra Biên Cương Nhưng Đã Âm Thầm Nuôi 5 Vạn Tinh Binh (Full Trọn Bộ 9:00:16)",
