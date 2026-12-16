@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-88901884_0744646",
+    "slug": "thich-tham-co-ban-chuyen-truong-cau-chuyen-xoay-quanh-mot-hoc-ba-full--4646",
+    "title": "《 푻푬̂푵 푷푯푰푴 – 푻푹푶̣푵 푩푶̣̂ 》 Thích Thầm Cô Bạn Chuyển Trường 푵푶̣̂푰 푫푼푵푮 푵푮푨̆́푵 Câu chuyện xoay quanh một học bá (Full Trọn Bộ 2:01:16)",
+    "description": "Trong thế giới đầy màu sắc và hiện đại, học giả tài năng và nghiêm túc, tên là Tôn Lệ, đã sống một cuộc sống bình thường. Tuy nhiên, có một bí mật mà không ai biết được: Tôn Lệ có một tình yêu âm thầm dành cho cô bạn thân, Lăng Lăng. Câu chuyện bắt đầu khi Lăng Lăng bất ngờ chuyển trường sang trường cũ của Tôn Lệ, tạo nên một cuộc gặp gỡ bất ngờ và đầy thú vị. Câu chuyện sau đó phát triển nhanh chóng, với nhịp độ cao trào và đầy bất ngờ. Người xem sẽ được trải nghiệm cảm xúc mạnh mẽ và đầy thú vị khi theo dõi mối quan hệ giữa Tôn Lệ và Lăng Lăng. Với thời lượng 2 giờ 1 phút, bộ phim này sẽ mang lại cho bạn một trải nghiệm xem đầy đủ và thú vị. Hãy xem Thích Thầm Cô Bạn Chuyển Trường để biết thêm về câu chuyện đầy màu sắc và cảm xúc này.",
+    "thumbnail": "/api/thumbnail/889018840744646",
+    "coverImage": "/api/thumbnail/889018840744646",
+    "channelName": "Animation story",
+    "genres": [
+      "Thần Y Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-88901884_0744646",
+        "seriesId": "series-long-88901884_0744646",
+        "partNumber": 1,
+        "title": "《 푻푬̂푵 푷푯푰푴 – 푻푹푶̣푵 푩푶̣̂ 》 Thích Thầm Cô Bạn Chuyển Trường 푵푶̣̂푰 푫푼푵푮 푵푮푨̆́푵 Câu chuyện xoay quanh một học bá (Full Trọn Bộ 2:01:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=889018840744646",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D889018840744646&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:16",
+        "thumbnail": "/api/thumbnail/889018840744646",
+        "viewsCount": 54303,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-17179381_33264550",
     "slug": "ten-phim-hong-hoang-vi-thien-de-nay-qua-can-trong-phan-1-tap-1-den-148-4550",
     "title": "Tên Phim: Hồng Hoang, Vị Thiên Đế Này Quá Cẩn Trọng (Phần 1 - Tập 1 đến 148) Phù Quang × Hai vị Thái Âm thần (Full Trọn Bộ 3:06:58)",
