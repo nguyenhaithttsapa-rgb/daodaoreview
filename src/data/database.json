@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14855244_83687273",
+    "slug": "co-ay-yeu-tham-anh-suot-nhieu-nam-lan-loi-den-tan-thuy-si-nhung-lai-da-7273",
+    "title": "Cô ấy yêu thầm anh suốt nhiều năm, lặn lội đến tận Thụy Sĩ nhưng lại đáng tiếc bỏ lỡ nhau! (Full Trọn Bộ 1:31:40)",
+    "description": "Trong bộ phim này, chúng ta được theo dõi câu chuyện tình yêu giữa hai nhân vật chính. Cô gái đã yêu thầm một chàng trai trong nhiều năm và thậm chí đã lặn lội đến tận Thụy Sĩ để gặp anh ta. Tuy nhiên, một cách đáng tiếc, cô đã bỏ lỡ cơ hội gặp gỡ anh ta. Bốn năm sau, tình cờ gặp lại, cô mới nhận ra rằng sự vương vấn dành cho anh ta chưa từng phai nhạt. Sau đó, câu chuyện trở nên thú vị hơn khi hai người bắt đầu tái kết nối và khám phá lại tình cảm của nhau. Nhịp độ của bộ phim tăng cao khi hai nhân vật chính phải đối mặt với những khó khăn và thử thách trong mối quan hệ của họ. Cảm xúc của người xem được kích thích khi họ theo dõi sự phát triển của tình yêu giữa hai nhân vật chính. Dù chỉ có thời lượng 1 giờ 31 phút, bộ phim mang lại một trải nghiệm xem đầy hấp dẫn và cảm xúc.",
+    "thumbnail": "/api/thumbnail/1485524483687273",
+    "coverImage": "/api/thumbnail/1485524483687273",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-14855244_83687273",
+        "seriesId": "series-long-14855244_83687273",
+        "partNumber": 1,
+        "title": "Cô ấy yêu thầm anh suốt nhiều năm, lặn lội đến tận Thụy Sĩ nhưng lại đáng tiếc bỏ lỡ nhau! (Full Trọn Bộ 1:31:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1485524483687273",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1485524483687273&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:31:40",
+        "thumbnail": "/api/thumbnail/1485524483687273",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-15069505_54707175",
     "slug": "full-phan-2-xuyen-khong-mang-kho-hang-khong-lo-ve-vung-bien-ai-co-gai--7175",
     "title": "[FULL] Phần 2 Xuyên không mang kho hàng khổng lồ về vùng biên ải Cô gái thong thả làm giàu, cùng anh kiểm lâm (Full Trọn Bộ 3:30:16)",
