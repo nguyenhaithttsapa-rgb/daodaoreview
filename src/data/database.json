@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10915146_93949313",
+    "slug": "quay-ve-1978-y-dao-xung-vuong-phan-1-bo-nay-hien-co-ba-phan-day-la-p1--9313",
+    "title": "Quay Về 1978: Y Đạo Xưng Vương (Phần 1) Bộ này hiện có ba phần, đây là P1, P2 mai tớ lên, P3 sớm thì mai (Full Trọn Bộ 2:00:45)",
+    "description": "Bộ phim Quay Về 1978: Y Đạo Xưng Vương bắt đầu bằng việc giới thiệu nhân vật chính trong bối cảnh thời gian trở về quá khứ. Trong những năm tháng 1978, cuộc sống ở Việt Nam đang trong quá trình thay đổi, và các nhân vật phải đối mặt với nhiều khó khăn và thách thức. Cốt truyện mở đầu với sự xuất hiện của một nhân vật, người đã quyết định quay trở về quá khứ để thay đổi số phận của mình. Khi xem bộ phim này, người xem sẽ được trải nghiệm một câu chuyện đầy hấp dẫn và thú vị. Nhịp độ cao trào của bộ phim sẽ mang lại cho người xem nhiều cảm xúc khác nhau, từ sự bất ngờ đến sự cảm động. Bộ phim Quay Về 1978: Y Đạo Xưng Vương là một lựa chọn tuyệt vời cho những ai yêu thích các bộ phim dài tập và muốn được trải nghiệm một câu chuyện đầy cảm xúc và thú vị.",
+    "thumbnail": "/api/thumbnail/1091514693949313",
+    "coverImage": "/api/thumbnail/1091514693949313",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-10915146_93949313",
+        "seriesId": "series-long-10915146_93949313",
+        "partNumber": 1,
+        "title": "Quay Về 1978: Y Đạo Xưng Vương (Phần 1) Bộ này hiện có ba phần, đây là P1, P2 mai tớ lên, P3 sớm thì mai (Full Trọn Bộ 2:00:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1091514693949313",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1091514693949313&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:00:45",
+        "thumbnail": "/api/thumbnail/1091514693949313",
+        "viewsCount": 10000,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-11964776_73247896",
     "slug": "full-phan-1-gap-anh-la-dinh-menh-meo-me-phim-full-tron-bo-2-45-12-7896",
     "title": "Full Phần 1: Gặp Anh Là Định Mệnh | Meo Mê Phim (Full Trọn Bộ 2:45:12)",
