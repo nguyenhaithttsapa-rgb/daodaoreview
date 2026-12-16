@@ -87,8 +87,7 @@ export default function RootLayout({
         <meta name="robots" content="index, follow, max-image-preview:large" />
       </head>
       <body className="min-h-full flex flex-col bg-[#05010a] text-slate-100 font-sans selection:bg-cyan-500 selection:text-white relative overflow-x-hidden">
-        {/* Google Analytics (tự động lọc headless bot/webdriver & bảo toàn hàng đợi dataLayer) */}
-        <Script strategy="afterInteractive" src="https://www.googletagmanager.com/gtag/js?id=G-HYVH98WXZN" />
+        {/* Google Analytics (lọc headless bot & chỉ nạp gtag.js khi là người dùng Việt Nam / có Referer / có tương tác thật e.isTrusted) */}
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             (function(){
@@ -102,8 +101,39 @@ export default function RootLayout({
               }
               window.dataLayer = window.dataLayer || [];
               window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
-              window.gtag('js', new Date());
-              window.gtag('config', 'G-HYVH98WXZN');
+
+              var langs = (navigator.languages ? navigator.languages.join(',') : (navigator.language || '')).toLowerCase();
+              var tz = '';
+              try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e) {}
+              var hasRef = Boolean(document.referrer);
+              var hasVi = langs.indexOf('vi') !== -1 || tz === 'Asia/Saigon' || tz === 'Asia/Ho_Chi_Minh' || tz === 'Asia/Bangkok';
+              var hasHumanCookie = document.cookie.indexOf('ddr_human=1') !== -1;
+
+              function bootGa() {
+                if (window.__ddrGaBooted) return;
+                window.__ddrGaBooted = true;
+                window.__ddrGaHold = false;
+                var s = document.createElement('script');
+                s.async = true;
+                s.src = 'https://www.googletagmanager.com/gtag/js?id=G-HYVH98WXZN';
+                document.head.appendChild(s);
+                window.gtag('js', new Date());
+                window.gtag('config', 'G-HYVH98WXZN');
+              }
+
+              if (hasVi || hasRef || hasHumanCookie) {
+                bootGa();
+              } else {
+                // Phiên Direct từ múi giờ/ngôn ngữ ngoại quốc (vd: Frankfurt datacenter anti-detect bot): chỉ tải gtag.js khi có thao tác chạm/cuộn/click thật (e.isTrusted)
+                window.__ddrGaHold = true;
+                var events = ['pointerdown', 'touchstart', 'keydown', 'wheel'];
+                var onHuman = function(e) {
+                  if (!e || e.isTrusted !== true) return;
+                  for (var i = 0; i < events.length; i++) window.removeEventListener(events[i], onHuman);
+                  bootGa();
+                };
+                for (var j = 0; j < events.length; j++) window.addEventListener(events[j], onHuman, { passive: true });
+              }
             })();
           `}
         </Script>

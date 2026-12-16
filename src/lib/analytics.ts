@@ -3,6 +3,8 @@ declare global {
     dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
     'ga-disable-G-HYVH98WXZN'?: boolean;
+    __ddrGaHold?: boolean;
+    __ddrGaBooted?: boolean;
   }
 }
 
@@ -27,7 +29,7 @@ export function isAutomatedBotBrowser(): boolean {
  * - Tự động xếp hàng vào `window.dataLayer` nếu `gtag.js` chưa tải xong (khắc phục lỗi rớt 97% sự kiện `watch_session_start` lúc mới mở trang).
  */
 export function trackGaEvent(eventName: string, params: Record<string, unknown> = {}) {
-  if (typeof window === 'undefined' || isAutomatedBotBrowser()) return;
+  if (typeof window === 'undefined' || isAutomatedBotBrowser() || window.__ddrGaHold === true) return;
   try {
     window.dataLayer = window.dataLayer || [];
     if (typeof window.gtag !== 'function') {
