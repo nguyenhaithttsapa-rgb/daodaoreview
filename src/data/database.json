@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11772942_11549830",
+    "slug": "phan-2-toi-mo-nha-hang-o-the-gioi-quy-di-giua-mot-the-gioi-day-ray-nhu-9830",
+    "title": "[PHẦN 2] TÔI MỞ NHÀ HÀNG Ở THẾ GIỚI QUỶ DỊ Giữa một thế giới đầy rẫy những sinh vật kỳ bí và nguy hiểm, nam (Full Trọn Bộ 2:21:51)",
+    "description": "Trong một thế giới đầy bí ẩn và nguy hiểm, nam chính đã đưa ra quyết định bất ngờ khi chọn công việc mở nhà hàng. Là một nơi gặp gỡ giữa con người và các sinh vật kỳ bí, nhà hàng của anh ta trở thành điểm đến hấp dẫn. Tuy nhiên, thực khách không chỉ là những con người bình thường, mà còn là những sinh vật có sức mạnh và tính cách độc đáo. Khi mở nhà hàng, nam chính phải đối mặt với những thử thách và khó khăn không chỉ từ việc phục vụ thực khách, mà còn từ việc bảo vệ mình và khách hàng khỏi những nguy hiểm tiềm ẩn. Với nhịp độ nhanh chóng và đầy bất ngờ, bộ phim mang đến cho người xem một trải nghiệm đầy thú vị và cảm xúc. Mỗi phút giây đều chứa đựng một bí ẩn, một bất ngờ, và một thử thách mới.",
+    "thumbnail": "/api/thumbnail/1177294211549830",
+    "coverImage": "/api/thumbnail/1177294211549830",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-11772942_11549830",
+        "seriesId": "series-long-11772942_11549830",
+        "partNumber": 1,
+        "title": "[PHẦN 2] TÔI MỞ NHÀ HÀNG Ở THẾ GIỚI QUỶ DỊ Giữa một thế giới đầy rẫy những sinh vật kỳ bí và nguy hiểm, nam (Full Trọn Bộ 2:21:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1177294211549830",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1177294211549830&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:21:51",
+        "thumbnail": "/api/thumbnail/1177294211549830",
+        "viewsCount": 49039,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-39058119_09572632",
     "slug": "quay-ve-1978-y-dao-xung-vuong-phan-3-bo-nay-hien-co-ba-phan-day-la-p3--2632",
     "title": "Quay Về 1978: Y Đạo Xưng Vương (Phần 3) Bộ này hiện có ba phần, đây là P3 rồi nha, hai phần đầu ai chưa xem (Full Trọn Bộ 2:01:46)",
