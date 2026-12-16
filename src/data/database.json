@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14888151_93300687",
+    "slug": "mua-2-part-4-tieu-su-muoi-duoc-ca-kiem-tong-nha-ta-sung-ai-bo-phim-ke--0687",
+    "title": "Mùa 2 - Part 4 | Tiểu sư muội được cả kiếm tông nhà ta sủng ái Bộ phim kể về hành trình dở khóc dở cười của (Full Trọn Bộ 1:46:22)",
+    "description": "Phù Tần, một tiểu công chúa ba tuổi với nửa dòng máu Ma tộc, đang phải đối mặt với một hành trình đầy thử thách. Cô là người duy nhất sở hữu khả năng đặc biệt của Ma tộc và đã trở thành mục tiêu của nhiều người. Do Ma giới đang lâm vào cảnh nợ nần, Phù Tần đã bị bắt đi để bán cho một trong những kiếm tông nổi tiếng nhất. Cô đã trở thành một phần quan trọng của kiếm tông này và đã bắt đầu một cuộc phiêu lưu đầy thú vị. Bộ phim này mang lại cho người xem một trải nghiệm đầy hấp dẫn với nhịp độ cao trào và những tình huống bất ngờ. Với thời lượng 1 giờ 46 phút, người xem sẽ được chiêm ngưỡng một hành trình đầy thú vị của Phù Tần, từ những lúc cô phải đối mặt với những thử thách khó khăn đến những lúc cô được yêu thương và trân trọng bởi kiếm tông.",
+    "thumbnail": "/api/thumbnail/1488815193300687",
+    "coverImage": "/api/thumbnail/1488815193300687",
+    "channelName": "Vạn Giới Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-14888151_93300687",
+        "seriesId": "series-long-14888151_93300687",
+        "partNumber": 1,
+        "title": "Mùa 2 - Part 4 | Tiểu sư muội được cả kiếm tông nhà ta sủng ái Bộ phim kể về hành trình dở khóc dở cười của (Full Trọn Bộ 1:46:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1488815193300687",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1488815193300687&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:46:22",
+        "thumbnail": "/api/thumbnail/1488815193300687",
+        "viewsCount": 40963,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-23530227_92210275",
     "slug": "phan-3-bat-bai-cuong-long-nay-sale-moi-nguoi-mua-hang-ung-ho-hen-voi-n-0275",
     "title": "PHẦN 3: BẤT BẠI CUỒNG LONG (nay sale mọi người mua hàng ủng hộ Hến với nhé) Bản full: Váy ngủ ren lụa mềm mịn (Full Trọn Bộ 1:41:14)",
@@ -49494,7 +49531,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-14510654_30116641",
