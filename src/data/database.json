@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21847415_92393761",
+    "slug": "tap-01-ta-van-sinh-nhat-menh-nghich-can-khon-talevique-ta-van-sinh-xua-3761",
+    "title": "Tập 01 – Tạ Vân Sinh | Nhất Mệnh Nghịch Càn Khôn | TALEVIQUE Tạ Vân Sinh xuất thân từ một thôn nhỏ, mang theo (Full Trọn Bộ 1:04:32)",
+    "description": "Tạ Vân Sinh, một cô gái thông minh và nghịch ngợm đến từ một thôn nhỏ. Cô sở hữu cái đầu đầy mưu mẹo và tính cách đầy màu sắc, khiến người xung quanh vừa thương vừa đau đầu. Tuy nhiên, cuộc sống bình yên của Tạ Vân Sinh đã bị phá vỡ khi cô bị người ta đẩy xuống vực sâu, dẫn đến cái chết của cha cô. Đau thương và bất công, Tạ Vân Sinh đã quyết định theo đuổi con đường báo thù để tìm kiếm sự công bằng. Bộ phim mang đến một nhịp độ cao trào đầy hấp dẫn, với những tình huống bất ngờ và đầy bất ngờ. Người xem sẽ được trải nghiệm một cuộc phiêu lưu đầy mạo hiểm và cảm xúc, khi theo dõi Tạ Vân Sinh trên con đường báo thù đầy gian truân. Với thời lượng 1 giờ 4 phút, bộ phim mang đến một trải nghiệm xem đầy thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/2184741592393761",
+    "coverImage": "/api/thumbnail/2184741592393761",
+    "channelName": "Talevique",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-21847415_92393761",
+        "seriesId": "series-long-21847415_92393761",
+        "partNumber": 1,
+        "title": "Tập 01 – Tạ Vân Sinh | Nhất Mệnh Nghịch Càn Khôn | TALEVIQUE Tạ Vân Sinh xuất thân từ một thôn nhỏ, mang theo (Full Trọn Bộ 1:04:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2184741592393761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2184741592393761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:04:32",
+        "thumbnail": "/api/thumbnail/2184741592393761",
+        "viewsCount": 54522,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-11950079_41203479",
     "slug": "dau-pha-thuong-khung-tap-16-chuong-151-160-chuan-audio-nghe-truyen-chu-3479",
     "title": "Đấu Phá Thương Khung Tập 16 : Chương 151 - 160 | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 2:17:26)",
@@ -53664,7 +53701,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -57235,7 +57272,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -64947,7 +64984,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -73459,7 +73496,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -78391,7 +78428,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -83171,7 +83208,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -94062,7 +94099,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -100432,7 +100469,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -100665,7 +100702,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -110813,7 +110850,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -111083,7 +111120,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -111427,7 +111464,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -111660,7 +111697,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -111893,7 +111930,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
@@ -123633,7 +123670,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16405274_20309246",
