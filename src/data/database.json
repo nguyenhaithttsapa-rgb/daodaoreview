@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15872458_32767805",
+    "slug": "mua-2-tang-1-chocolate-hoa-tan-aik-cheong-chocolate-phan-3-phieu-mieu--7805",
+    "title": "[Mua 2 Tặng 1] Chocolate Hòa Tan Aik Cheong Chocolate Phần 3 | Phiêu Miểu Tông: Hệ Thống Vô Hạn Hợp Thành Đại (Full Trọn Bộ 2:58:47)",
+    "description": "Trong thế giới huyền huyễn phiêu lưu, Aik Cheong Chocolate là một hệ thống vô hạn có sức mạnh phi thường. Câu chuyện bắt đầu khi Tông Môn, người đứng đầu hệ thống này, quyết định hợp thành đại đế với các phiêu lưu gia. Tuy nhiên, kế hoạch của Tông Môn không được mọi người đồng ý, dẫn đến một cuộc tranh chấp lớn. Aik Cheong Chocolate và các phiêu lưu gia phải đối mặt với nhiều thử thách và thách thức để đạt được mục tiêu. Khi xem bộ phim này, người xem sẽ được trải nghiệm một thế giới huyền huyễn đầy màu sắc và sự kiện hấp dẫn. Câu chuyện đầy đủ và sâu sắc sẽ giữ chân khán giả trong suốt 2 giờ 58 phút. Với sự kết hợp giữa các nhân vật và hệ thống vô hạn, bộ phim mang lại cảm giác thú vị và hấp dẫn. Đừng bỏ lỡ cơ hội để khám phá thế giới huyền huyễn này!",
+    "thumbnail": "/api/thumbnail/1587245832767805",
+    "coverImage": "/api/thumbnail/1587245832767805",
+    "channelName": "Phim Hot 24h",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-15872458_32767805",
+        "seriesId": "series-long-15872458_32767805",
+        "partNumber": 1,
+        "title": "[Mua 2 Tặng 1] Chocolate Hòa Tan Aik Cheong Chocolate Phần 3 | Phiêu Miểu Tông: Hệ Thống Vô Hạn Hợp Thành Đại (Full Trọn Bộ 2:58:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1587245832767805",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1587245832767805&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:58:47",
+        "thumbnail": "/api/thumbnail/1587245832767805",
+        "viewsCount": 26645,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-11042428_49158502",
     "slug": "mua-44-ai-noi-khong-co-linh-can-thi-khong-the-tu-tien-full-tron-bo-2-0-8502",
     "title": "[MÙA 44]️ Ai Nói Không Có Linh Căn Thì Không Thể Tu Tiên? (Full Trọn Bộ 2:07:27)",
@@ -11887,7 +11924,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-17635801_34824700",
