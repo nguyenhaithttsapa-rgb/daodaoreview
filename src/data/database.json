@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20648369_54133902",
+    "slug": "mua-1-mua-3-giac-tinh-thap-dien-diem-la-ta-chinh-la-hong-tan-quy-tien--3902",
+    "title": "Mùa 1 - Mùa 3 | Giác Tỉnh Thập Điện Diêm La, Ta Chính Là Hồng Tán Quỷ Tiên Dị năng giả Giang Diêm thức tỉnh (Full Trọn Bộ 11:01:27)",
+    "description": "Trong thế giới huyền huyễn của Diêm La, có một người đàn ông tên Giang Diêm, được mệnh danh là \"dị năng giả\". Anh ta là một người có khả năng đặc biệt, nhưng cũng là một người bị giam giữ trong một thế giới ảo. Một ngày nọ, Giang Diêm bất ngờ thức tỉnh và nhận ra rằng mình đang sống trong một thế giới ảo được tạo ra bởi một người khác. Anh ta bắt đầu khám phá thế giới này và phát hiện ra rằng mình có khả năng kiểm soát các yếu tố trong thế giới này. Khi Giang Diêm khám phá sâu hơn về thế giới này, anh ta phát hiện ra rằng mình đang bị giam giữ bởi một người có tên là Hồng Tán Quỷ Tiên. Hồng Tán Quỷ Tiên là một người có khả năng đặc biệt và đang sử dụng khả năng này để kiểm soát các yếu tố trong thế giới này. Giang Diêm quyết định phải thoát khỏi thế giới ảo này và trở về thế giới thực.",
+    "thumbnail": "/api/thumbnail/2064836954133902",
+    "coverImage": "/api/thumbnail/2064836954133902",
+    "channelName": "Phim Hay TV",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-20648369_54133902",
+        "seriesId": "series-long-20648369_54133902",
+        "partNumber": 1,
+        "title": "Mùa 1 - Mùa 3 | Giác Tỉnh Thập Điện Diêm La, Ta Chính Là Hồng Tán Quỷ Tiên Dị năng giả Giang Diêm thức tỉnh (Full Trọn Bộ 11:01:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2064836954133902",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2064836954133902&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:01:27",
+        "thumbnail": "/api/thumbnail/2064836954133902",
+        "viewsCount": 3200,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-14806190_97525685",
     "slug": "cuoi-ia-xem-la-biet-ad-quen-mat-ten-xiu-review-phim-hanquoc-full-tron--5685",
     "title": "cười ỉa.xem là biết.ad quên mất tên @@ | Xíu Review Phim Hànquốc (Full Trọn Bộ 10:58:26)",
