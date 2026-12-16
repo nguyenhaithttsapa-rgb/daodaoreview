@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16083453_77768080",
+    "slug": "thap-nien-70-trong-sinh-cung-chong-lam-giau-phan-1-ec-game-online-full-8080",
+    "title": "Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 1. | EC Game Online (Full Trọn Bộ 2:01:17)",
+    "description": "Trong \"Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 1\", chúng ta được theo dõi cuộc sống của một cô nàng có tâm hồn phiêu lưu. Cô người này đã trải qua một thập kỷ đầy khó khăn và thử thách, và cuối cùng đã tìm được một người bạn đời đáng tin cậy. Chồng của cô là một người đàn ông tài năng và có chí hướng, và cùng nhau họ đã bắt đầu một cuộc sống mới đầy hứa hẹn. Tuy nhiên, cuộc sống của họ không phải lúc nào cũng dễ dàng. Họ phải đối mặt với nhiều khó khăn và thách thức, từ việc tìm kiếm cơ hội kinh doanh đến việc đối phó với những người xung quanh. Cuộc sống của họ trở nên ngày càng bận rộn và căng thẳng, nhưng đồng thời cũng đầy màu sắc và thú vị. Trong \"Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 1\", chúng ta sẽ được theo dõi cuộc hành trình đầy thử thách và ý nghĩa của cô nàng và chồng cô.",
+    "thumbnail": "/api/thumbnail/1608345377768080",
+    "coverImage": "/api/thumbnail/1608345377768080",
+    "channelName": "EC Game Online",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-16083453_77768080",
+        "seriesId": "series-long-16083453_77768080",
+        "partNumber": 1,
+        "title": "Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 1. | EC Game Online (Full Trọn Bộ 2:01:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1608345377768080",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1608345377768080&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:01:17",
+        "thumbnail": "/api/thumbnail/1608345377768080",
+        "viewsCount": 24179,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-19232598_85650116",
     "slug": "son-bong-3ce-glazy-lip-phan-1-thap-nien-70-trong-sinh-cung-chong-lam-g-0116",
     "title": "Son Bóng 3CE Glazy Lip Phần 1: Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! (Full Trọn Bộ 2:01:17)",
