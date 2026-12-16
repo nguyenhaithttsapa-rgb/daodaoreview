@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17117538_40365345",
+    "slug": "phan-1-2-phim-hay-sieu-sung-sieu-ngot-xuyen-ve-nien-dai-anh-ky-su-nha--5345",
+    "title": "(Phần 1&2) - (PHIM HAY, SIÊU SỦNG SIÊU NGỌT) Xuyên Về Niên Đại: Anh Kỹ Sư Nhà Bên Phải Lòng Tôi! (Full Trọn Bộ 7:07:42)",
+    "description": "Trong thế giới hiện đại, nơi mà công nghệ và khoa học đang phát triển một cách nhanh chóng, chúng ta thường nghĩ rằng những người có chuyên môn và kiến thức sâu rộng sẽ luôn là những người dẫn đầu. Tuy nhiên, cuộc sống không phải lúc nào cũng dễ dàng và thẳng thắn như vậy. Trong bộ phim \"Xuyên Về Niên Đại: Anh Kỹ Sư Nhà Bên Phải Lòng Tôi!\", chúng ta sẽ được gặp một nhân vật chính tên là Giang Thanh Yến, một kỹ sư lạnh lùng và khó gần. Khi cuộc sống của Giang Thanh Yến bắt đầu bị đảo lộn, anh ta phải đối mặt với những thử thách và xung đột không chỉ về mặt chuyên môn mà còn về mặt cảm xúc. Dưới sự hướng dẫn của Diệp Thanh Hòa, người bạn thân thiết của Giang Thanh Yến, anh ta sẽ phải vượt qua những khó khăn và khám phá bản thân để tìm được sự cân bằng trong cuộc sống.",
+    "thumbnail": "/api/thumbnail/1711753840365345",
+    "coverImage": "/api/thumbnail/1711753840365345",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-17117538_40365345",
+        "seriesId": "series-long-17117538_40365345",
+        "partNumber": 1,
+        "title": "(Phần 1&2) - (PHIM HAY, SIÊU SỦNG SIÊU NGỌT) Xuyên Về Niên Đại: Anh Kỹ Sư Nhà Bên Phải Lòng Tôi! (Full Trọn Bộ 7:07:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1711753840365345",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1711753840365345&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:07:42",
+        "thumbnail": "/api/thumbnail/1711753840365345",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-14855244_83687273",
     "slug": "co-ay-yeu-tham-anh-suot-nhieu-nam-lan-loi-den-tan-thuy-si-nhung-lai-da-7273",
     "title": "Cô ấy yêu thầm anh suốt nhiều năm, lặn lội đến tận Thụy Sĩ nhưng lại đáng tiếc bỏ lỡ nhau! (Full Trọn Bộ 1:31:40)",
