@@ -13,6 +13,14 @@ const PROTECTED_API_PREFIXES = [
   '/api/episodes',
 ];
 
+// Whitelist tuyệt đối 100% các bot tìm kiếm, quảng cáo AdSense, AI Search & mạng xã hội hợp lệ
+const VERIFIED_GOOD_BOT_RE =
+  /Googlebot|Mediapartners-Google|AdsBot-Google|Google-Display-Ads-Bot|Google-InspectionTool|GoogleOther|Google-Extended|Google-Read-Aloud|Storebot-Google|bingbot|msnbot|MicrosoftPreview|adidxbot|OAI-SearchBot|ChatGPT-User|GPTBot|PerplexityBot|Perplexity-User|ClaudeBot|Claude-Web|anthropic-ai|Applebot|facebookexternalhit|Facebot|meta-externalagent|Twitterbot|TelegramBot|Slackbot|Discordbot|WhatsApp|coccocbot|DuckDuckBot|YandexBot|Linespider|Zalo/i;
+
+// Chặn ngay ở tầng Edge các trình duyệt headless & bot cào rác tốn quota Worker / gây nhiễu Analytics
+const BLOCKED_SCRAPER_BOT_RE =
+  /HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|Cypress|SlimerJS|Bytespider|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|BLEXBot|DataForSeoBot|Barkrowler|SeekportBot|ZoominfoBot|Scrapy|python-requests|python-httpx|aiohttp|Go-http-client|Java\/|libwww-perl/i;
+
 export function middleware(req: NextRequest) {
   const url = req.nextUrl;
   const host = (req.headers.get('host') || url.hostname || '').toLowerCase();
@@ -24,6 +32,19 @@ export function middleware(req: NextRequest) {
     redirectUrl.hostname = 'daodaoreview.com';
     redirectUrl.port = '';
     return NextResponse.redirect(redirectUrl, 301);
+  }
+
+  // Lọc bot cào rác & headless scraper (luôn ưu tiên whitelist Google/AdSense/Bing/ChatGPT/Cốc Cốc trước)
+  const ua = req.headers.get('user-agent') || '';
+  if (ua && !VERIFIED_GOOD_BOT_RE.test(ua) && BLOCKED_SCRAPER_BOT_RE.test(ua)) {
+    return new NextResponse('Forbidden', {
+      status: 403,
+      headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Cache-Control': 'public, max-age=86400',
+        'X-Robots-Tag': 'noindex',
+      },
+    });
   }
 
   const isAdminWriteOnSeries =

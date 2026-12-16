@@ -87,14 +87,24 @@ export default function RootLayout({
         <meta name="robots" content="index, follow, max-image-preview:large" />
       </head>
       <body className="min-h-full flex flex-col bg-[#05010a] text-slate-100 font-sans selection:bg-cyan-500 selection:text-white relative overflow-x-hidden">
-        {/* Google Analytics */}
+        {/* Google Analytics (tự động lọc headless bot/webdriver & bảo toàn hàng đợi dataLayer) */}
         <Script strategy="afterInteractive" src="https://www.googletagmanager.com/gtag/js?id=G-HYVH98WXZN" />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-HYVH98WXZN');
+            (function(){
+              var ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
+              var isBot = (typeof navigator !== 'undefined' && navigator.webdriver === true) ||
+                /HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|Cypress|Bytespider|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|BLEXBot|bot|crawler|spider|Preview/i.test(ua) ||
+                (window.outerWidth === 0 && window.outerHeight === 0);
+              if (isBot) {
+                window['ga-disable-G-HYVH98WXZN'] = true;
+                return;
+              }
+              window.dataLayer = window.dataLayer || [];
+              window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+              window.gtag('js', new Date());
+              window.gtag('config', 'G-HYVH98WXZN');
+            })();
           `}
         </Script>
 
