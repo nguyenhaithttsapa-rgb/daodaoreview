@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23530227_92210275",
+    "slug": "phan-3-bat-bai-cuong-long-nay-sale-moi-nguoi-mua-hang-ung-ho-hen-voi-n-0275",
+    "title": "PHẦN 3: BẤT BẠI CUỒNG LONG (nay sale mọi người mua hàng ủng hộ Hến với nhé) Bản full: Váy ngủ ren lụa mềm mịn (Full Trọn Bộ 1:41:14)",
+    "description": "Trong thế giới huyền bí của Tu Tiên & Huyền Huyễn, một câu chuyện đầy bất ngờ và bất ngờ đang chờ đợi bạn. \"Phần 3: Bất Bại Cuồng Long\" là một bộ phim dài đầy hấp dẫn, theo dõi hành trình của một nhân vật chính mạnh mẽ và quyết tâm. Câu chuyện bắt đầu khi nhân vật chính bất ngờ trở thành một Cuồng Long, một loài động vật huyền bí có sức mạnh phi thường. Tuy nhiên, điều này không chỉ mang lại cho họ sức mạnh mà còn tạo ra một cuộc chiến đấu nội tâm và đối đầu với những người xung quanh. Khi xem \"Phần 3: Bất Bại Cuồng Long\", bạn sẽ được trải nghiệm một nhịp độ cao trào đầy bất ngờ và bất ngờ. Câu chuyện sẽ đưa bạn vào một thế giới đầy huyền bí và ma thuật, với những nhân vật thú vị và những trận chiến đầy hấp dẫn. Với thời lượng 1 giờ 41 phút, bạn sẽ được chiêm ngưỡng một bản full đầy đủ và không bị cắt gãy.",
+    "thumbnail": "/api/thumbnail/2353022792210275",
+    "coverImage": "/api/thumbnail/2353022792210275",
+    "channelName": "Gác Review 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-23530227_92210275",
+        "seriesId": "series-long-23530227_92210275",
+        "partNumber": 1,
+        "title": "PHẦN 3: BẤT BẠI CUỒNG LONG (nay sale mọi người mua hàng ủng hộ Hến với nhé) Bản full: Váy ngủ ren lụa mềm mịn (Full Trọn Bộ 1:41:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2353022792210275",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2353022792210275&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:41:14",
+        "thumbnail": "/api/thumbnail/2353022792210275",
+        "viewsCount": 45329,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-11837231_20664359",
     "slug": "khong-can-cay-cap-tu-tu-xuat-quan-phat-la-out-trinh-ca-the-gioi-full-t-4359",
     "title": "Không cần cày cấp từ từ, xuất quan phát là \"out trình\" cả thế giới! (Full Trọn Bộ 5:42:16)",
@@ -13411,7 +13448,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-16369224_88475996",
@@ -62047,7 +62084,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-40459643_42696748_8",
@@ -81956,7 +81993,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-40459643_42696748_8",
