@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21823642_86028329",
+    "slug": "16-mua-7-cao-vu-toi-tro-thanh-vo-gia-toan-he-noi-dung-giai-tri-hu-cau--8329",
+    "title": "[16+] Mùa 7 | Cao Vũ: Tôi Trở Thành Võ Giả Toàn Hệ (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả (Full Trọn Bộ 4:06:49)",
+    "description": "Mùa 7 là một bộ phim chiến thuật và dị năng đô thị được lấy bối cảnh trong một thế giới song song, nơi nhân loại phải đối mặt với những thách thức lớn. Bộ phim xoay quanh nhân vật chính, một người đàn ông thông minh và mạnh mẽ, người đã phải bước vào một thế giới mới và đầy nguy hiểm. Câu chuyện bắt đầu khi nhân vật chính nhận được một thông báo bí mật, dẫn đến một biến cố lớn mà sẽ thay đổi cuộc sống của anh ta mãi mãi. Mùa 7 mang đến một trải nghiệm xem phim đầy hấp dẫn với nhịp độ cao trào và cảm xúc mãnh liệt. Bộ phim kéo dài 4 giờ 6 phút, tạo điều kiện cho người xem được tham gia vào thế giới đầy nguy hiểm và thử thách của nhân vật chính. Với Review phim hay nhất, bạn sẽ được theo dõi hành trình đầy kịch tính và hấp dẫn của nhân vật chính, khám phá những bí mật và nguy hiểm đang chờ đợi anh ta.",
+    "thumbnail": "/api/thumbnail/2182364286028329",
+    "coverImage": "/api/thumbnail/2182364286028329",
+    "channelName": "Review phim hay nhất",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-21823642_86028329",
+        "seriesId": "series-long-21823642_86028329",
+        "partNumber": 1,
+        "title": "[16+] Mùa 7 | Cao Vũ: Tôi Trở Thành Võ Giả Toàn Hệ (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả (Full Trọn Bộ 4:06:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2182364286028329",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2182364286028329&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:06:49",
+        "thumbnail": "/api/thumbnail/2182364286028329",
+        "viewsCount": 25328,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-16472078_40222558",
     "slug": "thai-co-cuu-long-quyet-mua-1-2-lqt-yi-full-tron-bo-9-02-53-2558",
     "title": "Thái Cổ Cửu Long Quyết – Mùa 1.2 | LQT YI (Full Trọn Bộ 9:02:53)",
@@ -109851,7 +109888,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-25831872_65481143",
@@ -117373,7 +117410,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-17911159_08564608",
@@ -142366,7 +142403,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-17911159_08564608",
@@ -148158,7 +148195,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-17911159_08564608",
@@ -177661,7 +177698,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-17911159_08564608",
