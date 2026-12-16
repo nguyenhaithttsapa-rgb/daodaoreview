@@ -1,5 +1,59 @@
 [
   {
+    "id": "series-2am-1179951111260514",
+    "slug": "mua-1-moi-ngay-mot-muc-tieu-nho-chan-hung-que-huong-chang-can-lo-nghi-0514",
+    "title": "Mùa 1 (Bản Gộp 7 Giờ 36 Phút) | Mỗi Ngày Một Mục Tiêu Nhỏ, Chấn Hưng Quê Hương Chẳng Cần Lo Nghĩ (Full Trọn Bộ 7:36:19)",
+    "description": "Bộ phim \"Mùa 1 (Bản Gộp 7 Giờ 36 Phút) | Mỗi Ngày Một Mục Tiêu Nhỏ, Chấn Hưng Quê Hương Chẳng Cần Lo Nghĩ\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có.\n\nTừng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 7 giờ 36 phút, âm thanh thuyết minh rõ ràng do kênh Suki Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1179951111260514",
+    "channelName": "Suki Review • Akatsuki Review",
+    "categories": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Đô Thị - Hệ Thống",
+      "Làm Giàu - Nghịch Tập"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-series-2am-11799511_11260514",
+        "seriesId": "series-2am-1179951111260514",
+        "partNumber": 1,
+        "title": "Tập Full SS1 Bản Gộp Đầy Đủ (7:36:19) - Server Facebook HD",
+        "originalUrl": "https://www.facebook.com/watch/?v=1179951111260514",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1179951111260514&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:36:19",
+        "thumbnail": "/api/thumbnail/1179951111260514",
+        "viewsCount": 89426,
+        "publishedAt": "2026-12-15"
+      },
+      {
+        "id": "ep-yt-3vZw6tfbU9Q",
+        "seriesId": "series-2am-1179951111260514",
+        "partNumber": 2,
+        "title": "Server Dự Phòng #2 - YouTube Kênh Gốc Suki Review (Phần Đầu 3:03:32)",
+        "originalUrl": "https://www.youtube.com/watch?v=3vZw6tfbU9Q",
+        "embedUrl": "https://www.youtube.com/embed/3vZw6tfbU9Q?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:03:32",
+        "thumbnail": "/api/thumbnail/1179951111260514",
+        "viewsCount": 55000,
+        "publishedAt": "2026-12-16"
+      }
+    ],
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Đô Thị - Hệ Thống",
+      "Làm Giàu - Nghịch Tập"
+    ],
+    "coverImage": "/api/thumbnail/1179951111260514"
+  },
+  {
     "id": "series-2am-1465885801789418",
     "slug": "sieu-hai-xuyen-sach-thanh-thieu-gia-phan-dien-anh-vua-tu-bo-theo-duoi-hoa-khoi-da-khien-cac-my-nhan-review-tom-tat-do-thi-full-thuyet-minh-9418",
     "title": "SIÊU HÀI. Xuyên Sách Thành Thiếu Gia Phản Diện Anh Vừa Từ Bỏ Theo Đuổi Hoa Khôi Đã Khiến Các Mỹ Nhân - Review Tóm Tắt - Đô Thị - Full Thuyết Minh",
@@ -2215,38 +2269,6 @@
         "thumbnail": "/api/thumbnail/2268522524073505",
         "viewsCount": 35779,
         "publishedAt": "2026-12-16"
-      }
-    ]
-  },
-  {
-    "id": "series-2am-1179951111260514",
-    "slug": "full-ss1ban-xin-7h-moi-ngay-mot-muc-tieu-nho-chan-hung-que-huong-chang-can-lo-nghi-suki-revie-review-tom-tat-phim-ngan-full-thuyet-minh-0514",
-    "title": "Full SS1\"BẢN XỊN 7H\" | Mỗi Ngày Một Mục Tiêu Nhỏ, Chấn Hưng Quê Hương Chẳng Cần Lo Nghĩ | suki Revie - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
-    "description": "Trong bản ngắn \"Bản Xịnh 7H\" của kênh Đại Đạo Review, chúng ta được chứng kiến cuộc sống hằng ngày của những nhân vật hoạt hình nhỏ bé. Mỗi ngày, họ đều có một mục tiêu nhỏ để chấn hưng quê hương. Tuy nhiên, cuộc sống không bao giờ dễ dàng và chúng ta sẽ chứng kiến cuộc đấu tranh của họ khi họ phải đối mặt với những khó khăn và thử thách. Cuộc sống của những nhân vật hoạt hình này trở nên thú vị và đầy hấp dẫn khi chúng ta được chứng kiến họ cố gắng đạt được mục tiêu của mình. Mỗi ngày, họ đều có một thử thách mới và chúng ta sẽ được thấy họ vượt qua những khó khăn này. Nhịp độ cao trào của bản ngắn này khiến chúng ta không thể rời mắt và trải nghiệm xem bản dài trọn bộ sẽ mang lại cho chúng ta những cảm xúc và kỷ niệm đáng nhớ.",
-    "thumbnail": "/api/thumbnail/1179951111260514",
-    "channelName": "Đại Đạo Review",
-    "categories": [
-      "Phim Ngắn",
-      "Hoạt Hình 3D",
-      "Reels"
-    ],
-    "totalEpisodes": 1,
-    "featured": false,
-    "updatedAt": "2026-12-15",
-    "episodes": [
-      {
-        "id": "ep-long-series-2am-11799511_11260514",
-        "seriesId": "series-2am-1179951111260514",
-        "partNumber": 1,
-        "title": "Full SS1\"BẢN XỊN 7H\" | Mỗi Ngày Một Mục Tiêu Nhỏ, Chấn Hưng Quê Hương Chẳng Cần Lo Nghĩ | suki Revie - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
-        "originalUrl": "https://www.facebook.com/watch/?v=1179951111260514",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1179951111260514&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "16:9",
-        "duration": "30:00",
-        "thumbnail": "/api/thumbnail/1179951111260514",
-        "viewsCount": 89426,
-        "publishedAt": "2026-12-15"
       }
     ]
   },
