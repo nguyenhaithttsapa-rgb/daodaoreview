@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21958112_41070706",
+    "slug": "quay-ve-1978-y-dao-xung-vuong-phan-2-bo-nay-hien-co-ba-phan-day-la-p2--0706",
+    "title": "Quay Về 1978: Y Đạo Xưng Vương (Phần 2) Bộ này hiện có ba phần, đây là P2, P3 hên thì có lẽ tối tớ lên được (Full Trọn Bộ 2:32:47)",
+    "description": "Bộ phim Quay Về 1978: Y Đạo Xưng Vương (Phần 2) đưa người xem trở lại với bối cảnh năm 1978, một thời kỳ đầy biến động và thay đổi. Nhân vật chính của bộ phim đang phải đối mặt với một số biến cố khó khăn, khi họ phải đối mặt với những người có ý định xấu và phải tìm cách bảo vệ bản thân và những người xung quanh. Xung đột cốt truyện chính của bộ phim bắt đầu từ đây, khi nhân vật chính phải đối mặt với những thử thách và khó khăn để đạt được mục tiêu của mình. Bộ phim Quay Về 1978: Y Đạo Xưng Vương (Phần 2) mang đến một trải nghiệm xem hấp dẫn và đầy cảm xúc, với nhịp độ cao trào và các tình huống khó khăn mà nhân vật chính phải đối mặt. Sau khi xem bộ phim này, người xem sẽ được trải nghiệm một thế giới đầy biến động và thay đổi, với những nhân vật phức tạp và đầy cảm xúc.",
+    "thumbnail": "/api/thumbnail/2195811241070706",
+    "coverImage": "/api/thumbnail/2195811241070706",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-21958112_41070706",
+        "seriesId": "series-long-21958112_41070706",
+        "partNumber": 1,
+        "title": "Quay Về 1978: Y Đạo Xưng Vương (Phần 2) Bộ này hiện có ba phần, đây là P2, P3 hên thì có lẽ tối tớ lên được (Full Trọn Bộ 2:32:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2195811241070706",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2195811241070706&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:32:47",
+        "thumbnail": "/api/thumbnail/2195811241070706",
+        "viewsCount": 24727,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-15012254_48827084",
     "slug": "main-sieu-quay-bo-nay-max-hai-xem-cuoi-muon-rung-ron-xiu-review-phim-h-7084",
     "title": "MAIN Siêu Quậy | Bộ Này Max Hài | Xem cười muốn rụng rốn | Xíu Review Phim Hànquốc (Full Trọn Bộ 3:22:19)",
