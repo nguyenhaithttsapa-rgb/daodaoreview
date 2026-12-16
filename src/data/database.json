@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-34052342_03018727",
+    "slug": "phan-7-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-8727",
+    "title": "Phần 7 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:53:25)",
+    "description": "Trong thế giới huyền bí, nơi mà ngũ hành linh căn có sức mạnh vô biên, có một người đàn ông tên không rõ ràng đã trở thành một phế vật tạp dịch. Mặc dù đã từng là một người có tài, nhưng anh ta đã bị bắt nạt và phán xét bởi mọi người. Bối cảnh này đã tạo ra một xung đột nội tâm sâu sắc trong nhân vật chính, khiến anh ta trở nên càng ngày càng yếu đuối và mất tự tin. Nhưng mọi thứ đã thay đổi khi anh ta gặp được một người bạn đồng hành mới, người đã giúp anh ta khám phá lại khả năng và sức mạnh nội tại của mình. Với sự hỗ trợ này, anh ta đã bắt đầu một cuộc hành trình để trở thành một vị thần thánh và tạo ra một loại phế dược mới có sức mạnh bảo vệ. Quá trình này đầy thử thách và nguy hiểm, nhưng anh ta không bao giờ bỏ cuộc.",
+    "thumbnail": "/api/thumbnail/3405234203018727",
+    "coverImage": "/api/thumbnail/3405234203018727",
+    "channelName": "Nạp Lan Khanh. khách",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-34052342_03018727",
+        "seriesId": "series-long-34052342_03018727",
+        "partNumber": 1,
+        "title": "Phần 7 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:53:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3405234203018727",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3405234203018727&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:53:25",
+        "thumbnail": "/api/thumbnail/3405234203018727",
+        "viewsCount": 26380,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-11601218_56579352",
     "slug": "mua-20-thai-huyen-thai-chau-truyen-tran-truong-an-nguoi-da-van-nam-kho-9352",
     "title": "Mùa 20 | Thái Huyền Thai Châu Truyện Trần Trường An, người đã vạn năm không thể tu luyện, bị sư phụ đuổi khỏi sư môn. (Full Trọn Bộ 2:26:40)",
