@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17179381_33264550",
+    "slug": "ten-phim-hong-hoang-vi-thien-de-nay-qua-can-trong-phan-1-tap-1-den-148-4550",
+    "title": "Tên Phim: Hồng Hoang, Vị Thiên Đế Này Quá Cẩn Trọng (Phần 1 - Tập 1 đến 148) Phù Quang × Hai vị Thái Âm thần (Full Trọn Bộ 3:06:58)",
+    "description": "Trong thế giới huyền ảo, hai vị Thái Âm thần nữ quyết định xuyên không về thời đại Hồng Hoang. Họ muốn sống một cuộc sống yên ổn, nhưng không may, cả thiên hạ lại không cho phép họ làm điều đó. Hai vị thần nữ này đã gặp phải một số biến cố khi vừa mới đến Hồng Hoang, khiến họ phải đối mặt với những thử thách và nguy hiểm không ngừng. Phim \"Hồng Hoang, Vị Thiên Đế Này Quá Cẩn Trọng\" mang lại cho người xem một trải nghiệm đầy hấp dẫn và mãn nhãn. Với thời lượng 3 giờ 6 phút, bộ phim này sẽ đưa bạn vào thế giới huyền ảo đầy màu sắc và bất ngờ. Cùng với hai vị Thái Âm thần nữ, bạn sẽ phải đối mặt với những thử thách và nguy hiểm không ngừng, và khám phá những bí mật ẩn sâu trong thế giới này.",
+    "thumbnail": "/api/thumbnail/1717938133264550",
+    "coverImage": "/api/thumbnail/1717938133264550",
+    "channelName": "Vạn Cổ Thần Đế Review #304",
+    "genres": [
+      "Huyền Ảo",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-17179381_33264550",
+        "seriesId": "series-long-17179381_33264550",
+        "partNumber": 1,
+        "title": "Tên Phim: Hồng Hoang, Vị Thiên Đế Này Quá Cẩn Trọng (Phần 1 - Tập 1 đến 148) Phù Quang × Hai vị Thái Âm thần (Full Trọn Bộ 3:06:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1717938133264550",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1717938133264550&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:58",
+        "thumbnail": "/api/thumbnail/1717938133264550",
+        "viewsCount": 46771,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-21958112_41070706",
     "slug": "quay-ve-1978-y-dao-xung-vuong-phan-2-bo-nay-hien-co-ba-phan-day-la-p2--0706",
     "title": "Quay Về 1978: Y Đạo Xưng Vương (Phần 2) Bộ này hiện có ba phần, đây là P2, P3 hên thì có lẽ tối tớ lên được (Full Trọn Bộ 2:32:47)",
