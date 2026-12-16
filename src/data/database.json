@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24772908_32751393",
+    "slug": "xem-tiep-tai-p1-tap-2-thai-co-thap-chu-huyet-mach-thai-co-thuc-tinh-du-1393",
+    "title": "Xem Tiếp tại P1 - Tập 2 | THÁI CỔ THÁP CHỦ | Huyết Mạch Thái Cổ Thức Tỉnh Được Phệ Thần Tháp Truyền Thừa. (Full Trọn Bộ 31:03)",
+    "description": "Trong thế giới huyền bí, Thái Cổ Thức Tỉnh, một người mạnh mẽ và kiên cường, đang phải đối mặt với một số lượng lớn kẻ thù hung hãn. Anh ta đã chứng kiến sự hủy diệt của thành phố và những người thân yêu của mình, và giờ đây, Thái Cổ Thức Tỉnh đã trở thành mục tiêu của nhiều kẻ thù. Anh ta đang cố gắng tìm ra cách để bảo vệ mình và người khác khỏi sự tàn phá của những kẻ thù này. Khi Thái Cổ Thức Tỉnh bắt đầu khám phá Tháp Truyền Thừa, một công trình kiến trúc bí ẩn, anh ta đã gặp được Phệ Thần, một người có khả năng đặc biệt. Cùng nhau, họ đã phải đối mặt với nhiều thử thách và nguy hiểm, và Thái Cổ Thức Tỉnh đã khám phá ra những bí mật về bản thân và thế giới xung quanh. Với nhịp độ cao trào và những khoảnh khắc đầy cảm xúc, bộ phim này mang lại cho người xem một trải nghiệm xem bản dài trọn bộ đầy hấp dẫn.",
+    "thumbnail": "/api/thumbnail/2477290832751393",
+    "coverImage": "/api/thumbnail/2477290832751393",
+    "channelName": "Hóng Phim",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-16",
+    "episodes": [
+      {
+        "id": "ep-long-24772908_32751393",
+        "seriesId": "series-long-24772908_32751393",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P1 - Tập 2 | THÁI CỔ THÁP CHỦ | Huyết Mạch Thái Cổ Thức Tỉnh Được Phệ Thần Tháp Truyền Thừa. (Full Trọn Bộ 31:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2477290832751393",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2477290832751393&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "31:03",
+        "thumbnail": "/api/thumbnail/2477290832751393",
+        "viewsCount": 31167,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "series-long-14618546_29223489",
     "slug": "phan-6-nhat-mong-thanh-huyen-tieu-su-muoi-doan-sung-nhat-kiem-pha-cuu--3489",
     "title": "Phần 6 Nhất Mộng Thanh Huyền, Tiểu Sư Muội Đoàn Sủng Nhất Kiếm Phá Cửu Thiên | Rồng Chàm (Full Trọn Bộ 3:21:34)",
@@ -116251,7 +116288,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-16",
     "episodes": [
       {
         "id": "ep-long-10618911_79626606",
