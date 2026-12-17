@@ -73,7 +73,10 @@ function safeWriteJson(filePath, data, maxRetries = 5, retryDelay = 300) {
 function stripCosmeticAndShopeeSpam(text) {
   if (!text) return '';
   return text
-    .replace(/^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ|Xịt dưỡng căng bóng|Nước tẩy trang|Sữa dưỡng thể|Dầu gội|Dầu xả)[\s\S]*?(?=Mùa\s*\d+\s*:|Phần\s*\d+\s*:|Tập\s*\d+\s*:|Full\s*:|Xuyên\s+(?:Về|Không|Sách)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về)/i, '')
+    .replace(/^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ|Xịt dưỡng căng bóng|Nước tẩy trang|Sữa dưỡng thể|Dầu gội|Dầu xả|Khăn Tắm|Khăn Mặt Dùng 1 Lần|Sữa tắm Lifebuoy|Giấy vệ sinh treo tường|Mua \d+ chiếc khẩu trang)[\s\S]*?(?=Mùa\s*\d+|Phần\s*\d+|Tập\s*\d+|Full|Xuyên\s+(?:Về|Không|Sách)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về|Cả\s+Phủ|\(Full)/i, '')
+    .replace(/Khăn giấy\s*(?:cao cấp|vệ sinh)?\s*treo tường[\s\S]*?(?=\||\(Full|$)/gi, ' ')
+    .replace(/Nước Giặt TopGia\s*3in1/gi, ' ')
+    .replace(/LOTUSTOWE/gi, ' ')
     .replace(/\[SET ĐỒ NGỦ\][\s\S]*?(?=\||\(Full|$)/gi, '')
     .replace(/Bộ\s+(?:Đồ\s+Ngủ|pijama)[\s\S]*?(?=\||\(Full|$)/gi, '')
     .replace(/Ủng hộ\s*\d*\s*lượt click Shopee[^|(\n]*/gi, ' ')
@@ -165,7 +168,9 @@ function isMusicOrTrash(text) {
     'siêu hội mua sắm', 'black friday', 'live sale', 'chốt đơn', 'mua 1 tặng 1', 'mua tour tặng tour', 'trợ giá mùa mưa',
     'giải clan mẹ thiên hạ', 'lịch thi đấu ngày', 'blv pang', 'blv văn ánh', 'fc pro champions cup', 'student cup 2026', 'ea sports fc', 'esports',
     'trọn bộ ở youtobe nhé', 'trọn bộ ở youtube nhé', 'hotline: 0', 'địa chỉ: 89a',
-    'smart mom, rich mom', 'luxuo vietnam', 'hội thoại cùng doanh nhân', 'series video podcast', 'talkshow hàng quý'
+    'smart mom, rich mom', 'luxuo vietnam', 'hội thoại cùng doanh nhân', 'series video podcast', 'talkshow hàng quý',
+    'thói quen người thành công', 'tham gia nhóm học tập', 'cài đặt mục tiêu vào tiềm thức', 'nguyễn hoàng vân',
+    'hướng dẫn chat gpt', 'thắng digital marketing', 'travel vlog', 'avenue of stars'
   ];
   return trashKeywords.some(kw => lower.includes(kw));
 }
