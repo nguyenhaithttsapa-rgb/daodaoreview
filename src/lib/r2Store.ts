@@ -20,6 +20,30 @@ import {
 import bundledSlugRedirects from '@/data/slug_redirects.json';
 
 const LOCAL_SLUG_REDIRECTS = bundledSlugRedirects as Record<string, string>;
+let isolateRedirectsCache: { ts: number; data: Record<string, string> } | null = null;
+
+async function getSlugRedirectsMapAsync(): Promise<Record<string, string>> {
+  const now = Date.now();
+  if (isolateRedirectsCache && now - isolateRedirectsCache.ts < 60000) {
+    return isolateRedirectsCache.data;
+  }
+  const { R2_BUCKET } = getCloudflareEnv();
+  if (R2_BUCKET) {
+    try {
+      const obj = await R2_BUCKET.get('data/slug-redirects.json');
+      if (obj) {
+        const r2Map = await obj.json<Record<string, string>>();
+        const merged = { ...LOCAL_SLUG_REDIRECTS, ...(r2Map || {}) };
+        isolateRedirectsCache = { ts: now, data: merged };
+        return merged;
+      }
+    } catch {
+      // Fallback to bundled map
+    }
+  }
+  isolateRedirectsCache = { ts: now, data: LOCAL_SLUG_REDIRECTS };
+  return LOCAL_SLUG_REDIRECTS;
+}
 
 export interface ShortEpisodeCard {
   id: string;
@@ -683,7 +707,8 @@ function extractSlugStoryTokens(rawSlug: string): { cleanSlug: string; baseNoId:
 export const findFuzzySlugRecoveryAsync = cache(
   async (missingSlug: string): Promise<{ redirectSlug: string | null }> => {
     try {
-      const directMapped = LOCAL_SLUG_REDIRECTS[missingSlug];
+      const redirectsMap = await getSlugRedirectsMapAsync();
+      const directMapped = redirectsMap[missingSlug];
       if (directMapped && directMapped !== missingSlug) {
         return { redirectSlug: directMapped };
       }
@@ -691,10 +716,10 @@ export const findFuzzySlugRecoveryAsync = cache(
       const target = extractSlugStoryTokens(missingSlug);
       if (
         target.cleanSlug &&
-        LOCAL_SLUG_REDIRECTS[target.cleanSlug] &&
-        LOCAL_SLUG_REDIRECTS[target.cleanSlug] !== missingSlug
+        redirectsMap[target.cleanSlug] &&
+        redirectsMap[target.cleanSlug] !== missingSlug
       ) {
-        return { redirectSlug: LOCAL_SLUG_REDIRECTS[target.cleanSlug] };
+        return { redirectSlug: redirectsMap[target.cleanSlug] };
       }
       if (!target.cleanSlug || target.cleanSlug.length < 6) {
         return { redirectSlug: null };

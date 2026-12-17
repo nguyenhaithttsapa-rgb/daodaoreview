@@ -84,6 +84,13 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
   if (!series) {
     const recovery = await findFuzzySlugRecoveryAsync(slug);
     if (recovery.redirectSlug && recovery.redirectSlug !== slug) {
+      if (recovery.redirectSlug.startsWith('/')) {
+        return {
+          alternates: {
+            canonical: `https://daodaoreview.com${recovery.redirectSlug}`,
+          },
+        };
+      }
       const redirectedData = await getWatchPageDataAsync(recovery.redirectSlug);
       if (redirectedData?.series) {
         return {
@@ -172,6 +179,9 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
   if (!watchData || !watchData.series) {
     const recovery = await findFuzzySlugRecoveryAsync(slug);
     if (recovery.redirectSlug && recovery.redirectSlug !== slug) {
+      if (recovery.redirectSlug.startsWith('/')) {
+        permanentRedirect(recovery.redirectSlug);
+      }
       const qs = part ? `?part=${encodeURIComponent(part)}` : '';
       permanentRedirect(`/watch/${recovery.redirectSlug}${qs}`);
     }
