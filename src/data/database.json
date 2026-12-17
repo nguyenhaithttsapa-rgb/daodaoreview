@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-95145558_6960094",
+    "slug": "hoa-giang-ho-chi-bat-luong-nhan-phan-1-tap-49-52-thuyet-minh-full-hd-p-0094",
+    "title": "Hoạ Giang Hồ Chi Bất Lương Nhân (Phần 1) - Tập 49 - 52 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 1:02:12)",
+    "description": "Trong thế giới Hoạ Giang Hồ, nơi những nhân vật kỳ lạ và huyền bí tồn tại, cuộc sống của các cư dân được quyết định bởi sự cân bằng giữa các nguyên tố. Tuy nhiên, khi một sự kiện bất ngờ xảy ra, sự cân bằng này bị phá vỡ, dẫn đến sự kiện không thể lường trước được. Trong đó, nhân vật chính, một người mạnh mẽ và thông minh, phải đối mặt với thử thách lớn để khôi phục lại sự cân bằng nguyên tố. Khi nhịp độ cao trào, người xem sẽ được trải nghiệm một thế giới đầy màu sắc và đa dạng, với các nhân vật kỳ lạ và huyền bí. Cảm xúc của người xem sẽ được kích thích bởi các tình huống khó lường và các cuộc chiến đấu giữa các nhân vật chính. Với thời lượng 1 giờ 2 phút, người xem sẽ được trải nghiệm một thế giới đầy thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/951455586960094",
+    "coverImage": "/api/thumbnail/951455586960094",
+    "channelName": "Hoạt Hình 3D VN",
+    "genres": [
+      "3D Anime Tổng Hợp",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-95145558_6960094",
+        "seriesId": "series-long-95145558_6960094",
+        "partNumber": 1,
+        "title": "Hoạ Giang Hồ Chi Bất Lương Nhân (Phần 1) - Tập 49 - 52 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Không Sợ Vợ (Full Trọn Bộ 1:02:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=951455586960094",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D951455586960094&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:02:12",
+        "thumbnail": "/api/thumbnail/951455586960094",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-11470272_61528600",
     "slug": "full-phan-2-cam-dia-huyen-bi-dao-than-xuat-son-tron-bo-vay-ngu-ren-lua-8600",
     "title": "FULL PHẦN 2: Cấm địa huyền bí: Đao Thần xuất sơn Trọn bộ: Váy ngủ ren lụa mềm mịn + Kèm phụ kiện | Azaria (Full Trọn Bộ 1:07:50)",
