@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11880914_03668813",
+    "slug": "ten-phim-trung-sinh-nam-91-kiep-nay-toi-chi-muon-kiem-tien-giang-minh--8813",
+    "title": "Tên Phim: Trùng Sinh Năm 91, Kiếp Này Tôi Chỉ Muốn Kiếm Tiền Giang Minh × Thập niên 90 – Sống lại một đời (Full Trọn Bộ 1:30:02)",
+    "description": "Giang Minh, một người đàn ông trẻ tuổi, đã sống qua một cuộc đời đầy khó khăn và thất bại. Anh ta đã mất đi người yêu của mình và trở thành một người đàn ông lạnh lùng, chỉ quan tâm đến việc kiếm tiền. Tuy nhiên, một ngày nọ, Giang Minh đã gặp một số phận kỳ lạ và được tái sinh vào một thế giới khác. Anh ta đã trở thành một người đàn ông trẻ tuổi, sống trong thời kỳ vàng son của thập niên 90. Khi trở về quá khứ, Giang Minh đã quyết định sống lại cuộc đời của mình và khám phá những điều thú vị trong quá khứ. Anh ta đã bắt đầu cuộc hành trình của mình, gặp gỡ những người bạn mới và yêu đương lại. Với một tâm hồn mới, Giang Minh đã bắt đầu cuộc sống của mình một cách hạnh phúc và đầy màu sắc. Người xem sẽ được trải nghiệm một hành trình thú vị cùng với Giang Minh, khám phá những điều mới mẻ và hạnh phúc trong thời kỳ vàng son của thập niên 90.",
+    "thumbnail": "/api/thumbnail/1188091403668813",
+    "coverImage": "/api/thumbnail/1188091403668813",
+    "channelName": "Lạc Vào Cổ Đại Mang Bếp Về Cổ Đại Thuyết Minh #259.4",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-11880914_03668813",
+        "seriesId": "series-long-11880914_03668813",
+        "partNumber": 1,
+        "title": "Tên Phim: Trùng Sinh Năm 91, Kiếp Này Tôi Chỉ Muốn Kiếm Tiền Giang Minh × Thập niên 90 – Sống lại một đời (Full Trọn Bộ 1:30:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1188091403668813",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1188091403668813&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:30:02",
+        "thumbnail": "/api/thumbnail/1188091403668813",
+        "viewsCount": 35367,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-12096684_88411639",
     "slug": "tat-ca-nhung-gi-co-ay-muon-la-chong-cu-noi-chuc-mung-sinh-nhat-p1-nguo-1639",
     "title": "Tất cả những gì cô ấy muốn là chồng cũ nói _Chúc mừng sinh nhật P1 @người theo dõi | Thiều Gia Phim (Full Trọn Bộ 5:26:24)",
