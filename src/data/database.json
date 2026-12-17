@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-91111795_0008191",
+    "slug": "full-tron-bo-thieu-chu-that-lac-tong-tai-riview-full-tron-bo-1-52-32-8191",
+    "title": "FULL trọn bộ- THIẾU CHỦ THẤT LẠC | Tổng Tài riview (Full Trọn Bộ 1:52:32)",
+    "description": "Trong thế giới huyền bí, nơi mà người dân sống chung với các chủng tộc khác nhau, Thiếu chủ Thất Lạc là một nhân vật đặc biệt. Anh là một chiến binh tài giỏi và có sức mạnh phi thường, nhưng lại bị mắc kẹt trong một vòng xoay không thể thoát khỏi. Thiếu chủ Thất Lạc bị bắt cóc bởi một tổ chức bí mật và phải đối mặt với những thử thách khó khăn để tìm lại tự do. Cuộc phiêu lưu của Thiếu chủ Thất Lạc đã trở thành một câu chuyện kinh điển trong thế giới huyền bí. Bộ phim này mang lại cho người xem một trải nghiệm đầy đủ và hấp dẫn, với những cảnh chiến đấu mãn nhãn và những tình tiết bất ngờ. Với thời lượng 1 giờ 52 phút, người xem sẽ được theo dõi cuộc phiêu lưu đầy kịch tính của Thiếu chủ Thất Lạc và khám phá thế giới huyền bí đầy bí ẩn.",
+    "thumbnail": "/api/thumbnail/911117950008191",
+    "coverImage": "/api/thumbnail/911117950008191",
+    "channelName": "Lạc Huyền Riview",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-91111795_0008191",
+        "seriesId": "series-long-91111795_0008191",
+        "partNumber": 1,
+        "title": "FULL trọn bộ- THIẾU CHỦ THẤT LẠC | Tổng Tài riview (Full Trọn Bộ 1:52:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=911117950008191",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D911117950008191&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:52:32",
+        "thumbnail": "/api/thumbnail/911117950008191",
+        "viewsCount": 35760,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-10525664_31194221",
     "slug": "bi-vo-lua-tang-ca-vao-khach-san-voi-sep-chong-nhan-he-thong-1000-ty-ly-4221",
     "title": "Bị Vợ Lừa Tăng Ca Vào Khách Sạn Với Sếp, Chồng Nhận Hệ Thống 1000 Tỷ Ly Hon Khiến Cô Hối Hận | Movie Xàm (Full Trọn Bộ 2:42:14)",
