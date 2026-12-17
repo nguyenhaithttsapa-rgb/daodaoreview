@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19506376_75632324",
+    "slug": "combo-super-yeti-leo-huyen-thoai-1-de-danh-nhat-full-tron-bo-38-04-2324",
+    "title": "COMBO SUPER YETI LEO HUYỀN THOẠI 1 DỄ ĐÁNH NHẤT! (Full Trọn Bộ 38:04)",
+    "description": "Trong bộ phim COMBO SUPER YETI LEO HUYỀN THOẠI 1 DỄ ĐÁNH NHẤT!, chúng ta được theo dõi cuộc phiêu lưu của Akari Gaming, một nhóm chơi game chuyên nghiệp trong game Clash of Clans. Sau nhiều tháng vất vả ở Huyền Thoại 2, cuối cùng họ cũng tìm được một combo ổn định để sẵn sàng cho cuộc cạnh tranh trên Huyền Thoại 1. Combo này hứa hẹn sẽ mang lại kết quả bất ngờ và tạo ra những khoảnh khắc đáng nhớ. Bộ phim mang lại cho người xem một trải nghiệm đầy hấp dẫn và kịch tính. Nhịp độ cao trào của phim tạo ra sự tò mò và mong muốn xem tiếp. Người xem sẽ được theo dõi những chiến lược và kỹ năng chơi game của Akari Gaming, đồng thời cảm nhận được sự hứng thú và hy vọng chiến thắng. Với thời lượng 38 phút, bộ phim này là một lựa chọn tuyệt vời cho những người yêu thích game và muốn theo dõi những câu chuyện thú vị.",
+    "thumbnail": "/api/thumbnail/1950637675632324",
+    "coverImage": "/api/thumbnail/1950637675632324",
+    "channelName": "Akari Gaming",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-19506376_75632324",
+        "seriesId": "series-long-19506376_75632324",
+        "partNumber": 1,
+        "title": "COMBO SUPER YETI LEO HUYỀN THOẠI 1 DỄ ĐÁNH NHẤT! (Full Trọn Bộ 38:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1950637675632324",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1950637675632324&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "38:04",
+        "thumbnail": "/api/thumbnail/1950637675632324",
+        "viewsCount": 20000,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-14512897_60328083",
     "slug": "mat-the-lam-giau-tu-xuong-dan-chui-tap-3-to-mac-lac-toi-tang-day-thuon-8083",
     "title": "Mạt Thế: Làm Giàu Từ Xưởng Đạn Chui – Tập 3 Tô Mặc lạc tới tầng đáy \"Thương Khư Phương Chu\", siêu cấu trúc (Full Trọn Bộ 58:16)",
