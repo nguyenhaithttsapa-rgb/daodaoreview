@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-94332674_1938011",
+    "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-8011",
+    "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+    "description": "Trong Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan, chúng ta được đưa đến thế giới huyền bí nơi các linh hồn tồn tại. Nhân vật chính của câu chuyện này là một cô gái trẻ có một nguồn tài năng đặc biệt, cô có khả năng chế tạo ra những loại thuốc kỳ diệu từ những vật phẩm bị bỏ quên. Cô gặp được Thần Thụ, một người có khả năng luyện chế thuốc phép và cùng nhau họ tạo ra những loại thuốc bảo vệ và trị bệnh cho mọi người. Câu chuyện trở nên thú vị khi Thần Thụ và cô gái trẻ phải đối mặt với những kẻ thù muốn chiếm lấy bí quyết chế tạo thuốc phép của họ. Cảm xúc của người xem được tạo ra bởi những cuộc chiến đấu mãn nhãn và những tình tiết bất ngờ. Khi xem bản dài trọn bộ của Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan, bạn sẽ được trải nghiệm một thế giới huyền bí đầy màu sắc và cảm xúc.",
+    "thumbnail": "/api/thumbnail/943326741938011",
+    "coverImage": "/api/thumbnail/943326741938011",
+    "channelName": "Mộ Dung Tuyết. hồng",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-94332674_1938011",
+        "seriesId": "series-long-94332674_1938011",
+        "partNumber": 1,
+        "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=943326741938011",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D943326741938011&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:20:36",
+        "thumbnail": "/api/thumbnail/943326741938011",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-13702403_21879304",
     "slug": "lao-to-tai-xuat-ca-toc-thanh-de-full-tron-bo-9-28-50-9304",
     "title": "LÃO TỔ TÁI XUẤT – CẢ TỘC THÀNH ĐẾ! (Full Trọn Bộ 9:28:50)",
@@ -42650,7 +42687,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -48599,7 +48636,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -86226,7 +86263,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -118057,7 +118094,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
