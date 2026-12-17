@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-26126214_29231824",
+    "slug": "18-nam-sau-gap-lai-tinh-cu-lam-lao-cong-tong-tai-sung-so-khi-cau-be-go-1824",
+    "title": "18 NĂM SAU GẶP LẠI TÌNH CŨ LÀM LAO CÔNG TỔNG TÀI SỮNG SỜ KHI CẬU BÉ GỌI BỐ FULL TRỌN BỘ ️ | Phim hay nhất mỗi ngày (Full Trọn Bộ 1:56:00)",
+    "description": "Bộ phim kể về cuộc sống của một người phụ nữ đã trải qua 18 năm sau khi chia tay người yêu cũ. Cô đã xây dựng một cuộc sống ổn định và thành công, trở thành một lao công tổng tài sung sướng. Tuy nhiên, cuộc sống của cô đã bị đảo lộn khi cô gặp lại người yêu cũ và con gái của họ đã lớn lên và gọi bố. Cô phải đối mặt với những cảm xúc sâu sắc và quyết định phải làm gì với tình yêu cũ đã mất. Bộ phim mang lại cho người xem một trải nghiệm cảm xúc sâu sắc và khó quên. Với thời lượng 1 giờ 56 phút, người xem sẽ được theo dõi cuộc sống của nhân vật chính và cảm nhận được những cảm xúc mà cô phải trải qua. Bộ phim sẽ giúp người xem suy ngẫm về tình yêu, sự mất mát và quyết định phải làm gì với những cảm xúc đã qua.",
+    "thumbnail": "/api/thumbnail/2612621429231824",
+    "coverImage": "/api/thumbnail/2612621429231824",
+    "channelName": "Reel by Tiểu Tiểu Studio",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-26126214_29231824",
+        "seriesId": "series-long-26126214_29231824",
+        "partNumber": 1,
+        "title": "18 NĂM SAU GẶP LẠI TÌNH CŨ LÀM LAO CÔNG TỔNG TÀI SỮNG SỜ KHI CẬU BÉ GỌI BỐ FULL TRỌN BỘ ️ | Phim hay nhất mỗi ngày (Full Trọn Bộ 1:56:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2612621429231824",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2612621429231824&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:56:00",
+        "thumbnail": "/api/thumbnail/2612621429231824",
+        "viewsCount": 52408,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-16961686_58619214",
     "slug": "dang-cap-cua-mot-cong-trinh-noi-that-bat-dau-tu-chat-luong-vat-lieu-co-9214",
     "title": "Đẳng cấp của một công trình nội thất bắt đầu từ chất lượng vật liệu cốt lõi. (Full Trọn Bộ 1:55:17)",
