@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-91459276_5049322",
+    "slug": "ten-phim-hong-hoang-vi-thien-de-nay-qua-can-trong-phan-2-tap-149-den-3-9322",
+    "title": "Tên Phim: Hồng Hoang, Vị Thiên Đế Này Quá Cẩn Trọng (Phần 2 - Tập 149 đến 379) Phù Quang × Hai vị Thái Âm (Full Trọn Bộ 2:44:44)",
+    "description": "Hồng Hoang, một người phụ nữ bình thường, đã được gửi qua thời gian và không gian đến thế giới của hai vị thái âm. Cô chỉ muốn sống một cuộc sống yên bình, nhưng lại bị cuốn vào một thế giới đầy biến động và bất ngờ. Cô phải đối mặt với hai vị thái âm, những người có sức mạnh và quyền lực vô cùng lớn. Đoạn truyện trở nên thú vị và hấp dẫn khi Hồng Hoang phải đối mặt với nhiều thử thách và khó khăn. Cô phải học cách thích nghi với môi trường mới và tìm cách để sống sót. Nhịp độ cao trào của phim khiến người xem cảm thấy hồi hộp và tò mò. Mỗi tập đều mang lại một trải nghiệm mới và thú vị, khiến người xem không thể rời mắt.",
+    "thumbnail": "/api/thumbnail/914592765049322",
+    "coverImage": "/api/thumbnail/914592765049322",
+    "channelName": "Xuyên Không Khuấy Đảo Triều Đình Xem Cười Xỉu #259",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-91459276_5049322",
+        "seriesId": "series-long-91459276_5049322",
+        "partNumber": 1,
+        "title": "Tên Phim: Hồng Hoang, Vị Thiên Đế Này Quá Cẩn Trọng (Phần 2 - Tập 149 đến 379) Phù Quang × Hai vị Thái Âm (Full Trọn Bộ 2:44:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=914592765049322",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D914592765049322&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:44:44",
+        "thumbnail": "/api/thumbnail/914592765049322",
+        "viewsCount": 23279,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-21942955_67843540",
     "slug": "tron-bo-hoang-hau-bo-xuong-ech-man-phim-al-full-tron-bo-30-58-3540",
     "title": "Trọn Bộ: Hoàng Hậu Bộ Xương | Ếch Mần Phim Al (Full Trọn Bộ 30:58)",
@@ -57130,7 +57167,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-18130366_20036407",
