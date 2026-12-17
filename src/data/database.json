@@ -1,9 +1,46 @@
 [
   {
+    "id": "series-long-16961686_58619214",
+    "slug": "dang-cap-cua-mot-cong-trinh-noi-that-bat-dau-tu-chat-luong-vat-lieu-co-9214",
+    "title": "Đẳng cấp của một công trình nội thất bắt đầu từ chất lượng vật liệu cốt lõi. (Full Trọn Bộ 1:55:17)",
+    "description": "Bộ phim \"Đẳng cấp của một công trình nội thất bắt đầu từ chất lượng vật liệu cốt lõi\" là một tác phẩm thể loại Đoản Kịch & Phim Ngắn Triệu View, được trình chiếu trên kênh BNI Bidi Chapter. Phim xoay quanh một công trình nội thất đang được xây dựng, nơi mà chất lượng vật liệu cốt lõi đóng vai trò quyết định đến vẻ đẹp và sự bền vững của công trình. Nhân vật chính là người quản lý dự án, phải đối mặt với những thách thức và khó khăn trong việc đảm bảo chất lượng vật liệu. Trong quá trình xây dựng, nhân vật chính phải đối mặt với những xung đột và thử thách, từ việc lựa chọn vật liệu chất lượng đến việc đảm bảo tiến độ dự án. Quá trình xây dựng trở nên căng thẳng và đầy thách thức, nhưng cuối cùng, công trình nội thất được hoàn thành và trở thành một biểu tượng của sự sang trọng và đẳng cấp. Phim mang đến cho người xem một trải nghiệm thú vị và đầy cảm hứng, với những cảnh quay đẹp và diễn xuất ấn tượng.",
+    "thumbnail": "/api/thumbnail/1696168658619214",
+    "coverImage": "/api/thumbnail/1696168658619214",
+    "channelName": "BNI Bidi Chapter, BNI BTN Region, Vietnam",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-16961686_58619214",
+        "seriesId": "series-long-16961686_58619214",
+        "partNumber": 1,
+        "title": "Đẳng cấp của một công trình nội thất bắt đầu từ chất lượng vật liệu cốt lõi. (Full Trọn Bộ 1:55:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1696168658619214",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1696168658619214&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:55:17",
+        "thumbnail": "/api/thumbnail/1696168658619214",
+        "viewsCount": 40350,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-2am-1167037076221456",
     "slug": "phan-1-anh-ay-co-chut-qua-ngong-cuong-review-tom-tat-phim-ngan-full-thuyet-minh-1456",
     "title": "Phần 1: Anh Ấy Có Chút Quá Ngông Cuồng! - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
-    "description": "Trong Phần 1: Anh Ấy Có Chút Quá Ngông Cuồng!, chúng ta được gặp Tống Sương Tự, một người trẻ có tình yêu thầm kín đáo dành cho người anh nuôi Thẩm Duật. Cảm giác thất vọng và buồn bã bắt đầu nổi lên khi Tống Sương Tự nhận ra Thẩm Duật đã quyết định đính hôn với người khác. Sự bất ngờ này khiến Tống Sương Tự phải đối mặt với nỗi đau và sự tuyệt vọng.\n\nKhi xem Phần 1 này, bạn sẽ được trải nghiệm một câu chuyện đầy cảm xúc và sâu sắc. Cảm xúc buồn bã và thất vọng sẽ được thể hiện một cách chân thực và sống động. Nếu bạn muốn biết thêm về việc Thẩm Duật sẽ lựa chọn ai, hãy xem bản dài trọn bộ trên kênh Đại Đạo Review.",
+    "description": "Trong Phần 1: Anh Ấy Có Chút Quá Ngông Cuồng!, chúng ta được gặp Tống Sương Tự, một người trẻ có tình yêu thầm kín đáo dành cho người anh nuôi Thẩm Duật. Cảm giác thất vọng và buồn bã bắt đầu nổi lên khi Tống Sương Tự nhận ra Thẩm Duật đã quyết định đính hôn với người khác. Sự bất ngờ này khiến Tống Sương Tự phải đối mặt với nỗi đau và sự tuyệt vọng. Khi xem Phần 1 này, bạn sẽ được trải nghiệm một câu chuyện đầy cảm xúc và sâu sắc. Cảm xúc buồn bã và thất vọng sẽ được thể hiện một cách chân thực và sống động. Nếu bạn muốn biết thêm về việc Thẩm Duật sẽ lựa chọn ai, hãy xem bản dài trọn bộ trên kênh Đại Đạo Review.",
     "thumbnail": "/api/thumbnail/1167037076221456",
     "channelName": "Đại Đạo Review",
     "categories": [
@@ -16,7 +53,7 @@
     "updatedAt": "2026-12-17",
     "episodes": [
       {
-        "id": "ep-2am-1167037076221456",
+        "id": "ep-long-series-2am-11670370_76221456",
         "seriesId": "series-2am-1167037076221456",
         "partNumber": 1,
         "title": "Phần 1: Anh Ấy Có Chút Quá Ngông Cuồng! - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
