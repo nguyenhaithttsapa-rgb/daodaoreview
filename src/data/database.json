@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23209164_75373664",
+    "slug": "phan-6-xuyen-thanh-tap-dich-dau-bep-ta-tro-thanh-de-nhat-vo-phu-full-t-3664",
+    "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. (Full Trọn Bộ 2:04:43)",
+    "description": "Trong Phần 6 của Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu, chúng ta được chứng kiến cuộc đời của một người phụ nữ có cuộc sống đầy biến động. Cô đã trải qua nhiều sự thay đổi lớn khi trở thành một đầu bếp tài năng. Áo thun nữ thắt eo ôm body BYJANE trở thành biểu tượng của cô, thể hiện sự tự tin và cá tính riêng biệt. Cuộc đời của cô đã bị đảo lộn khi cô bị chuyển đến một thành phố mới, nơi cô phải đối mặt với những khó khăn và thử thách mới. Khi xem bản dài trọn bộ, người xem sẽ được trải nghiệm một hành trình đầy thú vị và hài hước. Câu chuyện sẽ đưa chúng ta vào một thế giới đầy màu sắc và sự kiện bất ngờ. Mỗi bước ngoặt của cuộc đời cô sẽ mang lại cho người xem những cảm xúc khác nhau, từ sự bất ngờ đến sự hài hước. Với thời lượng 2 giờ 4 phút, người xem sẽ được tận hưởng một trải nghiệm xem phim đầy thú vị và đáng nhớ.",
+    "thumbnail": "/api/thumbnail/2320916475373664",
+    "coverImage": "/api/thumbnail/2320916475373664",
+    "channelName": "Phản Xuyên Vô Địch Full Tập #138.3",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-23209164_75373664",
+        "seriesId": "series-long-23209164_75373664",
+        "partNumber": 1,
+        "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. (Full Trọn Bộ 2:04:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2320916475373664",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2320916475373664&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:04:43",
+        "thumbnail": "/api/thumbnail/2320916475373664",
+        "viewsCount": 53958,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-32839899_45130604",
     "slug": "mua-1-mua-3-giac-tinh-thap-dien-diem-la-ta-chinh-la-hong-tan-quy-tien--0604",
     "title": "Mùa 1 - Mùa 3 | Giác Tỉnh Thập Điện Diêm La, Ta Chính Là Hồng Tán Quỷ Tiên Dị năng giả Giang Diêm thức tỉnh (Full Trọn Bộ 11:01:27)",
@@ -10267,7 +10304,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-13341941_48857005",
@@ -10970,7 +11007,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-17163820_99967126",
@@ -39435,7 +39472,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -65133,7 +65170,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -65612,7 +65649,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -158033,7 +158070,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
