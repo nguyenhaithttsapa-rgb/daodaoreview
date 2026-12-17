@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29427683_03355668_0",
+    "slug": "review-full-tron-bo-vietsub-moi-nhat-hay-nhat-2026-noi-co-nhung-chuyen-6680",
+    "title": "reVIEW fulL TRỌN BỘ VIETSUB MỚI NHẤT hay nhất 2026 | Nơi Có Những Chuyện Tình (Full Trọn Bộ 1:43:05)",
+    "description": "Bộ phim \"reVIEW fulL TRỌN BỘ VIETSUB MỚI NHẤT hay nhất 2026\" là một tác phẩm điện ảnh thuộc thể loại đô thị, mang đến cho người xem một trải nghiệm đầy đủ và mới mẻ. Cốt truyện xoay quanh cuộc sống của một người đàn ông, người đã phải đối mặt với một số biến cố khó khăn trong cuộc sống hàng ngày. Anh ta bị buộc phải sống trong một thành phố đông đúc, nơi mà mọi thứ dường như trở nên hỗn loạn và không thể kiểm soát. Nhịp độ cao trào của bộ phim là một điểm nhấn đáng chú ý, khi mà người xem sẽ được trải nghiệm một sự chuyển biến nhanh chóng và đầy cảm xúc. Cảm xúc của người xem sẽ được tác động mạnh mẽ, khi mà họ phải đối mặt với những biến cố khó khăn và thử thách của nhân vật chính.",
+    "thumbnail": "/api/thumbnail/29427683033556680",
+    "coverImage": "/api/thumbnail/29427683033556680",
+    "channelName": "Có Tâm Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-29427683_03355668_0",
+        "seriesId": "series-long-29427683_03355668_0",
+        "partNumber": 1,
+        "title": "reVIEW fulL TRỌN BỘ VIETSUB MỚI NHẤT hay nhất 2026 | Nơi Có Những Chuyện Tình (Full Trọn Bộ 1:43:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29427683033556680",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29427683033556680&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:43:05",
+        "thumbnail": "/api/thumbnail/29427683033556680",
+        "viewsCount": 50185,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-10826343_84685016",
     "slug": "audio-nguoi-bo-nhat-toi-tu-dong-song-full-tron-bo-meomeo-audio-full-tr-5016",
     "title": "Audio | Người Bố Nhặt Tôi Từ Dòng Sông | Full Trọn Bộ | MeoMeo Audio (Full Trọn Bộ 48:52)",
