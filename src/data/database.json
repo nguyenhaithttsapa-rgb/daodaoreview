@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18103010_53407674",
+    "slug": "phan-15-co-be-4-tuoi-la-bua-may-man-duoc-hoang-tu-nhan-nuoi-va-cung-ch-7674",
+    "title": "Phần 15: Cô Bé 4 Tuổi Là Bùa May Mắn, Được Hoàng Tử Nhận Nuôi Và Cưng Chiều Hết Mực! (Full Trọn Bộ 2:17:42)",
+    "description": "Trong Phần 15 của bộ phim, chúng ta được gặp lại Sao May Mắn, một cô bé đầy may mắn và yêu thương. Vào ngày sinh nhật thứ tư của cô, cô bất ngờ được Hoàng tử Bình Dương nhận nuôi và cưng chiều hết mực. Tuy nhiên, sự lạnh lùng của Hoàng tử Bình Dương khiến Sao May Mắn phải nỗ lực để làm cho anh ấy cười và yêu thương. Cô bé nhỏ tuổi này phải đối mặt với thử thách lớn khi phải làm cho một vị hoàng tử lạnh lùng trở nên ấm áp và yêu thương. Phần 15 của bộ phim mang đến một nhịp độ cao trào đầy hấp dẫn, với những khoảnh khắc hài hước và cảm động. Qua hành trình của Sao May Mắn, chúng ta được chứng kiến sự phát triển của tình cảm giữa cô bé và Hoàng tử Bình Dương, và được trải nghiệm một cuộc phiêu lưu đầy cảm xúc. Với thời lượng 2 giờ 17 phút, Phần 15 là một phần không thể bỏ qua của bộ phim, mang đến cho người xem những khoảnh khắc đáng nhớ và cảm xúc sâu sắc.",
+    "thumbnail": "/api/thumbnail/1810301053407674",
+    "coverImage": "/api/thumbnail/1810301053407674",
+    "channelName": "Donghua 3D Phàm Nhân Cực Phẩm 3D #205.4",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-18103010_53407674",
+        "seriesId": "series-long-18103010_53407674",
+        "partNumber": 1,
+        "title": "Phần 15: Cô Bé 4 Tuổi Là Bùa May Mắn, Được Hoàng Tử Nhận Nuôi Và Cưng Chiều Hết Mực! (Full Trọn Bộ 2:17:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1810301053407674",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1810301053407674&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:42",
+        "thumbnail": "/api/thumbnail/1810301053407674",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-20573339_5221063",
     "slug": "tap-46-vu-dong-can-khon-audio-chuong-451-460-truyen-tien-hiep-thuyet-m-1063",
     "title": "[Tập 46] Vũ Động Càn Khôn Audio | Chương 451 - 460 |Truyện Tiên Hiệp |Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để (Full Trọn Bộ 1:40:31)",
@@ -7152,7 +7189,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-17627534_18603710",
