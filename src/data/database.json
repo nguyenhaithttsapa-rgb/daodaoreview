@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10826343_84685016",
+    "slug": "audio-nguoi-bo-nhat-toi-tu-dong-song-full-tron-bo-meomeo-audio-full-tr-5016",
+    "title": "Audio | Người Bố Nhặt Tôi Từ Dòng Sông | Full Trọn Bộ | MeoMeo Audio (Full Trọn Bộ 48:52)",
+    "description": "Trong bối cảnh một dòng sông đang chảy dữ dội, một bé gái bị dòng nước cuốn trôi và gần như bị mất tích. May mắn, một người đàn ông có thể nhặt được cô bé và đưa về an toàn. Tuy nhiên, cuộc sống của bé gái không phải lúc nào cũng dễ dàng, và người đàn ông này cũng không phải là người duy nhất biết đến câu chuyện của cô bé. Một cuộc tìm kiếm bí ẩn đã bắt đầu, và người đàn ông này có thể trở thành người bố mà bé gái đang tìm kiếm. Cuộc tìm kiếm bí ẩn này sẽ dẫn đến nhiều sự bất ngờ và biến động, và người xem sẽ được trải nghiệm một câu chuyện đầy kịch tính và cảm xúc. Với nhịp độ cao trào và sự phát triển của các nhân vật, người xem sẽ không thể rời mắt khỏi màn hình. Tất cả sẽ được khám phá trong bản dài trọn bộ 48 phút này, mang đến cho người xem một trải nghiệm đầy thú vị và đáng nhớ.",
+    "thumbnail": "/api/thumbnail/1082634384685016",
+    "coverImage": "/api/thumbnail/1082634384685016",
+    "channelName": "MeoMeo Audio",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-10826343_84685016",
+        "seriesId": "series-long-10826343_84685016",
+        "partNumber": 1,
+        "title": "Audio | Người Bố Nhặt Tôi Từ Dòng Sông | Full Trọn Bộ | MeoMeo Audio (Full Trọn Bộ 48:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1082634384685016",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1082634384685016&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "48:52",
+        "thumbnail": "/api/thumbnail/1082634384685016",
+        "viewsCount": 22000,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-36179790_05017461",
     "slug": "full-tron-bo-vietsub-moi-nhat-2026-trai-nghiem-danh-gia-full-tron-bo-1-7461",
     "title": "FULL TRỌN BỘ VIETSUB MỚI NHẤT 2026 | Trải Nghiệm & Đánh Giá (Full Trọn Bộ 1:16:31)",
