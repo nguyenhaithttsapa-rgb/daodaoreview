@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-46928792_87699765",
+    "slug": "mot-tram-van-lay-lai-bo-do-nay-full-tron-bo-1-57-27-9765",
+    "title": "\"Một trăm vạn, lấy lại bộ đồ này. (Full Trọn Bộ 1:57:27)",
+    "description": "Trong bộ phim \"Một trăm vạn, lấy lại bộ đồ này\", chúng ta được gặp lại Lục Cảnh Đào sau 12 năm. Anh ta trở lại họp lớp với bộ đồ shipper quen thuộc, nhưng không may mắn lắm. Cậu ấm Triệu đã dí điện thoại chuyển tiền vào mặt Lục Cảnh Đào, đồng thời chỉ vào logo Châu Hạ, nơi mà anh ta từng gắn bó. Điều này đã tạo ra một xung đột mới, khi Lục Cảnh Đào phải đối mặt với những người bạn cũ và cố gắng lấy lại bộ đồ của mình. Nhịp độ cao trào của bộ phim mang lại cho người xem một trải nghiệm hấp dẫn và thú vị. Với thời lượng 1 giờ 57 phút, bạn sẽ được theo dõi hành trình của Lục Cảnh Đào và khám phá những bí mật ẩn sau logo Châu Hạ. Bộ phim này chắc chắn sẽ mang lại cho bạn những cảm xúc mãnh liệt và khó quên.",
+    "thumbnail": "/api/thumbnail/4692879287699765",
+    "coverImage": "/api/thumbnail/4692879287699765",
+    "channelName": "Vạn Cảnh Ký",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-46928792_87699765",
+        "seriesId": "series-long-46928792_87699765",
+        "partNumber": 1,
+        "title": "\"Một trăm vạn, lấy lại bộ đồ này. (Full Trọn Bộ 1:57:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4692879287699765",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4692879287699765&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:57:27",
+        "thumbnail": "/api/thumbnail/4692879287699765",
+        "viewsCount": 33831,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-11880914_03668813",
     "slug": "ten-phim-trung-sinh-nam-91-kiep-nay-toi-chi-muon-kiem-tien-giang-minh--8813",
     "title": "Tên Phim: Trùng Sinh Năm 91, Kiếp Này Tôi Chỉ Muốn Kiếm Tiền Giang Minh × Thập niên 90 – Sống lại một đời (Full Trọn Bộ 1:30:02)",
