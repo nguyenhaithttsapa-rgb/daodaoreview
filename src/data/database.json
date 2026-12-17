@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22497783_12561106",
+    "slug": "sua-rua-mat-svr-srm-svr-danh-cho-da-dau-mun-va-da-nhay-cam-hang-phap-c-1106",
+    "title": "Sữa Rửa Mặt SVR - Srm Svr Dành Cho Da Dầu Mụn Và Da Nhạy Cảm Hàng Pháp Chuẩn Chính Hãng Mùa 6: Xuyên Về Thập (Full Trọn Bộ 2:47:05)",
+    "description": "\"Mùa 6: Xuyên Về Thập\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 47 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tủn Mũm Mĩm Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2249778312561106",
+    "coverImage": "/api/thumbnail/2249778312561106",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-22497783_12561106",
+        "seriesId": "series-long-22497783_12561106",
+        "partNumber": 1,
+        "title": "Sữa Rửa Mặt SVR - Srm Svr Dành Cho Da Dầu Mụn Và Da Nhạy Cảm Hàng Pháp Chuẩn Chính Hãng Mùa 6: Xuyên Về Thập (Full Trọn Bộ 2:47:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2249778312561106",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2249778312561106&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:47:05",
+        "thumbnail": "/api/thumbnail/2249778312561106",
+        "viewsCount": 46007,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-46928792_87699765",
     "slug": "mot-tram-van-lay-lai-bo-do-nay-full-tron-bo-1-57-27-9765",
     "title": "\"Một trăm vạn, lấy lại bộ đồ này. (Full Trọn Bộ 1:57:27)",
