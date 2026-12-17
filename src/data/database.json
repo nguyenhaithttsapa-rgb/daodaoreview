@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15733640_54090920",
+    "slug": "mua-8-luu-day-bien-ai-toi-the-khai-hoang-nuoi-duong-chien-than-tom-tat-0920",
+    "title": "Mùa 8 | Lưu Đày Biên Ải: Tội Thê Khai Hoang Nuôi Dưỡng Chiến Thần Tóm tắt nội dung: câu chuyện xoay quanh (Full Trọn Bộ 51:05)",
+    "description": "Cô gái hiện đại bất ngờ xuyên không về thời đại sơ khai, nơi những thách thức và nguy hiểm đang chờ đợi ở mọi nơi. Cô phải học cách sinh tồn và tự vệ trong một thế giới đầy thú dữ và hung bạo. Hành trình của cô gái này sẽ đưa cô đến với những trải nghiệm khó quên và giúp cô phát triển những kỹ năng mới để đối mặt với thử thách. Hành trình đầy thử thách của cô gái này sẽ mang đến cho người xem những khoảnh khắc đầy cảm xúc và hồi hộp. Từ việc phải tìm kiếm thức ăn và nước uống đến việc phải đối mặt với những kẻ thù hung hãn, cô gái này sẽ phải sử dụng tất cả khả năng của mình để tồn tại. Trải nghiệm xem bản dài trọn bộ sẽ giúp người xem cảm nhận được sự kiên nhẫn và mạnh mẽ của cô gái này.",
+    "thumbnail": "/api/thumbnail/1573364054090920",
+    "coverImage": "/api/thumbnail/1573364054090920",
+    "channelName": "Chiến Thần Giả Nghèo Full Mùa #157.4",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-15733640_54090920",
+        "seriesId": "series-long-15733640_54090920",
+        "partNumber": 1,
+        "title": "Mùa 8 | Lưu Đày Biên Ải: Tội Thê Khai Hoang Nuôi Dưỡng Chiến Thần Tóm tắt nội dung: câu chuyện xoay quanh (Full Trọn Bộ 51:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1573364054090920",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573364054090920&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "51:05",
+        "thumbnail": "/api/thumbnail/1573364054090920",
+        "viewsCount": 49443,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-33018418_26693136",
     "slug": "mua-10-chuc-cuu-am-dai-chien-kinh-thien-pha-vo-thien-menh-full-tron-bo-3136",
     "title": "MÙA 10 - CHÚC CỬU ÂM | ĐẠI CHIẾN KINH THIÊN, PHÁ VỠ THIÊN MỆNH! (Full Trọn Bộ 3:33:03)",
@@ -39022,7 +39059,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-44634674_67242199",
@@ -132499,7 +132536,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-44634674_67242199",
@@ -211521,7 +211558,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-44634674_67242199",
