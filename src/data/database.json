@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10409908_15752822",
+    "slug": "phan-4-12-6-gio-cao-vo-thuc-tinh-thien-phu-van-co-vo-song-ss8-chien-tr-2822",
+    "title": "[PHẦN 4 - 12.6 GIỜ] CAO VÕ THỨC TỈNH THIÊN PHÚ VẠN CỔ VÔ SONG (SS8): CHIẾN TRƯỜNG MỚI! (Full Trọn Bộ 12:39:00)",
+    "description": "Trong thế giới huyền bí của Thiên Phú Vạn Cổ Vô Song, các vị cao thủ đều có những bí mật và mưu đồ riêng. Cao Võ Thức, một nhân vật mạnh mẽ và tinh tế, đã phải đối mặt với một biến cố bất ngờ khi phát hiện ra rằng một trong những người bạn thân thiết của mình đang âm mưu lật đổ ông ta. Xung đột cốt truyện chính bắt đầu khi Cao Võ Thức nhận ra rằng mình đang bị mắc kẹt trong một cuộc chiến tranh không chỉ chống lại kẻ thù truyền thống, mà còn phải đối mặt với những rắc rối từ bên trong. Chiến trường mới đang chờ đợi Cao Võ Thức, và ông ta sẽ phải sử dụng tất cả kỹ năng và kinh nghiệm của mình để vượt qua thử thách này. Với nhịp độ cao trào và cảm xúc mãnh liệt, bộ phim này sẽ mang lại cho người xem một trải nghiệm đầy đủ và thú vị.",
+    "thumbnail": "/api/thumbnail/1040990815752822",
+    "coverImage": "/api/thumbnail/1040990815752822",
+    "channelName": "Đạo Hữu Xin Dừng Bước",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-10409908_15752822",
+        "seriesId": "series-long-10409908_15752822",
+        "partNumber": 1,
+        "title": "[PHẦN 4 - 12.6 GIỜ] CAO VÕ THỨC TỈNH THIÊN PHÚ VẠN CỔ VÔ SONG (SS8): CHIẾN TRƯỜNG MỚI! (Full Trọn Bộ 12:39:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1040990815752822",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1040990815752822&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "12:39:00",
+        "thumbnail": "/api/thumbnail/1040990815752822",
+        "viewsCount": 49731,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-29427683_03355668_0",
     "slug": "review-full-tron-bo-vietsub-moi-nhat-hay-nhat-2026-noi-co-nhung-chuyen-6680",
     "title": "reVIEW fulL TRỌN BỘ VIETSUB MỚI NHẤT hay nhất 2026 | Nơi Có Những Chuyện Tình (Full Trọn Bộ 1:43:05)",
