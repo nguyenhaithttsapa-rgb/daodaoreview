@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14011590_82106170",
+    "slug": "phan-11-bi-day-ra-bien-ai-vo-toi-than-khai-hoang-nuoi-duong-chien-than-6170",
+    "title": "Phần 11 | Bị Đày Ra Biên Ải, Vợ Tội Thần Khai Hoang Nuôi Dưỡng Chiến Thần (Full 119 Tập) Đại Tĩnh hạn hán (Full Trọn Bộ 1:10:42)",
+    "description": "Trong Phần 11 của bộ phim này, bối cảnh đang ở trong thời kỳ hạn hán liên tiếp hai năm, khiến nạn đói bùng phát khắp nơi trên đất Liêu Đông. Chiến hỏa đang lan tràn khắp vùng đất này, tạo ra một thế giới đầy nguy hiểm và bất ổn. Tô Hòa, nhân vật chính, đang phải đối mặt với những thách thức và thử thách khôn nguôi. Anh phải tìm cách bảo vệ gia đình và bản thân mình trong một thế giới đầy rẫy nguy hiểm. Phim này mang lại một trải nghiệm xem hấp dẫn và đầy cảm xúc cho người xem. Với nhịp độ cao trào và những cảnh chiến đấu đầy kịch tính, phim này sẽ giữ chân người xem đến cuối cùng. Mặc dù thời lượng là 1 giờ 10 phút, nhưng phim này vẫn có thể mang lại một trải nghiệm xem đầy đủ và sâu sắc. Nếu bạn đang tìm kiếm một bộ phim đầy cảm xúc và hấp dẫn, thì Phần 11 này chắc chắn sẽ không làm bạn thất vọng.",
+    "thumbnail": "/api/thumbnail/1401159082106170",
+    "coverImage": "/api/thumbnail/1401159082106170",
+    "channelName": "Nguyễn huyền",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-14011590_82106170",
+        "seriesId": "series-long-14011590_82106170",
+        "partNumber": 1,
+        "title": "Phần 11 | Bị Đày Ra Biên Ải, Vợ Tội Thần Khai Hoang Nuôi Dưỡng Chiến Thần (Full 119 Tập) Đại Tĩnh hạn hán (Full Trọn Bộ 1:10:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1401159082106170",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1401159082106170&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:10:42",
+        "thumbnail": "/api/thumbnail/1401159082106170",
+        "viewsCount": 59000,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-16207572_60085484",
     "slug": "phan-4-toi-mo-nha-hang-o-the-gioi-quy-di-giua-mot-the-gioi-day-ray-nhu-5484",
     "title": "[PHẦN 4] TÔI MỞ NHÀ HÀNG Ở THẾ GIỚI QUỶ DỊ Giữa một thế giới đầy rẫy những sinh vật kỳ bí và nguy hiểm, nam (Full Trọn Bộ 2:16:30)",
@@ -57343,7 +57380,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -93130,7 +93167,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -107214,7 +107251,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -121931,7 +121968,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -170359,7 +170396,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -179003,7 +179040,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -179166,7 +179203,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -184244,7 +184281,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -184407,7 +184444,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
@@ -232062,7 +232099,7 @@
     ],
     "totalEpisodes": 10,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16680134_18410373",
