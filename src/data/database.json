@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15185639_53465253",
+    "slug": "son-moi-hai-dau-giu-mau-lau-mistine-sang-da-tu-nhien-khong-de-dinh-coc-5253",
+    "title": "Son môi hai đầu giữ màu lâu MISTINE Sáng da tự nhiên Không dễ dính cốc 3g Mùa 5: Xuyên Về Thập Niên 70, Bị (Full Trọn Bộ 2:47:05)",
+    "description": "Bộ phim \"Son môi hai đầu giữ màu lâu MISTINE Sáng da tự nhiên Không dễ dính cốc 3g Mùa 5: Xuyên Về Thập Niên 70, Bị Chị Gái Trọng Sinh Tráo Hôn, Ai Ngờ Lấy Được Chồng Cực Phẩm!\" mang đến một câu chuyện hài hước và đầy bất ngờ. Câu chuyện xoay quanh cuộc sống của một cô gái trẻ, được miêu tả là một người có vẻ ngoài đẹp đẽ và có một chồng cực phẩm. Tuy nhiên, cuộc sống hạnh phúc của cô gái trẻ bị phá vỡ khi một cô gái khác xuất hiện, có vẻ ngoài đẹp và cũng có một chồng cực phẩm. Bộ phim mang đến một nhịp độ cao trào đầy bất ngờ, khiến người xem không thể đoán trước được kết quả. Câu chuyện đầy hài hước và bất ngờ sẽ mang đến cho người xem một trải nghiệm thú vị và đầy bất ngờ. Với thời lượng 2 giờ 47 phút, bộ phim sẽ mang đến cho người xem một trải nghiệm xem phim dài và đầy thú vị.",
+    "thumbnail": "/api/thumbnail/1518563953465253",
+    "coverImage": "/api/thumbnail/1518563953465253",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-15185639_53465253",
+        "seriesId": "series-long-15185639_53465253",
+        "partNumber": 1,
+        "title": "Son môi hai đầu giữ màu lâu MISTINE Sáng da tự nhiên Không dễ dính cốc 3g Mùa 5: Xuyên Về Thập Niên 70, Bị (Full Trọn Bộ 2:47:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1518563953465253",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1518563953465253&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:47:05",
+        "thumbnail": "/api/thumbnail/1518563953465253",
+        "viewsCount": 2300,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-20900304_65177018",
     "slug": "review-phim-tron-bo-full-phim-gio-nam-vita-media-review-phim-hay-full--7018",
     "title": "Review phim trọn bộ (full phim) - Gió Nam | Vita Media Review Phim Hay (Full Trọn Bộ 2:08:23)",
