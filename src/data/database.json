@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-34048411_05480650_6",
+    "slug": "phan-3-xuyen-khong-toi-the-gioi-quy-di-bi-mat-than-tuong-tran-ma-va-th-6506",
+    "title": "Phần 3 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 55:59)",
+    "description": "Phần 3 của bộ phim xuyên không tới thế giới quỷ dị, bí mật thần tượng trấn ma và thiên địa tam thư kể về cuộc phiêu lưu của một người trẻ tuổi, được gửi đến một thế giới mới đầy bí ẩn và nguy hiểm. Anh ta phải đối mặt với những thế lực quỷ dị và bí ẩn, đồng thời tìm kiếm những bí mật về thần tượng trấn ma và thiên địa tam thư. Cuộc hành trình đầy thách thức này sẽ giúp anh ta khám phá bản thân và phát triển những kỹ năng mới để vượt qua những thử thách khó khăn. Cuộc phiêu lưu của nhân vật chính trở nên nhanh chóng và căng thẳng khi anh ta phải đối mặt với những thế lực mạnh mẽ và bí ẩn. Người xem sẽ được trải nghiệm một thế giới đầy màu sắc và thú vị, với những nhân vật phức tạp và những cuộc đối đầu đầy kịch tính. Với thời lượng 55 phút, bộ phim này hứa hẹn sẽ mang lại một trải nghiệm xem hấp dẫn và thú vị cho người xem.",
+    "thumbnail": "/api/thumbnail/34048411054806506",
+    "coverImage": "/api/thumbnail/34048411054806506",
+    "channelName": "Hà Nhân Vietsub Mọi người nếu thấy",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-14511557_03222851",
+        "seriesId": "series-long-34048411_05480650_6",
+        "partNumber": 1,
+        "title": "Phần 1 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub | Hà Nhân Vietsub (Full Trọn Bộ 52:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1451155703222851",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1451155703222851&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "52:00",
+        "thumbnail": "/api/thumbnail/1451155703222851",
+        "viewsCount": 27030,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-34048411_05480650_6",
+        "seriesId": "series-long-34048411_05480650_6",
+        "partNumber": 2,
+        "title": "Phần 3 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 55:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=34048411054806506",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D34048411054806506&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "55:59",
+        "thumbnail": "/api/thumbnail/34048411054806506",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-19212200_82627549",
     "slug": "phan-3-chien-than-bac-canh-tro-ve-tu-tay-huy-7-hon-uoc-va-bao-thu-cho--7549",
     "title": "Phần 3: Chiến Thần Bắc Cảnh Trở Về, Tự Tay Hủy 7 Hôn Ước Và Báo Thù Cho Gia Tộc! | Giải Trí Cùng Gấu Lười (Full Trọn Bộ 2:30:35)",
@@ -69251,9 +69302,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-14511557_03222851",
@@ -69268,6 +69319,20 @@
         "thumbnail": "/api/thumbnail/1451155703222851",
         "viewsCount": 27030,
         "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-34048411_05480650_6",
+        "seriesId": "series-long-14511557_03222851",
+        "partNumber": 2,
+        "title": "Phần 3 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 55:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=34048411054806506",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D34048411054806506&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "55:59",
+        "thumbnail": "/api/thumbnail/34048411054806506",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-17"
       }
     ]
   },
