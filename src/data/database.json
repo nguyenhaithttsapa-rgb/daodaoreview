@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12096684_88411639",
+    "slug": "tat-ca-nhung-gi-co-ay-muon-la-chong-cu-noi-chuc-mung-sinh-nhat-p1-nguo-1639",
+    "title": "Tất cả những gì cô ấy muốn là chồng cũ nói _Chúc mừng sinh nhật P1 @người theo dõi | Thiều Gia Phim (Full Trọn Bộ 5:26:24)",
+    "description": "Trong thành phố nhộn nhịp, cuộc sống của một người phụ nữ đã trải qua nhiều biến cố. Cô đã kết hôn và ly hôn, nhưng không phải vì không có tình yêu, mà vì chồng cũ đã trở thành một người đàn ông khác. Cô không thể chấp nhận sự thay đổi này và quyết định trở về quê hương để tìm lại bản thân. Tuy nhiên, cuộc sống tại quê hương không hề đơn giản, và cô phải đối mặt với nhiều thử thách để tìm lại hạnh phúc. Khi xem phim, người xem sẽ được trải nghiệm một hành trình đầy cảm xúc và suy ngẫm. Phim mang đến một nhịp độ cao trào, từ những khoảnh khắc hài hước đến những cảnh đau đớn, người xem sẽ được cảm nhận sâu sắc về cuộc sống và tình yêu. Với thời lượng 5 giờ 26 phút, người xem sẽ được ngâm mình trong một thế giới đầy cảm xúc và suy ngẫm.",
+    "thumbnail": "/api/thumbnail/1209668488411639",
+    "coverImage": "/api/thumbnail/1209668488411639",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-12096684_88411639",
+        "seriesId": "series-long-12096684_88411639",
+        "partNumber": 1,
+        "title": "Tất cả những gì cô ấy muốn là chồng cũ nói _Chúc mừng sinh nhật P1 @người theo dõi | Thiều Gia Phim (Full Trọn Bộ 5:26:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1209668488411639",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1209668488411639&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:26:24",
+        "thumbnail": "/api/thumbnail/1209668488411639",
+        "viewsCount": 23354,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-14830173_40037307",
     "slug": "mot-que-thu-thai-hai-vach-full-tron-bo-1-58-31-7307",
     "title": "Một que thử thai hai vạch... (Full Trọn Bộ 1:58:31)",
