@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15901920_52948707",
+    "slug": "nhat-be-do-soi-nuoi-ca-nha-nhat-duoc-vang-tap-4-nam-1975-trieu-xuan-ho-8707",
+    "title": "Nhặt Bé Do Sói Nuôi, Cả Nhà Nhặt Được Vàng – Tập 4 Năm 1975, Triệu Xuân Hoa trên đường đi chợ nhặt được một (Full Trọn Bộ 50:18)",
+    "description": "Trong một làng quê yên bình vào năm 1975, Triệu Xuân Hoa đang trên đường đi chợ khi bất ngờ nhặt được một bé gái mũm mĩm do sói nuôi lớn. Bé gái này có một vẻ ngoài đáng yêu và Triệu Xuân Hoa quyết định mang về nuôi. Cả làng nhìn thấy bé gái này và cho rằng nhà họ Cố điên rồi, nhưng Triệu Xuân Hoa không quan tâm đến lời đồn và tiếp tục chăm sóc bé gái. Khi xem bộ phim này, bạn sẽ được trải nghiệm một câu chuyện đầy bất ngờ và cảm động. Bé gái do sói nuôi lớn đã mang lại nhiều điều bất ngờ cho cả nhà Triệu Xuân Hoa, và bạn sẽ không thể chờ đợi để biết thêm về những điều bất ngờ này. Cảm xúc của bạn sẽ được đẩy lên cao trào khi xem những khoảnh khắc đáng yêu và đầy cảm động giữa Triệu Xuân Hoa và bé gái.",
+    "thumbnail": "/api/thumbnail/1590192052948707",
+    "coverImage": "/api/thumbnail/1590192052948707",
+    "channelName": "AI Mỗi Ngày",
+    "genres": [
+      "Xuyên Không Niên Đại",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-15901920_52948707",
+        "seriesId": "series-long-15901920_52948707",
+        "partNumber": 1,
+        "title": "Nhặt Bé Do Sói Nuôi, Cả Nhà Nhặt Được Vàng – Tập 4 Năm 1975, Triệu Xuân Hoa trên đường đi chợ nhặt được một (Full Trọn Bộ 50:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1590192052948707",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1590192052948707&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "50:18",
+        "thumbnail": "/api/thumbnail/1590192052948707",
+        "viewsCount": 23878,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-12185234_03939056",
     "slug": "truc-tiep-3vs3-shang-viet-nam-vs-trung-quoc-de-che-trong-tam-tay-voi-e-9056",
     "title": "Trực Tiếp | 3vs3 Shang | Việt Nam vs Trung Quốc ĐẾ CHẾ TRONG TẦM TAY VỚI EGOPLAY MOBILE Thỏa mãn đam mê Đế (Full Trọn Bộ 2:12:02)",
