@@ -1,5 +1,75 @@
 [
   {
+    "id": "series-2am-997023813185486",
+    "slug": "phan-2-anh-ay-co-chut-qua-ngong-cuong-review-tom-tat-phim-ngan-full-thuyet-minh-5486",
+    "title": "Phần 2: Anh Ấy Có Chút Quá Ngông Cuồng! - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+    "description": "Trong Phần 2: Anh Ấy Có Chút Quá Ngông Cuồng, chúng ta được tái thăm dò câu chuyện của Tống Sương Tự, người đã dành cả tuổi trẻ của mình để ",
+    "thumbnail": "/api/thumbnail/997023813185486",
+    "channelName": "Đại Đạo Review",
+    "categories": [
+      "Phim Ngắn",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "totalViews": 74653,
+    "featured": false,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-2am-997023813185486",
+        "seriesId": "series-2am-997023813185486",
+        "partNumber": 1,
+        "title": "Phần 2: Anh Ấy Có Chút Quá Ngông Cuồng! - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=997023813185486",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997023813185486&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/997023813185486",
+        "viewsCount": 74653,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11124939_91808663",
+    "slug": "phan-4-pas-1-thien-co-de-tam-duong-muu-ban-full-set-vay-ngu-2-day-sieu-8663",
+    "title": "Phần 4 (pas: 1): Thiên cổ đệ tam dương mưu Bản full: Set váy ngủ 2 dây siêu xinh (Có video test form thật (Full Trọn Bộ 3:17:50)",
+    "description": "Trong phần 4 của bộ phim, nhân vật chính phải đối mặt với một biến cố mới khi họ nhận được một kế hoạch bí mật từ Thiên cổ đệ tam dương mưu. Kế hoạch này có thể giúp họ đạt được mục tiêu của mình, nhưng cũng mang lại nhiều rủi ro và thách thức. Nhân vật chính phải sử dụng tài năng và trí thông minh của mình để tìm hiểu thêm về kế hoạch và quyết định liệu có nên tham gia hay không. Bộ phim mang lại cho người xem một trải nghiệm đầy cảm xúc với nhịp độ cao trào và những tình huống bất ngờ. Với thời lượng 3 giờ 17 phút, người xem sẽ được trải nghiệm một câu chuyện phức tạp và đầy thách thức. Bộ phim cũng mang lại cho người xem một cái nhìn sâu sắc về nhân vật chính và sự phát triển của họ trong suốt bộ phim.",
+    "thumbnail": "/api/thumbnail/1112493991808663",
+    "coverImage": "/api/thumbnail/1112493991808663",
+    "channelName": "Edgar",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-11124939_91808663",
+        "seriesId": "series-long-11124939_91808663",
+        "partNumber": 1,
+        "title": "Phần 4 (pas: 1): Thiên cổ đệ tam dương mưu Bản full: Set váy ngủ 2 dây siêu xinh (Có video test form thật (Full Trọn Bộ 3:17:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1112493991808663",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1112493991808663&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:17:50",
+        "thumbnail": "/api/thumbnail/1112493991808663",
+        "viewsCount": 46516,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-18103010_53407674",
     "slug": "phan-15-co-be-4-tuoi-la-bua-may-man-duoc-hoang-tu-nhan-nuoi-va-cung-ch-7674",
     "title": "Phần 15: Cô Bé 4 Tuổi Là Bùa May Mắn, Được Hoàng Tử Nhận Nuôi Và Cưng Chiều Hết Mực! (Full Trọn Bộ 2:17:42)",
@@ -6597,7 +6667,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-16384076_61418155",
