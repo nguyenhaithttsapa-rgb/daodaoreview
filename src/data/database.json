@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16207572_60085484",
+    "slug": "phan-4-toi-mo-nha-hang-o-the-gioi-quy-di-giua-mot-the-gioi-day-ray-nhu-5484",
+    "title": "[PHẦN 4] TÔI MỞ NHÀ HÀNG Ở THẾ GIỚI QUỶ DỊ Giữa một thế giới đầy rẫy những sinh vật kỳ bí và nguy hiểm, nam (Full Trọn Bộ 2:16:30)",
+    "description": "Trong thế giới đầy rẫy những sinh vật kỳ bí và nguy hiểm, nam chính đã lựa chọn một công việc không ai ngờ tới: mở nhà hàng. Mặc dù có vẻ như không liên quan đến việc chiến đấu hay khám phá, nhưng công việc của anh đã trở thành một thử thách đầy thú vị khi khách hàng của nhà hàng thường xuyên biến thành những sinh vật kỳ lạ và nguy hiểm. Anh phải đối mặt với những thử thách này để bảo vệ khách hàng và duy trì sự an toàn cho nhà hàng. Khi xem bộ phim này, bạn sẽ được trải nghiệm một nhịp độ cao trào đầy bất ngờ và thú vị. Mỗi khách hàng mới đều mang lại một thử thách mới và đòi hỏi nam chính phải sáng tạo và quyết đoán để giải quyết. Bộ phim mang lại một cảm giác hồi hộp và thú vị, khiến bạn không thể rời mắt. Với thời lượng 2 giờ 16 phút, bạn sẽ được trải nghiệm một hành trình đầy thử thách và bất ngờ cùng với nam chính.",
+    "thumbnail": "/api/thumbnail/1620757260085484",
+    "coverImage": "/api/thumbnail/1620757260085484",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-16207572_60085484",
+        "seriesId": "series-long-16207572_60085484",
+        "partNumber": 1,
+        "title": "[PHẦN 4] TÔI MỞ NHÀ HÀNG Ở THẾ GIỚI QUỶ DỊ Giữa một thế giới đầy rẫy những sinh vật kỳ bí và nguy hiểm, nam (Full Trọn Bộ 2:16:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1620757260085484",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1620757260085484&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:30",
+        "thumbnail": "/api/thumbnail/1620757260085484",
+        "viewsCount": 53690,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-12251168_30179536",
     "slug": "xuyen-ve-thap-nien-70-mang-khong-gian-vat-tu-song-giua-nui-rung-the-gi-9536",
     "title": "Xuyên Về Thập Niên 70, Mang Không Gian Vật Tư Sống Giữa Núi Rừng | Thế giới phim hay (Full Trọn Bộ 2:14:43)",
