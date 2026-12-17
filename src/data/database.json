@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-31148346_05362801",
+    "slug": "tuyen-tap-review-phim-hay-tron-bo-cam-on-cac-ban-da-xem-va-ung-ho-cine-2801",
+    "title": "Tuyển tập review phim hay trọn bộ, cám ơn các bạn đã xem và ủng hộ | Cine Talk (Full Trọn Bộ 1:25:12)",
+    "description": "Trong tuyển tập review phim này, chúng ta sẽ được trải nghiệm những câu chuyện đầy cảm xúc và hành động mãnh liệt. Bối cảnh được đặt ở một thế giới nơi mà nữ quyền và quyền lực được coi trọng, nhưng cũng có những người mạnh mẽ và quyết đoán. Các nhân vật chính trong phim đều là những người mạnh mẽ và thông minh, nhưng cũng có những điểm yếu và mâu thuẫn nội tâm. Câu chuyện bắt đầu khi một người phụ nữ mạnh mẽ và quyết đoán phải đối mặt với một kẻ thù đáng gờm, người đã gây ra những tổn thương và khổ đau cho cô. Cô phải sử dụng tất cả sức mạnh và thông minh của mình để đánh bại kẻ thù và tìm lại sự công bằng. Quá trình này sẽ mang lại cho cô nhiều thử thách và khó khăn, nhưng cũng sẽ giúp cô phát triển và trở nên mạnh mẽ hơn. Nhịp độ của phim rất cao trào, với nhiều cảnh hành động và đối đầu hấp dẫn.",
+    "thumbnail": "/api/thumbnail/3114834605362801",
+    "coverImage": "/api/thumbnail/3114834605362801",
+    "channelName": "Review Phim hay trọn bộ FULL 3",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-31148346_05362801",
+        "seriesId": "series-long-31148346_05362801",
+        "partNumber": 1,
+        "title": "Tuyển tập review phim hay trọn bộ, cám ơn các bạn đã xem và ủng hộ | Cine Talk (Full Trọn Bộ 1:25:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3114834605362801",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3114834605362801&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:25:12",
+        "thumbnail": "/api/thumbnail/3114834605362801",
+        "viewsCount": 22109,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-10928181_46958674",
     "slug": "full-phan-2-tan-thuy-hoang-tram-co-doi-hinh-hoa-ha-toan-sao-duong-tieu-8674",
     "title": "FULL PHẦN 2 | TẦN THỦY HOÀNG: TRẪM CÓ ĐỘI HÌNH HOA HẠ TOÀN SAO – DƯƠNG TIÊU Tóm Tắt : Vốn là một sinh viên y (Full Trọn Bộ 5:19:04)",
