@@ -1,9 +1,46 @@
 [
   {
+    "id": "series-long-11597758_30107776",
+    "slug": "16-bom-tan-hoat-hinh-the-gioi-cao-vo-toi-thuc-tinh-trai-tim-khong-than-7776",
+    "title": "[16+] Bom tấn hoạt hình Thế Giới Cao Võ Tôi Thức Tỉnh ''TRÁI TIM KHỔNG THẦN'' Trong Liên Minh ... (Full Trọn Bộ 6:47:26)",
+    "description": "Trong thế giới Cao Võ, nơi mà các thế lực mạnh mẽ và phép thuật vô cùng phổ biến, Trái Tim Khổng Nhân là một nhân vật mạnh mẽ và bí ẩn. Anh ta được biết đến với khả năng chiến đấu phi thường và trái tim đầy cảm xúc. Tuy nhiên, cuộc sống của anh ta đã thay đổi khi anh nhận được một lời mời tham gia Liên Minh, một sự kiện quan trọng trong thế giới Cao Võ. Trong Liên Minh, các chiến binh mạnh mẽ sẽ phải cạnh tranh với nhau để giành được quyền lực và danh dự. Trải nghiệm xem Trái Tim Khổng Nhân Trong Liên Minh là một trải nghiệm đầy cảm xúc và hồi hộp. Với thời lượng dài 6 giờ 47 phút, bộ phim sẽ đưa bạn vào một thế giới đầy màu sắc và hành động. Với các cảnh chiến đấu phi thường và các nhân vật đầy cảm xúc, bạn sẽ không thể rời mắt khỏi màn hình. Hãy cùng Trái Tim Khổng Nhân khám phá thế giới Cao Võ và trải nghiệm những cảm xúc mạnh mẽ trong Liên Minh.",
+    "thumbnail": "/api/thumbnail/1159775830107776",
+    "coverImage": "/api/thumbnail/1159775830107776",
+    "channelName": "Hoạt Hình 3D Hoàn Mỹ Siêu Nét #116.5",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-11597758_30107776",
+        "seriesId": "series-long-11597758_30107776",
+        "partNumber": 1,
+        "title": "[16+] Bom tấn hoạt hình Thế Giới Cao Võ Tôi Thức Tỉnh ''TRÁI TIM KHỔNG THẦN'' Trong Liên Minh ... (Full Trọn Bộ 6:47:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1159775830107776",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159775830107776&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:47:26",
+        "thumbnail": "/api/thumbnail/1159775830107776",
+        "viewsCount": 56080,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-2am-997023813185486",
     "slug": "phan-2-anh-ay-co-chut-qua-ngong-cuong-review-tom-tat-phim-ngan-full-thuyet-minh-5486",
     "title": "Phần 2: Anh Ấy Có Chút Quá Ngông Cuồng! - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
-    "description": "Trong Phần 2: Anh Ấy Có Chút Quá Ngông Cuồng, chúng ta được tái thăm dò câu chuyện của Tống Sương Tự, người đã dành cả tuổi trẻ của mình để ",
+    "description": "Trong Phần 2: Anh Ấy Có Chút Quá Ngông Cuồng, chúng ta được tái thăm dò câu chuyện của Tống Sương Tự, người đã dành cả tuổi trẻ của mình để",
     "thumbnail": "/api/thumbnail/997023813185486",
     "channelName": "Đại Đạo Review",
     "categories": [
@@ -17,7 +54,7 @@
     "updatedAt": "2026-12-17",
     "episodes": [
       {
-        "id": "ep-2am-997023813185486",
+        "id": "ep-long-series-2am-99702381_3185486",
         "seriesId": "series-2am-997023813185486",
         "partNumber": 1,
         "title": "Phần 2: Anh Ấy Có Chút Quá Ngông Cuồng! - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
@@ -14160,7 +14197,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-15670546_05231863",
