@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25055389_63265769",
+    "slug": "phan-8-u-minh-van-gioi-ma-chu-he-thong-dai-phan-dien-full-tron-bo-2-19-5769",
+    "title": "PHẦN 8 | U Minh Vạn Giới Ma Chủ – Hệ Thống Đại Phản Diện! (Full Trọn Bộ 2:19:40)",
+    "description": "Trong phần 8 của bộ phim U Minh Vạn Giới Ma Chủ, chúng ta được chứng kiến quá trình chuyển đổi từ kẻ bị xem thường trở thành một hệ thống đại phản diện. Nhân vật chính, mặc dù ban đầu bị đánh giá thấp, đã có một sự thức tỉnh và trở thành Ma Chủ vô địch, thống trị Vạn Giới. Quá trình này không chỉ mang lại cho nhân vật chính một vị trí quyền lực mới mà còn tạo ra một hệ thống phản diện phức tạp và mạnh mẽ. Phim mang lại một nhịp độ cao trào hấp dẫn và đầy bất ngờ, với những chuyển biến nhanh chóng trong cốt truyện. Qua đó, người xem sẽ được trải nghiệm một cảm giác thú vị và bất ngờ, không thể đoán trước được những gì sẽ xảy ra tiếp theo. Dù chỉ xem được một phần, bạn vẫn có thể cảm nhận được sự hấp dẫn của bộ phim và mong muốn xem thêm.",
+    "thumbnail": "/api/thumbnail/2505538963265769",
+    "coverImage": "/api/thumbnail/2505538963265769",
+    "channelName": "Tiểu Muội Review",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-25055389_63265769",
+        "seriesId": "series-long-25055389_63265769",
+        "partNumber": 1,
+        "title": "PHẦN 8 | U Minh Vạn Giới Ma Chủ – Hệ Thống Đại Phản Diện! (Full Trọn Bộ 2:19:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2505538963265769",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2505538963265769&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:40",
+        "thumbnail": "/api/thumbnail/2505538963265769",
+        "viewsCount": 52716,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-94332674_1938011",
     "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-8011",
     "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
@@ -49849,7 +49886,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -71414,7 +71451,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -158223,7 +158260,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -182266,7 +182303,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -182676,7 +182713,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -199305,7 +199342,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -199482,7 +199519,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -199659,7 +199696,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -202236,7 +202273,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -203315,7 +203352,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -203492,7 +203529,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
@@ -224203,7 +224240,7 @@
     ],
     "totalEpisodes": 11,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-19958624_97797875",
