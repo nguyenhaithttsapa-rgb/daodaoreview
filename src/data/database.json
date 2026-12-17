@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17358297_98053331",
+    "slug": "xem-ngay-phim-hoat-hinh-trung-quoc-xuyen-khong-thanh-cuu-hoang-tu-phan-3331",
+    "title": "Xem ngay phim hoạt hình Trung Quốc: Xuyên Không Thành Cửu Hoàng Tử (Phần 1-4) ▶️ Full bộ: Đầm ngủ lụa thoáng (Full Trọn Bộ 11:10:12)",
+    "description": "Trong thế giới huyền bí của Xuyên Không, nơi mà các thế giới khác nhau giao hòa với nhau, chúng ta được gặp gỡ với chín vị hoàng tử từ chín thế giới khác nhau. Họ đều sở hữu một khả năng đặc biệt, nhưng cũng đều bị mắc kẹt trong thế giới này và không thể trở về. Một trong số đó là vị hoàng tử mang tên Thành Cửu, người có khả năng siêu phàm và được đánh giá cao trong thế giới này. Tuy nhiên, cuộc sống của ông trở nên phức tạp khi một nữ cường xuất hiện, người có khả năng khiến cho ông phải suy nghĩ về tình yêu và trách nhiệm. Khi xem Xuyên Không Thành Cửu Hoàng Tử, bạn sẽ được trải nghiệm một cốt truyện phức tạp và đầy đủ với nhiều tình tiết thú vị. Bộ phim kéo dài 11 giờ 10 phút, mang lại cho người xem một trải nghiệm xem phim đầy đủ và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1735829798053331",
+    "coverImage": "/api/thumbnail/1735829798053331",
+    "channelName": "Meliora",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-17358297_98053331",
+        "seriesId": "series-long-17358297_98053331",
+        "partNumber": 1,
+        "title": "Xem ngay phim hoạt hình Trung Quốc: Xuyên Không Thành Cửu Hoàng Tử (Phần 1-4) ▶️ Full bộ: Đầm ngủ lụa thoáng (Full Trọn Bộ 11:10:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1735829798053331",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1735829798053331&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:10:12",
+        "thumbnail": "/api/thumbnail/1735829798053331",
+        "viewsCount": 25759,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-23840016_79116649",
     "slug": "mua-9-nhat-mong-thanh-huyen-doan-sung-tieu-su-muoi-nhat-kiem-huy-thien-6649",
     "title": "Mùa 9 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 3:04:10)",
@@ -30681,7 +30718,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-14641511_29003451",
@@ -38144,7 +38181,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-14641511_29003451",
@@ -94783,7 +94820,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-14641511_29003451",
