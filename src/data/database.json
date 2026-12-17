@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14830173_40037307",
+    "slug": "mot-que-thu-thai-hai-vach-full-tron-bo-1-58-31-7307",
+    "title": "Một que thử thai hai vạch... (Full Trọn Bộ 1:58:31)",
+    "description": "Trong một thế giới đầy cạnh tranh, Lâm Tịch An đã dành 7 năm thanh xuân để xây dựng khách hàng lớn nhất cho công ty. Cô là một nhân viên xuất sắc, luôn đặt lợi ích của công ty lên hàng đầu. Nhưng mọi thứ đã thay đổi khi Lâm Tịch An mang thai. Cô đã được ép buộc phải từ chức ngay lập tức, một quyết định bất ngờ và không công bằng. Sau khi bị sa thải, Lâm Tịch An phải đối mặt với một cuộc sống đầy khó khăn. Cô phải tìm cách bảo vệ quyền lợi của mình và chứng minh rằng mình vẫn là một nhân viên xuất sắc. Với sự quyết tâm và kiên nhẫn, Lâm Tịch An đã bắt đầu một cuộc chiến để giành lại công bằng và sự tôn trọng. Một cuộc chiến đầy thách thức, nhưng cũng đầy hy vọng và cơ hội cho một tương lai mới.",
+    "thumbnail": "/api/thumbnail/1483017340037307",
+    "coverImage": "/api/thumbnail/1483017340037307",
+    "channelName": "Lunce Audio",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-14830173_40037307",
+        "seriesId": "series-long-14830173_40037307",
+        "partNumber": 1,
+        "title": "Một que thử thai hai vạch... (Full Trọn Bộ 1:58:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1483017340037307",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1483017340037307&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:58:31",
+        "thumbnail": "/api/thumbnail/1483017340037307",
+        "viewsCount": 18058,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-10409908_15752822",
     "slug": "phan-4-12-6-gio-cao-vo-thuc-tinh-thien-phu-van-co-vo-song-ss8-chien-tr-2822",
     "title": "[PHẦN 4 - 12.6 GIỜ] CAO VÕ THỨC TỈNH THIÊN PHÚ VẠN CỔ VÔ SONG (SS8): CHIẾN TRƯỜNG MỚI! (Full Trọn Bộ 12:39:00)",
@@ -29254,7 +29291,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-14920690_09556682",
