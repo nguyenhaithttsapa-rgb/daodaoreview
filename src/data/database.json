@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23840016_79116649",
+    "slug": "mua-9-nhat-mong-thanh-huyen-doan-sung-tieu-su-muoi-nhat-kiem-huy-thien-6649",
+    "title": "Mùa 9 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 3:04:10)",
+    "description": "Trong thế giới huyền bí, nơi mà sức mạnh và quyền lực là điều quan trọng, Nhất Mộng Thanh Huyền - một cô gái mạnh mẽ và kiên cường - đã trở thành một phần không thể thiếu trong cuộc sống của Đoàn Sủng Tiểu Sư Muội. Cô đã chứng kiến và trải qua nhiều biến cố, từ những hồ máu nuôi đến những cuộc chiến khốc liệt. Nhưng trong tất cả những điều đó, cô vẫn giữ được sự kiên cường và bất khuất. Khi các sư huynh và sư tỷ bước vào loạt biến cố nối tiếp nhau, Nhất Mộng Thanh Huyền phải đối mặt với những thử thách mới và khó khăn. Cô phải quyết định giữa việc theo đuổi mục tiêu của mình và việc bảo vệ những người mình yêu thương. Với sự hỗ trợ của Đoàn Sủng Tiểu Sư Muội, cô sẽ phải đối mặt với những thử thách và nguy hiểm để đạt được mục tiêu của mình. Bộ phim này mang lại một trải nghiệm xem hấp dẫn và đầy cảm xúc, với những cảnh chiến đấu và tình cảm sâu sắc.",
+    "thumbnail": "/api/thumbnail/2384001679116649",
+    "coverImage": "/api/thumbnail/2384001679116649",
+    "channelName": "Nữ Cường Đoàn Sủng Full Mùa #160.2",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-23840016_79116649",
+        "seriesId": "series-long-23840016_79116649",
+        "partNumber": 1,
+        "title": "Mùa 9 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 3:04:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2384001679116649",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2384001679116649&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:04:10",
+        "thumbnail": "/api/thumbnail/2384001679116649",
+        "viewsCount": 50490,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-14011590_82106170",
     "slug": "phan-11-bi-day-ra-bien-ai-vo-toi-than-khai-hoang-nuoi-duong-chien-than-6170",
     "title": "Phần 11 | Bị Đày Ra Biên Ải, Vợ Tội Thần Khai Hoang Nuôi Dưỡng Chiến Thần (Full 119 Tập) Đại Tĩnh hạn hán (Full Trọn Bộ 1:10:42)",
@@ -48575,7 +48612,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -107994,7 +108031,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -121675,7 +121712,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -185699,7 +185736,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -198927,7 +198964,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -222465,7 +222502,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -226207,7 +226244,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
