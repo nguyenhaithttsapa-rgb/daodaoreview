@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-33018418_26693136",
+    "slug": "mua-10-chuc-cuu-am-dai-chien-kinh-thien-pha-vo-thien-menh-full-tron-bo-3136",
+    "title": "MÙA 10 - CHÚC CỬU ÂM | ĐẠI CHIẾN KINH THIÊN, PHÁ VỠ THIÊN MỆNH! (Full Trọn Bộ 3:33:03)",
+    "description": "Mùa 10 - Chúc Cứu Âm là một phần tiếp nối của Mùa 9, nơi những bí mật và ân oán trong quá khứ dần được hé lộ. Câu chuyện xoay quanh sự kiện thời gian bị đảo ngược, dẫn đến sự xuất hiện của các nhân vật mạnh mẽ từ quá khứ. Trong bối cảnh này, một người phụ nữ trẻ tên là Thần Nữ đã trở thành trung tâm của sự chú ý. Cô được đánh giá cao vì khả năng chiến đấu và khả năng điều khiển thời gian. Câu chuyện đạt đến điểm cao trào khi Thần Nữ phải đối mặt với một số nhân vật mạnh mẽ và nguy hiểm từ quá khứ. Cảm xúc trong bộ phim này rất mãnh liệt, với nhiều cảnh hành động và chiến đấu sôi động. Khi xem bộ phim này, người xem sẽ cảm thấy như đang được cuốn vào một thế giới huyền ảo và đầy màu sắc. Dù thời lượng lên đến 3 giờ 33 phút, nhưng người xem sẽ không cảm thấy chán nản vì sự hấp dẫn và thú vị của bộ phim.",
+    "thumbnail": "/api/thumbnail/3301841826693136",
+    "coverImage": "/api/thumbnail/3301841826693136",
+    "channelName": "Donghua 3D Vạn Cổ Marathon #148.5",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-33018418_26693136",
+        "seriesId": "series-long-33018418_26693136",
+        "partNumber": 1,
+        "title": "MÙA 10 - CHÚC CỬU ÂM | ĐẠI CHIẾN KINH THIÊN, PHÁ VỠ THIÊN MỆNH! (Full Trọn Bộ 3:33:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3301841826693136",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3301841826693136&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:33:03",
+        "thumbnail": "/api/thumbnail/3301841826693136",
+        "viewsCount": 2600,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-25055389_63265769",
     "slug": "phan-8-u-minh-van-gioi-ma-chu-he-thong-dai-phan-dien-full-tron-bo-2-19-5769",
     "title": "PHẦN 8 | U Minh Vạn Giới Ma Chủ – Hệ Thống Đại Phản Diện! (Full Trọn Bộ 2:19:40)",
