@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13530770_73582696",
+    "slug": "16-thuc-tinh-he-thong-chi-ton-vo-dich-ta-thang-cap-vo-han-phan-1-2-the-2696",
+    "title": "[16+] Thức Tỉnh Hệ Thống Chí Tôn Vô Địch - Ta Thăng Cấp Vô Hạn (Phần 1-2) Thể loại: Hoạt h... (Full Trọn Bộ 6:39:07)",
+    "description": "Trong thế giới hiện đại, nơi mà quyền lực và danh dự là những thứ được coi trọng, một người đàn ông có tên là Ta Thăng Cấp Vô Hạn đã quyết định phá vỡ mọi quy tắc và trở thành người mạnh nhất trong hệ thống. Với sự kiên định và quyết tâm, anh đã bắt đầu hành trình của mình, vượt qua mọi khó khăn và thử thách để đạt được mục tiêu của mình. Tuy nhiên, trên đường đi, anh đã gặp phải sự phản kháng từ nhiều phía, và xung đột giữa anh và những người khác đã trở thành một phần không thể thiếu trong câu chuyện. Khi xem bộ phim này, người xem sẽ được trải nghiệm một hành trình đầy cảm xúc và bất ngờ. Với thời lượng dài 6 giờ 39 phút, bộ phim đã được chia thành nhiều phần khác nhau, mỗi phần đều mang lại một câu chuyện mới và đầy hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1353077073582696",
+    "coverImage": "/api/thumbnail/1353077073582696",
+    "channelName": "Thống Soái Vô Địch Siêu Cuốn #183.5",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-17",
+    "episodes": [
+      {
+        "id": "ep-long-13530770_73582696",
+        "seriesId": "series-long-13530770_73582696",
+        "partNumber": 1,
+        "title": "[16+] Thức Tỉnh Hệ Thống Chí Tôn Vô Địch - Ta Thăng Cấp Vô Hạn (Phần 1-2) Thể loại: Hoạt h... (Full Trọn Bộ 6:39:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1353077073582696",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1353077073582696&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:39:07",
+        "thumbnail": "/api/thumbnail/1353077073582696",
+        "viewsCount": 25684,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-17174987_53124010",
     "slug": "tron-bo-mot-tai-xe-giao-hang-bi-cua-hang-doi-xu-lanh-nhat-khi-den-lay--4010",
     "title": "Trọn bộ_Một tài xế giao hàng bị cửa hàng đối xử lạnh nhạt khi đến lấy xe. (Full Trọn Bộ 52:18)",
