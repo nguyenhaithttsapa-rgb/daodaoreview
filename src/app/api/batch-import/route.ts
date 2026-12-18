@@ -9,6 +9,7 @@ import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
+import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
 import { findSafeVietnameseYoutubeFallbackAsync } from '@/lib/youtubeFallback';
 
 export async function POST(req: Request) {
@@ -81,13 +82,15 @@ export async function POST(req: Request) {
           channelName: channelName || resolvedMeta?.detectedChannelName || 'Đại Đạo Review',
           categories: ['Tu Tiên', 'Huyền Huyễn', 'Reels'],
         });
+        const batchSlug = slugify(item.seriesTitle) + '-' + Math.floor(Math.random() * 1000);
+        const batchChannel = channelName || resolvedMeta?.detectedChannelName || 'Đại Đạo Review';
         const newSeries: Series = {
           id: 'series-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
-          slug: slugify(item.seriesTitle) + '-' + Math.floor(Math.random() * 1000),
+          slug: batchSlug,
           title: item.seriesTitle,
           description: enrichedBatch.description,
           thumbnail: getSafeThumbnail(canonicalItemUrl, item.seriesTitle),
-          channelName: channelName || resolvedMeta?.detectedChannelName || 'Đại Đạo Review',
+          channelName: batchChannel,
           categories: ['Tu Tiên', 'Huyền Huyễn', 'Reels'],
           totalEpisodes: 0,
           featured: false,
@@ -95,7 +98,17 @@ export async function POST(req: Request) {
           episodes: [],
         };
 
-        matchedSeries = await adminCreateSeriesAsync(newSeries);
+        const batchAdSense = await generateAdSenseEditorialArticleAsync(getCloudflareEnv().AI, {
+          slug: batchSlug,
+          title: item.seriesTitle,
+          rawDescription: enrichedBatch.description,
+          channelName: batchChannel,
+          categories: ['Tu Tiên', 'Huyền Huyễn'],
+          duration: ytRescued?.duration || '30:00',
+          totalEpisodes: 1,
+        });
+
+        matchedSeries = await adminCreateSeriesAsync(newSeries, batchAdSense.article);
         currentSeriesList.unshift(matchedSeries);
         newlyCreatedSeriesCount++;
       }
@@ -128,7 +141,18 @@ export async function POST(req: Request) {
           publishedAt: new Date().toISOString().split('T')[0],
         };
 
-        await adminAddEpisodeAsync(matchedSeries.id, newEp);
+        const refreshedBatchArt = await generateAdSenseEditorialArticleAsync(getCloudflareEnv().AI, {
+          slug: matchedSeries.slug,
+          title: matchedSeries.title,
+          rawDescription: matchedSeries.description || '',
+          channelName: matchedSeries.channelName || 'Đại Đạo Review',
+          categories: matchedSeries.categories || ['Tu Tiên', 'Huyền Huyễn'],
+          duration: newEp.duration || '30:00',
+          totalEpisodes: (matchedSeries.episodes?.length || 0) + 1,
+          latestEpisodeLabel: newEp.title || `Tập ${newEp.partNumber}`,
+        });
+
+        await adminAddEpisodeAsync(matchedSeries.id, newEp, refreshedBatchArt.article);
         matchedSeries.episodes.push(newEp);
         newlyAddedEpisodesCount++;
       }

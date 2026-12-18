@@ -6,6 +6,7 @@ import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { cleanCaption } from '@/lib/captionCleaner';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
+import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
 import { searchCleanVietnameseYoutubeCandidatesAsync } from '@/lib/youtubeFallback';
 
 const FB_BOT_UA = 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)';
@@ -587,14 +588,34 @@ export async function POST(req: Request) {
 
         const ytCat = detectCategory(`${filmName || ''} ${ytTitle}`, category);
         const videoTitle = `${ytTitle} - Review Tóm Tắt - ${ytCat} - Full Thuyết Minh`;
+        const ytChannelDisplay = channelName?.trim() || 'Mỡ Lạc Review';
+        const ytEnriched = await enrichMovieSummaryWithAI(getCloudflareEnv().AI, {
+          title: videoTitle,
+          rawDescription: ytTitle,
+          channelName: ytChannelDisplay,
+          categories: [ytCat, 'Hoạt Hình 3D'],
+          slug: videoId,
+        });
+        const ytAdSense = await generateAdSenseEditorialArticleAsync(getCloudflareEnv().AI, {
+          slug: videoId,
+          title: videoTitle,
+          rawDescription: ytEnriched.description,
+          channelName: ytChannelDisplay,
+          categories: [ytCat, 'Hoạt Hình 3D'],
+          duration: '45:00',
+          totalEpisodes: 1,
+        });
 
         const stagedItem = {
           id: videoId,
           url: `https://www.youtube.com/watch?v=${videoId}`,
           title: videoTitle,
+          description: ytEnriched.description,
+          seoArticle: ytAdSense.article,
+          articleWordCount: ytAdSense.wordCount,
           category: ytCat,
           poster: ytPoster,
-          channelName: channelName?.trim() || 'Mỡ Lạc Review',
+          channelName: ytChannelDisplay,
           platform: 'youtube',
           aspectRatio: isShort ? '9:16' : '16:9',
           embedUrl: `https://www.youtube.com/embed/${videoId}?rel=0&iv_load_policy=3&modestbranding=1`,
@@ -605,7 +626,7 @@ export async function POST(req: Request) {
           foundCount: 1,
           blockedCount: 0,
           channelName: stagedItem.channelName,
-          message: `🎉 Đã bóc tách thành công video YouTube! Bạn hãy kiểm tra thông tin bên dưới rồi bấm 'Duyệt Vào Web'! 🚀`,
+          message: `🎉 Đã bóc tách video YouTube & tự động viết bài phân tích chuẩn AdSense (${ytAdSense.wordCount} từ)! Bạn hãy kiểm tra bên dưới rồi bấm 'Duyệt Vào Web'! 🚀`,
           stagedItems: [stagedItem],
         });
       }
@@ -711,6 +732,20 @@ export async function POST(req: Request) {
         slug: cleanId,
       });
 
+      // Tự động viết sẵn bài phân tích chuyên sâu chuẩn Google AdSense (500-700 từ) ngay khi cào cho 3 video đầu tiên; các video còn lại sẽ tự sinh khi bấm Duyệt để tránh timeout lô lớn
+      const preGeneratedAdSense =
+        canEmbed && addedItems.length < 3
+          ? await generateAdSenseEditorialArticleAsync(getCloudflareEnv().AI, {
+              slug: cleanId,
+              title: videoTitle,
+              rawDescription: `${r.description || r.rawCaption || ''} ${enrichedSummary.description}`.trim(),
+              channelName: effectiveChannelName,
+              categories: [cat, 'Hoạt Hình 3D'],
+              duration: '30:00',
+              totalEpisodes: 1,
+            })
+          : null;
+
       const candidateObj = {
         id: cleanId,
         url: r.url,
@@ -718,6 +753,12 @@ export async function POST(req: Request) {
         detectedQuery,
         rawCaption: hasRealCaption ? r.rawCaption : '',
         description: enrichedSummary.description,
+        ...(preGeneratedAdSense
+          ? {
+              seoArticle: preGeneratedAdSense.article,
+              articleWordCount: preGeneratedAdSense.wordCount,
+            }
+          : {}),
         category: cat,
         poster: posterImg,
         duration: '30:00',

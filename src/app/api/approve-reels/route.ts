@@ -6,7 +6,8 @@ import { slugify } from '@/lib/parser';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { countWords, enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
-import { Series } from '@/types/video';
+import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
+import { SeoArticle, Series } from '@/types/video';
 
 export async function POST(req: Request) {
   try {
@@ -95,7 +96,30 @@ export async function POST(req: Request) {
         ],
       };
 
-      await adminCreateSeriesAsync(newFilm);
+      const aiBinding = getCloudflareEnv().AI;
+      let finalSeoArticle: SeoArticle | null =
+        item.seoArticle && Array.isArray(item.seoArticle.blocks) && item.seoArticle.blocks.length >= 2
+          ? {
+              ...item.seoArticle,
+              slug,
+              updatedAt: new Date().toISOString().split('T')[0],
+            }
+          : null;
+
+      if (!finalSeoArticle) {
+        const genArt = await generateAdSenseEditorialArticleAsync(aiBinding, {
+          slug,
+          title,
+          rawDescription: finalDescription,
+          channelName: effectiveItemChannel,
+          categories: [cat, 'Hoạt Hình 3D'],
+          duration: item.duration || '30:00',
+          totalEpisodes: 1,
+        });
+        finalSeoArticle = genArt.article;
+      }
+
+      await adminCreateSeriesAsync(newFilm, finalSeoArticle);
       db.unshift(newFilm);
       addedCount++;
 

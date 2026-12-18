@@ -10,7 +10,7 @@ import {
   updateSeries,
 } from '@/lib/store';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
-import { Episode, Series } from '@/types/video';
+import { Episode, SeoArticle, Series } from '@/types/video';
 
 function compactSeriesItem(s: Series): Series {
   const eps = Array.isArray(s.episodes) ? s.episodes : [];
@@ -96,9 +96,38 @@ export async function adminGetSeriesDetailAsync(slug: string): Promise<Series | 
   return shardMap[slug]?.series || null;
 }
 
-export async function adminCreateSeriesAsync(newSeries: Series): Promise<Series> {
+async function persistAdminSeoArticle(r2: R2Bucket | undefined, slug: string, article?: SeoArticle | null) {
+  if (!slug || !article) return;
+  const normalized: SeoArticle = {
+    ...article,
+    slug,
+    updatedAt: article.updatedAt || new Date().toISOString().slice(0, 10),
+  };
+
+  if (r2) {
+    const existingMap = await readR2Json<Record<string, SeoArticle>>(r2, 'data/admin-seo-articles.json', {});
+    existingMap[slug] = normalized;
+    await writeR2Json(r2, 'data/admin-seo-articles.json', existingMap);
+    return;
+  }
+
+  try {
+    const fs = await import('fs');
+    const path = await import('path');
+    const p = path.resolve(process.cwd(), 'src/data/seo_articles.json');
+    const map = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {};
+    map[slug] = normalized;
+    fs.writeFileSync(p, JSON.stringify(map, null, 2), 'utf8');
+  } catch {}
+}
+
+export async function adminCreateSeriesAsync(
+  newSeries: Series,
+  seoArticle?: SeoArticle | null
+): Promise<Series> {
   const { R2_BUCKET } = getCloudflareEnv();
   if (!R2_BUCKET) {
+    await persistAdminSeoArticle(undefined, newSeries.slug, seoArticle);
     return addSeries(newSeries);
   }
 
@@ -109,6 +138,7 @@ export async function adminCreateSeriesAsync(newSeries: Series): Promise<Series>
   const updatedCompact = [compactSeriesItem(newSeries), ...compactList];
   const shardKey = getSlugShardKey(newSeries.slug);
   const shardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, shardKey, {});
+  const normalizedArticle = seoArticle ? { ...seoArticle, slug: newSeries.slug } : null;
 
   shardMap[newSeries.slug] = {
     series: newSeries,
@@ -116,11 +146,13 @@ export async function adminCreateSeriesAsync(newSeries: Series): Promise<Series>
     nextSeries: { slug: next.slug, title: next.title, thumbnail: next.thumbnail },
     validIndex: 0,
     totalSeries: updatedCompact.length,
+    ...(normalizedArticle ? { seoArticle: normalizedArticle } : {}),
   };
 
   await Promise.all([
     syncCompactHomeSitemap(R2_BUCKET, updatedCompact),
     writeR2Json(R2_BUCKET, shardKey, shardMap),
+    persistAdminSeoArticle(R2_BUCKET, newSeries.slug, normalizedArticle),
   ]);
 
   return newSeries;
@@ -219,9 +251,17 @@ export async function adminDeleteSeriesAsync(seriesId: string): Promise<boolean>
   return true;
 }
 
-export async function adminAddEpisodeAsync(seriesId: string, episode: Episode): Promise<boolean> {
+export async function adminAddEpisodeAsync(
+  seriesId: string,
+  episode: Episode,
+  updatedSeoArticle?: SeoArticle | null
+): Promise<boolean> {
   const { R2_BUCKET } = getCloudflareEnv();
   if (!R2_BUCKET) {
+    const s = getAllSeries().find((x) => x.id === seriesId);
+    if (s && updatedSeoArticle) {
+      await persistAdminSeoArticle(undefined, s.slug, updatedSeoArticle);
+    }
     return addEpisodeToSeries(seriesId, episode);
   }
 
@@ -245,6 +285,10 @@ export async function adminAddEpisodeAsync(seriesId: string, episode: Episode): 
     updatedAt: new Date().toISOString().split('T')[0],
   };
 
+  const finalArticle = updatedSeoArticle
+    ? { ...updatedSeoArticle, slug: target.slug }
+    : entry?.seoArticle || null;
+
   compactList[idx] = compactSeriesItem(updatedSeries);
   shardMap[target.slug] = {
     ...(entry || {
@@ -254,11 +298,13 @@ export async function adminAddEpisodeAsync(seriesId: string, episode: Episode): 
       totalSeries: compactList.length,
     }),
     series: updatedSeries,
+    ...(finalArticle ? { seoArticle: finalArticle } : {}),
   };
 
   await Promise.all([
     syncCompactHomeSitemap(R2_BUCKET, compactList),
     writeR2Json(R2_BUCKET, shardKey, shardMap),
+    persistAdminSeoArticle(R2_BUCKET, target.slug, updatedSeoArticle ? finalArticle : null),
   ]);
   return true;
 }

@@ -5,6 +5,8 @@ import { parseVideoUrl } from '@/lib/parser';
 import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { isReelEmbeddable } from '@/lib/videoChecker';
 import { findSafeVietnameseYoutubeFallbackAsync } from '@/lib/youtubeFallback';
+import { getCloudflareEnv } from '@/lib/cfEnv';
+import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
 import { Episode, Series } from '@/types/video';
 
 export async function POST(req: Request) {
@@ -74,7 +76,18 @@ export async function POST(req: Request) {
       publishedAt: new Date().toISOString().split('T')[0],
     };
 
-    const success = await adminAddEpisodeAsync(seriesId, newEpisode);
+    const refreshedAdSense = await generateAdSenseEditorialArticleAsync(getCloudflareEnv().AI, {
+      slug: detail.slug,
+      title: detail.title,
+      rawDescription: detail.description || '',
+      channelName: detail.channelName || 'Đao Đao Review',
+      categories: detail.categories || ['Hoạt Hình 3D'],
+      duration: newEpisode.duration || detail.episodes?.[0]?.duration || '45:00',
+      totalEpisodes: (detail.episodes?.length || 0) + 1,
+      latestEpisodeLabel: newEpisode.title || `Tập ${calculatedPart}`,
+    });
+
+    const success = await adminAddEpisodeAsync(seriesId, newEpisode, refreshedAdSense.article);
     if (!success) {
       return NextResponse.json({ error: 'Lỗi khi lưu tập mới' }, { status: 500 });
     }

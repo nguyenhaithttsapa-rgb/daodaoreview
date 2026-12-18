@@ -60,6 +60,8 @@ export default function AdminPage() {
   const [ytSearchStatus, setYtSearchStatus] = useState<string | null>(null);
   const [previewEmbedId, setPreviewEmbedId] = useState<string | null>(null);
   const [stagedPreviewIdx, setStagedPreviewIdx] = useState<number | null>(null);
+  const [articleEditIdx, setArticleEditIdx] = useState<number | null>(null);
+  const [articleWritingId, setArticleWritingId] = useState<string | null>(null);
   const [approving, setApproving] = useState(false);
   const [approveStatus, setApproveStatus] = useState<string | null>(null);
 
@@ -153,6 +155,66 @@ export default function AdminPage() {
     }
   }
 
+  async function generateArticleForStagedItem(targetItem: any) {
+    if (!targetItem?.id || !targetItem?.title) return;
+    setArticleWritingId(targetItem.id);
+    try {
+      const res = await fetch('/api/generate-seo-article', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          slug: String(targetItem.id),
+          title: targetItem.title,
+          description: targetItem.description || '',
+          channelName: targetItem.channelName || 'Đao Đao Review',
+          duration: targetItem.duration || '45:00',
+          totalEpisodes: 1,
+          categories: [targetItem.category || 'Tu Tiên', 'Hoạt Hình 3D'],
+        }),
+      });
+      const data = await res.json();
+      if (data?.article) {
+        setStagedItems((prev) =>
+          prev.map((it) =>
+            it.id === targetItem.id
+              ? {
+                  ...it,
+                  seoArticle: data.article,
+                  articleWordCount: data.wordCount || 550,
+                }
+              : it
+          )
+        );
+      }
+    } catch {
+      // Sẽ tự động sinh khi bấm Duyệt nếu lỗi mạng tạm thời
+    } finally {
+      setArticleWritingId((cur) => (cur === targetItem.id ? null : cur));
+    }
+  }
+
+  function handleUpdateStagedArticleField(index: number, field: 'headline' | 'metaDescription' | 'leadParagraph', value: string) {
+    setStagedItems((prev) => {
+      const copy = [...prev];
+      const item = copy[index];
+      if (!item?.seoArticle) return prev;
+      const updatedArt = { ...item.seoArticle };
+      if (field === 'headline') {
+        updatedArt.headline = value;
+      } else if (field === 'metaDescription') {
+        updatedArt.metaDescription = value;
+      } else if (field === 'leadParagraph' && Array.isArray(updatedArt.blocks) && updatedArt.blocks[0]) {
+        const blocksCopy = [...updatedArt.blocks];
+        const firstParas = [...(blocksCopy[0].paragraphs || [])];
+        firstParas[0] = value;
+        blocksCopy[0] = { ...blocksCopy[0], paragraphs: firstParas };
+        updatedArt.blocks = blocksCopy;
+      }
+      copy[index] = { ...item, seoArticle: updatedArt };
+      return copy;
+    });
+  }
+
   // Nút "Cho phép nhúng thủ công": đưa thẳng video Facebook đang bị cảnh báo xuống Danh Sách Chờ Duyệt để tự xem xét, sửa tên/link và tự ấn Duyệt
   function handleForceAllowBlockedItem(blockedIdx: number) {
     const target = blockedItems[blockedIdx];
@@ -163,21 +225,23 @@ export default function AdminPage() {
       ? `${manualFilmName} - Review Tóm Tắt - ${cat} - Full Thuyết Minh`
       : target.title;
 
-    setStagedItems((prev) => [
-      {
-        ...target,
-        title: resolvedTitle,
-        category: cat,
-        channelName: reelCrawlChannel.trim() || target.channelName || 'Đại Đạo Review',
-        poster: uploadedImage || target.poster || '/avatar.jpg',
-        manualOverride: true,
-      },
-      ...prev,
-    ]);
+    const stagedManualObj = {
+      ...target,
+      title: resolvedTitle,
+      category: cat,
+      channelName: reelCrawlChannel.trim() || target.channelName || 'Đại Đạo Review',
+      poster: uploadedImage || target.poster || '/avatar.jpg',
+      manualOverride: true,
+    };
+
+    setStagedItems((prev) => [stagedManualObj, ...prev]);
     setBlockedItems((prev) => prev.filter((_, idx) => idx !== blockedIdx));
+    if (!stagedManualObj.seoArticle) {
+      void generateArticleForStagedItem(stagedManualObj);
+    }
   }
 
-  // Nút "Chọn nguồn YouTube tiếng Việt thay thế": đưa nguồn YouTube sạch xuống Danh Sách Chờ Duyệt để bạn xem xét, sửa tiêu đề/thể loại rồi tự ấn Duyệt
+  // Nút "Chọn nguồn YouTube tiếng Việt thay thế": đưa nguồn YouTube sạch xuống Danh Sách Chờ Duyệt & tự động viết bài chuẩn AdSense ngay
   function handleStageYoutubeCandidate(cand: any) {
     const refBlocked = blockedItems[0] || null;
     const cat = reelCrawlCategory.trim() || refBlocked?.category || 'Tu Tiên';
@@ -209,6 +273,7 @@ export default function AdminPage() {
     if (blockedItems.length === 1) {
       setBlockedItems([]);
     }
+    void generateArticleForStagedItem(stagedYtItem);
   }
 
   const handleUpdateStagedItem = (index: number, field: string, value: string) => {
@@ -1133,6 +1198,77 @@ export default function AdminPage() {
                         />
                       </div>
                     )}
+
+                    {/* KHUNG BÀI VIẾT PHÂN TÍCH CHUẨN GOOGLE ADSENSE TỰ ĐỘNG */}
+                    <div className="bg-slate-900/80 border border-emerald-500/30 rounded-xl p-2.5 space-y-2">
+                      <div className="flex items-center justify-between gap-1.5 flex-wrap">
+                        <span className="text-[10px] font-extrabold text-emerald-300 flex items-center gap-1">
+                          <Sparkles className="w-3 h-3 text-emerald-400" />
+                          {articleWritingId === item.id
+                            ? '⏳ AI đang viết bài chuẩn AdSense...'
+                            : item.seoArticle
+                              ? `📝 Bài AdSense sẵn sàng (${item.articleWordCount || 550} từ)`
+                              : '📝 Sẽ tự viết bài AdSense khi Duyệt'}
+                        </span>
+                        <div className="flex items-center gap-1.5">
+                          {item.seoArticle && (
+                            <button
+                              type="button"
+                              onClick={() => setArticleEditIdx(articleEditIdx === idx ? null : idx)}
+                              className="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 text-[10px] font-bold cursor-pointer"
+                            >
+                              {articleEditIdx === idx ? 'Đóng bài' : '✍️ Xem/Sửa bài'}
+                            </button>
+                          )}
+                          <button
+                            type="button"
+                            disabled={articleWritingId === item.id}
+                            onClick={() => generateArticleForStagedItem(item)}
+                            className="px-2 py-0.5 rounded bg-emerald-600/30 hover:bg-emerald-600/50 border border-emerald-500/40 text-emerald-200 text-[10px] font-bold disabled:opacity-50 cursor-pointer"
+                          >
+                            ✨ {item.seoArticle ? 'AI Viết lại' : 'Viết ngay'}
+                          </button>
+                        </div>
+                      </div>
+
+                      {articleEditIdx === idx && item.seoArticle && (
+                        <div className="space-y-1.5 pt-1 border-t border-slate-800">
+                          <div>
+                            <label className="block text-[10px] text-slate-400 mb-0.5">
+                              Tiêu đề bài phân tích AdSense (H2):
+                            </label>
+                            <input
+                              type="text"
+                              value={item.seoArticle.headline || ''}
+                              onChange={(e) => handleUpdateStagedArticleField(idx, 'headline', e.target.value)}
+                              className="w-full bg-slate-950 border border-slate-700 rounded-lg px-2 py-1 text-[11px] text-white focus:outline-none focus:border-emerald-400"
+                            />
+                          </div>
+                          <div>
+                            <label className="block text-[10px] text-slate-400 mb-0.5">
+                              Mô tả chuẩn SEO Google (Meta Description):
+                            </label>
+                            <textarea
+                              rows={2}
+                              value={item.seoArticle.metaDescription || ''}
+                              onChange={(e) => handleUpdateStagedArticleField(idx, 'metaDescription', e.target.value)}
+                              className="w-full bg-slate-950 border border-slate-700 rounded-lg p-1.5 text-[11px] text-slate-200 focus:outline-none focus:border-emerald-400 resize-none"
+                            />
+                          </div>
+                          <div>
+                            <label className="block text-[10px] text-slate-400 mb-0.5">
+                              Đoạn mở đầu bài phân tích (kèm {item.seoArticle.blocks?.length || 3} mục & FAQ bên dưới):
+                            </label>
+                            <textarea
+                              rows={4}
+                              value={item.seoArticle.blocks?.[0]?.paragraphs?.[0] || ''}
+                              onChange={(e) => handleUpdateStagedArticleField(idx, 'leadParagraph', e.target.value)}
+                              className="w-full bg-slate-950 border border-slate-700 rounded-lg p-1.5 text-[11px] text-slate-200 focus:outline-none focus:border-emerald-400 resize-y"
+                            />
+                          </div>
+                        </div>
+                      )}
+                    </div>
 
                     <div className="flex items-center gap-2">
                       <select

@@ -8,6 +8,9 @@ import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { slugify } from '@/lib/parser';
 import { Series } from '@/types/video';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
+import { getCloudflareEnv } from '@/lib/cfEnv';
+import { countWords, enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
+import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
 
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
@@ -44,21 +47,50 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Tiêu đề không được để trống' }, { status: 400 });
     }
 
+    const cleanTitle = title.trim();
+    const slug = slugify(cleanTitle) + '-' + Math.floor(Math.random() * 1000);
+    const cats = Array.isArray(categories) && categories.length ? categories : ['Tu Tiên'];
+    const chName = channelName || 'Admin Review';
+    const aiBinding = getCloudflareEnv().AI;
+
+    const finalDescription =
+      description && countWords(description) >= 90
+        ? description.trim()
+        : (
+            await enrichMovieSummaryWithAI(aiBinding, {
+              title: cleanTitle,
+              rawDescription: description || '',
+              channelName: chName,
+              categories: cats,
+              slug,
+            })
+          ).description;
+
+    const adsenseRes = await generateAdSenseEditorialArticleAsync(aiBinding, {
+      slug,
+      title: cleanTitle,
+      rawDescription: finalDescription,
+      channelName: chName,
+      categories: cats,
+      duration: '45:00',
+      totalEpisodes: 1,
+    });
+
     const newSeries: Series = {
       id: 'series-' + Date.now(),
-      slug: slugify(title) + '-' + Math.floor(Math.random() * 1000),
-      title: title.trim(),
-      description: description || '',
-      thumbnail: getSafeThumbnail(thumbnail, title),
-      channelName: channelName || 'Admin Review',
-      categories: Array.isArray(categories) && categories.length ? categories : ['Tu Tiên'],
+      slug,
+      title: cleanTitle,
+      description: finalDescription,
+      thumbnail: getSafeThumbnail(thumbnail, cleanTitle),
+      channelName: chName,
+      categories: cats,
       totalEpisodes: 0,
       featured: false,
       updatedAt: new Date().toISOString().split('T')[0],
       episodes: [],
     };
 
-    const saved = await adminCreateSeriesAsync(newSeries);
+    const saved = await adminCreateSeriesAsync(newSeries, adsenseRes.article);
     return NextResponse.json(saved, { status: 201 });
   } catch (error: any) {
     return NextResponse.json(

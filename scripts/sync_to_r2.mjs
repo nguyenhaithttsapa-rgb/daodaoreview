@@ -221,6 +221,34 @@ async function main() {
   const seoArticlesMap = fs.existsSync(SEO_ARTICLES_PATH)
     ? JSON.parse(fs.readFileSync(SEO_ARTICLES_PATH, 'utf8'))
     : {};
+
+  // Bảo toàn 2 chiều bài phân tích chuẩn AdSense được tạo từ trang quản trị Web Admin (data/admin-seo-articles.json trên R2)
+  try {
+    const r2AdminArtUrl = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/r2/buckets/${BUCKET_NAME}/objects/data/admin-seo-articles.json`;
+    const r2ArtRes = await fetch(r2AdminArtUrl, {
+      headers: { Authorization: `Bearer ${API_TOKEN}` },
+      signal: AbortSignal.timeout(12000),
+    });
+    if (r2ArtRes.ok) {
+      const remoteArticles = await r2ArtRes.json();
+      if (remoteArticles && typeof remoteArticles === 'object') {
+        let mergedArtCount = 0;
+        for (const [aSlug, aObj] of Object.entries(remoteArticles)) {
+          if (aSlug && aObj && (!seoArticlesMap[aSlug] || aObj.updatedAt >= (seoArticlesMap[aSlug].updatedAt || ''))) {
+            seoArticlesMap[aSlug] = aObj;
+            mergedArtCount++;
+          }
+        }
+        if (mergedArtCount > 0) {
+          fs.writeFileSync(SEO_ARTICLES_PATH, JSON.stringify(seoArticlesMap, null, 2), 'utf8');
+          console.log(`📝 Merged ${mergedArtCount} AdSense articles from Web Admin R2 into local seo_articles.json!`);
+        }
+      }
+    }
+  } catch (artMergeErr) {
+    console.warn(`⚠️ R2 admin-seo-articles merge skipped: ${artMergeErr.message}`);
+  }
+
   console.log(`🎬 Loaded ${totalSeries} series & ${Object.keys(seoArticlesMap).length} SEO articles.`);
 
   // 0. Build Hubs Index (Franchise Hubs) & Lightweight Edge Search Index

@@ -5,6 +5,7 @@ import { chromium } from 'playwright';
 import { execSync } from 'child_process';
 import { generateRichSummaryForCrawler } from './lib_summary_enricher.mjs';
 import { findSafeVietnameseYoutubeFallback } from './lib_youtube_fallback.mjs';
+import { generateAdSenseArticleForCrawler, upsertLocalSeoArticles } from './lib_adsense_article_writer.mjs';
 
 const DB_PATH = path.resolve('src/data/database.json');
 const THUMBNAILS_DIR = path.resolve('public/thumbnails');
@@ -650,6 +651,7 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
     videosFound: 0,
     newEpisodesAdded: 0,
     youtubeFallbacksAdded: 0,
+    adsenseArticlesWritten: 0,
     existingSeriesLinked: 0,
     shortRejected: 0,
     embedRejected: 0,
@@ -849,6 +851,7 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
   });
 
   const newIngested = [];
+  const newSeoArticlesToSave = {};
   let updatedExistingSeries = 0;
   let ytFallbackAttempts = 0;
   const MAX_YT_FALLBACK_ATTEMPTS = 8;
@@ -1097,6 +1100,23 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
             exactCanonical.updatedAt = todayStr;
             updatedExistingSeries++;
             stats.existingSeriesLinked++;
+
+            try {
+              const refreshedArt = await generateAdSenseArticleForCrawler({
+                slug: exactCanonical.slug,
+                title: exactCanonical.title,
+                rawDescription: `${sanitizeText(ogDesc)} ${exactCanonical.description || ''}`.trim(),
+                channelName: exactCanonical.channelName || target.name,
+                categories: exactCanonical.genres || exactCanonical.categories || ['Hoạt Hình 3D', 'Review Tóm Tắt'],
+                duration: formatDuration(finalSec),
+                totalEpisodes: exactCanonical.totalEpisodes,
+                latestEpisodeLabel: `Cập nhật Tập/Server ${exactCanonical.totalEpisodes}`,
+              });
+              if (refreshedArt?.article) {
+                newSeoArticlesToSave[exactCanonical.slug] = refreshedArt.article;
+                stats.adsenseArticlesWritten++;
+              }
+            } catch {}
           }
           existingVids.add(vid);
           if (ytRescued) {
@@ -1117,6 +1137,25 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
         totalEpisodes: combinedEpisodesForNewSeries.length,
         slug,
       });
+
+      try {
+        const adsenseRes = await generateAdSenseArticleForCrawler({
+          slug,
+          title: cleanTitle,
+          rawDescription: `${sanitizeText(ogDesc)} ${enrichedSummary.description || ''}`.trim(),
+          channelName: target.name,
+          categories: [target.category || 'Hoạt Hình 3D', 'Phim Dài Full', 'Review Tóm Tắt'],
+          duration: formatDuration(finalSec),
+          totalEpisodes: combinedEpisodesForNewSeries.length,
+        });
+        if (adsenseRes?.article) {
+          newSeoArticlesToSave[slug] = adsenseRes.article;
+          stats.adsenseArticlesWritten++;
+          log(`📝 [VIẾT BÀI ADSENSE TỰ ĐỘNG]: "${slug}" (${adsenseRes.wordCount} từ, nguồn: ${adsenseRes.source})`);
+        }
+      } catch (artErr) {
+        log(`⚠️ [LƯU Ý VIẾT BÀI ADSENSE ${slug}]: ${artErr.message}`);
+      }
 
       const newSeries = {
         id: seriesId,
@@ -1147,10 +1186,11 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
     }
   }
 
-  if (newIngested.length > 0) {
+  if (newIngested.length > 0 || updatedExistingSeries > 0) {
     const updatedDb = [...newIngested, ...currentDb];
     safeWriteJson(DB_PATH, updatedDb);
-    log(`💾 Đã nạp ${newIngested.length} tập phim dài mới (cập nhật ${updatedExistingSeries} bộ phim sẵn có) từ "${target.name}"! Tổng CSDL: ${updatedDb.length}`);
+    const savedArtCount = upsertLocalSeoArticles(newSeoArticlesToSave);
+    log(`💾 Đã nạp ${newIngested.length} tập phim dài mới (cập nhật ${updatedExistingSeries} bộ sẵn có, viết mới ${savedArtCount} bài phân tích chuẩn AdSense) từ "${target.name}"! Tổng CSDL: ${updatedDb.length}`);
 
     try {
       await new Promise(r => setTimeout(r, 1000));
@@ -1158,13 +1198,13 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
       if (process.env.CLOUDFLARE_API_TOKEN) {
         try {
           execSync('node scripts/sync_to_r2.mjs', { encoding: 'utf-8', timeout: 120000 });
-          log(`☁️ Đã đồng bộ tập phim mới & ảnh bìa trực tiếp lên Cloudflare R2!`);
+          log(`☁️ Đã đồng bộ tập phim mới, bài viết AdSense & ảnh bìa trực tiếp lên Cloudflare R2!`);
         } catch (r2Err) {
           log(`⚠️ Lưu ý đồng bộ R2: ${r2Err.message}`);
         }
       }
-      execSync('git add src/data/database.json public/thumbnails/', { encoding: 'utf-8', timeout: 30000 });
-      execSync(`git commit -m "feat(episodes): crawl new episodes for existing channel ${target.name} (+${newIngested.length} eps)"`, { encoding: 'utf-8', timeout: 30000 });
+      execSync('git add src/data/database.json src/data/seo_articles.json public/thumbnails/', { encoding: 'utf-8', timeout: 30000 });
+      execSync(`git commit -m "feat(episodes): crawl new episodes & AdSense articles for ${target.name} (+${newIngested.length} eps, +${savedArtCount} articles)"`, { encoding: 'utf-8', timeout: 30000 });
       execSync('git push origin main', { encoding: 'utf-8', timeout: 60000 });
       execSync('node scripts/ping_bing_indexnow.mjs', { encoding: 'utf-8', timeout: 30000 });
       log(`🚀 Đã tự động đồng bộ Cloudflare R2, git push lên GitHub & Ping Bing IndexNow!`);
@@ -1183,7 +1223,7 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
   }
 
   stats.endTime = new Date().toISOString();
-  log(`🏁 Hoàn tất kiểm tra & cào tập mới cho "${target.name}": [Quét: ${stats.videosFound}, Tập mới nạp: ${stats.newEpisodesAdded} (Cứu qua YouTube: ${stats.youtubeFallbacksAdded}), Ghép vào bộ cũ: ${stats.existingSeriesLinked}, Loại <30m: ${stats.shortRejected}, Cấm nhúng: ${stats.embedRejected}, Nhạc/Rác: ${stats.musicRejected}, Ảnh lỗi: ${stats.imageRejected}]`);
+  log(`🏁 Hoàn tất kiểm tra & cào tập mới cho "${target.name}": [Quét: ${stats.videosFound}, Tập mới nạp: ${stats.newEpisodesAdded} (Cứu qua YouTube: ${stats.youtubeFallbacksAdded}, Bài AdSense: ${stats.adsenseArticlesWritten}), Ghép vào bộ cũ: ${stats.existingSeriesLinked}, Loại <30m: ${stats.shortRejected}, Cấm nhúng: ${stats.embedRejected}, Nhạc/Rác: ${stats.musicRejected}, Ảnh lỗi: ${stats.imageRejected}]`);
   return stats;
 }
 
