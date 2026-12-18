@@ -173,12 +173,18 @@ export async function analyzeMovieAndFindYoutubeAsync(params: {
   const { AI } = getCloudflareEnv();
   const minDur = typeof params.minDurationSec === 'number' ? params.minDurationSec : 1800;
 
-  const cleanInputText = isFacebookGenericBoilerplate(params.rawText)
-    ? ''
-    : String(params.rawText || '').trim();
-  const cleanFilmHint = isFacebookGenericBoilerplate(params.filmNameHint)
-    ? ''
-    : String(params.filmNameHint || '').trim();
+  // Loại bỏ URL thuần túy (như https://www.facebook.com/reel/29317949237825617) khỏi dữ liệu chữ để AI tuyệt đối KHÔNG ĐƯỢC tự bịa tên phim ảo khi người dùng chỉ dán mỗi link số!
+  const strippedRawText = String(params.rawText || '')
+    .replace(/https?:\/\/\S+/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const strippedFilmHint = String(params.filmNameHint || '')
+    .replace(/https?:\/\/\S+/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const cleanInputText = isFacebookGenericBoilerplate(strippedRawText) ? '' : strippedRawText;
+  const cleanFilmHint = isFacebookGenericBoilerplate(strippedFilmHint) ? '' : strippedFilmHint;
 
   let visionExtractedText = '';
   // Tự động dùng Vision AI đọc chữ in trên ảnh bìa og:image của link Reels (khi Reels chỉ gắn hashtag hoặc để trống caption!)

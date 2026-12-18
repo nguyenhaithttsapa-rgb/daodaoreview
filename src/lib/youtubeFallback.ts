@@ -291,6 +291,10 @@ async function verifyYoutubeEmbeddableAsync(videoId: string): Promise<{
   if (!videoId || !/^[A-Za-z0-9_-]{11}$/.test(videoId)) return { ok: false };
 
   try {
+    // YouTube oEmbed chính thức là chuẩn Server-to-Server duy nhất không chặn IP Datacenter Cloudflare (ASN 13335):
+    // - HTTP 200: Cho phép nhúng công khai 100%
+    // - HTTP 401: Chủ kênh tắt quyền nhúng ngoại trang (playableInEmbed = false)
+    // - HTTP 403 / 404: Video riêng tư hoặc đã bị xóa
     const oembedUrl = `https://www.youtube.com/oembed?url=${encodeURIComponent(
       `https://www.youtube.com/watch?v=${videoId}`
     )}&format=json`;
@@ -300,21 +304,6 @@ async function verifyYoutubeEmbeddableAsync(videoId: string): Promise<{
     });
     if (!oeRes.ok) return { ok: false };
     const oeJson = (await oeRes.json()) as { author_name?: string; title?: string };
-
-    const watchRes = await fetch(`https://www.youtube.com/watch?v=${videoId}&hl=vi&gl=VN`, {
-      headers: {
-        'User-Agent': CHROME_UA,
-        'Accept-Language': 'vi-VN,vi;q=0.9',
-      },
-      signal: AbortSignal.timeout(8000),
-    });
-    if (!watchRes.ok) return { ok: false };
-    const html = await watchRes.text();
-
-    if (!/"playableInEmbed"\s*:\s*true/.test(html)) return { ok: false };
-    const statusMatch = html.match(/"playabilityStatus"\s*:\s*\{\s*"status"\s*:\s*"([^"]+)"/);
-    if (statusMatch && statusMatch[1] !== 'OK') return { ok: false };
-    if (/"age_verification_required"\s*:\s*true/i.test(html)) return { ok: false };
 
     return {
       ok: true,
@@ -370,16 +359,59 @@ async function storeYoutubeThumbnailInR2OrEdgeAsync(videoId: string): Promise<st
   return `/api/thumbnail/${thumbKey}`;
 }
 
-async function searchYoutubeLongCandidatesAsync(query: string): Promise<RawYoutubeCandidate[]> {
+async function fetchYoutubeInnertubeSearchItemsAsync(
+  query: string,
+  longOnly: boolean
+): Promise<any[]> {
+  try {
+    const res = await fetch('https://www.youtube.com/youtubei/v1/search?prettyPrint=false', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'User-Agent': CHROME_UA,
+        'Accept-Language': 'vi-VN,vi;q=0.9',
+      },
+      body: JSON.stringify({
+        context: {
+          client: {
+            clientName: 'WEB',
+            clientVersion: '2.20241120.01.00',
+            hl: 'vi',
+            gl: 'VN',
+          },
+        },
+        query,
+        ...(longOnly ? { params: 'EgIYAg==' } : {}),
+      }),
+      signal: AbortSignal.timeout(9000),
+    });
+
+    if (res.ok) {
+      const data = await res.json();
+      const sections =
+        data?.contents?.twoColumnSearchResultsRenderer?.primaryContents?.sectionListRenderer
+          ?.contents || [];
+      const items: any[] = [];
+      for (const sec of sections) {
+        for (const it of sec?.itemSectionRenderer?.contents || []) {
+          if (it?.videoRenderer) items.push(it.videoRenderer);
+        }
+      }
+      if (items.length > 0) return items;
+    }
+  } catch {}
+
+  // Dự phòng HTML search kèm SOCS consent cookie nếu Innertube lỗi tạm thời
+  const spParam = longOnly ? `&sp=${YT_LONG_VIDEO_SP}` : '';
   const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(
     query
-  )}&sp=${YT_LONG_VIDEO_SP}&hl=vi&gl=VN`;
-
+  )}${spParam}&hl=vi&gl=VN`;
   try {
     const res = await fetch(searchUrl, {
       headers: {
         'User-Agent': CHROME_UA,
         'Accept-Language': 'vi-VN,vi;q=0.9',
+        Cookie: 'CONSENT=YES+cb; SOCS=CAISHAgBEhJnd3NfMjAyNDA1MTUtMF9SQzIaAmVuIAEaBgiAo_CmBg',
       },
       signal: AbortSignal.timeout(9000),
     });
@@ -387,36 +419,42 @@ async function searchYoutubeLongCandidatesAsync(query: string): Promise<RawYoutu
     const html = await res.text();
     const m = html.match(/var ytInitialData\s*=\s*(\{[\s\S]*?\});<\/script>/);
     if (!m) return [];
-
     const data = JSON.parse(m[1]);
     const sections =
-      data?.contents?.twoColumnSearchResultsRenderer?.primaryContents?.sectionListRenderer?.contents || [];
-    const results: RawYoutubeCandidate[] = [];
-
+      data?.contents?.twoColumnSearchResultsRenderer?.primaryContents?.sectionListRenderer
+        ?.contents || [];
+    const items: any[] = [];
     for (const sec of sections) {
-      const items = sec?.itemSectionRenderer?.contents || [];
-      for (const it of items) {
-        const v = it?.videoRenderer;
-        if (!v || !v.videoId) continue;
-        const durationText = v.lengthText?.simpleText || '';
-        const durationSec = parseDurationToSeconds(durationText);
-        if (durationSec < 1800) continue;
-
-        const title = (v.title?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
-        const channel = (v.ownerText?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
-        results.push({
-          videoId: v.videoId,
-          title,
-          channel,
-          durationText: formatSecondsToDuration(durationSec),
-          durationSec,
-        });
+      for (const it of sec?.itemSectionRenderer?.contents || []) {
+        if (it?.videoRenderer) items.push(it.videoRenderer);
       }
     }
-    return results;
+    return items;
   } catch {
     return [];
   }
+}
+
+async function searchYoutubeLongCandidatesAsync(query: string): Promise<RawYoutubeCandidate[]> {
+  const renderers = await fetchYoutubeInnertubeSearchItemsAsync(query, true);
+  const results: RawYoutubeCandidate[] = [];
+  for (const v of renderers) {
+    if (!v || !v.videoId) continue;
+    const durationText = v.lengthText?.simpleText || '';
+    const durationSec = parseDurationToSeconds(durationText);
+    if (durationSec < 1800) continue;
+
+    const title = (v.title?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
+    const channel = (v.ownerText?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
+    results.push({
+      videoId: v.videoId,
+      title,
+      channel,
+      durationText: formatSecondsToDuration(durationSec),
+      durationSec,
+    });
+  }
+  return results;
 }
 
 export async function findSafeVietnameseYoutubeFallbackAsync(params: {
@@ -521,89 +559,65 @@ export async function searchCleanVietnameseYoutubeCandidatesAsync(params: {
     );
   }
 
-  const spFilter = minDur >= 1200 ? `&sp=${YT_LONG_VIDEO_SP}` : '';
   const seenIds = new Set<string>();
   const prelim: Array<RawYoutubeCandidate & { score: number }> = [];
 
   for (const q of searchQueries.slice(0, 2)) {
-    const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(
-      q
-    )}${spFilter}&hl=vi&gl=VN`;
-
     try {
-      const res = await fetch(searchUrl, {
-        headers: {
-          'User-Agent': CHROME_UA,
-          'Accept-Language': 'vi-VN,vi;q=0.9',
-        },
-        signal: AbortSignal.timeout(9000),
-      });
-      if (!res.ok) continue;
-      const html = await res.text();
-      const m = html.match(/var ytInitialData\s*=\s*(\{[\s\S]*?\});<\/script>/);
-      if (!m) continue;
+      const renderers = await fetchYoutubeInnertubeSearchItemsAsync(q, minDur >= 1200);
+      for (const v of renderers) {
+        if (!v || !v.videoId || seenIds.has(v.videoId)) continue;
+        seenIds.add(v.videoId);
 
-      const data = JSON.parse(m[1]);
-      const sections =
-        data?.contents?.twoColumnSearchResultsRenderer?.primaryContents?.sectionListRenderer?.contents || [];
+        const durationText = v.lengthText?.simpleText || '';
+        const durationSec = parseDurationToSeconds(durationText);
+        if (durationSec < minDur) continue;
 
-      for (const sec of sections) {
-        const items = sec?.itemSectionRenderer?.contents || [];
-        for (const it of items) {
-          const v = it?.videoRenderer;
-          if (!v || !v.videoId || seenIds.has(v.videoId)) continue;
-          seenIds.add(v.videoId);
+        const title = (v.title?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
+        const channel = (v.ownerText?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
+        const combinedRaw = `${title} ${channel}`;
 
-          const durationText = v.lengthText?.simpleText || '';
-          const durationSec = parseDurationToSeconds(durationText);
-          if (durationSec < minDur) continue;
+        // Lọc sạch rác, cờ bạc, nhạc/OST, cắt chữ lách bản quyền và video tiếng nước ngoài
+        if (UNSAFE_OR_TRASH_RE.test(combinedRaw)) continue;
+        if (/[a-zA-ZÀ-ỹ]-[a-zA-ZÀ-ỹ]-[a-zA-ZÀ-ỹ]/u.test(title)) continue;
+        if (FOREIGN_ONLY_RE.test(combinedRaw)) continue;
 
-          const title = (v.title?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
-          const channel = (v.ownerText?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
-          const combinedRaw = `${title} ${channel}`;
+        const candNorm = normalizeAsciiTokens(combinedRaw);
+        const hasViet =
+          VIET_DIACRITIC_RE.test(combinedRaw) ||
+          /\b(thuyet\s*minh|tron\s*bo|review\s*phim|hoat\s*hinh|vietsub|tap\s*\d|mua\s*\d|phan\s*\d)\b/i.test(
+            candNorm
+          );
+        if (!hasViet) continue;
 
-          // Lọc sạch rác, cờ bạc, nhạc/OST, cắt chữ lách bản quyền và video tiếng nước ngoài
-          if (UNSAFE_OR_TRASH_RE.test(combinedRaw)) continue;
-          if (/[a-zA-ZÀ-ỹ]-[a-zA-ZÀ-ỹ]-[a-zA-ZÀ-ỹ]/u.test(title)) continue;
-          if (FOREIGN_ONLY_RE.test(combinedRaw)) continue;
-
-          const candNorm = normalizeAsciiTokens(combinedRaw);
-          const hasViet =
-            VIET_DIACRITIC_RE.test(combinedRaw) ||
-            /\b(thuyet\s*minh|tron\s*bo|review\s*phim|hoat\s*hinh|vietsub|tap\s*\d|mua\s*\d|phan\s*\d)\b/i.test(
-              candNorm
-            );
-          if (!hasViet) continue;
-
-          const titleNorm = normalizeAsciiTokens(title);
-          const titleTokenSet = new Set(titleNorm.split(' ').filter(Boolean));
-          let hitTokens = 0;
-          for (const qt of effectiveQueryTokens) {
-            if (titleTokenSet.has(qt)) hitTokens++;
-          }
-          const ratio = effectiveQueryTokens.length > 0 ? hitTokens / effectiveQueryTokens.length : 1;
-          // Phải khớp ít nhất một nửa số từ khóa tên phim để danh sách gợi ý luôn sát nội dung
-          if (effectiveQueryTokens.length >= 2 && ratio < 0.5) continue;
-
-          let score = Math.round(ratio * 50);
-          if (queryNorm && titleNorm.includes(queryNorm)) score += 35;
-          if (/\b(thuyet minh|long tieng)\b/.test(candNorm)) score += 12;
-          if (/\b(full|tron bo)\b/.test(candNorm)) score += 10;
-          score += Math.min(18, Math.floor(durationSec / 1800) * 2);
-
-          prelim.push({
-            videoId: v.videoId,
-            title,
-            channel,
-            durationText: formatSecondsToDuration(durationSec),
-            durationSec,
-            score,
-          });
+        const titleNorm = normalizeAsciiTokens(title);
+        const titleTokenSet = new Set(titleNorm.split(' ').filter(Boolean));
+        let hitTokens = 0;
+        for (const qt of effectiveQueryTokens) {
+          if (titleTokenSet.has(qt)) hitTokens++;
         }
+        const ratio = effectiveQueryTokens.length > 0 ? hitTokens / effectiveQueryTokens.length : 1;
+        // Khớp ít nhất 1 từ khóa chính của phim để luôn đưa ra danh sách gợi ý sát chủ đề
+        if (effectiveQueryTokens.length >= 2 && hitTokens === 0) continue;
+
+        let score = Math.round(ratio * 55);
+        if (queryNorm && titleNorm.includes(queryNorm)) score += 35;
+        if (/\b(thuyet minh|long tieng)\b/.test(candNorm)) score += 12;
+        if (/\b(full|tron bo)\b/.test(candNorm)) score += 10;
+        score += Math.min(18, Math.floor(durationSec / 1800) * 2);
+
+        prelim.push({
+          videoId: v.videoId,
+          title,
+          channel,
+          durationText: formatSecondsToDuration(durationSec),
+          durationSec,
+          score,
+        });
       }
     } catch {}
 
-    if (prelim.length >= 12) break;
+    if (prelim.length >= 14) break;
   }
 
   if (prelim.length === 0) return [];
