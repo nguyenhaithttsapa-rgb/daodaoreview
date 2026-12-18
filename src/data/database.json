@@ -1,5 +1,98 @@
 [
   {
+    "id": "series-long-13821619_97052197",
+    "slug": "dao-mo-but-ky-3-van-dinh-thien-cung-tap-22-explore-with-the-note-2021--2197",
+    "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 22-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà (Full Trọn Bộ 46:08)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 22-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 5 phần/tập liền mạch với tổng thời lượng khoảng 46 phút, âm thanh thuyết minh rõ ràng do kênh Phim Hay TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1382161997052197",
+    "coverImage": "/api/thumbnail/1382161997052197",
+    "channelName": "Phim Hay TV",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-20211651_95472993",
+        "seriesId": "series-long-13821619_97052197",
+        "partNumber": 1,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 3-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà | Phim Hay TV (Full Trọn Bộ 45:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2021165195472993",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2021165195472993&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:26",
+        "thumbnail": "/api/thumbnail/2021165195472993",
+        "viewsCount": 45228,
+        "publishedAt": "2026-10-31"
+      },
+      {
+        "id": "ep-long-11621269_89350547",
+        "seriesId": "series-long-13821619_97052197",
+        "partNumber": 2,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 9-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà | Phim Hay TV (Full Trọn Bộ 44:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162126989350547",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162126989350547&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "44:15",
+        "thumbnail": "/api/thumbnail/1162126989350547",
+        "viewsCount": 54867,
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "ep-long-22047261_30273421",
+        "seriesId": "series-long-13821619_97052197",
+        "partNumber": 3,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 16-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà | Phim Hay TV (Full Trọn Bộ 45:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2204726130273421",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2204726130273421&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:10",
+        "thumbnail": "/api/thumbnail/2204726130273421",
+        "viewsCount": 32886,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-13821619_97052197",
+        "seriesId": "series-long-13821619_97052197",
+        "partNumber": 4,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 22-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà (Full Trọn Bộ 46:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1382161997052197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1382161997052197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:08",
+        "thumbnail": "/api/thumbnail/1382161997052197",
+        "viewsCount": 38726,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-44698051_23297587",
+        "seriesId": "series-long-13821619_97052197",
+        "partNumber": 5,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 23-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà | Phim Hay TV (Full Trọn Bộ 45:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4469805123297587",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4469805123297587&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:38",
+        "thumbnail": "/api/thumbnail/4469805123297587",
+        "viewsCount": 31374,
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "series-long-11613085_83276554",
     "slug": "dt-vietsub-review-phim-on-reels-full-tron-bo-2-33-49-6554",
     "title": "ĐT Vietsub - Review Phim on Reels (Full Trọn Bộ 2:33:49)",
@@ -32362,7 +32455,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-10709961_82625920",
@@ -74872,9 +74965,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-20211651_95472993",
@@ -74919,9 +75012,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-44698051_23297587",
+        "id": "ep-long-13821619_97052197",
         "seriesId": "series-long-44698051_23297587",
         "partNumber": 4,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 22-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà (Full Trọn Bộ 46:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1382161997052197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1382161997052197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:08",
+        "thumbnail": "/api/thumbnail/1382161997052197",
+        "viewsCount": 38726,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-44698051_23297587",
+        "seriesId": "series-long-44698051_23297587",
+        "partNumber": 5,
         "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 23-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà | Phim Hay TV (Full Trọn Bộ 45:38)",
         "originalUrl": "https://www.facebook.com/watch/?v=4469805123297587",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4469805123297587&show_text=0&autoplay=0",
@@ -128776,9 +128883,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-20211651_95472993",
@@ -128823,9 +128930,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-44698051_23297587",
+        "id": "ep-long-13821619_97052197",
         "seriesId": "series-long-11621269_89350547",
         "partNumber": 4,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 22-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà (Full Trọn Bộ 46:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1382161997052197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1382161997052197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:08",
+        "thumbnail": "/api/thumbnail/1382161997052197",
+        "viewsCount": 38726,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-44698051_23297587",
+        "seriesId": "series-long-11621269_89350547",
+        "partNumber": 5,
         "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 23-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà | Phim Hay TV (Full Trọn Bộ 45:38)",
         "originalUrl": "https://www.facebook.com/watch/?v=4469805123297587",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4469805123297587&show_text=0&autoplay=0",
@@ -186690,9 +186811,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-20211651_95472993",
@@ -186737,9 +186858,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-44698051_23297587",
+        "id": "ep-long-13821619_97052197",
         "seriesId": "series-long-22047261_30273421",
         "partNumber": 4,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 22-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà (Full Trọn Bộ 46:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1382161997052197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1382161997052197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:08",
+        "thumbnail": "/api/thumbnail/1382161997052197",
+        "viewsCount": 38726,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-44698051_23297587",
+        "seriesId": "series-long-22047261_30273421",
+        "partNumber": 5,
         "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 23-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà | Phim Hay TV (Full Trọn Bộ 45:38)",
         "originalUrl": "https://www.facebook.com/watch/?v=4469805123297587",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4469805123297587&show_text=0&autoplay=0",
@@ -205451,9 +205586,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-20211651_95472993",
@@ -205498,9 +205633,23 @@
         "publishedAt": "2026-11-01"
       },
       {
-        "id": "ep-long-44698051_23297587",
+        "id": "ep-long-13821619_97052197",
         "seriesId": "series-long-20211651_95472993",
         "partNumber": 4,
+        "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 22-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà (Full Trọn Bộ 46:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1382161997052197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1382161997052197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "46:08",
+        "thumbnail": "/api/thumbnail/1382161997052197",
+        "viewsCount": 38726,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-44698051_23297587",
+        "seriesId": "series-long-20211651_95472993",
+        "partNumber": 5,
         "title": "Đạo Mộ Bút Ký 3_Vân Đỉnh Thiên Cung-Tập 23-Explore With The Note 2021 Bộ phim kể về hành trình của Ngô Tà | Phim Hay TV (Full Trọn Bộ 45:38)",
         "originalUrl": "https://www.facebook.com/watch/?v=4469805123297587",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4469805123297587&show_text=0&autoplay=0",
