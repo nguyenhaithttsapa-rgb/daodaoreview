@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27981034_80591242",
+    "slug": "phan-1-chang-da-song-ngan-nam-ta-den-chon-nhan-gian-full-tron-bo-4-10--1242",
+    "title": "Phần 1: Chàng Đã Sống Ngàn Năm, Ta Đến Chốn Nhân Gian! (Full Trọn Bộ 4:10:12)",
+    "description": "Trong thế giới tu tiên, Kỷ Phù đã sống ngàn năm, nhưng cuộc sống của anh không phải là một cuộc phiêu lưu đầy cảm hứng. Thay vào đó, anh chỉ muốn kiếm tiền và sống an nhàn qua ngày. Tuy nhiên, cuộc sống của anh đã bị đảo lộn khi vị hôn phu của anh, một vị thần quyền lực, mất trí nhớ. Anh nhớ lại rằng mình đã từng yêu một tiểu thư xinh đẹp, và từ đó, cuộc sống của anh đã trở nên phức tạp hơn bao giờ hết. Khi xem bộ phim này, bạn sẽ được trải nghiệm một thế giới tu tiên đầy màu sắc và cảm xúc. Bộ phim có nhịp độ cao trào, với nhiều tình huống hài hước và cảm xúc. Kỷ Phù phải đối mặt với nhiều thử thách và quyết định, và bạn sẽ được theo dõi hành trình của anh trong suốt bộ phim. Với thời lượng 4 giờ 10 phút, bạn sẽ có một trải nghiệm xem phim đầy đủ và thú vị.",
+    "thumbnail": "/api/thumbnail/2798103480591242",
+    "coverImage": "/api/thumbnail/2798103480591242",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-27981034_80591242",
+        "seriesId": "series-long-27981034_80591242",
+        "partNumber": 1,
+        "title": "Phần 1: Chàng Đã Sống Ngàn Năm, Ta Đến Chốn Nhân Gian! (Full Trọn Bộ 4:10:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2798103480591242",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2798103480591242&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "4:10:12",
+        "thumbnail": "/api/thumbnail/2798103480591242",
+        "viewsCount": 13500,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-11350408_32860173",
     "slug": "xuyen-toi-70-bia-do-dan-thanh-doan-sung-phan-1-bo-nay-hien-co-4-phan-s-0173",
     "title": "Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 1) Bộ này hiện có 4 phần sắp có phần 5, hôm nay lên phần 1-2 (Full Trọn Bộ 3:53:12)",
