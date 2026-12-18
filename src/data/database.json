@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11935661_56444554",
+    "slug": "phan-6-han-the-duong-gia-dung-my-thuc-vuc-day-ca-nha-full-tron-bo-2-23-4554",
+    "title": "Phần 6: Hãn Thê Đương Gia - Dùng Mỹ Thực Vực Dậy Cả Nhà! (Full Trọn Bộ 2:23:05)",
+    "description": "Trong \"Phần 6: Hãn Thê Đương Gia - Dùng Mỹ Thực Vực Dậy Cả Nhà!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 23 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thỏ Phim 0H thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1193566156444554",
+    "coverImage": "/api/thumbnail/1193566156444554",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-11935661_56444554",
+        "seriesId": "series-long-11935661_56444554",
+        "partNumber": 1,
+        "title": "Phần 6: Hãn Thê Đương Gia - Dùng Mỹ Thực Vực Dậy Cả Nhà! (Full Trọn Bộ 2:23:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1193566156444554",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1193566156444554&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:23:05",
+        "thumbnail": "/api/thumbnail/1193566156444554",
+        "viewsCount": 14000,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-10294158_39639756",
     "slug": "phim-hay-tron-bo-full-trong-sinh-nam-1975-biet-chong-gia-mat-tich-theo-9756",
     "title": "Phim Hay Trọn Bộ Full: Trọng Sinh Năm 1975 Biết Chồng Giả Mất Tích Theo Tình Nhân, Cô Ly Hôn Tái Giá Với (Full Trọn Bộ 3:33:32)",
