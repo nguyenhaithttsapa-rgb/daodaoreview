@@ -20,23 +20,26 @@ const VERIFIED_GOOD_BOT_RE =
 // ASN chính chủ của Google, Microsoft/Bing, Apple, Meta, OpenAI (luôn cho phép 100%)
 const TRUSTED_CRAWLER_ASNS = new Set([15169, 396982, 16550, 36040, 36384, 36385, 8075, 8068, 714, 32934]);
 
-// ASN các trung tâm dữ liệu VPS hay bị thuê chạy botnet giả lập Mobile (Hetzner Frankfurt, Contabo, DigitalOcean FRA1, OVH, Vultr, M247, AWS, Linode, Scaleway, Datacamp...)
-const DATACENTER_BOT_ASNS = new Set([
+// ASN máy chủ VPS thuần túy hay bị thuê chạy botnet giả lập Mobile (đã loại trừ hoàn toàn Akamai/iCloud Private Relay & VPN cá nhân M247/Datacamp để không chặn nhầm Việt kiều)
+const BARE_METAL_VPS_BOT_ASNS = new Set([
   24940, // Hetzner Online GmbH (Frankfurt / Falkenstein)
   51167, // Contabo GmbH (Frankfurt / Nuremberg)
   14061, // DigitalOcean, LLC (FRA1 / NYC / AMS / LON)
   16276, // OVH SAS
   20473, // The Constant Company / Vultr / Choopa
-  9009,  // M247 Europe SRL
-  60068, // Datacamp Limited (CDN77 / Frankfurt proxy)
-  63949, // Akamai Connected Cloud / Linode
   12876, // Scaleway S.A.S.
   16509, // Amazon.com, Inc. (AWS eu-central-1 Frankfurt / us-east-1)
   14618, // Amazon.com, Inc.
-  212238, // Datacamp
   202425, // IP Volume
   49505, // Selectel
   53667, // FranTech / BuyVM
+]);
+
+// 26 quốc gia có đông cộng đồng người Việt sinh sống (cho phép điện thoại cài en-US/de-DE/ja-JP mở thẳng link từ iMessage/Zalo/Messenger mượt 100% không qua màn hình trung gian)
+const VIET_DIASPORA_COUNTRIES = new Set([
+  'US', 'CA', 'AU', 'NZ', 'JP', 'KR', 'TW', 'SG', 'MY', 'TH',
+  'DE', 'FR', 'GB', 'CZ', 'PL', 'NL', 'SE', 'NO', 'DK', 'FI',
+  'CH', 'AT', 'BE', 'IT', 'ES', 'RU',
 ]);
 
 // Chặn ngay ở tầng Edge các trình duyệt headless & bot cào rác tốn quota Worker / gây nhiễu Analytics
@@ -110,12 +113,12 @@ export function middleware(req: NextRequest) {
       !hasHumanCookie;
 
     if (isForeignDirectNonViMobile) {
-      // Nếu IP xuất phát từ Datacenter VPS (Hetzner/Contabo/AWS Frankfurt, DigitalOcean, OVH...) mà giả danh điện thoại di động -> Chặn 403 ngay!
-      const isDatacenterOrg =
-        DATACENTER_BOT_ASNS.has(asn) ||
-        /Hetzner|Contabo|DigitalOcean|OVH|Vultr|Choopa|M247|Datacamp|Linode|Scaleway|Amazon|Leaseweb|Clouvider|HostRoyale| Stark /i.test(asOrg);
+      // Nếu IP xuất phát từ trạm máy chủ VPS thuần túy (Hetzner/Contabo/AWS Frankfurt, DigitalOcean, OVH...) mà giả danh điện thoại di động -> Chặn 403 ngay!
+      const isBareMetalVpsOrg =
+        BARE_METAL_VPS_BOT_ASNS.has(asn) ||
+        /\b(?:Hetzner|Contabo|DigitalOcean|OVH|Vultr|Choopa|Scaleway|Amazon|Leaseweb|Clouvider|HostRoyale)\b/i.test(asOrg);
 
-      if (isDatacenterOrg) {
+      if (isBareMetalVpsOrg) {
         return new NextResponse('Forbidden', {
           status: 403,
           headers: {
@@ -126,8 +129,8 @@ export function middleware(req: NextRequest) {
         });
       }
 
-      // Nếu đi qua proxy dân cư ngoại quốc vào thẳng trang xem phim /watch/... không có Referer và không có tiếng Việt -> Hiện cổng chạm 1 lần (không nạp GA4, không đọc R2)
-      if (url.pathname.startsWith('/watch/')) {
+      // Việt kiều dùng mạng di động / Wi-Fi gia đình / iCloud Private Relay / VPN cá nhân tại 26 quốc gia hải ngoại -> Cho vào xem thẳng 100% không qua nút bấm phụ (đã có khóa e.isTrusted bảo vệ GA4)
+      if (!VIET_DIASPORA_COUNTRIES.has(country) && url.pathname.startsWith('/watch/')) {
         return new NextResponse(buildHumanTapGateHtml(), {
           status: 200,
           headers: {

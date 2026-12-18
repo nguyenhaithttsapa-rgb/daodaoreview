@@ -176,6 +176,8 @@ async function main() {
       const fallbackSlug = cand ? hubToHealthySlug.get(cand.hubSlug) : null;
       if (fallbackSlug && fallbackSlug !== deadSeries.slug) {
         redirects[deadSeries.slug] = fallbackSlug;
+      } else {
+        redirects[deadSeries.slug] = cand ? `/bo-phim/${cand.hubSlug}` : '/bo-phim';
       }
       quarantined.unshift({
         quarantinedAt: new Date().toISOString(),
@@ -193,8 +195,8 @@ async function main() {
       if (redirects[toSl] && redirects[toSl] !== fromSl) {
         redirects[fromSl] = redirects[toSl];
       }
-      if (!survivingSlugs.has(redirects[fromSl])) {
-        delete redirects[fromSl];
+      if (!redirects[fromSl].startsWith('/') && !survivingSlugs.has(redirects[fromSl])) {
+        redirects[fromSl] = '/bo-phim';
       }
     }
 
