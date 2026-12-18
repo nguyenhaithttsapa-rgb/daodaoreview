@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20701877_47270322",
+    "slug": "cuoi-cung-cung-tu-tu-tien-tro-ve-do-thi-tin-xau-la-tu-vi-da-mat-sach-f-0322",
+    "title": "CUỐI CÙNG CŨNG TỪ TU TIÊN TRỞ VỀ ĐÔ THỊ, TIN XẤU LÀ TU VI ĐÃ MẤT SẠCH! (Full Trọn Bộ 10:53:50)",
+    "description": "Trong thế giới hiện đại, một vị tu tiên đã trở về sau hành trình dài tu luyện. Tuy nhiên, thay vì gặp lại cuộc sống thuận lợi, anh ta lại phát hiện ra rằng tu vi của mình đã mất sạch. Không còn là một vị tu tiên hùng mạnh, anh ta phải đối mặt với cuộc sống bình thường và bắt đầu lại từ đầu. Anh ta phải tìm cách thích nghi với cuộc sống hiện đại và cố gắng tìm lại tu vi của mình. Cuộc hành trình trở về của vị tu tiên đầy bất ngờ và thử thách. Với nhịp độ cao trào, bộ phim mang lại cho người xem một trải nghiệm đầy thú vị và cảm xúc. Mặc dù bộ phim dài 10 giờ 53 phút, nhưng mỗi giây phút đều đáng giá. Người xem sẽ được chứng kiến quá trình thích nghi của vị tu tiên, sự cố gắng của anh ta để tìm lại tu vi và cuối cùng là sự phát triển của anh ta.",
+    "thumbnail": "/api/thumbnail/2070187747270322",
+    "coverImage": "/api/thumbnail/2070187747270322",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-20701877_47270322",
+        "seriesId": "series-long-20701877_47270322",
+        "partNumber": 1,
+        "title": "CUỐI CÙNG CŨNG TỪ TU TIÊN TRỞ VỀ ĐÔ THỊ, TIN XẤU LÀ TU VI ĐÃ MẤT SẠCH! (Full Trọn Bộ 10:53:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2070187747270322",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2070187747270322&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "10:53:50",
+        "thumbnail": "/api/thumbnail/2070187747270322",
+        "viewsCount": 57859,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-16013087_15134252",
     "slug": "full-kiep-truoc-cuu-chong-bi-hai-tan-nha-trong-sinh-huy-hon-khien-han--4252",
     "title": "FULL Kiếp trước cứu chồng bị hại tan nhà, trọng sinh hủy hôn khiến hắn phát điên! (Full Trọn Bộ 11:15:46)",
