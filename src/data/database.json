@@ -1,5 +1,107 @@
 [
   {
+    "id": "series-long-22935808_58086379",
+    "slug": "phan-7-nhat-kiem-tram-thuong-khung-nu-de-may-man-nhat-duoc-ke-mu-cong--6379",
+    "title": "Phần 7 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có Một Kiếm Trảm Tận Chư Thần. (Full Trọn Bộ 2:51:35)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Phần 7 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có Một Kiếm Trảm Tận Chư Thần.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 51 phút, âm thanh thuyết minh rõ ràng do kênh Linh Đan Travel thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2293580858086379",
+    "coverImage": "/api/thumbnail/2293580858086379",
+    "channelName": "Linh Đan Travel",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-11339741_99582887",
+        "seriesId": "series-long-22935808_58086379",
+        "partNumber": 1,
+        "title": "Tập 1 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có | Hóng Phim (Full Trọn Bộ 1:33:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1133974199582887",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1133974199582887&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:33:55",
+        "thumbnail": "/api/thumbnail/1133974199582887",
+        "viewsCount": 24229,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-13339707_75387241",
+        "seriesId": "series-long-22935808_58086379",
+        "partNumber": 2,
+        "title": "Tập 2 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có | Hóng Phim (Full Trọn Bộ 1:21:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1333970775387241",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1333970775387241&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:21:46",
+        "thumbnail": "/api/thumbnail/1333970775387241",
+        "viewsCount": 53539,
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-22935808_58086379",
+        "seriesId": "series-long-22935808_58086379",
+        "partNumber": 3,
+        "title": "Phần 7 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có Một Kiếm Trảm Tận Chư Thần. (Full Trọn Bộ 2:51:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2293580858086379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2293580858086379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:51:35",
+        "thumbnail": "/api/thumbnail/2293580858086379",
+        "viewsCount": 35000,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "series-long-18894732_99127621",
+    "slug": "full-mua-2-moi-lan-tung-chieu-sat-thuong-vinh-vien-tang-gap-tram-trieu-7621",
+    "title": "Full Mùa 2 | Mỗi Lần Tung Chiêu, Sát Thương Vĩnh Viễn Tăng Gấp Trăm Triệu Lần | Tiểu Oa Truyện Xem full tại (Full Trọn Bộ 2:06:06)",
+    "description": "\"Mùa 2 | Mỗi Lần Tung Chiêu, Sát Thương Vĩnh Viễn Tăng Gấp Trăm Triệu Lần\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 6 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Linh Đan Travel thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1889473299127621",
+    "coverImage": "/api/thumbnail/1889473299127621",
+    "channelName": "Linh Đan Travel",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-18894732_99127621",
+        "seriesId": "series-long-18894732_99127621",
+        "partNumber": 1,
+        "title": "Full Mùa 2 | Mỗi Lần Tung Chiêu, Sát Thương Vĩnh Viễn Tăng Gấp Trăm Triệu Lần | Tiểu Oa Truyện Xem full tại (Full Trọn Bộ 2:06:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1889473299127621",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1889473299127621&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:06",
+        "thumbnail": "/api/thumbnail/1889473299127621",
+        "viewsCount": 26000,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-22625796_94320515",
     "slug": "phim-hay-tron-bo-full-toi-nhan-nham-vi-hon-phu-nao-ngo-lai-cuoi-dung-n-0515",
     "title": "Phim Hay Trọn Bộ Full: Tôi Nhận Nhầm Vị Hôn Phu, Nào Ngờ Lại Cưới Đúng Người Đàn Ông Định Mệnh! | Ếch Mần Phim Al (Full Trọn Bộ 4:49:55)",
@@ -161632,9 +161734,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-11339741_99582887",
@@ -161663,6 +161765,20 @@
         "thumbnail": "/api/thumbnail/1333970775387241",
         "viewsCount": 53539,
         "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-22935808_58086379",
+        "seriesId": "series-long-13339707_75387241",
+        "partNumber": 3,
+        "title": "Phần 7 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có Một Kiếm Trảm Tận Chư Thần. (Full Trọn Bộ 2:51:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2293580858086379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2293580858086379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:51:35",
+        "thumbnail": "/api/thumbnail/2293580858086379",
+        "viewsCount": 35000,
+        "publishedAt": "2026-12-18"
       }
     ]
   },
@@ -161683,9 +161799,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-11-03",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-11339741_99582887",
@@ -161714,6 +161830,20 @@
         "thumbnail": "/api/thumbnail/1333970775387241",
         "viewsCount": 53539,
         "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "ep-long-22935808_58086379",
+        "seriesId": "series-long-11339741_99582887",
+        "partNumber": 3,
+        "title": "Phần 7 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có Một Kiếm Trảm Tận Chư Thần. (Full Trọn Bộ 2:51:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2293580858086379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2293580858086379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:51:35",
+        "thumbnail": "/api/thumbnail/2293580858086379",
+        "viewsCount": 35000,
+        "publishedAt": "2026-12-18"
       }
     ]
   },
