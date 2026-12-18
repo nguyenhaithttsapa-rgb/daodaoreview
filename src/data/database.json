@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19188181_99111401",
+    "slug": "nam-thu-10-anh-yeu-tham-co-ay-cung-la-nam-thu-10-co-ay-hen-ho-voi-nguo-1401",
+    "title": "Năm thứ 10 anh yêu thầm cô ấy, cũng là năm thứ 10 cô ấy hẹn hò với người bạn thân nhất của anh. (Full Trọn Bộ 3:30:22)",
+    "description": "Trong \"Năm thứ 10 anh yêu thầm cô ấy, cũng là năm thứ 10 cô ấy hẹn hò với người bạn thân nhất của anh.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thiều Gia Phim thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1918818199111401",
+    "coverImage": "/api/thumbnail/1918818199111401",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-19188181_99111401",
+        "seriesId": "series-long-19188181_99111401",
+        "partNumber": 1,
+        "title": "Năm thứ 10 anh yêu thầm cô ấy, cũng là năm thứ 10 cô ấy hẹn hò với người bạn thân nhất của anh. (Full Trọn Bộ 3:30:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1918818199111401",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1918818199111401&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:30:22",
+        "thumbnail": "/api/thumbnail/1918818199111401",
+        "viewsCount": 43883,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-13796118_10842461",
     "slug": "full-phan-2-chong-quan-nhan-lanh-lung-sau-cuoi-hoa-the-no-cuong-vo-ngo-2461",
     "title": "[FULL] Phần 2 Chồng quân nhân lạnh lùng, sau cưới hóa thê nô cuồng vợ, ngọt đến sâu răng khiến ai nấy ghen tị! (Full Trọn Bộ 53:40)",
