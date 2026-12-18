@@ -3,6 +3,8 @@ import { adminAddEpisodeAsync, adminGetSeriesDetailAsync } from '@/lib/r2Admin';
 import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { parseVideoUrl } from '@/lib/parser';
 import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
+import { isReelEmbeddable } from '@/lib/videoChecker';
+import { findSafeVietnameseYoutubeFallbackAsync } from '@/lib/youtubeFallback';
 import { Episode, Series } from '@/types/video';
 
 export async function POST(req: Request) {
@@ -31,8 +33,31 @@ export async function POST(req: Request) {
         effectiveUrl = resolved.canonicalUrl;
       }
     }
-    const parsed = parseVideoUrl(effectiveUrl);
     const calculatedPart = partNumber ? Number(partNumber) : (detail.episodes?.length || 0) + 1;
+    let ytRescued: Awaited<ReturnType<typeof findSafeVietnameseYoutubeFallbackAsync>> = null;
+
+    if (effectiveUrl.includes('facebook.com') || effectiveUrl.includes('fb.watch')) {
+      const canEmbed = await isReelEmbeddable(effectiveUrl);
+      if (!canEmbed) {
+        const lookupTitle = `${detail.title} ${title || `Tập ${calculatedPart}`}`.trim();
+        ytRescued = await findSafeVietnameseYoutubeFallbackAsync({
+          title: lookupTitle,
+          channelHint: detail.channelName || '',
+        });
+        if (!ytRescued) {
+          return NextResponse.json(
+            {
+              error:
+                'Video Facebook này bị chặn nhúng ngoại trang và hiện chưa tìm thấy bản tiếng Việt tương ứng cho phép nhúng trên YouTube.',
+            },
+            { status: 422 }
+          );
+        }
+        effectiveUrl = ytRescued.originalUrl;
+      }
+    }
+
+    const parsed = parseVideoUrl(effectiveUrl);
 
     const newEpisode: Episode = {
       id: 'ep-' + Date.now(),
@@ -40,10 +65,11 @@ export async function POST(req: Request) {
       partNumber: calculatedPart,
       title: title || `Tập ${calculatedPart}`,
       originalUrl: effectiveUrl,
-      embedUrl: parsed.embedUrl,
-      platform: parsed.platform,
-      aspectRatio: parsed.aspectRatio,
-      duration: duration || '30:00',
+      embedUrl: ytRescued ? ytRescued.embedUrl : parsed.embedUrl,
+      platform: ytRescued ? 'youtube' : parsed.platform,
+      aspectRatio: ytRescued ? '16:9' : parsed.aspectRatio,
+      duration: duration || ytRescued?.duration || '30:00',
+      ...(ytRescued ? { thumbnail: ytRescued.thumbnail } : {}),
       viewsCount: 0,
       publishedAt: new Date().toISOString().split('T')[0],
     };

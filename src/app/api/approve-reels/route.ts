@@ -73,7 +73,7 @@ export async function POST(req: Request) {
             embedUrl:
               item.embedUrl ||
               (item.url.includes('youtube.com') || item.url.includes('youtu.be')
-                ? `https://www.youtube.com/embed/${cleanId}?rel=0&iv_load_policy=3&modestbranding=1`
+                ? `https://www.youtube.com/embed/${cleanId.replace(/^yt_/, '')}?rel=0&iv_load_policy=3&modestbranding=1`
                 : 'https://www.facebook.com/plugins/video.php?href=' +
                   encodeURIComponent(item.url) +
                   '&show_text=0&autoplay=0'),
@@ -99,8 +99,8 @@ export async function POST(req: Request) {
       db.unshift(newFilm);
       addedCount++;
 
-      // Tự động đưa kênh Facebook nguồn của phim vừa duyệt vào danh sách cào nhẹ trên R2
-      if (newFilm.episodes[0]?.platform === 'facebook') {
+      // Tự động đưa kênh Facebook nguồn của phim vừa duyệt vào danh sách cào nhẹ trên R2 (kể cả khi tập vừa duyệt được cứu qua YouTube)
+      if (newFilm.episodes[0]?.platform === 'facebook' || (item.channelUrl && item.channelUrl.includes('facebook.com'))) {
         let chUrl = (item.channelUrl || '').trim();
         let chName = newFilm.channelName;
         if (!chUrl && item.url) {

@@ -1,6 +1,8 @@
 import fs from 'fs';
 import path from 'path';
+import { execSync } from 'child_process';
 import { extractFranchiseHubCandidate } from './lib_hub_builder.mjs';
+import { findSafeVietnameseYoutubeFallback } from './lib_youtube_fallback.mjs';
 
 const DB_PATH = path.resolve('src/data/database.json');
 const REDIRECTS_PATH = path.resolve('src/data/slug_redirects.json');
@@ -121,8 +123,16 @@ async function main() {
   }
 
   let healedByBackup = 0;
+  let healedByYoutube = 0;
   let deadSeriesIndices = new Set();
   const deadReports = [];
+  const existingYoutubeIds = new Set();
+  for (const item of db) {
+    for (const ep of item?.episodes || []) {
+      const ym = String(ep?.embedUrl || ep?.originalUrl || '').match(/(?:embed\/|v=|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+      if (ym) existingYoutubeIds.add(ym[1]);
+    }
+  }
 
   await runPool(
     targetIndices,
@@ -152,15 +162,57 @@ async function main() {
         healedByBackup++;
         deadReports.push({ slug: s.slug, action: 'PROMOTED_BACKUP', remainingEps: healthyEps.length });
       } else {
-        deadSeriesIndices.add(dbIdx);
-        deadReports.push({ slug: s.slug, action: 'QUARANTINED_DEAD', reason: primaryCheck.reason });
+        // Nguồn Facebook hỏng hoàn toàn -> Tự động tìm bản tiếng Việt an toàn (>= 30 phút, cho phép nhúng) trên YouTube để cứu phim & giữ nguyên 100% URL!
+        const ytFallback = await findSafeVietnameseYoutubeFallback({
+          title: s.title,
+          channelHint: s.channelName || '',
+        });
+
+        if (ytFallback) {
+          const todayStr = new Date().toISOString().split('T')[0];
+          const prevEp = s.episodes[0] || {};
+          s.episodes = [
+            {
+              id: `ep-yt-${ytFallback.videoId}`,
+              seriesId: s.id,
+              partNumber: 1,
+              title: s.title,
+              originalUrl: ytFallback.originalUrl,
+              embedUrl: ytFallback.embedUrl,
+              platform: 'youtube',
+              aspectRatio: '16:9',
+              duration: ytFallback.duration || prevEp.duration || '45:00',
+              thumbnail: s.thumbnail || ytFallback.thumbnail,
+              viewsCount: prevEp.viewsCount || 25000,
+              publishedAt: prevEp.publishedAt || s.updatedAt || todayStr,
+            },
+          ];
+          s.totalEpisodes = 1;
+          if (!s.thumbnail || s.thumbnail === '/avatar.jpg') {
+            s.thumbnail = ytFallback.thumbnail;
+            s.coverImage = ytFallback.thumbnail;
+          }
+          s.updatedAt = todayStr;
+          existingYoutubeIds.add(ytFallback.videoId);
+          healedByYoutube++;
+          deadReports.push({
+            slug: s.slug,
+            action: 'HEALED_BY_YOUTUBE_VI',
+            youtubeId: ytFallback.videoId,
+            youtubeChannel: ytFallback.channelName,
+            duration: ytFallback.duration,
+          });
+        } else {
+          deadSeriesIndices.add(dbIdx);
+          deadReports.push({ slug: s.slug, action: 'QUARANTINED_DEAD', reason: primaryCheck.reason });
+        }
       }
     },
     CONCURRENCY
   );
 
-  // Nếu có phim chết hoàn toàn: tìm xem có phần khác cùng Hệ Liệt còn sống để tự động 308 Redirect cứu SEO
-  if (deadSeriesIndices.size > 0 || healedByBackup > 0) {
+  // Nếu có phim chết hoàn toàn hoặc vừa được cứu bằng Server dự phòng / YouTube: lưu DB & đồng bộ R2
+  if (deadSeriesIndices.size > 0 || healedByBackup > 0 || healedByYoutube > 0) {
     const survivingDb = db.filter((_, idx) => !deadSeriesIndices.has(idx));
     const hubToHealthySlug = new Map();
     for (const s of survivingDb) {
@@ -203,11 +255,20 @@ async function main() {
     fs.writeFileSync(DB_PATH, JSON.stringify(survivingDb, null, 2), 'utf8');
     fs.writeFileSync(REDIRECTS_PATH, JSON.stringify(redirects, null, 2), 'utf8');
     fs.writeFileSync(QUARANTINE_PATH, JSON.stringify(quarantined.slice(0, 2000), null, 2), 'utf8');
+
+    if (process.env.CLOUDFLARE_API_TOKEN) {
+      try {
+        execSync('node scripts/sync_to_r2.mjs', { encoding: 'utf-8', timeout: 120000 });
+      } catch (r2Err) {
+        console.warn('Dead-Video Doctor R2 sync notice:', r2Err?.message || r2Err);
+      }
+    }
   }
 
   cursor.reverseOffset = (startFromEnd + targetIndices.length) % Math.max(1, db.length - deadSeriesIndices.size);
   cursor.totalScanned = (cursor.totalScanned || 0) + targetIndices.length;
   cursor.totalPromotedBackups = (cursor.totalPromotedBackups || 0) + healedByBackup;
+  cursor.totalHealedByYoutube = (cursor.totalHealedByYoutube || 0) + healedByYoutube;
   cursor.totalQuarantined = (cursor.totalQuarantined || 0) + deadSeriesIndices.size;
   cursor.lastRunAt = new Date().toISOString();
   fs.writeFileSync(CURSOR_PATH, JSON.stringify(cursor, null, 2), 'utf8');
@@ -217,6 +278,7 @@ async function main() {
       {
         scanned: targetIndices.length,
         healedByBackup,
+        healedByYoutube,
         quarantinedDead: deadSeriesIndices.size,
         nextReverseOffset: cursor.reverseOffset,
         sampleActions: deadReports.slice(0, 8),

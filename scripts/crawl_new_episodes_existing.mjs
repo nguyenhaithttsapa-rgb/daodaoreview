@@ -4,6 +4,7 @@ import path from 'path';
 import { chromium } from 'playwright';
 import { execSync } from 'child_process';
 import { generateRichSummaryForCrawler } from './lib_summary_enricher.mjs';
+import { findSafeVietnameseYoutubeFallback } from './lib_youtube_fallback.mjs';
 
 const DB_PATH = path.resolve('src/data/database.json');
 const THUMBNAILS_DIR = path.resolve('public/thumbnails');
@@ -648,6 +649,7 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
     startTime: new Date().toISOString(),
     videosFound: 0,
     newEpisodesAdded: 0,
+    youtubeFallbacksAdded: 0,
     existingSeriesLinked: 0,
     shortRejected: 0,
     embedRejected: 0,
@@ -848,8 +850,17 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
 
   const newIngested = [];
   let updatedExistingSeries = 0;
+  let ytFallbackAttempts = 0;
+  const MAX_YT_FALLBACK_ATTEMPTS = 8;
   const todayStr = new Date().toISOString().split('T')[0];
   const currentDb = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
+  const existingYoutubeIds = new Set();
+  for (const s of currentDb) {
+    for (const ep of (s.episodes || [])) {
+      const ym = String(ep?.embedUrl || ep?.originalUrl || '').match(/(?:embed\/|v=|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+      if (ym) existingYoutubeIds.add(ym[1]);
+    }
+  }
 
   for (const [vid, videoInfo] of prioritizedVids) {
     try {
@@ -863,18 +874,57 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
       }
 
       const checkRes = await checkEmbedAndDuration(videoInfo.url);
+      let ytRescued = null;
+      let preFetchedHtmlMeta = null;
+
       if (!checkRes.ok) {
-        stats.embedRejected++;
-        continue;
+        if (videoInfo.durationSec > 0 && videoInfo.durationSec < 1800) {
+          stats.shortRejected++;
+          continue;
+        }
+
+        if (ytFallbackAttempts < MAX_YT_FALLBACK_ATTEMPTS) {
+          preFetchedHtmlMeta = await fetchHtml(videoInfo.url);
+          const preTitleMatch = preFetchedHtmlMeta.match(/property="og:title" content="([^"]+)"/i);
+          const preDescMatch = preFetchedHtmlMeta.match(/property="og:description" content="([^"]+)"/i);
+          const preOgTitle = preTitleMatch ? preTitleMatch[1] : '';
+          const preOgDesc = preDescMatch ? preDescMatch[1] : '';
+          let candidateFbTitle = sanitizeText(preOgTitle || videoInfo.title)
+            .replace(/^\d+([,.]\d+)?\s*[KkMmbB]?\s*lượt xem\s*(·\s*\d+([,.]\d+)?\s*[KkMmbB]?\s*(cảm xúc|bình luận))?\s*[|·-]\s*/i, '')
+            .replace(/^\d+([,.]\d+)?\s*(cảm xúc|bình luận)\s*(·\s*\d+([,.]\d+)?\s*(cảm xúc|bình luận))?\s*[|·-]\s*/i, '')
+            .trim();
+
+          if (
+            candidateFbTitle.length >= 6 &&
+            !isMusicOrTrash(candidateFbTitle) &&
+            !isMusicOrTrash(preOgDesc) &&
+            looksLikeMovieContent(candidateFbTitle, preOgDesc)
+          ) {
+            ytFallbackAttempts++;
+            ytRescued = await findSafeVietnameseYoutubeFallback({
+              title: candidateFbTitle,
+              channelHint: target.cleanQueryName || '',
+              excludeYoutubeIds: existingYoutubeIds,
+            });
+            if (ytRescued) {
+              log(`🎬 [YOUTUBE FALLBACK CỨU TẬP CẤM NHÚNG FB ${vid}]: Tìm thấy bản Việt an toàn YouTube ${ytRescued.videoId} (${ytRescued.duration}) - "${ytRescued.title}"`);
+            }
+          }
+        }
+
+        if (!ytRescued) {
+          stats.embedRejected++;
+          continue;
+        }
       }
 
-      const finalSec = checkRes.durationSec || videoInfo.durationSec || 0;
+      const finalSec = ytRescued ? ytRescued.durationSec : (checkRes.durationSec || videoInfo.durationSec || 0);
       if (finalSec < 1800) {
         stats.shortRejected++;
         continue;
       }
 
-      const htmlMeta = await fetchHtml(videoInfo.url);
+      const htmlMeta = preFetchedHtmlMeta !== null ? preFetchedHtmlMeta : await fetchHtml(videoInfo.url);
       const titleMatch = htmlMeta.match(/property="og:title" content="([^"]+)"/i);
       const descMatch = htmlMeta.match(/property="og:description" content="([^"]+)"/i);
       const imgMatch = htmlMeta.match(/property="og:image" content="([^"]+)"/i);
@@ -931,25 +981,35 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
       }
       cleanTitle = `${cleanTitle} (Full Trọn Bộ ${formatDuration(finalSec)})`;
 
-      if (!ogImage) {
-        stats.imageRejected++;
-        continue;
+      let finalThumbPath = '';
+      let qualityCheck = { aspectRatio: '16:9' };
+      if (ytRescued) {
+        finalThumbPath = ytRescued.thumbnail;
+      } else {
+        if (!ogImage) {
+          stats.imageRejected++;
+          continue;
+        }
+
+        const imgBuf = await fetchBuffer(ogImage);
+        qualityCheck = validateImageQuality(imgBuf);
+        if (!qualityCheck.ok) {
+          log(`🚫 [LOẠI - ẢNH BÌA KÉM CHẤT LƯỢNG]: ${vid} - ${qualityCheck.reason}`);
+          stats.imageRejected++;
+          continue;
+        }
+
+        const localThumbPath = path.join(THUMBNAILS_DIR, `${vid}.jpg`);
+        fs.writeFileSync(localThumbPath, imgBuf);
+        finalThumbPath = `/api/thumbnail/${vid}`;
       }
 
-      const imgBuf = await fetchBuffer(ogImage);
-      const qualityCheck = validateImageQuality(imgBuf);
-      if (!qualityCheck.ok) {
-        log(`🚫 [LOẠI - ẢNH BÌA KÉM CHẤT LƯỢNG]: ${vid} - ${qualityCheck.reason}`);
-        stats.imageRejected++;
-        continue;
-      }
-
-      const localThumbPath = path.join(THUMBNAILS_DIR, `${vid}.jpg`);
-      fs.writeFileSync(localThumbPath, imgBuf);
-
-      const safeVid = vid.replace(/(\d{8})(?=\d)/g, '$1_');
+      const safeVid = ytRescued ? `yt_${ytRescued.videoId}` : vid.replace(/(\d{8})(?=\d)/g, '$1_');
+      const slugTail = ytRescued
+        ? (ytRescued.videoId.replace(/[^a-zA-Z0-9]/g, '').toLowerCase().slice(-4) || vid.slice(-4))
+        : vid.slice(-4);
       const seriesId = `series-long-${safeVid}`;
-      const slug = `${slugify(cleanTitle).slice(0, 70)}-${vid.slice(-4)}`;
+      const slug = `${slugify(cleanTitle).slice(0, 70)}-${slugTail}`;
       const epViews = (videoInfo.viewsCount && videoInfo.viewsCount > 1000) ? videoInfo.viewsCount : (Math.floor(Math.random() * 40000) + 18000);
 
       const newEpisodeObj = {
@@ -957,12 +1017,14 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
         seriesId,
         partNumber: 1,
         title: cleanTitle,
-        originalUrl: videoInfo.url,
-        embedUrl: `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(videoInfo.url)}&show_text=0&autoplay=0`,
-        platform: 'facebook',
-        aspectRatio: checkRes.streamAspectRatio || qualityCheck.aspectRatio || '16:9',
+        originalUrl: ytRescued ? ytRescued.originalUrl : videoInfo.url,
+        embedUrl: ytRescued
+          ? ytRescued.embedUrl
+          : `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(videoInfo.url)}&show_text=0&autoplay=0`,
+        platform: ytRescued ? 'youtube' : 'facebook',
+        aspectRatio: ytRescued ? '16:9' : (checkRes.streamAspectRatio || qualityCheck.aspectRatio || '16:9'),
         duration: formatDuration(finalSec),
-        thumbnail: `/api/thumbnail/${vid}`,
+        thumbnail: finalThumbPath,
         viewsCount: epViews,
         publishedAt: todayStr
       };
@@ -1037,7 +1099,11 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
             stats.existingSeriesLinked++;
           }
           existingVids.add(vid);
-          log(`♻️ [CHỐNG TRÙNG URL SEO]: Đã gộp bản re-up ${vid} vào URL chính "${exactCanonical.slug}" (không sinh trang trùng lặp)!`);
+          if (ytRescued) {
+            existingYoutubeIds.add(ytRescued.videoId);
+            stats.youtubeFallbacksAdded++;
+          }
+          log(`♻️ [CHỐNG TRÙNG URL SEO]: Đã gộp bản ${ytRescued ? 'YouTube ' + ytRescued.videoId : 're-up ' + vid} vào URL chính "${exactCanonical.slug}" (không sinh trang trùng lặp)!`);
           continue;
         }
       }
@@ -1057,8 +1123,8 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
         slug,
         title: cleanTitle,
         description: enrichedSummary.description,
-        thumbnail: `/api/thumbnail/${vid}`,
-        coverImage: `/api/thumbnail/${vid}`,
+        thumbnail: finalThumbPath,
+        coverImage: finalThumbPath,
         channelName: target.name,
         genres: [target.category || 'Hoạt Hình 3D', 'Phim Dài Full', 'Review Tóm Tắt'],
         categories: ['Phim Dài Full', 'Review Tóm Tắt'],
@@ -1070,6 +1136,10 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
 
       newIngested.push(newSeries);
       existingVids.add(vid);
+      if (ytRescued) {
+        existingYoutubeIds.add(ytRescued.videoId);
+        stats.youtubeFallbacksAdded++;
+      }
       stats.newEpisodesAdded++;
       log(`🌟 [NẠP TẬP MỚI THÀNH CÔNG]: ${vid} (${formatDuration(finalSec)}) - "${cleanTitle}"`);
     } catch (vidErr) {
@@ -1113,7 +1183,7 @@ async function processExistingTarget(browser, target, targetIndex, totalTargets)
   }
 
   stats.endTime = new Date().toISOString();
-  log(`🏁 Hoàn tất kiểm tra & cào tập mới cho "${target.name}": [Quét: ${stats.videosFound}, Tập mới nạp: ${stats.newEpisodesAdded}, Ghép vào bộ cũ: ${stats.existingSeriesLinked}, Loại <30m: ${stats.shortRejected}, Cấm nhúng: ${stats.embedRejected}, Nhạc/Rác: ${stats.musicRejected}, Ảnh lỗi: ${stats.imageRejected}]`);
+  log(`🏁 Hoàn tất kiểm tra & cào tập mới cho "${target.name}": [Quét: ${stats.videosFound}, Tập mới nạp: ${stats.newEpisodesAdded} (Cứu qua YouTube: ${stats.youtubeFallbacksAdded}), Ghép vào bộ cũ: ${stats.existingSeriesLinked}, Loại <30m: ${stats.shortRejected}, Cấm nhúng: ${stats.embedRejected}, Nhạc/Rác: ${stats.musicRejected}, Ảnh lỗi: ${stats.imageRejected}]`);
   return stats;
 }
 

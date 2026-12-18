@@ -46,6 +46,14 @@ export function getSafeThumbnail(url?: string | null, seed: string = ''): string
     return `/api/thumbnail/${normalizeThumbnailId(apiThumbMatch[1])}`;
   }
 
+  // Nếu là link video/CDN YouTube, chuyển sang endpoint lấy ảnh gốc nội bộ lưu trên R2 (/api/thumbnail/yt_{id})
+  const ytIdMatch =
+    cleanUrl.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/) ||
+    cleanUrl.match(/(?:i\.ytimg\.com|img\.youtube\.com)\/vi\/([A-Za-z0-9_-]{11})/);
+  if (ytIdMatch) {
+    return `/api/thumbnail/yt_${ytIdMatch[1]}`;
+  }
+
   // Nếu là link video/CDN Facebook, chuyển sang endpoint lấy ảnh gốc nội bộ
   const matchUrlId = cleanUrl.match(/reel\/(\d+)/) || cleanUrl.match(/[?&]v=(\d+)/);
   if (matchUrlId) {

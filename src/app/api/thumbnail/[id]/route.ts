@@ -87,13 +87,18 @@ export async function GET(req: Request, { params }: { params: Promise<{ id: stri
     }
 
     const rawId = id.replace(/\.(jpg|jpeg|png|webp)$/i, '').replace(/[^a-zA-Z0-9_-]/g, '');
-    const compactId = rawId.replace(/_/g, '');
+    const isYoutubeThumb = rawId.startsWith('yt_') || rawId.startsWith('yt-');
+    const compactId = isYoutubeThumb ? rawId : rawId.replace(/_/g, '');
     if (!rawId) {
       return new NextResponse('Missing ID', { status: 400 });
     }
 
     const { R2_BUCKET } = getCloudflareEnv();
-    const idCandidates = compactId && compactId !== rawId ? [compactId, rawId] : [rawId];
+    const idCandidates = isYoutubeThumb
+      ? [rawId]
+      : compactId && compactId !== rawId
+        ? [compactId, rawId]
+        : [rawId];
     const extensions = ['.jpg', '.png', '.webp', '.jpeg'];
 
     if (R2_BUCKET) {
@@ -189,6 +194,47 @@ export async function GET(req: Request, { params }: { params: Promise<{ id: stri
           }
         } catch {
           // Thử URL tiếp theo
+        }
+      }
+    }
+
+    // Nếu chưa có file trong R2/đĩa và ID là YouTube (yt_{11 ký tự}), tự động tải ảnh bìa HD gốc từ YouTube và lưu vĩnh viễn vào R2
+    if (isYoutubeThumb) {
+      const ytVideoId = rawId.slice(3);
+      if (/^[A-Za-z0-9_-]{11}$/.test(ytVideoId)) {
+        const ytThumbUrls = [
+          `https://i.ytimg.com/vi/${ytVideoId}/maxresdefault.jpg`,
+          `https://i.ytimg.com/vi/${ytVideoId}/sddefault.jpg`,
+          `https://i.ytimg.com/vi/${ytVideoId}/hqdefault.jpg`,
+        ];
+        for (const ytUrl of ytThumbUrls) {
+          try {
+            const ytRes = await fetch(ytUrl, { signal: AbortSignal.timeout(6000) });
+            if (!ytRes.ok) continue;
+            const bytes = new Uint8Array(await ytRes.arrayBuffer());
+            if (bytes.length >= 10240) {
+              const contentType = detectImageContentType(bytes);
+              if (R2_BUCKET) {
+                await R2_BUCKET.put(`thumbnails/${rawId}.jpg`, bytes, {
+                  httpMetadata: {
+                    contentType,
+                    cacheControl: 'public, max-age=31536000, immutable',
+                  },
+                });
+              } else {
+                const thumbDir = path.join(process.cwd(), 'public', 'thumbnails');
+                if (!fs.existsSync(thumbDir)) fs.mkdirSync(thumbDir, { recursive: true });
+                fs.writeFileSync(path.join(thumbDir, `${rawId}.jpg`), bytes);
+              }
+              return new Response(bytes, {
+                status: 200,
+                headers: {
+                  'Content-Type': contentType,
+                  'Cache-Control': 'public, max-age=31536000, immutable',
+                },
+              });
+            }
+          } catch {}
         }
       }
     }

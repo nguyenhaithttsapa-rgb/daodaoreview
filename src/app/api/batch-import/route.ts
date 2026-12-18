@@ -9,6 +9,7 @@ import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
+import { findSafeVietnameseYoutubeFallbackAsync } from '@/lib/youtubeFallback';
 
 export async function POST(req: Request) {
   try {
@@ -33,6 +34,7 @@ export async function POST(req: Request) {
     let newlyCreatedSeriesCount = 0;
     let newlyAddedEpisodesCount = 0;
     let blockedCount = 0;
+    let rescuedByYoutubeCount = 0;
 
     for (const item of extractedList) {
       let canonicalItemUrl = item.originalUrl.trim();
@@ -51,9 +53,18 @@ export async function POST(req: Request) {
       }
 
       const canEmbed = await isReelEmbeddable(canonicalItemUrl);
+      let ytRescued: Awaited<ReturnType<typeof findSafeVietnameseYoutubeFallbackAsync>> = null;
       if (!canEmbed) {
-        blockedCount++;
-        continue;
+        ytRescued = await findSafeVietnameseYoutubeFallbackAsync({
+          title: item.rawCaption || item.seriesTitle,
+          channelHint: channelName || resolvedMeta?.detectedChannelName || '',
+        });
+        if (!ytRescued) {
+          blockedCount++;
+          continue;
+        }
+        canonicalItemUrl = ytRescued.originalUrl;
+        rescuedByYoutubeCount++;
       }
 
       const parsedVideo = parseVideoUrl(canonicalItemUrl);
@@ -108,10 +119,11 @@ export async function POST(req: Request) {
                 .slice(0, 80)
             : matchedSeries.title,
           originalUrl: canonicalItemUrl,
-          embedUrl: parsedVideo.embedUrl,
-          platform: parsedVideo.platform,
-          aspectRatio: parsedVideo.aspectRatio,
-          duration: '30:00',
+          embedUrl: ytRescued ? ytRescued.embedUrl : parsedVideo.embedUrl,
+          platform: ytRescued ? 'youtube' : parsedVideo.platform,
+          aspectRatio: ytRescued ? '16:9' : parsedVideo.aspectRatio,
+          duration: ytRescued ? ytRescued.duration : '30:00',
+          thumbnail: ytRescued ? ytRescued.thumbnail : undefined,
           viewsCount: Math.floor(Math.random() * 15000) + 1200,
           publishedAt: new Date().toISOString().split('T')[0],
         };
@@ -126,6 +138,7 @@ export async function POST(req: Request) {
       success: true,
       scrapedCount: extractedList.length,
       blockedCount,
+      rescuedByYoutubeCount,
       createdSeriesCount: newlyCreatedSeriesCount,
       addedEpisodesCount: newlyAddedEpisodesCount,
       items: extractedList,

@@ -6,6 +6,7 @@ import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { cleanCaption } from '@/lib/captionCleaner';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
+import { findSafeVietnameseYoutubeFallbackAsync } from '@/lib/youtubeFallback';
 
 const FB_BOT_UA = 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)';
 const CHROME_UA =
@@ -535,13 +536,6 @@ export async function POST(req: Request) {
           });
           const html = await ytRes.text();
 
-          if (html.includes('"playableInEmbed":false')) {
-            return NextResponse.json({
-              success: false,
-              message: `⚠️ Video YouTube này (${videoId}) ĐÃ BỊ CHỦ KÊNH TẮT TÍNH NĂNG NHÚNG! Hệ thống đã tự động lọc bỏ video này.`,
-            });
-          }
-
           const matchTitle = html.match(/<meta property="og:title" content="([^"]+)"/);
           const matchThumb = html.match(/<meta property="og:image" content="([^"]+)"/);
           if (!filmName && matchTitle && matchTitle[1]) {
@@ -549,6 +543,46 @@ export async function POST(req: Request) {
           }
           if (!uploadedImage && matchThumb && matchThumb[1]) {
             ytPoster = decodeHtmlEntities(matchThumb[1]);
+          }
+
+          if (html.includes('"playableInEmbed":false')) {
+            const ytMirror = ytTitle
+              ? await findSafeVietnameseYoutubeFallbackAsync({
+                  title: ytTitle,
+                  channelHint: channelName?.trim() || '',
+                  excludeYoutubeIds: new Set([videoId]),
+                })
+              : null;
+            if (ytMirror) {
+              const ytCat = detectCategory(`${filmName || ''} ${ytTitle}`, category);
+              const videoTitle = `${ytTitle} (Full Trọn Bộ ${ytMirror.duration})`;
+              return NextResponse.json({
+                success: true,
+                foundCount: 1,
+                blockedCount: 0,
+                channelName: ytMirror.channelName,
+                message: `🔄 Link YouTube gốc (${videoId}) tắt nhúng — Hệ thống đã tự động tìm bản tiếng Việt cho phép nhúng trên kênh "${ytMirror.channelName}" (${ytMirror.duration})! 🚀`,
+                stagedItems: [
+                  {
+                    id: `yt_${ytMirror.videoId}`,
+                    url: ytMirror.originalUrl,
+                    title: videoTitle,
+                    category: ytCat,
+                    poster: uploadedImage || ytMirror.thumbnail,
+                    duration: ytMirror.duration,
+                    channelName: channelName?.trim() || ytMirror.channelName,
+                    platform: 'youtube',
+                    aspectRatio: '16:9',
+                    embedUrl: ytMirror.embedUrl,
+                  },
+                ],
+              });
+            }
+
+            return NextResponse.json({
+              success: false,
+              message: `⚠️ Video YouTube này (${videoId}) ĐÃ BỊ CHỦ KÊNH TẮT TÍNH NĂNG NHÚNG và chưa có bản tiếng Việt tương đương cho phép nhúng trên YouTube.`,
+            });
           }
         } catch {}
 
@@ -621,9 +655,17 @@ export async function POST(req: Request) {
     }
 
     let blockedCount = 0;
+    let rescuedByYoutubeCount = 0;
     let duplicateCount = 0;
     const addedItems: any[] = [];
     let resolvedChannelName = channelName?.trim() || '';
+    const existingYtIds = new Set<string>();
+    for (const s of db) {
+      for (const ep of s?.episodes || []) {
+        const ym = String(ep?.embedUrl || ep?.originalUrl || '').match(/(?:embed\/|v=|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+        if (ym) existingYtIds.add(ym[1]);
+      }
+    }
 
     for (let idx = 0; idx < reels.length; idx++) {
       const r = reels[idx];
@@ -639,12 +681,27 @@ export async function POST(req: Request) {
         continue;
       }
 
-      // Kiểm tra quyền nhúng thực tế trước khi duyệt
+      // Kiểm tra quyền nhúng thực tế trước khi duyệt; nếu Facebook chặn nhúng -> Tự động tìm nguồn tiếng Việt an toàn trên YouTube!
       const canEmbed = await isReelEmbeddable(r.url, 7000, r.ogMeta);
+      let ytRescued: Awaited<ReturnType<typeof findSafeVietnameseYoutubeFallbackAsync>> = null;
       if (!canEmbed) {
-        console.log(`[ReelCrawler] ❌ Bỏ qua video bị chặn nhúng hoặc riêng tư: ${r.url}`);
-        blockedCount++;
-        continue;
+        const lookupTitle = (filmName?.trim() || r.rawCaption || r.ogMeta?.ogTitle || '').trim();
+        if (lookupTitle.length >= 5) {
+          ytRescued = await findSafeVietnameseYoutubeFallbackAsync({
+            title: lookupTitle,
+            channelHint: channelName?.trim() || r.detectedChannelName || '',
+            excludeYoutubeIds: existingYtIds,
+          });
+        }
+
+        if (!ytRescued) {
+          console.log(`[ReelCrawler] ❌ Bỏ qua video bị chặn nhúng (chưa có bản YouTube Việt tương ứng): ${r.url}`);
+          blockedCount++;
+          continue;
+        }
+        existingYtIds.add(ytRescued.videoId);
+        rescuedByYoutubeCount++;
+        console.log(`[ReelCrawler] 🔄 Đã tự động thay thế FB chặn nhúng ${r.url} bằng YouTube Việt ${ytRescued.videoId}`);
       }
 
       const template = TITLE_TEMPLATES[idx % TITLE_TEMPLATES.length];
@@ -677,27 +734,31 @@ export async function POST(req: Request) {
       const effectiveChannelName = channelName?.trim() || r.detectedChannelName || 'Đại Đạo Review';
       if (!resolvedChannelName) resolvedChannelName = effectiveChannelName;
 
-      const posterImg = uploadedImage || getSafeThumbnail(r.poster || r.url, cleanId);
+      const posterImg = uploadedImage || (ytRescued ? ytRescued.thumbnail : getSafeThumbnail(r.poster || r.url, cleanId));
       const enrichedSummary = await enrichMovieSummaryWithAI(getCloudflareEnv().AI, {
         title: videoTitle,
         rawDescription: r.description || r.rawCaption,
         channelName: effectiveChannelName,
         categories: [cat, 'Hoạt Hình 3D', 'Reels'],
-        slug: cleanId,
+        duration: ytRescued?.duration,
+        slug: ytRescued ? `yt_${ytRescued.videoId}` : cleanId,
       });
 
       addedItems.push({
-        id: cleanId,
-        url: r.url,
+        id: ytRescued ? `yt_${ytRescued.videoId}` : cleanId,
+        url: ytRescued ? ytRescued.originalUrl : r.url,
         title: videoTitle,
         description: enrichedSummary.description,
         category: cat,
         poster: posterImg,
-        channelName: effectiveChannelName,
+        duration: ytRescued?.duration || '30:00',
+        channelName: ytRescued ? `${effectiveChannelName} (Nguồn YouTube: ${ytRescued.channelName})` : effectiveChannelName,
         channelUrl: r.channelUrl || '',
-        platform: 'facebook',
-        aspectRatio: r.isReel ? '9:16' : '16:9',
-        embedUrl: `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(r.url)}&show_text=0&autoplay=0`,
+        platform: ytRescued ? 'youtube' : 'facebook',
+        aspectRatio: ytRescued ? '16:9' : (r.isReel ? '9:16' : '16:9'),
+        embedUrl: ytRescued
+          ? ytRescued.embedUrl
+          : `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(r.url)}&show_text=0&autoplay=0`,
       });
     }
 
@@ -708,7 +769,7 @@ export async function POST(req: Request) {
           foundCount: reels.length,
           blockedCount,
           ...(debug ? { debugMeta: reels[0]?.ogMeta, debugUrl: reels[0]?.url, isCloudflareRuntime } : {}),
-          message: `⚠️ Phát hiện ${blockedCount} video bị Facebook chặn nhúng ngoại trang hoặc chưa bật chế độ Công khai nên hệ thống đã tự động từ chối!`,
+          message: `⚠️ Phát hiện ${blockedCount} video bị Facebook chặn nhúng ngoại trang và hiện chưa có bản tiếng Việt tương ứng cho phép nhúng trên YouTube!`,
         });
       }
       if (duplicateCount > 0) {
@@ -721,9 +782,13 @@ export async function POST(req: Request) {
       }
     }
 
+    const ytRescueNote =
+      rescuedByYoutubeCount > 0
+        ? ` (🔄 Tự động chuyển ${rescuedByYoutubeCount} video Facebook chặn nhúng sang nguồn tiếng Việt an toàn trên YouTube)`
+        : '';
     const resultMessage =
       addedItems.length > 0
-        ? `🎉 Bot đã cào xong! Tìm thấy ${addedItems.length} video hợp lệ${blockedCount > 0 ? ` (Đã lọc ${blockedCount} video lỗi/chặn)` : ''}. Bạn hãy kiểm tra, chỉnh sửa tiêu đề/thể loại bên dưới rồi bấm 'Duyệt Vào Web'! 🚀`
+        ? `🎉 Bot đã xử lý xong! Tìm thấy ${addedItems.length} video hợp lệ${ytRescueNote}${blockedCount > 0 ? ` (Đã lọc ${blockedCount} video lỗi/chặn)` : ''}. Bạn hãy kiểm tra bên dưới rồi bấm 'Duyệt Vào Web'! 🚀`
         : `✅ Đã quét ${reels.length} video (Bỏ qua ${blockedCount} video không hợp lệ), không có video mới nào cần thêm!`;
 
     return NextResponse.json({
