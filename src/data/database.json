@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11350408_32860173",
+    "slug": "xuyen-toi-70-bia-do-dan-thanh-doan-sung-phan-1-bo-nay-hien-co-4-phan-s-0173",
+    "title": "Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 1) Bộ này hiện có 4 phần sắp có phần 5, hôm nay lên phần 1-2 (Full Trọn Bộ 3:53:12)",
+    "description": "Bộ phim \"Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng\" là một câu chuyện hấp dẫn xoay quanh cuộc sống của một nhóm bạn trẻ. Trong phần đầu tiên của bộ phim này, chúng ta được giới thiệu đến nhân vật chính, một người đàn ông trẻ tuổi có một tâm hồn mạnh mẽ và quyết đoán. Anh ta đã quyết định trở thành một \"bia đỡ đạn\" để bảo vệ bạn bè của mình. Tuy nhiên, cuộc sống của anh ta không dễ dàng, vì anh ta phải đối mặt với nhiều thử thách và nguy hiểm. Khi xem bộ phim này, người xem sẽ được trải nghiệm một thế giới đầy cảm xúc và hấp dẫn. Mỗi cảnh quay đều được thiết kế để mang lại cho người xem một cảm giác mạnh mẽ và liên tục. Với thời lượng 3 giờ 53 phút, bộ phim này sẽ mang lại cho người xem một trải nghiệm xem phim đầy đủ và sâu sắc. Người xem sẽ được theo dõi hành trình của nhân vật chính và khám phá những bí mật ẩn sâu trong câu chuyện.",
+    "thumbnail": "/api/thumbnail/1135040832860173",
+    "coverImage": "/api/thumbnail/1135040832860173",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-11350408_32860173",
+        "seriesId": "series-long-11350408_32860173",
+        "partNumber": 1,
+        "title": "Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 1) Bộ này hiện có 4 phần sắp có phần 5, hôm nay lên phần 1-2 (Full Trọn Bộ 3:53:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1135040832860173",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1135040832860173&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:53:12",
+        "thumbnail": "/api/thumbnail/1135040832860173",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-10497448_20719108",
     "slug": "phan-4-vua-bi-ban-gai-da-toi-quay-sang-cuoi-luon-dai-tieu-thu-the-gioi-9108",
     "title": "Phần 4: Vừa Bị Bạn Gái Đá, Tôi Quay Sang Cưới Luôn Đại Tiểu Thư! | Thế giới phim hay (Full Trọn Bộ 2:35:58)",
