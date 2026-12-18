@@ -1,5 +1,177 @@
 [
   {
+    "id": "series-long-16165214_29693991",
+    "slug": "phan-4-ha-nhan-ke-bi-luu-day-tu-dua-tre-yeu-duoi-ngoc-ngech-tro-thanh--3991",
+    "title": "Phần 4 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:33)",
+    "description": "Trong \"Phần 4 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 6 phần/tập liền mạch với tổng thời lượng khoảng 39 phút, âm thanh thuyết minh rõ ràng do kênh Hà Nhân Vietsub thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1616521429693991",
+    "coverImage": "/api/thumbnail/1616521429693991",
+    "channelName": "Hà Nhân Vietsub",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 6,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-11557722_96767305",
+        "seriesId": "series-long-16165214_29693991",
+        "partNumber": 1,
+        "title": "Phần 3 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân | Hà Nhân Vietsub (Full Trọn Bộ 39:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1155772296767305",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1155772296767305&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:40",
+        "thumbnail": "/api/thumbnail/1155772296767305",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-16165214_29693991",
+        "seriesId": "series-long-16165214_29693991",
+        "partNumber": 2,
+        "title": "Phần 4 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1616521429693991",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1616521429693991&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:33",
+        "thumbnail": "/api/thumbnail/1616521429693991",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-38462531_35506108",
+        "seriesId": "series-long-16165214_29693991",
+        "partNumber": 3,
+        "title": "Phần 7 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3846253135506108",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3846253135506108&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:02",
+        "thumbnail": "/api/thumbnail/3846253135506108",
+        "viewsCount": 7900,
+        "publishedAt": "2026-12-16"
+      },
+      {
+        "id": "ep-long-13428134_77612215",
+        "seriesId": "series-long-16165214_29693991",
+        "partNumber": 4,
+        "title": "Phần 8 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1342813477612215",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1342813477612215&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:46",
+        "thumbnail": "/api/thumbnail/1342813477612215",
+        "viewsCount": 25216,
+        "publishedAt": "2026-12-16"
+      },
+      {
+        "id": "ep-long-21122040_66212171",
+        "seriesId": "series-long-16165214_29693991",
+        "partNumber": 5,
+        "title": "Phần 9 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2112204066212171",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2112204066212171&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:09",
+        "thumbnail": "/api/thumbnail/2112204066212171",
+        "viewsCount": 50467,
+        "publishedAt": "2026-12-16"
+      },
+      {
+        "id": "ep-long-43921628_01062440",
+        "seriesId": "series-long-16165214_29693991",
+        "partNumber": 6,
+        "title": "Phần 10 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 37:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4392162801062440",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4392162801062440&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "37:40",
+        "thumbnail": "/api/thumbnail/4392162801062440",
+        "viewsCount": 18044,
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14457324_77207207",
+    "slug": "phan-2-xuyen-khong-toi-the-gioi-quy-di-bi-mat-than-tuong-tran-ma-va-th-7207",
+    "title": "Phần 2 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 47:01)",
+    "description": "Trong \"Phần 2 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 47 phút, âm thanh thuyết minh rõ ràng do kênh Hà Nhân Vietsub thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1445732477207207",
+    "coverImage": "/api/thumbnail/1445732477207207",
+    "channelName": "Hà Nhân Vietsub",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-14511557_03222851",
+        "seriesId": "series-long-14457324_77207207",
+        "partNumber": 1,
+        "title": "Phần 1 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub | Hà Nhân Vietsub (Full Trọn Bộ 52:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1451155703222851",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1451155703222851&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "52:00",
+        "thumbnail": "/api/thumbnail/1451155703222851",
+        "viewsCount": 27030,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-14457324_77207207",
+        "seriesId": "series-long-14457324_77207207",
+        "partNumber": 2,
+        "title": "Phần 2 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 47:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1445732477207207",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1445732477207207&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "47:01",
+        "thumbnail": "/api/thumbnail/1445732477207207",
+        "viewsCount": 23155,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-34048411_05480650_6",
+        "seriesId": "series-long-14457324_77207207",
+        "partNumber": 3,
+        "title": "Phần 3 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 55:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=34048411054806506",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D34048411054806506&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "55:59",
+        "thumbnail": "/api/thumbnail/34048411054806506",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-17133014_43515801",
     "slug": "16-mua-10-co-thanh-chieu-son-ha-quan-nhan-thoi-hien-dai-tham-liet-vo-t-5801",
     "title": "[16+] Mùa 10 | Cô Thành Chiếu Sơn Hà Quân nhân thời hiện đại Thẩm Liệt vô tình xuyên không đến biên ải Đại Ngu. (Full Trọn Bộ 2:06:54)",
@@ -6021,9 +6193,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-14511557_03222851",
@@ -6040,9 +6212,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-34048411_05480650_6",
+        "id": "ep-long-14457324_77207207",
         "seriesId": "series-long-34048411_05480650_6",
         "partNumber": 2,
+        "title": "Phần 2 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 47:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1445732477207207",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1445732477207207&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "47:01",
+        "thumbnail": "/api/thumbnail/1445732477207207",
+        "viewsCount": 23155,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-34048411_05480650_6",
+        "seriesId": "series-long-34048411_05480650_6",
+        "partNumber": 3,
         "title": "Phần 3 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 55:59)",
         "originalUrl": "https://www.facebook.com/watch/?v=34048411054806506",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D34048411054806506&show_text=0&autoplay=0",
@@ -9319,9 +9505,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-11557722_96767305",
@@ -9338,9 +9524,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-38462531_35506108",
+        "id": "ep-long-16165214_29693991",
         "seriesId": "series-long-38462531_35506108",
         "partNumber": 2,
+        "title": "Phần 4 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1616521429693991",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1616521429693991&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:33",
+        "thumbnail": "/api/thumbnail/1616521429693991",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-38462531_35506108",
+        "seriesId": "series-long-38462531_35506108",
+        "partNumber": 3,
         "title": "Phần 7 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:02)",
         "originalUrl": "https://www.facebook.com/watch/?v=3846253135506108",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3846253135506108&show_text=0&autoplay=0",
@@ -9354,7 +9554,7 @@
       {
         "id": "ep-long-13428134_77612215",
         "seriesId": "series-long-38462531_35506108",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 8 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:46)",
         "originalUrl": "https://www.facebook.com/watch/?v=1342813477612215",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1342813477612215&show_text=0&autoplay=0",
@@ -9368,7 +9568,7 @@
       {
         "id": "ep-long-21122040_66212171",
         "seriesId": "series-long-38462531_35506108",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 9 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2112204066212171",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2112204066212171&show_text=0&autoplay=0",
@@ -9382,7 +9582,7 @@
       {
         "id": "ep-long-43921628_01062440",
         "seriesId": "series-long-38462531_35506108",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 10 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 37:40)",
         "originalUrl": "https://www.facebook.com/watch/?v=4392162801062440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4392162801062440&show_text=0&autoplay=0",
@@ -9579,9 +9779,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-11557722_96767305",
@@ -9598,9 +9798,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-38462531_35506108",
+        "id": "ep-long-16165214_29693991",
         "seriesId": "series-long-43921628_01062440",
         "partNumber": 2,
+        "title": "Phần 4 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1616521429693991",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1616521429693991&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:33",
+        "thumbnail": "/api/thumbnail/1616521429693991",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-38462531_35506108",
+        "seriesId": "series-long-43921628_01062440",
+        "partNumber": 3,
         "title": "Phần 7 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:02)",
         "originalUrl": "https://www.facebook.com/watch/?v=3846253135506108",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3846253135506108&show_text=0&autoplay=0",
@@ -9614,7 +9828,7 @@
       {
         "id": "ep-long-13428134_77612215",
         "seriesId": "series-long-43921628_01062440",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 8 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:46)",
         "originalUrl": "https://www.facebook.com/watch/?v=1342813477612215",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1342813477612215&show_text=0&autoplay=0",
@@ -9628,7 +9842,7 @@
       {
         "id": "ep-long-21122040_66212171",
         "seriesId": "series-long-43921628_01062440",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 9 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2112204066212171",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2112204066212171&show_text=0&autoplay=0",
@@ -9642,7 +9856,7 @@
       {
         "id": "ep-long-43921628_01062440",
         "seriesId": "series-long-43921628_01062440",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 10 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 37:40)",
         "originalUrl": "https://www.facebook.com/watch/?v=4392162801062440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4392162801062440&show_text=0&autoplay=0",
@@ -9672,9 +9886,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-11557722_96767305",
@@ -9691,9 +9905,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-38462531_35506108",
+        "id": "ep-long-16165214_29693991",
         "seriesId": "series-long-13428134_77612215",
         "partNumber": 2,
+        "title": "Phần 4 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1616521429693991",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1616521429693991&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:33",
+        "thumbnail": "/api/thumbnail/1616521429693991",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-38462531_35506108",
+        "seriesId": "series-long-13428134_77612215",
+        "partNumber": 3,
         "title": "Phần 7 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:02)",
         "originalUrl": "https://www.facebook.com/watch/?v=3846253135506108",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3846253135506108&show_text=0&autoplay=0",
@@ -9707,7 +9935,7 @@
       {
         "id": "ep-long-13428134_77612215",
         "seriesId": "series-long-13428134_77612215",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 8 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:46)",
         "originalUrl": "https://www.facebook.com/watch/?v=1342813477612215",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1342813477612215&show_text=0&autoplay=0",
@@ -9721,7 +9949,7 @@
       {
         "id": "ep-long-21122040_66212171",
         "seriesId": "series-long-13428134_77612215",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 9 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2112204066212171",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2112204066212171&show_text=0&autoplay=0",
@@ -9735,7 +9963,7 @@
       {
         "id": "ep-long-43921628_01062440",
         "seriesId": "series-long-13428134_77612215",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 10 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 37:40)",
         "originalUrl": "https://www.facebook.com/watch/?v=4392162801062440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4392162801062440&show_text=0&autoplay=0",
@@ -9765,9 +9993,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-11557722_96767305",
@@ -9784,9 +10012,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-38462531_35506108",
+        "id": "ep-long-16165214_29693991",
         "seriesId": "series-long-21122040_66212171",
         "partNumber": 2,
+        "title": "Phần 4 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1616521429693991",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1616521429693991&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:33",
+        "thumbnail": "/api/thumbnail/1616521429693991",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-38462531_35506108",
+        "seriesId": "series-long-21122040_66212171",
+        "partNumber": 3,
         "title": "Phần 7 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:02)",
         "originalUrl": "https://www.facebook.com/watch/?v=3846253135506108",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3846253135506108&show_text=0&autoplay=0",
@@ -9800,7 +10042,7 @@
       {
         "id": "ep-long-13428134_77612215",
         "seriesId": "series-long-21122040_66212171",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 8 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:46)",
         "originalUrl": "https://www.facebook.com/watch/?v=1342813477612215",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1342813477612215&show_text=0&autoplay=0",
@@ -9814,7 +10056,7 @@
       {
         "id": "ep-long-21122040_66212171",
         "seriesId": "series-long-21122040_66212171",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 9 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2112204066212171",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2112204066212171&show_text=0&autoplay=0",
@@ -9828,7 +10070,7 @@
       {
         "id": "ep-long-43921628_01062440",
         "seriesId": "series-long-21122040_66212171",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 10 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 37:40)",
         "originalUrl": "https://www.facebook.com/watch/?v=4392162801062440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4392162801062440&show_text=0&autoplay=0",
@@ -75186,9 +75428,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-11557722_96767305",
@@ -75205,9 +75447,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-38462531_35506108",
+        "id": "ep-long-16165214_29693991",
         "seriesId": "series-long-11557722_96767305",
         "partNumber": 2,
+        "title": "Phần 4 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1616521429693991",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1616521429693991&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:33",
+        "thumbnail": "/api/thumbnail/1616521429693991",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-38462531_35506108",
+        "seriesId": "series-long-11557722_96767305",
+        "partNumber": 3,
         "title": "Phần 7 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:02)",
         "originalUrl": "https://www.facebook.com/watch/?v=3846253135506108",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3846253135506108&show_text=0&autoplay=0",
@@ -75221,7 +75477,7 @@
       {
         "id": "ep-long-13428134_77612215",
         "seriesId": "series-long-11557722_96767305",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Phần 8 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:46)",
         "originalUrl": "https://www.facebook.com/watch/?v=1342813477612215",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1342813477612215&show_text=0&autoplay=0",
@@ -75235,7 +75491,7 @@
       {
         "id": "ep-long-21122040_66212171",
         "seriesId": "series-long-11557722_96767305",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Phần 9 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:09)",
         "originalUrl": "https://www.facebook.com/watch/?v=2112204066212171",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2112204066212171&show_text=0&autoplay=0",
@@ -75249,7 +75505,7 @@
       {
         "id": "ep-long-43921628_01062440",
         "seriesId": "series-long-11557722_96767305",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "Phần 10 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 37:40)",
         "originalUrl": "https://www.facebook.com/watch/?v=4392162801062440",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4392162801062440&show_text=0&autoplay=0",
@@ -75279,9 +75535,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-14511557_03222851",
@@ -75298,9 +75554,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-34048411_05480650_6",
+        "id": "ep-long-14457324_77207207",
         "seriesId": "series-long-14511557_03222851",
         "partNumber": 2,
+        "title": "Phần 2 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 47:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1445732477207207",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1445732477207207&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "47:01",
+        "thumbnail": "/api/thumbnail/1445732477207207",
+        "viewsCount": 23155,
+        "publishedAt": "2026-12-18"
+      },
+      {
+        "id": "ep-long-34048411_05480650_6",
+        "seriesId": "series-long-14511557_03222851",
+        "partNumber": 3,
         "title": "Phần 3 | Xuyên Không Tới Thế Giới Quỷ Dị, Bí Mật Thần Tượng Trấn Ma Và Thiên Địa Tam Thư | Hà Nhân Vietsub (Full Trọn Bộ 55:59)",
         "originalUrl": "https://www.facebook.com/watch/?v=34048411054806506",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D34048411054806506&show_text=0&autoplay=0",
