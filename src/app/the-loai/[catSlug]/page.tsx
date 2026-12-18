@@ -37,6 +37,10 @@ export async function generateMetadata({ params, searchParams }: CategoryPagePro
 
   const pageNum = Math.max(1, parseInt(page || '1', 10) || 1);
   const pageSuffix = pageNum > 1 ? ` - Trang ${pageNum}` : '';
+  const metaDesc =
+    pageNum > 1
+      ? `Trang ${pageNum} danh sách ${catDef.label}: ${catDef.metaDescription}`.slice(0, 158)
+      : catDef.metaDescription;
   const canonicalUrl =
     pageNum > 1
       ? `https://daodaoreview.com/the-loai/${catDef.slug}?page=${pageNum}`
@@ -44,11 +48,11 @@ export async function generateMetadata({ params, searchParams }: CategoryPagePro
 
   return {
     title: `${catDef.seoTitle.replace(' | Đao Đao Review', '')}${pageSuffix} | Đao Đao Review`,
-    description: catDef.metaDescription,
+    description: metaDesc,
     alternates: { canonical: canonicalUrl },
     openGraph: {
       title: `${catDef.seoTitle}${pageSuffix}`,
-      description: catDef.metaDescription,
+      description: metaDesc,
       url: canonicalUrl,
       siteName: 'Dao Dao Review',
       locale: 'vi_VN',

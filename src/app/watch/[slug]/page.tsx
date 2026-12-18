@@ -38,41 +38,112 @@ function cleanDisplayTitle(raw?: string): string {
   return formatCleanHeadline(raw);
 }
 
+function formatCompactRuntimeTag(durStr?: string): string {
+  if (!durStr) return '';
+  const parts = durStr.trim().split(':').map(Number);
+  if (parts.some(isNaN)) return '';
+  if (parts.length === 3) {
+    return parts[0] > 0 ? `${parts[0]}h${String(parts[1]).padStart(2, '0')}p` : `${parts[1]}p`;
+  }
+  if (parts.length === 2) {
+    return `${parts[0]}p`;
+  }
+  return '';
+}
+
+function extractSlugEditionCode(slug: string): string {
+  const m = (slug || '').match(/-([a-z0-9]{4})$/i);
+  if (m) return m[1].toUpperCase();
+  let h = 2166136261;
+  for (let i = 0; i < slug.length; i++) {
+    h ^= slug.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return ((h >>> 0) % 9000 + 1000).toString();
+}
+
 function buildSeoPageTitle(
   rawSeriesTitle: string,
+  slug: string,
+  channelName?: string,
+  duration?: string,
   seoHeadline?: string,
   requestedPart: number = 1,
   totalEpisodes: number = 1
 ): string {
   const partPrefix = totalEpisodes > 1 && requestedPart > 1 ? `Tập ${requestedPart}: ` : '';
+  const editionCode = extractSlugEditionCode(slug);
+  const durTag = formatCompactRuntimeTag(duration);
+  const cleanChannel = (channelName || '')
+    .replace(/\s*#\d+(?:\.\d+)?$/, '')
+    .replace(/^Đao Đao Review$/i, '')
+    .trim();
+  const shortChannel = cleanChannel.length > 18 ? cleanChannel.slice(0, 18).trim() : cleanChannel;
 
-  if (seoHeadline) {
-    const cleanHead = cleanDisplayTitle(seoHeadline);
-    return `${partPrefix}${cleanHead} | Đao Đao Review`;
-  }
+  let core = seoHeadline ? cleanDisplayTitle(seoHeadline) : cleanDisplayTitle(rawSeriesTitle);
 
-  let core = cleanDisplayTitle(rawSeriesTitle);
-  // Tách bỏ phần đuôi kênh sau dấu | cuối cùng nếu phần trước đã đủ rõ tên phim
+  // Dọn cụm đệm SEO thừa từ tiêu đề Facebook giúp thẻ <title> tự nhiên & cô đọng
+  core = core
+    .replace(/,\s*phim\s+thuyết\s+minh\s+mới\s+nhất(?:\s*,\s*phim\s*ai)?/gi, '')
+    .replace(/^Reel\s+by\s+/i, ' Tuyển Tập ')
+    .trim();
+
   const pipeIdx = core.lastIndexOf(' | ');
   if (pipeIdx >= 22) {
     core = core.slice(0, pipeIdx).trim();
   }
 
-  // Nếu tiêu đề bị dính cả đoạn văn mô tả dài phía sau câu đầu tiên thì cắt gọn ở dấu câu đầu
-  if (core.length > 76) {
-    const sentenceBreak = core.slice(24).search(/[.!?]\s+/);
-    if (sentenceBreak > 0 && 24 + sentenceBreak <= 78) {
-      core = core.slice(0, 24 + sentenceBreak).trim();
+  if (core.length > 64) {
+    const sentenceBreak = core.slice(22).search(/[.!?]\s+/);
+    if (sentenceBreak > 0 && 22 + sentenceBreak <= 66) {
+      core = core.slice(0, 22 + sentenceBreak).trim();
     }
   }
 
-  if (core.length > 74) {
-    const cut = core.slice(0, 74);
+  if (core.length > 62) {
+    const cut = core.slice(0, 62);
     const lastSpace = cut.lastIndexOf(' ');
-    core = (lastSpace >= 45 ? cut.slice(0, lastSpace) : cut).replace(/[,:;–—-]+$/, '').trim();
+    core = (lastSpace >= 38 ? cut.slice(0, lastSpace) : cut).replace(/[,:;–—-]+$/, '').trim();
   }
 
-  return `${partPrefix}${core} | Đao Đao Review`;
+  // Gắn nhãn định danh phiên bản (Thời lượng • Kênh • Mã bản #XXXX) đảm bảo 0% trùng lặp <title> trên cả Bing & Google
+  const metaBits = [durTag, shortChannel, `#${editionCode}`].filter(Boolean).join(' • ');
+  return `${partPrefix}${core} [${metaBits}] | Đao Đao Review`;
+}
+
+function buildUniqueWatchMetaDescription(params: {
+  slug: string;
+  rawSeriesTitle: string;
+  rawDesc: string;
+  seoMetaDesc?: string;
+  channelName?: string;
+  duration?: string;
+  category?: string;
+  requestedPart: number;
+  totalEpisodes: number;
+}): string {
+  const editionCode = extractSlugEditionCode(params.slug);
+  const durTag = formatCompactRuntimeTag(params.duration) || 'Full';
+  const cleanChannel =
+    (params.channelName || 'Đao Đao Review').replace(/\s*#\d+(?:\.\d+)?$/, '').trim() ||
+    'Đao Đao Review';
+  const partTag =
+    params.totalEpisodes > 1 && params.requestedPart > 1 ? `Tập ${params.requestedPart} ` : '';
+  const suffix = ` [${partTag}${durTag} • ${cleanChannel} #${editionCode}]`;
+
+  const baseSource = (params.seoMetaDesc || params.rawDesc || cleanDisplayTitle(params.rawSeriesTitle))
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const maxBaseLen = Math.max(70, 157 - suffix.length);
+  let trimmedBase = baseSource;
+  if (trimmedBase.length > maxBaseLen) {
+    const cut = trimmedBase.slice(0, maxBaseLen - 1);
+    const lastSpace = cut.lastIndexOf(' ');
+    trimmedBase = `${(lastSpace >= 45 ? cut.slice(0, lastSpace) : cut).replace(/[,:;–—.\s]+$/, '')}…`;
+  }
+
+  return `${trimmedBase}${suffix}`;
 }
 
 export async function generateMetadata({ params, searchParams }: WatchPageProps): Promise<Metadata> {
@@ -96,6 +167,9 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
         return {
           title: buildSeoPageTitle(
             redirectedData.series.title,
+            redirectedData.series.slug,
+            redirectedData.series.channelName,
+            redirectedData.series.episodes?.[0]?.duration,
             redirectedData.seoArticle?.headline,
             1,
             redirectedData.series.episodes.length
@@ -124,18 +198,26 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
 
   const pageTitle = buildSeoPageTitle(
     series.title,
+    series.slug,
+    series.channelName,
+    currentEpisode?.duration,
     watchData?.seoArticle?.headline,
     requestedPart,
     episodesList.length
   );
 
   const rawDesc = cleanDisplayTitle(series.description || '');
-  const enrichedDesc = watchData?.seoArticle?.metaDescription
-    ? watchData.seoArticle.metaDescription
-    : rawDesc.length >= 110
-      ? rawDesc
-      : `${rawDesc || cleanDisplayTitle(series.title)} - Bài review, tóm tắt cốt truyện và đánh giá chi tiết (${currentEpisode?.duration || 'Full'}) kênh ${series.channelName} tại Đao Đao Review.`;
-  const pageDesc = enrichedDesc.slice(0, 158);
+  const pageDesc = buildUniqueWatchMetaDescription({
+    slug: series.slug,
+    rawSeriesTitle: series.title,
+    rawDesc,
+    seoMetaDesc: watchData?.seoArticle?.metaDescription,
+    channelName: series.channelName,
+    duration: currentEpisode?.duration,
+    category: series.categories?.[0],
+    requestedPart,
+    totalEpisodes: episodesList.length,
+  });
   const canonicalUrl = `https://daodaoreview.com/watch/${series.slug}`;
   const safeThumb = getSafeThumbnail(series.thumbnail, series.id || series.title);
   const thumbUrl = safeThumb.startsWith('http')
