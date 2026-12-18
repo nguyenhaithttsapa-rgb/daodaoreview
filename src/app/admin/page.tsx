@@ -65,6 +65,11 @@ export default function AdminPage() {
   const [doctorSearchingSlug, setDoctorSearchingSlug] = useState<string | null>(null);
   const [doctorExpandedSlug, setDoctorExpandedSlug] = useState<string | null>(null);
 
+  // Tiến độ Độ phủ Bài Phân Tích Chuyên Sâu 550–750 Từ Chuẩn Google AdSense (Mục tiêu >= 35-45%)
+  const [adsenseCov, setAdsenseCov] = useState<any>(null);
+  const [adsenseWritingBatch, setAdsenseWritingBatch] = useState(false);
+  const [adsenseStatusMsg, setAdsenseStatusMsg] = useState<string | null>(null);
+
   // Bot Cào Tự Động Facebook Reels Theo Kênh / URL / Hình Ảnh
   const [reelCrawlUrl, setReelCrawlUrl] = useState('');
   const [reelCrawlChannel, setReelCrawlChannel] = useState('');
@@ -718,9 +723,46 @@ export default function AdminPage() {
     }
   }
 
+  async function loadAdSenseCoverageStatus() {
+    try {
+      const res = await fetch('/api/adsense-coverage', { cache: 'no-store' });
+      const data = await res.json();
+      if (data?.success) {
+        setAdsenseCov(data);
+      }
+    } catch {}
+  }
+
+  async function handleRunAdSenseBatchNow() {
+    setAdsenseWritingBatch(true);
+    setAdsenseStatusMsg('✍️ AI đang khám sống video và biên tập 3 bài phê bình chuyên sâu 550–750 từ (8 khung điện ảnh, giữ nguyên 100% URL)...');
+    try {
+      const res = await fetch('/api/adsense-coverage', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ count: 3 }),
+      });
+      const data = await res.json();
+      if (data?.success) {
+        setAdsenseStatusMsg(data.message);
+        setAdsenseCov((prev: any) => ({
+          ...(prev || {}),
+          ...data,
+        }));
+      } else {
+        setAdsenseStatusMsg('⚠️ ' + (data?.error || 'Không thể chạy lô viết bài AdSense'));
+      }
+    } catch (err: any) {
+      setAdsenseStatusMsg('⚠️ Lỗi kết nối: ' + (err?.message || ''));
+    } finally {
+      setAdsenseWritingBatch(false);
+    }
+  }
+
   useEffect(() => {
     fetchSeries();
     void loadDeadLinkDoctorStatus();
+    void loadAdSenseCoverageStatus();
     if (typeof window !== 'undefined') {
       const sp = new URLSearchParams(window.location.search);
       const autoUrl = (sp.get('autoUrl') || '').trim();
@@ -1011,6 +1053,142 @@ export default function AdminPage() {
         <div className="px-4 py-2 rounded-2xl bg-cyan-950/60 border border-cyan-500/40 text-cyan-300 text-xs font-bold">
           {loading ? '⏳ Đang tải kho phim...' : `🎬 ${seriesList.length.toLocaleString()} bộ phim (Cloudflare R2)`}
         </div>
+      </div>
+
+      {/* SECTION TIẾN ĐỘ ĐỘ PHỦ BÀI PHÂN TÍCH CHUYÊN SÂU 550–750 TỪ CHUẨN GOOGLE ADSENSE */}
+      <div className="bg-gradient-to-r from-indigo-950/50 via-slate-900 to-amber-950/35 border-2 border-amber-500/45 rounded-3xl p-5 sm:p-7 shadow-2xl space-y-4">
+        <div className="flex items-start justify-between flex-wrap gap-4">
+          <div className="flex items-start gap-3">
+            <div className="p-3 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-slate-950 shadow-lg shadow-amber-950/50 shrink-0">
+              <Sparkles className="w-6 h-6" />
+            </div>
+            <div>
+              <div className="flex items-center flex-wrap gap-2">
+                <h2 className="text-base sm:text-xl font-bold text-white">
+                  Tiến Độ Phủ Bài Phân Tích Chuyên Sâu 550–750 Từ (Chuẩn Xét Duyệt Google AdSense)
+                </h2>
+                <span className="px-2.5 py-0.5 rounded-full text-[10px] bg-amber-400 text-slate-950 font-extrabold uppercase tracking-wide">
+                  4-Tier Drip-Feed • 8 Khung Phê Bình AI
+                </span>
+              </div>
+              <p className="text-xs text-slate-300 mt-1 leading-relaxed">
+                Daemon 24/7 tự động viết nhỏ giọt ~110–135 bài AI độc bản/ngày theo <strong>4 tầng ưu tiên</strong> (Trang chủ &amp; Hệ liệt ➔ Traffic &amp; YouTube ➔ Marathon &ge; 2h ➔ Phân bổ 64 Shard Sitemap), <strong>khám sống video trước khi viết và giữ nguyên 100% URL `/watch/...`</strong>.
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            disabled={adsenseWritingBatch}
+            onClick={() => void handleRunAdSenseBatchNow()}
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl font-extrabold text-xs sm:text-sm bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 shadow-xl shadow-amber-950/50 transition transform hover:-translate-y-0.5 disabled:opacity-50 whitespace-nowrap cursor-pointer"
+          >
+            <Sparkles className={`w-4 h-4 ${adsenseWritingBatch ? 'animate-spin' : ''}`} />
+            <span>
+              {adsenseWritingBatch ? 'Đang viết 3 bài AI độc bản...' : '✍️ Viết Ngay 3 Bài VIP (AI Độc Bản)'}
+            </span>
+          </button>
+        </div>
+
+        {(() => {
+          const total = adsenseCov?.totalCatalog || seriesList.length || 4899;
+          const covered = adsenseCov?.coveredCount || 535;
+          const pct = adsenseCov?.coveragePct || Number(((covered / total) * 100).toFixed(1));
+          const targetPct = adsenseCov?.targetPct || 45;
+          const targetCount = adsenseCov?.targetCount || Math.ceil((total * targetPct) / 100);
+          const remaining = Math.max(0, targetCount - covered);
+          const barWidth = Math.min(100, Math.max(3, pct));
+          return (
+            <div className="bg-slate-950/75 border border-amber-500/30 rounded-2xl p-4 space-y-2.5">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span className="text-slate-200 font-semibold">
+                  Độ phủ bài chuyên sâu hiện tại:{' '}
+                  <strong className="text-amber-300 text-sm">
+                    {covered.toLocaleString()} / {total.toLocaleString()} bộ ({pct}%)
+                  </strong>
+                </span>
+                <span className="text-cyan-300 font-bold">
+                  🎯 Ngưỡng Vàng AdSense: ≥ 35% – {targetPct}% ({targetCount.toLocaleString()} bộ • còn thiếu{' '}
+                  {remaining.toLocaleString()} bài)
+                </span>
+              </div>
+
+              <div className="relative w-full h-3 rounded-full bg-slate-900 overflow-hidden border border-slate-800">
+                <div
+                  className="h-full bg-gradient-to-r from-amber-500 via-orange-400 to-emerald-400 transition-all duration-500"
+                  style={{ width: `${barWidth}%` }}
+                />
+                <div
+                  className="absolute top-0 bottom-0 w-0.5 bg-emerald-300/80"
+                  style={{ left: '35%' }}
+                  title="Ngưỡng an toàn 35%"
+                />
+                <div
+                  className="absolute top-0 bottom-0 w-0.5 bg-cyan-300"
+                  style={{ left: '45%' }}
+                  title="Ngưỡng mục tiêu 45%"
+                />
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-3 text-[11px] text-slate-300">
+                <span>
+                  Hôm nay đã xuất bản:{' '}
+                  <strong className="text-white">
+                    {adsenseCov?.dailyWrittenCount || 0} / {adsenseCov?.dailyCap || 135} bài
+                  </strong>{' '}
+                  {adsenseCov?.quotaPausedToday && (
+                    <span className="text-amber-300 font-semibold">
+                      (⏸ Đang chờ reset 10.000 Neurons miễn phí lúc 07:00 sáng để giữ 100% bài AI thật)
+                    </span>
+                  )}
+                </span>
+                {adsenseCov?.tierBreakdown && (
+                  <div className="flex flex-wrap gap-3 text-slate-400">
+                    <span>
+                      Tầng 1 VIP còn: <strong className="text-amber-300">{adsenseCov.tierBreakdown.tier1Remaining}</strong>
+                    </span>
+                    <span>
+                      Tầng 2 Traffic/YT còn: <strong className="text-cyan-300">{adsenseCov.tierBreakdown.tier2Remaining}</strong>
+                    </span>
+                    <span>
+                      Tầng 3 Marathon ≥2h còn: <strong className="text-emerald-300">{adsenseCov.tierBreakdown.tier3Remaining}</strong>
+                    </span>
+                  </div>
+                )}
+              </div>
+            </div>
+          );
+        })()}
+
+        {adsenseStatusMsg && (
+          <div className="p-3 rounded-xl bg-amber-950/50 border border-amber-500/40 text-xs text-amber-200 font-semibold">
+            {adsenseStatusMsg}
+          </div>
+        )}
+
+        {Array.isArray(adsenseCov?.recentGenerated) && adsenseCov.recentGenerated.length > 0 && (
+          <div className="space-y-1.5 pt-1">
+            <p className="text-[11px] font-bold text-slate-300">
+              Các bài phân tích 550–750 từ vừa xuất bản gần nhất (giữ nguyên 100% URL gốc):
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
+              {adsenseCov.recentGenerated.slice(0, 4).map((g: any) => (
+                <a
+                  key={g.slug}
+                  href={`/watch/${g.slug}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-950/80 hover:bg-slate-900 border border-slate-800 text-xs transition"
+                >
+                  <span className="text-slate-200 font-semibold truncate">{g.headline || g.title}</span>
+                  <span className="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold shrink-0">
+                    Tầng {g.tier || 1} • {g.wordCount} từ ↗
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
 
       {/* SECTION BOT BÁC SĨ TÌM LINK CHẾT & TỰ ĐỘNG THAY NGUỒN YOUTUBE CHẤT LƯỢNG (GIỮ NGUYÊN 100% URL) */}

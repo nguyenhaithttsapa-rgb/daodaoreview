@@ -16,6 +16,8 @@ export async function POST(req: NextRequest) {
       totalEpisodes,
       categories,
       latestEpisodeLabel,
+      preferFastModel = false,
+      strictAiOnly = false,
     } = body || {};
 
     if (!slug || !title) {
@@ -32,12 +34,29 @@ export async function POST(req: NextRequest) {
       totalEpisodes: Number(totalEpisodes) || 1,
       categories: Array.isArray(categories) ? categories : ['Hoạt Hình 3D', 'Tu Tiên'],
       latestEpisodeLabel: latestEpisodeLabel ? String(latestEpisodeLabel) : undefined,
+      preferFastModel: Boolean(preferFastModel),
+      strictAiOnly: Boolean(strictAiOnly),
     });
+
+    if (strictAiOnly && (!result.article || result.source !== 'workers-ai')) {
+      return NextResponse.json(
+        {
+          success: false,
+          quotaPaused: true,
+          source: result.source,
+          archetypeId: result.archetypeId,
+          error: 'Workers AI daily free neuron quota temporarily paused — waiting for next window to guarantee 100% unique LLM content.',
+        },
+        { status: 429 }
+      );
+    }
 
     return NextResponse.json({
       success: true,
       source: result.source,
       wordCount: result.wordCount,
+      archetypeId: result.archetypeId,
+      modelUsed: result.modelUsed,
       article: result.article,
     });
   } catch (err: any) {

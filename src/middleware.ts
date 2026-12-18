@@ -5,6 +5,7 @@ const PROTECTED_API_PREFIXES = [
   '/api/bot-control',
   '/api/batch-import',
   '/api/cleaner-bot',
+  '/api/adsense-coverage',
   '/api/reel-crawler',
   '/api/auto-search-crawl',
   '/api/delete-series',

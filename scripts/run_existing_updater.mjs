@@ -27,12 +27,15 @@ function runScriptOnce(scriptPath, args = []) {
 
 async function loop() {
   console.log(`================================================================================`);
-  console.log(`🛡️ [SUPERVISOR] CÀO TẬP MỚI + TUẦN TRA TỰ PHỤC HỒI VIDEO CŨ (DEAD-VIDEO DOCTOR)`);
+  console.log(`🛡️ [SUPERVISOR] CÀO TẬP MỚI + BÁC SĨ VIDEO CŨ + PHỦ BÀI ADSENSE 45% (4 TẦNG)`);
   console.log(`================================================================================\n`);
 
   while (true) {
     console.log(`[SUPERVISOR] 🩺 Đang tuần tra sức khỏe 60 video cũ (scripts/dead_video_doctor.mjs)...`);
     await runScriptOnce('scripts/dead_video_doctor.mjs', ['--batch=60']);
+
+    console.log(`[SUPERVISOR] ✍️ Đang viết nhỏ giọt lô 6 bài phân tích chuyên sâu 550–750 từ (scripts/backfill_adsense_articles.mjs)...`);
+    await runScriptOnce('scripts/backfill_adsense_articles.mjs', ['--batch=6', '--target-pct=45']);
 
     console.log(`[SUPERVISOR] 🚀 Đang chạy tiến trình cào tập mới (scripts/crawl_new_episodes_existing.mjs)...`);
     await runScriptOnce('scripts/crawl_new_episodes_existing.mjs');
