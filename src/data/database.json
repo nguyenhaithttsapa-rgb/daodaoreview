@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11943766_29812119",
+    "slug": "xuyen-toi-70-bia-do-dan-thanh-doan-sung-phan-2-bo-nay-hien-co-4-phan-s-2119",
+    "title": "Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 2) Bộ này hiện có 4 phần sắp có phần 5, hôm nay lên phần 1-2 (Full Trọn Bộ 3:56:56)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 2) Bộ này hiện có 4 phần sắp có phần 5, hôm nay lên phần 1-2\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 56 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Ô Long Cam Đào thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1194376629812119",
+    "coverImage": "/api/thumbnail/1194376629812119",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-11943766_29812119",
+        "seriesId": "series-long-11943766_29812119",
+        "partNumber": 1,
+        "title": "Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 2) Bộ này hiện có 4 phần sắp có phần 5, hôm nay lên phần 1-2 (Full Trọn Bộ 3:56:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1194376629812119",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194376629812119&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:56:56",
+        "thumbnail": "/api/thumbnail/1194376629812119",
+        "viewsCount": 40786,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-11394728_22488009",
     "slug": "tron-bo-xuyen-khong-thanh-me-ke-toi-nuoi-day-ba-dai-phan-dien-the-gioi-8009",
     "title": "Trọn Bộ: Xuyên Không Thành Mẹ Kế, Tôi Nuôi Dạy Ba Đại Phản Diện | Thế giới phim hay (Full Trọn Bộ 14:31:52)",
