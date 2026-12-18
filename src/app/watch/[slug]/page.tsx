@@ -115,16 +115,18 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
     };
   }
 
+  const episodesList = Array.isArray(series.episodes) ? series.episodes : [];
   const requestedPart = part ? parseInt(part, 10) : 1;
   const currentEpisode =
-    series.episodes.find((ep) => ep.partNumber === requestedPart) ||
-    series.episodes[0];
+    episodesList.find((ep) => ep.partNumber === requestedPart) ||
+    episodesList[0] ||
+    null;
 
   const pageTitle = buildSeoPageTitle(
     series.title,
     watchData?.seoArticle?.headline,
     requestedPart,
-    series.episodes.length
+    episodesList.length
   );
 
   const rawDesc = cleanDisplayTitle(series.description || '');
@@ -143,6 +145,14 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
   return {
     title: pageTitle,
     description: pageDesc,
+    ...(episodesList.length === 0
+      ? {
+          robots: {
+            index: false,
+            follow: true,
+          },
+        }
+      : {}),
     alternates: {
       canonical: canonicalUrl,
     },
@@ -192,22 +202,25 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
   const relatedSeries = watchData.relatedSeries || [];
   const franchiseHub = watchData.franchiseHub || null;
 
+  const episodesList = Array.isArray(series.episodes) ? series.episodes : [];
+  const categoriesList = Array.isArray(series.categories) ? series.categories : [];
   const requestedPart = part ? parseInt(part, 10) : 1;
   const currentEpisode =
-    series.episodes.find((ep) => ep.partNumber === requestedPart) ||
-    series.episodes[0];
+    episodesList.find((ep) => ep.partNumber === requestedPart) ||
+    episodesList[0] ||
+    null;
 
   const seoArticle =
-    watchData.seoArticle || buildDynamicSeoArticle(series, currentEpisode, franchiseHub);
+    watchData.seoArticle || buildDynamicSeoArticle(series, currentEpisode || undefined, franchiseHub);
   const editorialScores = computeEditorialScores(
     series.slug,
-    series.episodes.length,
+    episodesList.length,
     currentEpisode?.duration
   );
 
-  const nextEpisode = series.episodes.find(
-    (ep) => ep.partNumber === (currentEpisode?.partNumber || 1) + 1
-  );
+  const nextEpisode = currentEpisode
+    ? episodesList.find((ep) => ep.partNumber === (currentEpisode.partNumber || 1) + 1)
+    : undefined;
 
   const safeThumb = getSafeThumbnail(series.thumbnail, series.id || series.title);
   const thumbFullUrl = safeThumb.startsWith('http')
@@ -228,15 +241,16 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         })
       : rawDescForPage;
 
-  const schemaGraph: Record<string, unknown>[] = [
-    {
+  const schemaGraph: Record<string, unknown>[] = [];
+  if (currentEpisode?.embedUrl) {
+    schemaGraph.push({
       '@type': 'VideoObject',
-      name: currentEpisode?.title || series.title,
+      name: currentEpisode.title || series.title,
       description: seoArticle?.metaDescription || richSummaryText || series.title,
       thumbnailUrl: [thumbFullUrl],
-      uploadDate: `${currentEpisode?.publishedAt || series.updatedAt || '2026-10-01'}T00:00:00+07:00`,
-      duration: durationToIso8601(currentEpisode?.duration),
-      embedUrl: currentEpisode?.embedUrl,
+      uploadDate: `${currentEpisode.publishedAt || series.updatedAt || '2026-10-01'}T00:00:00+07:00`,
+      duration: durationToIso8601(currentEpisode.duration),
+      embedUrl: currentEpisode.embedUrl,
       publisher: {
         '@type': 'Organization',
         name: 'Đao Đao Review',
@@ -245,10 +259,11 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
       interactionStatistic: {
         '@type': 'InteractionCounter',
         interactionType: { '@type': 'WatchAction' },
-        userInteractionCount: currentEpisode?.viewsCount || 25000,
+        userInteractionCount: currentEpisode.viewsCount || 25000,
       },
-    },
-    {
+    });
+  }
+  schemaGraph.push({
       '@type': 'BreadcrumbList',
       itemListElement: franchiseHub
         ? [
@@ -285,8 +300,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
               item: `https://daodaoreview.com/watch/${series.slug}`,
             },
           ],
-    },
-  ];
+  });
 
   if (seoArticle) {
     schemaGraph.push({
@@ -356,28 +370,50 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
           {cleanDisplayTitle(series.title)}
         </Link>
         <ChevronRight className="w-3.5 h-3.5 flex-shrink-0" />
-        <span className="text-cyan-400 neon-text-blue font-semibold flex-shrink-0">Tập {currentEpisode.partNumber}</span>
+        <span className="text-cyan-400 neon-text-blue font-semibold flex-shrink-0">
+          {currentEpisode ? `Tập ${currentEpisode.partNumber}` : 'Đang cập nhật tập 1'}
+        </span>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {/* Cột chính: Trình phát Video + Thông tin */}
         <div className="lg:col-span-2 space-y-6">
-          {/* Trình phát Video Nhúng tích hợp vuốt chuyển phim tuần tự */}
-          <VideoPlayer
-            episode={currentEpisode}
-            prevFilm={{
-              slug: prevSeries.slug,
-              title: prevSeries.title,
-              thumbnail: prevSeries.thumbnail
-            }}
-            nextFilm={{
-              slug: nextSeries.slug,
-              title: nextSeries.title,
-              thumbnail: nextSeries.thumbnail
-            }}
-            currentIndex={validIndex}
-            totalFilms={totalSeries}
-          />
+          {/* Trình phát Video Nhúng tích hợp vuốt chuyển phim tuần tự (hoặc khung chờ thêm tập đầu tiên nếu bộ phim mới tạo chưa gán tập) */}
+          {currentEpisode ? (
+            <VideoPlayer
+              episode={currentEpisode}
+              prevFilm={{
+                slug: prevSeries.slug,
+                title: prevSeries.title,
+                thumbnail: prevSeries.thumbnail
+              }}
+              nextFilm={{
+                slug: nextSeries.slug,
+                title: nextSeries.title,
+                thumbnail: nextSeries.thumbnail
+              }}
+              currentIndex={validIndex}
+              totalFilms={totalSeries}
+            />
+          ) : (
+            <div className="aspect-video w-full rounded-2xl bg-gradient-to-br from-[#0e0720] via-[#090414] to-slate-950 border border-cyan-500/35 shadow-[0_0_30px_rgba(6,182,212,0.15)] flex flex-col items-center justify-center text-center p-6 space-y-3">
+              <div className="w-14 h-14 rounded-2xl bg-cyan-500/15 border border-cyan-400/40 flex items-center justify-center">
+                <Play className="w-7 h-7 text-cyan-400" />
+              </div>
+              <h2 className="text-lg sm:text-xl font-bold text-white">
+                Bộ phim đã được khởi tạo — Đang chờ thêm Tập 1
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-300 max-w-md">
+                Bạn vừa tạo khung tác phẩm <strong>{cleanDisplayTitle(series.title)}</strong>. Hãy dán link video vào mục <em>&quot;Thêm Tập Video (Nhúng Nhanh)&quot;</em> trên trang Quản trị để kích hoạt khung phát.
+              </p>
+              <Link
+                href="/admin"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-600 to-purple-600 hover:from-cyan-500 hover:to-purple-500 text-white text-xs sm:text-sm font-bold shadow-lg transition"
+              >
+                <span>➕ Mở Trang Admin Để Thêm Tập Video</span>
+              </Link>
+            </div>
+          )}
           
           {/* Bộ điều hướng chuyển phim tuần tự Trước / Sau */}
           <div className="w-full space-y-2 mt-2">
@@ -421,7 +457,11 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
             <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-purple-950/20 border border-purple-500/20 text-xs text-slate-400">
               <div className="flex items-center gap-2 text-cyan-400">
                 <Sparkles className="w-4 h-4 animate-pulse" />
-                <span>Video minh họa nhúng công khai từ {currentEpisode.platform === 'youtube' ? 'YouTube' : 'Facebook'} • Hỗ trợ vuốt đổi bài review</span>
+                <span>
+                  {currentEpisode
+                    ? `Video minh họa nhúng công khai từ ${currentEpisode.platform === 'youtube' ? 'YouTube' : 'Facebook'} • Hỗ trợ vuốt đổi bài review`
+                    : 'Hồ sơ bài phân tích & giới thiệu tác phẩm • Đang cập nhật nguồn video'}
+                </span>
               </div>
               <span className="text-slate-400 font-mono text-[11px] bg-purple-900/40 px-2 py-0.5 rounded border border-purple-500/20">
                 Bài #{validIndex + 1}/{totalSeries}
@@ -435,12 +475,12 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
                 <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-                  {cleanDisplayTitle(currentEpisode.title)}
+                  {cleanDisplayTitle(currentEpisode?.title || series.title)}
                 </h1>
                 <p className="text-sm text-slate-400 mt-2">
-                  Thuộc bộ: <span className="text-slate-200 font-medium">{cleanDisplayTitle(series.title)}</span> • Đăng ngày {currentEpisode.publishedAt}
+                  Thuộc bộ: <span className="text-slate-200 font-medium">{cleanDisplayTitle(series.title)}</span> • Đăng ngày {currentEpisode?.publishedAt || series.updatedAt || '2026-12-18'}
                 </p>
-              <div className="mt-4"><UserInteractions series={series} currentPart={currentEpisode.partNumber} /></div>
+              <div className="mt-4"><UserInteractions series={series} currentPart={currentEpisode?.partNumber || 1} /></div>
 </div>
 
               {/* Nút chuyển tập kế tiếp nhanh */}
@@ -474,7 +514,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
                 </div>
               </div>
 
-              <WatchActionButtons series={series} episodeId={currentEpisode.id} />
+              <WatchActionButtons series={series} episodeId={currentEpisode?.id || series.id} />
             </div>
 
             {/* Khung Chấm Điểm Đánh Giá Biên Tập & Tín Hiệu Tác Giả E-E-A-T */}
@@ -533,9 +573,9 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
                         title: series.title,
                         rawDescription: rawDesc,
                         channelName: series.channelName,
-                        categories: series.categories,
-                        duration: currentEpisode.duration,
-                        totalEpisodes: series.episodes.length,
+                        categories: categoriesList,
+                        duration: currentEpisode?.duration,
+                        totalEpisodes: episodesList.length,
                         slug: series.slug,
                       })
                     : rawDesc;
@@ -559,7 +599,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
                     <span>Mục Lục Trọn Bộ {franchiseHub.title} ({franchiseHub.partCount} Phần)</span>
                   </Link>
                 )}
-                {series.categories.map((cat) => {
+                {categoriesList.map((cat) => {
                   const catHub = getCategoryHubByLabel(cat);
                   return (
                     <Link
@@ -586,14 +626,19 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
             <div className="flex items-center justify-between pb-3 border-b border-purple-900/40">
               <h3 className="font-bold text-white text-lg flex items-center gap-2">
                 <Play className="w-4 h-4 text-cyan-400 fill-cyan-400" />
-                <span>Danh Sách Tập ({series.episodes.length})</span>
+                <span>Danh Sách Tập ({episodesList.length})</span>
               </h3>
               <span className="text-sm text-slate-400">Bấm để đổi tập</span>
             </div>
 
             <div className="divide-y divide-slate-800/60 mt-2 max-h-[520px] overflow-y-auto pr-1">
-              {series.episodes.map((ep) => {
-                const isActive = ep.partNumber === currentEpisode.partNumber;
+              {episodesList.length === 0 && (
+                <div className="py-6 text-center text-xs text-slate-400">
+                  Chưa có tập video nào. Hãy thêm tập đầu tiên tại trang Quản trị.
+                </div>
+              )}
+              {episodesList.map((ep) => {
+                const isActive = currentEpisode ? ep.partNumber === currentEpisode.partNumber : false;
                 return (
                   <Link
                     key={ep.id}
@@ -640,8 +685,8 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
       {/* Khu vực Phim Đề Xuất Liên Quan & Các Tập Cùng Bộ Phim */}
       {(() => {
         const siblingEpisodes =
-          series.episodes.length > 1
-            ? series.episodes
+          currentEpisode && episodesList.length > 1
+            ? episodesList
                 .filter((ep) => ep.partNumber !== currentEpisode.partNumber)
                 .slice(0, 6)
                 .map((ep) => ({
