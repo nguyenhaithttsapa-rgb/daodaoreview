@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16242498_32323887",
+    "slug": "ngu-ho-phan-1-tron-bo-2-phan-17-gio-chinh-thuc-len-song-full-tron-bo-9-3887",
+    "title": "NGỰ HỒ Phần 1 — TRỌN BỘ 2 Phần : 17 GIỜ CHÍNH THỨC LÊN SÓNG! (Full Trọn Bộ 9:52:32)",
+    "description": "Bộ phim \"NGỰ HỒ Phần 1 — TRỌN BỘ 2 Phần : 17 GIỜ CHÍNH THỨC LÊN SÓNG!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 9 giờ 52 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Kai Vietsub - Chính thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1624249832323887",
+    "coverImage": "/api/thumbnail/1624249832323887",
+    "channelName": "Kai Vietsub - Chính",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-16242498_32323887",
+        "seriesId": "series-long-16242498_32323887",
+        "partNumber": 1,
+        "title": "NGỰ HỒ Phần 1 — TRỌN BỘ 2 Phần : 17 GIỜ CHÍNH THỨC LÊN SÓNG! (Full Trọn Bộ 9:52:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1624249832323887",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1624249832323887&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:52:32",
+        "thumbnail": "/api/thumbnail/1624249832323887",
+        "viewsCount": 15000,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-43285260_17396170",
     "slug": "xem-tiep-tai-nhat-kiem-truong-sinh-tu-ten-tap-dich-khong-linh-can-ta-d-6170",
     "title": "Xem Tiếp tại Nhất Kiếm Trường Sinh | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên (Full Trọn Bộ 32:55)",
