@@ -1,10 +1,10 @@
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo, useRef } from 'react';
 import { Series } from '@/types/video';
 import { parseVideoUrl } from '@/lib/parser';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
-import { PlusCircle, Link as LinkIcon, Film, CheckCircle2, AlertCircle, PlaySquare, Layers, Search, Bot, Trash2, ShieldCheck, Sparkles, Video, Upload, Image as ImageIcon, Eye, Play, ExternalLink } from 'lucide-react';
+import { PlusCircle, Link as LinkIcon, Film, CheckCircle2, AlertCircle, PlaySquare, Layers, Search, Bot, Trash2, ShieldCheck, Sparkles, Video, Upload, Image as ImageIcon, Eye, Play, ExternalLink, RefreshCw, Pause, Stethoscope } from 'lucide-react';
 
 const FB_BOOKMARKLET_CODE =
   "javascript:(function(){try{var u=location.href;var main=document.querySelector('[role=\"main\"]')||document.body;var btns=main.querySelectorAll('div[role=\"button\"]');for(var i=0;i<btns.length;i++){var bt=(btns[i].innerText||'').trim();if(bt==='Xem thêm'||bt==='See more'){try{btns[i].click();}catch(e){}}}var dirs=main.querySelectorAll('div[dir=\"auto\"],span[dir=\"auto\"]');var lines=[];for(var j=0;j<dirs.length;j++){var t=(dirs[j].innerText||'').replace(/\\s+/g,' ').trim();if(t.length>=6&&t.length<=600&&!/^(Thích|Bình luận|Chia sẻ|Theo dõi|Đăng nhập|Xem thêm|Phát lại|Gửi|Reels)$/i.test(t)&&lines.indexOf(t)===-1){lines.push(t);if(lines.length>=6)break;}}var ch='';var hEls=main.querySelectorAll('h2 a,h3 a,a[role=\"link\"] span');for(var k=0;k<hEls.length;k++){var ct=(hEls[k].innerText||'').trim();if(ct.length>=2&&ct.length<=50&&!/^(Reels|Video|Theo dõi|Follow)$/i.test(ct)){ch=ct;break;}}var cap=lines.join(' | ').slice(0,900)||document.title||'';window.open('https://daodaoreview.com/admin?autoUrl='+encodeURIComponent(u)+'&autoText='+encodeURIComponent(cap)+'&autoChannel='+encodeURIComponent(ch),'_blank');}catch(err){alert('Lỗi đọc trang: '+err.message);}})();";
@@ -40,9 +40,30 @@ export default function AdminPage() {
   const [batchStatus, setBatchStatus] = useState<string | null>(null);
   const [batchResult, setBatchResult] = useState<any>(null);
 
-  // Bot Dọn Dẹp & Lọc Video Trùng Lặp / Không Nhúng Được
-  const [cleanerLoading, setCleanerLoading] = useState(false);
-  const [cleanerResult, setCleanerResult] = useState<any>(null);
+  // Bot Bác Sĩ Quét Link Chết & Tự Động Thay Nguồn YouTube Chất Lượng (Giữ nguyên 100% URL)
+  const [doctorLoading, setDoctorLoading] = useState(false);
+  const [doctorLooping, setDoctorLooping] = useState(false);
+  const doctorLoopRef = useRef(false);
+  const [doctorAutoReplace, setDoctorAutoReplace] = useState(true);
+  const [doctorDirection, setDoctorDirection] = useState<'oldest' | 'newest'>('oldest');
+  const [doctorKeyword, setDoctorKeyword] = useState('');
+  const [doctorStatusMsg, setDoctorStatusMsg] = useState<string | null>(null);
+  const [doctorTotalCatalog, setDoctorTotalCatalog] = useState(0);
+  const [doctorCursor, setDoctorCursor] = useState<any>({
+    oldestOffset: 0,
+    newestOffset: 0,
+    totalScanned: 0,
+    totalDeadDetected: 0,
+    totalHealedYoutube: 0,
+    totalHealedBackup: 0,
+    lastScanAt: null,
+  });
+  const [doctorDeadItems, setDoctorDeadItems] = useState<any[]>([]);
+  const [doctorReplacingSlug, setDoctorReplacingSlug] = useState<string | null>(null);
+  const [doctorPreviewKey, setDoctorPreviewKey] = useState<string | null>(null);
+  const [doctorCustomQueries, setDoctorCustomQueries] = useState<Record<string, string>>({});
+  const [doctorSearchingSlug, setDoctorSearchingSlug] = useState<string | null>(null);
+  const [doctorExpandedSlug, setDoctorExpandedSlug] = useState<string | null>(null);
 
   // Bot Cào Tự Động Facebook Reels Theo Kênh / URL / Hình Ảnh
   const [reelCrawlUrl, setReelCrawlUrl] = useState('');
@@ -545,25 +566,161 @@ export default function AdminPage() {
     }
   };
 
-  async function runCleanerBot() {
-    setCleanerLoading(true);
-    setCleanerResult(null);
+  async function loadDeadLinkDoctorStatus() {
     try {
-      const res = await fetch('/api/cleaner-bot', { method: 'POST' });
+      const res = await fetch('/api/cleaner-bot', { cache: 'no-store' });
       const data = await res.json();
-      setCleanerResult(data);
-      if (data.success) {
-        fetchSeries();
+      if (data?.success) {
+        if (typeof data.totalCatalog === 'number') setDoctorTotalCatalog(data.totalCatalog);
+        if (data.cursor) {
+          setDoctorCursor(data.cursor);
+          if (Array.isArray(data.cursor.recentDeadItems)) {
+            setDoctorDeadItems(data.cursor.recentDeadItems);
+          }
+        }
+      }
+    } catch {}
+  }
+
+  async function runDeadLinkDoctorBatch(opts?: { resetCursor?: boolean; customKeyword?: string }) {
+    const activeKw = opts?.customKeyword !== undefined ? opts.customKeyword : doctorKeyword;
+    setDoctorLoading(true);
+    setDoctorStatusMsg(
+      activeKw.trim()
+        ? `🩺 Đang kiểm tra trực tiếp tình trạng link nhúng của các phim khớp "${activeKw.trim()}"...`
+        : '🩺 Bot đang kiểm tra sống/chết trực tiếp từng iframe Facebook & YouTube và tự tìm bản YouTube tiếng Việt sạch...'
+    );
+    try {
+      const res = await fetch('/api/cleaner-bot', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'scan',
+          batchSize: 15,
+          direction: doctorDirection,
+          keyword: activeKw.trim() || undefined,
+          autoReplace: doctorAutoReplace,
+          resetCursor: Boolean(opts?.resetCursor),
+        }),
+      });
+      const data = await res.json();
+      if (data?.success) {
+        setDoctorStatusMsg(data.message || 'Đã quét xong lô phim!');
+        if (typeof data.totalCatalog === 'number') setDoctorTotalCatalog(data.totalCatalog);
+        if (data.cursor) {
+          setDoctorCursor(data.cursor);
+          if (Array.isArray(data.cursor.recentDeadItems)) {
+            setDoctorDeadItems(data.cursor.recentDeadItems);
+          }
+        }
+        if ((data.healedYoutubeCount || 0) > 0 || (data.healedBackupCount || 0) > 0) {
+          fetchSeries();
+        }
+        return data;
+      } else {
+        setDoctorStatusMsg('⚠️ ' + (data?.error || 'Không thể quét lô này'));
+        return null;
       }
     } catch (err: any) {
-      setCleanerResult({ error: 'Lỗi khi kích hoạt bot: ' + err.message });
+      setDoctorStatusMsg('⚠️ Lỗi kết nối khi quét link chết: ' + (err?.message || ''));
+      return null;
     } finally {
-      setCleanerLoading(false);
+      setDoctorLoading(false);
+    }
+  }
+
+  async function toggleContinuousDeadLinkScan() {
+    if (doctorLoopRef.current) {
+      doctorLoopRef.current = false;
+      setDoctorLooping(false);
+      setDoctorStatusMsg('⏸ Đã tạm dừng quét liên tục. Tiến độ đã được lưu bền vững trên Cloudflare R2.');
+      return;
+    }
+
+    doctorLoopRef.current = true;
+    setDoctorLooping(true);
+    while (doctorLoopRef.current) {
+      const data = await runDeadLinkDoctorBatch({ customKeyword: '' });
+      if (!data || !doctorLoopRef.current) break;
+      await new Promise((r) => setTimeout(r, 700));
+    }
+    doctorLoopRef.current = false;
+    setDoctorLooping(false);
+  }
+
+  async function handleDoctorSearchYoutubeForDeadItem(item: any, minDurationSec = 1800) {
+    const q = (doctorCustomQueries[item.slug] ?? item.title ?? '').trim();
+    if (!q) return;
+    setDoctorSearchingSlug(item.slug);
+    setDoctorExpandedSlug(item.slug);
+    try {
+      const res = await fetch('/api/cleaner-bot', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'search_youtube',
+          query: q,
+          minDurationSec,
+        }),
+      });
+      const data = await res.json();
+      if (data?.success && Array.isArray(data.candidates)) {
+        setDoctorDeadItems((prev) =>
+          prev.map((it) => (it.slug === item.slug ? { ...it, candidates: data.candidates } : it))
+        );
+        if (data.candidates.length === 0) {
+          setDoctorStatusMsg(
+            `⚠️ Chưa thấy video YouTube nhúng được khớp với "${q}" (${minDurationSec >= 1800 ? '>= 30 phút' : '>= 10 phút'}). Bạn có thể rút gọn tên phim hoặc bấm nút "Tìm cả < 30p"!`
+          );
+        }
+      }
+    } catch (err: any) {
+      setDoctorStatusMsg('⚠️ Lỗi tìm kiếm YouTube: ' + (err?.message || ''));
+    } finally {
+      setDoctorSearchingSlug(null);
+    }
+  }
+
+  async function handleDoctorApplyYoutubeCandidate(item: any, candidate: any) {
+    setDoctorReplacingSlug(item.slug);
+    try {
+      const res = await fetch('/api/cleaner-bot', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'replace',
+          seriesId: item.seriesId,
+          slug: item.slug,
+          candidate,
+        }),
+      });
+      const data = await res.json();
+      if (data?.success) {
+        setDoctorStatusMsg(data.message);
+        if (data.cursor) {
+          setDoctorCursor(data.cursor);
+        }
+        setDoctorDeadItems((prev) =>
+          prev.map((it) =>
+            it.slug === item.slug
+              ? { ...it, status: 'healed_youtube', replacedYoutube: candidate }
+              : it
+          )
+        );
+        fetchSeries();
+      } else {
+        setDoctorStatusMsg('⚠️ ' + (data?.error || 'Không thể thay nguồn YouTube'));
+      }
+    } catch (err: any) {
+      setDoctorStatusMsg('⚠️ Lỗi kết nối khi thay nguồn: ' + (err?.message || ''));
+    } finally {
+      setDoctorReplacingSlug(null);
     }
   }
 
   useEffect(() => {
     fetchSeries();
+    void loadDeadLinkDoctorStatus();
     if (typeof window !== 'undefined') {
       const sp = new URLSearchParams(window.location.search);
       const autoUrl = (sp.get('autoUrl') || '').trim();
@@ -856,63 +1013,412 @@ export default function AdminPage() {
         </div>
       </div>
 
-      {/* SECTION BOT LỌC VIDEO TRÙNG LẶP & VIDEO KHÔNG CÓ NỘI DUNG NHÚNG */}
-      <div className="bg-gradient-to-r from-emerald-950/40 via-slate-900 to-teal-950/40 border-2 border-emerald-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-4">
-        <div className="flex items-center justify-between flex-wrap gap-4">
-          <div className="flex items-center gap-3">
-            <div className="p-3 rounded-2xl bg-emerald-600 text-white shadow-lg shadow-emerald-950/50">
-              <ShieldCheck className="w-6 h-6" />
+      {/* SECTION BOT BÁC SĨ TÌM LINK CHẾT & TỰ ĐỘNG THAY NGUỒN YOUTUBE CHẤT LƯỢNG (GIỮ NGUYÊN 100% URL) */}
+      <div className="bg-gradient-to-r from-emerald-950/45 via-slate-900 to-cyan-950/45 border-2 border-emerald-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-5">
+        <div className="flex items-start justify-between flex-wrap gap-4">
+          <div className="flex items-start gap-3">
+            <div className="p-3 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-600 text-white shadow-lg shadow-emerald-950/50 shrink-0">
+              <Stethoscope className="w-6 h-6" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center flex-wrap gap-2">
                 <h2 className="text-lg sm:text-xl font-bold text-white">
-                  Bot Tự Động Lọc Video Trùng Lặp & Video Không Thể Nhúng
+                  Bot Tự Động Tìm Link Chết &amp; Thay Nguồn YouTube Chất Lượng
                 </h2>
                 <span className="px-2.5 py-0.5 rounded-full text-[10px] bg-emerald-500 text-black font-extrabold uppercase tracking-wide">
-                  Auto Cleaner Bot
+                  Dead-Link Doctor &amp; YouTube Healer
                 </span>
               </div>
-              <p className="text-xs text-slate-400 mt-0.5">
-                Bot sẽ quét toàn bộ cơ sở dữ liệu web: Xóa tất cả video trùng link Reel/YouTube và dọn dẹp các video trống không có iframe nhúng.
+              <p className="text-xs text-slate-300 mt-1 leading-relaxed">
+                Kiểm tra sống/chết trực tiếp từng iframe Facebook &amp; YouTube trên toàn web. Khi phát hiện link bị xóa hoặc chặn nhúng, Bot tự động tìm <strong>nguồn YouTube tiếng Việt sạch (&ge; 30 phút, 100% nhúng được)</strong> thay thế ngay tại chỗ và <strong>giữ nguyên 100% đường dẫn URL `/watch/...` đã index Google</strong>.
               </p>
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={runCleanerBot}
-            disabled={cleanerLoading}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl font-bold text-sm bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-xl shadow-emerald-950/50 transition transform hover:-translate-y-0.5 disabled:opacity-50 whitespace-nowrap cursor-pointer"
-          >
-            {cleanerLoading ? (
-              <span>🤖 Bot đang quét & dọn dẹp...</span>
-            ) : (
-              <>
-                <Trash2 className="w-4 h-4" />
-                <span>🧹 Quét & Dọn Dẹp Toàn Bộ Web Ngay</span>
-              </>
-            )}
-          </button>
+          <div className="flex items-center flex-wrap gap-2.5">
+            <button
+              type="button"
+              onClick={() => void runDeadLinkDoctorBatch({ customKeyword: '' })}
+              disabled={doctorLoading || doctorLooping}
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-xl shadow-emerald-950/50 transition transform hover:-translate-y-0.5 disabled:opacity-50 whitespace-nowrap cursor-pointer"
+            >
+              <RefreshCw className={`w-4 h-4 ${doctorLoading && !doctorLooping ? 'animate-spin' : ''}`} />
+              <span>{doctorLoading && !doctorLooping ? 'Đang khám 15 phim...' : '🩺 Quét & Sửa Ngay 1 Lô (15 phim)'}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => void toggleContinuousDeadLinkScan()}
+              className={`inline-flex items-center gap-2 px-5 py-3 rounded-2xl font-extrabold text-xs sm:text-sm shadow-xl transition transform hover:-translate-y-0.5 whitespace-nowrap cursor-pointer ${
+                doctorLooping
+                  ? 'bg-gradient-to-r from-amber-500 to-rose-600 hover:from-amber-400 hover:to-rose-500 text-white shadow-rose-950/50'
+                  : 'bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white shadow-cyan-950/50'
+              }`}
+            >
+              {doctorLooping ? (
+                <>
+                  <Pause className="w-4 h-4" />
+                  <span>⏸ Dừng Quét Liên Tục</span>
+                </>
+              ) : (
+                <>
+                  <Bot className="w-4 h-4" />
+                  <span>🔄 Quét Liên Tục Toàn Web</span>
+                </>
+              )}
+            </button>
+          </div>
         </div>
 
-        {cleanerResult && (
-          <div className={`p-4 rounded-2xl border text-xs font-semibold space-y-1.5 ${
-            cleanerResult.success 
-              ? 'bg-emerald-950/60 border-emerald-500/50 text-emerald-300' 
-              : 'bg-rose-950/60 border-cyan-500/50 text-rose-300'
-          }`}>
-            <div className="flex items-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-              <span>{cleanerResult.message || cleanerResult.error}</span>
+        {/* THANH ĐIỀU KHIỂN & KIỂM TRA NHANH TỪNG BỘ PHIM */}
+        <div className="bg-slate-950/70 border border-emerald-500/30 rounded-2xl p-4 space-y-3">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 items-center">
+            <div className="lg:col-span-6 flex gap-2">
+              <input
+                type="text"
+                value={doctorKeyword}
+                onChange={(e) => setDoctorKeyword(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') {
+                    e.preventDefault();
+                    if (doctorKeyword.trim()) void runDeadLinkDoctorBatch({ customKeyword: doctorKeyword });
+                  }
+                }}
+                placeholder="🔍 Kiểm tra riêng tên phim, tên kênh hoặc dán link /watch/... vào đây"
+                className="flex-1 bg-slate-900 border border-slate-700 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-slate-400 focus:outline-none"
+              />
+              <button
+                type="button"
+                disabled={doctorLoading || !doctorKeyword.trim()}
+                onClick={() => void runDeadLinkDoctorBatch({ customKeyword: doctorKeyword })}
+                className="px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-600 disabled:opacity-40 text-white text-xs font-bold whitespace-nowrap cursor-pointer"
+              >
+                Khám Phim Này
+              </button>
             </div>
-            {cleanerResult.success && (
-              <div className="flex flex-wrap gap-4 text-slate-300 pt-1 text-[11px] font-normal">
-                <span>• Video trùng đã xóa: <strong className="text-white">{cleanerResult.removedDuplicates}</strong></span>
-                <span>• Video lỗi nhúng đã xóa: <strong className="text-white">{cleanerResult.removedEmptyEmbeds}</strong></span>
-                <span>• Bộ phim còn lại: <strong className="text-white">{cleanerResult.totalRemainingSeries}</strong></span>
-                <span>• Tổng video sạch trên web: <strong className="text-white">{cleanerResult.totalRemainingEpisodes}</strong></span>
+
+            <div className="lg:col-span-3">
+              <select
+                value={doctorDirection}
+                onChange={(e) => setDoctorDirection(e.target.value as 'oldest' | 'newest')}
+                className="w-full bg-slate-900 border border-slate-700 focus:border-emerald-400 rounded-xl px-3 py-2.5 text-xs text-slate-200 focus:outline-none cursor-pointer"
+              >
+                <option value="oldest">Ưu tiên quét từ phim cũ lên (dễ chết link)</option>
+                <option value="newest">Ưu tiên quét từ phim mới đăng xuống</option>
+              </select>
+            </div>
+
+            <div className="lg:col-span-3 flex items-center justify-between gap-2">
+              <label className="inline-flex items-center gap-2 text-xs text-emerald-300 font-semibold cursor-pointer select-none">
+                <input
+                  type="checkbox"
+                  checked={doctorAutoReplace}
+                  onChange={(e) => setDoctorAutoReplace(e.target.checked)}
+                  className="rounded border-emerald-500 text-emerald-500 focus:ring-emerald-500"
+                />
+                <span>⚡ Tự thay khi khớp 100%</span>
+              </label>
+
+              <button
+                type="button"
+                disabled={doctorLoading || doctorLooping}
+                onClick={() => void runDeadLinkDoctorBatch({ resetCursor: true, customKeyword: '' })}
+                className="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-[11px] text-slate-300 font-semibold whitespace-nowrap cursor-pointer disabled:opacity-40"
+                title="Đặt con trỏ quét về lại vị trí đầu tiên"
+              >
+                ↺ Quét lại từ đầu
+              </button>
+            </div>
+          </div>
+
+          {/* THANH TIẾN ĐỘ & CHỈ SỐ TỔNG HỢP TRÊN CLOUDFLARE R2 */}
+          {(() => {
+            const totalCat = doctorTotalCatalog || seriesList.length || 1;
+            const curOffset =
+              doctorDirection === 'oldest' ? doctorCursor?.oldestOffset || 0 : doctorCursor?.newestOffset || 0;
+            const pct = Math.min(100, Math.round((curOffset / totalCat) * 100));
+            const manualPendingCount = doctorDeadItems.filter((x) => x.status === 'needs_manual_pick').length;
+            return (
+              <div className="space-y-2 pt-1">
+                <div className="w-full h-2 rounded-full bg-slate-900 overflow-hidden border border-slate-800">
+                  <div
+                    className="h-full bg-gradient-to-r from-emerald-500 via-teal-400 to-cyan-400 transition-all duration-500"
+                    style={{ width: `${Math.max(2, pct)}%` }}
+                  />
+                </div>
+                <div className="flex flex-wrap items-center justify-between gap-3 text-[11px] text-slate-300">
+                  <span>
+                    Vị trí con trỏ R2:{' '}
+                    <strong className="text-cyan-300">
+                      {curOffset.toLocaleString()} / {totalCat.toLocaleString()} bộ ({pct}%)
+                    </strong>
+                  </span>
+                  <div className="flex flex-wrap gap-3 sm:gap-4">
+                    <span>
+                      • Đã khám tổng cộng:{' '}
+                      <strong className="text-white">{(doctorCursor?.totalScanned || 0).toLocaleString()}</strong>
+                    </span>
+                    <span>
+                      • Phát hiện link chết:{' '}
+                      <strong className="text-amber-300">{doctorCursor?.totalDeadDetected || 0}</strong>
+                    </span>
+                    <span>
+                      • Đã tự thay YouTube:{' '}
+                      <strong className="text-emerald-400">{doctorCursor?.totalHealedYoutube || 0}</strong>
+                    </span>
+                    <span>
+                      • Cứu bằng tập dự phòng:{' '}
+                      <strong className="text-cyan-300">{doctorCursor?.totalHealedBackup || 0}</strong>
+                    </span>
+                    <span>
+                      • Chờ chọn tay:{' '}
+                      <strong className="text-rose-300">{manualPendingCount}</strong>
+                    </span>
+                  </div>
+                </div>
               </div>
-            )}
+            );
+          })()}
+        </div>
+
+        {doctorStatusMsg && (
+          <div className="p-3.5 rounded-2xl bg-emerald-950/60 border border-emerald-500/40 text-xs text-emerald-200 font-semibold flex items-center gap-2">
+            <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+            <span>{doctorStatusMsg}</span>
+          </div>
+        )}
+
+        {/* DANH SÁCH LINK CHẾT ĐÃ PHÁT HIỆN / ĐÃ TỰ THAY YOUTUBE / CHỜ CHỌN TAY */}
+        {doctorDeadItems.length > 0 && (
+          <div className="space-y-3 pt-1">
+            <div className="flex items-center justify-between flex-wrap gap-2">
+              <h3 className="text-xs sm:text-sm font-extrabold text-white flex items-center gap-2">
+                <AlertCircle className="w-4 h-4 text-amber-400" />
+                <span>
+                  Nhật Ký Link Chết &amp; Nguồn YouTube Thay Thế ({doctorDeadItems.length} bộ gần nhất)
+                </span>
+              </h3>
+              <span className="text-[11px] text-slate-400">
+                Mọi thao tác thay nguồn đều giữ nguyên 100% URL `/watch/...` không mất thứ hạng SEO
+              </span>
+            </div>
+
+            <div className="space-y-3 max-h-[560px] overflow-y-auto pr-1">
+              {doctorDeadItems.map((item) => {
+                const isExpanded =
+                  doctorExpandedSlug === item.slug || item.status === 'needs_manual_pick';
+                const customQ = doctorCustomQueries[item.slug] ?? item.title;
+                return (
+                  <div
+                    key={item.slug}
+                    className={`rounded-2xl border p-4 space-y-3 transition ${
+                      item.status === 'needs_manual_pick'
+                        ? 'bg-rose-950/30 border-rose-500/50'
+                        : 'bg-slate-950/75 border-emerald-500/35'
+                    }`}
+                  >
+                    <div className="flex items-start justify-between flex-wrap gap-3">
+                      <div className="flex items-start gap-3 min-w-0 flex-1">
+                        <img
+                          src={getSafeThumbnail(item.thumbnail, item.seriesId || item.title)}
+                          alt={item.title}
+                          className="w-20 h-14 object-cover rounded-xl border border-slate-700 shrink-0 bg-slate-900"
+                        />
+                        <div className="min-w-0 flex-1 space-y-1">
+                          <div className="flex items-center flex-wrap gap-2">
+                            {item.status === 'healed_youtube' && (
+                              <span className="px-2 py-0.5 rounded-md bg-emerald-500/20 border border-emerald-500/50 text-emerald-300 text-[10px] font-extrabold">
+                                ✅ Đã thay nguồn YouTube chất lượng
+                              </span>
+                            )}
+                            {item.status === 'healed_backup' && (
+                              <span className="px-2 py-0.5 rounded-md bg-cyan-500/20 border border-cyan-500/50 text-cyan-300 text-[10px] font-extrabold">
+                                🛟 Đã chuyển sang tập dự phòng còn sống
+                              </span>
+                            )}
+                            {item.status === 'needs_manual_pick' && (
+                              <span className="px-2 py-0.5 rounded-md bg-rose-500/25 border border-rose-500/50 text-rose-200 text-[10px] font-extrabold">
+                                ⚠️ Cần chọn nguồn YouTube thay thế
+                              </span>
+                            )}
+                            <a
+                              href={`/watch/${item.slug}`}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1 text-[11px] text-cyan-300 hover:text-cyan-200 font-mono underline"
+                            >
+                              <span>/watch/{item.slug}</span>
+                              <ExternalLink className="w-3 h-3" />
+                            </a>
+                          </div>
+
+                          <h4 className="text-sm font-bold text-white leading-snug">{item.title}</h4>
+                          <p className="text-[11px] text-rose-300/90 truncate">
+                            Link chết ({item.deadReason}):{' '}
+                            <span className="font-mono text-slate-400">{item.deadUrl || 'Trống'}</span>
+                          </p>
+
+                          {item.replacedYoutube && (
+                            <p className="text-[11px] text-emerald-300">
+                              Nguồn YouTube mới:{' '}
+                              <strong>{item.replacedYoutube.title}</strong> ({item.replacedYoutube.duration} •{' '}
+                              {item.replacedYoutube.channelName})
+                            </p>
+                          )}
+                        </div>
+                      </div>
+
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setDoctorExpandedSlug(
+                            doctorExpandedSlug === item.slug ? null : item.slug
+                          )
+                        }
+                        className="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-cyan-300 font-bold cursor-pointer whitespace-nowrap"
+                      >
+                        {isExpanded ? 'Thu gọn' : '🔍 Đổi / Tìm nguồn YouTube khác'}
+                      </button>
+                    </div>
+
+                    {isExpanded && (
+                      <div className="pt-2 border-t border-slate-800/90 space-y-3">
+                        <div className="flex flex-wrap gap-2">
+                          <input
+                            type="text"
+                            value={customQ}
+                            onChange={(e) =>
+                              setDoctorCustomQueries((prev) => ({
+                                ...prev,
+                                [item.slug]: e.target.value,
+                              }))
+                            }
+                            onKeyDown={(e) => {
+                              if (e.key === 'Enter') {
+                                e.preventDefault();
+                                void handleDoctorSearchYoutubeForDeadItem(item, 1800);
+                              }
+                            }}
+                            placeholder="Nhập tên gốc bộ phim để tìm nguồn YouTube tiếng Việt sạch..."
+                            className="flex-1 min-w-[220px] bg-slate-900 border border-slate-700 focus:border-cyan-400 rounded-xl px-3 py-2 text-xs text-white"
+                          />
+                          <button
+                            type="button"
+                            disabled={doctorSearchingSlug === item.slug}
+                            onClick={() => void handleDoctorSearchYoutubeForDeadItem(item, 1800)}
+                            className="px-3.5 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold cursor-pointer disabled:opacity-50"
+                          >
+                            {doctorSearchingSlug === item.slug
+                              ? '⏳ Đang tìm...'
+                              : '🔍 Tìm YouTube (≥ 30 phút)'}
+                          </button>
+                          <button
+                            type="button"
+                            disabled={doctorSearchingSlug === item.slug}
+                            onClick={() => void handleDoctorSearchYoutubeForDeadItem(item, 600)}
+                            className="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-semibold cursor-pointer disabled:opacity-50"
+                          >
+                            Tìm cả ≥ 10 phút
+                          </button>
+                        </div>
+
+                        {Array.isArray(item.candidates) && item.candidates.length > 0 ? (
+                          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            {item.candidates.map((cand: any, cIdx: number) => {
+                              const pKey = `${item.slug}::${cand.videoId}`;
+                              const isPrev = doctorPreviewKey === pKey;
+                              const isActiveReplaced =
+                                item.replacedYoutube?.videoId === cand.videoId;
+                              return (
+                                <div
+                                  key={cand.videoId}
+                                  className={`rounded-xl border p-3 space-y-2 ${
+                                    isActiveReplaced
+                                      ? 'bg-emerald-950/50 border-emerald-500/60'
+                                      : 'bg-slate-900/90 border-slate-800'
+                                  }`}
+                                >
+                                  <div className="flex gap-2.5">
+                                    <div className="relative w-28 aspect-video rounded-lg overflow-hidden border border-slate-700 shrink-0 bg-black">
+                                      <img
+                                        src={`https://i.ytimg.com/vi/${cand.videoId}/hqdefault.jpg`}
+                                        alt={cand.title}
+                                        className="w-full h-full object-cover"
+                                      />
+                                      <span className="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-black/85 text-[10px] font-bold text-cyan-300">
+                                        {cand.duration}
+                                      </span>
+                                    </div>
+                                    <div className="min-w-0 flex-1 space-y-1">
+                                      <span className="inline-block px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold">
+                                        #{cIdx + 1} • 100% Nhúng được
+                                      </span>
+                                      <h5 className="text-xs font-bold text-white line-clamp-2 leading-snug">
+                                        {cand.title}
+                                      </h5>
+                                      <p className="text-[11px] text-slate-400 truncate">
+                                        Kênh: <strong className="text-slate-200">{cand.channelName}</strong>
+                                      </p>
+                                    </div>
+                                  </div>
+
+                                  {isPrev && (
+                                    <div className="aspect-video w-full rounded-lg overflow-hidden border border-cyan-500/40 bg-black">
+                                      <iframe
+                                        src={cand.embedUrl}
+                                        title={cand.title}
+                                        className="w-full h-full"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                                        allowFullScreen
+                                      />
+                                    </div>
+                                  )}
+
+                                  <div className="flex items-center justify-between gap-2 pt-1 border-t border-slate-800">
+                                    <button
+                                      type="button"
+                                      onClick={() => setDoctorPreviewKey(isPrev ? null : pKey)}
+                                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-950 hover:bg-slate-800 border border-slate-700 text-cyan-300 text-[11px] font-bold cursor-pointer"
+                                    >
+                                      <Eye className="w-3.5 h-3.5" />
+                                      <span>{isPrev ? 'Ẩn khung phát' : '▶ Xem thử'}</span>
+                                    </button>
+
+                                    <button
+                                      type="button"
+                                      disabled={
+                                        doctorReplacingSlug === item.slug || isActiveReplaced
+                                      }
+                                      onClick={() =>
+                                        void handleDoctorApplyYoutubeCandidate(item, cand)
+                                      }
+                                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 disabled:opacity-50 text-white text-[11px] font-extrabold cursor-pointer"
+                                    >
+                                      <CheckCircle2 className="w-3.5 h-3.5" />
+                                      <span>
+                                        {isActiveReplaced
+                                          ? 'Đang dùng nguồn này'
+                                          : doctorReplacingSlug === item.slug
+                                          ? 'Đang thay...'
+                                          : '⚡ Thay Nguồn Này (Giữ URL)'}
+                                      </span>
+                                    </button>
+                                  </div>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        ) : (
+                          <p className="text-[11px] text-slate-400">
+                            Chưa có gợi ý sẵn — hãy bấm nút <strong>&quot;🔍 Tìm YouTube (≥ 30 phút)&quot;</strong> hoặc rút gọn tên phim ở ô trên để tìm nguồn thay thế.
+                          </p>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </div>
         )}
       </div>

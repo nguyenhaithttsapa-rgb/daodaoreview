@@ -468,11 +468,11 @@ export async function findSafeVietnameseYoutubeFallbackAsync(params: {
   const excludeSet = params.excludeYoutubeIds || new Set<string>();
   const queries: string[] = [];
   if (identity.markerDisplay) {
+    queries.push(`${identity.coreTitle} ${identity.markerDisplay}`);
     queries.push(`${identity.coreTitle} ${identity.markerDisplay} thuyết minh full`);
-    queries.push(`"${identity.coreTitle}" ${identity.markerDisplay}`);
   } else {
+    queries.push(`${identity.coreTitle} trọn bộ`);
     queries.push(`${identity.coreTitle} thuyết minh trọn bộ`);
-    queries.push(`"${identity.coreTitle}" review phim full`);
   }
   if (params.channelHint && params.channelHint.length >= 3 && !/đại đạo|đao đạo|kênh phim/i.test(params.channelHint)) {
     queries.push(`${identity.coreTitle} ${identity.markerDisplay || ''} ${params.channelHint}`.trim());

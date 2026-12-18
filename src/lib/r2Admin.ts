@@ -39,7 +39,10 @@ function compactSeriesItem(s: Series): Series {
   } as Series;
 }
 
-function buildHomeSsrFromCompact(compactList: Series[]): HomeSsrPayload {
+function buildHomeSsrFromCompact(
+  compactList: Series[],
+  existingHome?: Partial<HomeSsrPayload> | null
+): HomeSsrPayload {
   const initialSeries = compactList.slice(0, 48).map((s) => ({
     ...s,
     description: s.description ? s.description.slice(0, 120) : '',
@@ -49,7 +52,12 @@ function buildHomeSsrFromCompact(compactList: Series[]): HomeSsrPayload {
     slug: s.slug,
     title: (s.title || '').slice(0, 90),
   }));
-  return { initialSeries, seoLinks };
+  return {
+    ...(existingHome || {}),
+    initialSeries,
+    seoLinks,
+    totalCatalogCount: compactList.length,
+  };
 }
 
 function buildSitemapSlugsFromCompact(compactList: Series[]): SitemapSlugItem[] {
@@ -78,9 +86,10 @@ async function writeR2Json(r2: R2Bucket, key: string, data: unknown, cacheContro
 }
 
 async function syncCompactHomeSitemap(r2: R2Bucket, compactList: Series[]) {
+  const existingHome = await readR2Json<Partial<HomeSsrPayload> | null>(r2, 'data/home-ssr.json', null);
   await Promise.all([
     writeR2Json(r2, 'data/series-compact.json', compactList, 'public, max-age=30'),
-    writeR2Json(r2, 'data/home-ssr.json', buildHomeSsrFromCompact(compactList), 'public, max-age=30'),
+    writeR2Json(r2, 'data/home-ssr.json', buildHomeSsrFromCompact(compactList, existingHome), 'public, max-age=30'),
     writeR2Json(r2, 'data/sitemap-slugs.json', buildSitemapSlugsFromCompact(compactList), 'public, max-age=30'),
   ]);
 }
@@ -358,6 +367,108 @@ export async function adminDeleteEpisodeAsync(
     writeR2Json(R2_BUCKET, shardKey, shardMap),
   ]);
   return 'ok';
+}
+
+export interface AdminHealedSeriesOverride {
+  id: string;
+  slug: string;
+  episodes: Episode[];
+  totalEpisodes: number;
+  thumbnail?: string;
+  updatedAt: string;
+  healedBy: 'youtube' | 'backup';
+}
+
+export async function adminHealSeriesEpisodesAsync(params: {
+  seriesId: string;
+  slug: string;
+  newEpisodes: Episode[];
+  newThumbnail?: string;
+  healedBy: 'youtube' | 'backup';
+  seoArticle?: SeoArticle | null;
+}): Promise<Series | null> {
+  const { R2_BUCKET } = getCloudflareEnv();
+  const todayStr = new Date().toISOString().split('T')[0];
+
+  if (!R2_BUCKET) {
+    const all = getAllSeries();
+    const s = all.find((x) => x.id === params.seriesId || x.slug === params.slug);
+    if (!s) return null;
+    s.episodes = params.newEpisodes;
+    s.totalEpisodes = params.newEpisodes.length;
+    if (params.newThumbnail && (!s.thumbnail || s.thumbnail === '/avatar.jpg')) {
+      s.thumbnail = params.newThumbnail;
+    }
+    s.updatedAt = todayStr;
+    updateAllSeries(all);
+    if (params.seoArticle) {
+      await persistAdminSeoArticle(undefined, s.slug, params.seoArticle);
+    }
+    return s;
+  }
+
+  const compactList = await readR2Json<Series[]>(R2_BUCKET, 'data/series-compact.json', []);
+  const idx = compactList.findIndex((s) => s.id === params.seriesId || s.slug === params.slug);
+  if (idx === -1) return null;
+
+  const target = compactList[idx];
+  const shardKey = getSlugShardKey(target.slug);
+  const shardMap = await readR2Json<Record<string, WatchSeriesPayload>>(R2_BUCKET, shardKey, {});
+  const entry = shardMap[target.slug];
+  const fullSeries: Series = entry?.series || target;
+
+  const useThumb =
+    params.newThumbnail && (!fullSeries.thumbnail || fullSeries.thumbnail === '/avatar.jpg')
+      ? params.newThumbnail
+      : fullSeries.thumbnail;
+
+  const updatedSeries: Series = {
+    ...fullSeries,
+    episodes: params.newEpisodes,
+    totalEpisodes: params.newEpisodes.length,
+    thumbnail: useThumb,
+    updatedAt: todayStr,
+  };
+
+  const finalArticle = params.seoArticle
+    ? { ...params.seoArticle, slug: target.slug }
+    : entry?.seoArticle || null;
+
+  compactList[idx] = compactSeriesItem(updatedSeries);
+  shardMap[target.slug] = {
+    ...(entry || {
+      prevSeries: { slug: target.slug, title: target.title, thumbnail: updatedSeries.thumbnail },
+      nextSeries: { slug: target.slug, title: target.title, thumbnail: updatedSeries.thumbnail },
+      validIndex: idx,
+      totalSeries: compactList.length,
+    }),
+    series: updatedSeries,
+    ...(finalArticle ? { seoArticle: finalArticle } : {}),
+  };
+
+  const healedOverrides = await readR2Json<Record<string, AdminHealedSeriesOverride>>(
+    R2_BUCKET,
+    'data/admin-healed-series.json',
+    {}
+  );
+  healedOverrides[target.slug] = {
+    id: updatedSeries.id,
+    slug: target.slug,
+    episodes: params.newEpisodes,
+    totalEpisodes: params.newEpisodes.length,
+    thumbnail: updatedSeries.thumbnail,
+    updatedAt: todayStr,
+    healedBy: params.healedBy,
+  };
+
+  await Promise.all([
+    syncCompactHomeSitemap(R2_BUCKET, compactList),
+    writeR2Json(R2_BUCKET, shardKey, shardMap),
+    writeR2Json(R2_BUCKET, 'data/admin-healed-series.json', healedOverrides),
+    persistAdminSeoArticle(R2_BUCKET, target.slug, params.seoArticle ? finalArticle : null),
+  ]);
+
+  return updatedSeries;
 }
 
 export async function adminCleanCatalogAsync() {

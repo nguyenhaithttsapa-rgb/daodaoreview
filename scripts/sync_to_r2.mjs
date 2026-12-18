@@ -216,6 +216,42 @@ async function main() {
     console.warn(`⚠️ R2 web-admin merge check skipped: ${mergeErr.message}`);
   }
 
+  // Bảo toàn 2 chiều các bộ phim bị chết link đã được Bot Bác Sĩ trên Web Admin (/admin) thay nguồn YouTube / tập dự phòng
+  try {
+    const r2HealedUrl = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/r2/buckets/${BUCKET_NAME}/objects/data/admin-healed-series.json`;
+    const r2HealedRes = await fetch(r2HealedUrl, {
+      headers: { Authorization: `Bearer ${API_TOKEN}` },
+      signal: AbortSignal.timeout(12000),
+    });
+    if (r2HealedRes.ok) {
+      const healedMap = await r2HealedRes.json();
+      if (healedMap && typeof healedMap === 'object') {
+        let appliedHeals = 0;
+        for (const s of rawDb) {
+          const override = healedMap[s.slug];
+          if (!override || !Array.isArray(override.episodes) || override.episodes.length === 0) continue;
+          const curFirstEmbed = s.episodes?.[0]?.embedUrl || '';
+          const newFirstEmbed = override.episodes[0]?.embedUrl || '';
+          if (newFirstEmbed && curFirstEmbed !== newFirstEmbed) {
+            s.episodes = override.episodes;
+            s.totalEpisodes = override.totalEpisodes || override.episodes.length;
+            if (override.thumbnail && (!s.thumbnail || s.thumbnail === '/avatar.jpg')) {
+              s.thumbnail = override.thumbnail;
+            }
+            s.updatedAt = override.updatedAt || s.updatedAt;
+            appliedHeals++;
+          }
+        }
+        if (appliedHeals > 0) {
+          fs.writeFileSync(DB_PATH, JSON.stringify(rawDb, null, 2), 'utf8');
+          console.log(`🩺 Merged ${appliedHeals} Web Admin YouTube dead-link replacements from R2 into local database.json!`);
+        }
+      }
+    }
+  } catch (healMergeErr) {
+    console.warn(`⚠️ R2 admin-healed-series merge skipped: ${healMergeErr.message}`);
+  }
+
   const allSeries = normalizeSeriesList(rawDb);
   const totalSeries = allSeries.length;
   const seoArticlesMap = fs.existsSync(SEO_ARTICLES_PATH)
