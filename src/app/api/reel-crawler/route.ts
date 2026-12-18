@@ -519,9 +519,87 @@ export async function POST(req: Request) {
       debug = false,
     } = await req.json();
 
+    // Chế độ ĐỘC LẬP PHẦN 1: Nếu người dùng chỉ tải/dán ảnh chụp màn hình mà KHÔNG điền link ở Phần 2 -> Tự chạy Vision AI tìm nguồn YouTube + viết bài chuẩn AdSense ngay!
+    if ((!url || !url.trim()) && uploadedImage) {
+      const imgAnalysis = await analyzeMovieAndFindYoutubeAsync({
+        filmNameHint: filmName?.trim() || '',
+        channelHint: channelName?.trim() || '',
+        imageDataUrl: uploadedImage,
+        minDurationSec: 1800,
+      });
+
+      const chosenCat = category?.trim() || imgAnalysis.category || 'Tu Tiên';
+      if (imgAnalysis.candidates.length > 0) {
+        const topYt = imgAnalysis.candidates[0];
+        const cleanBase = (filmName?.trim() || imgAnalysis.movieTitle || topYt.title || 'Phim Mới')
+          .replace(/\(Full[^)]*\)/gi, '')
+          .trim();
+        const autoTitle = `${cleanBase} (Full Trọn Bộ ${topYt.duration})`;
+        const autoChannel = channelName?.trim() || topYt.channelName || imgAnalysis.detectedChannel || 'YouTube Phim Việt';
+        const enrichedSum = await enrichMovieSummaryWithAI(getCloudflareEnv().AI, {
+          title: autoTitle,
+          rawDescription: imgAnalysis.plotSummary || topYt.title,
+          channelName: autoChannel,
+          categories: [chosenCat, 'Hoạt Hình 3D', 'Phim Dài Full'],
+          duration: topYt.duration,
+          slug: `yt_${topYt.videoId}`,
+        });
+        const autoAdSense = await generateAdSenseEditorialArticleAsync(getCloudflareEnv().AI, {
+          slug: `yt_${topYt.videoId}`,
+          title: autoTitle,
+          rawDescription: `${imgAnalysis.plotSummary || ''} ${enrichedSum.description}`.trim(),
+          channelName: autoChannel,
+          categories: [chosenCat, 'Hoạt Hình 3D', 'Phim Dài Full'],
+          duration: topYt.duration,
+          totalEpisodes: 1,
+          latestEpisodeLabel: imgAnalysis.episodeOrSeasonBadge || undefined,
+        });
+
+        const stagedFromImg = {
+          id: `yt_${topYt.videoId}`,
+          url: topYt.originalUrl,
+          embedUrl: topYt.embedUrl,
+          title: autoTitle,
+          description: enrichedSum.description,
+          seoArticle: autoAdSense.article,
+          articleWordCount: autoAdSense.wordCount,
+          category: chosenCat,
+          poster: topYt.thumbnail,
+          duration: topYt.duration,
+          channelName: autoChannel,
+          channelUrl: '',
+          platform: 'youtube',
+          aspectRatio: '16:9',
+          replacedFromBlocked: true,
+        };
+
+        return NextResponse.json({
+          success: true,
+          foundCount: imgAnalysis.candidates.length,
+          blockedCount: 0,
+          aiMovieAnalysis: imgAnalysis,
+          initialYoutubeQuery: imgAnalysis.movieTitle,
+          suggestedYoutubeCandidates: imgAnalysis.candidates,
+          channelName: autoChannel,
+          message: `📸 Vision AI đã đọc ảnh nhận diện phim "${imgAnalysis.movieTitle}", tự tìm thấy ${imgAnalysis.candidates.length} nguồn YouTube tiếng Việt sạch và viết sẵn bài phân tích chuẩn AdSense (${autoAdSense.wordCount} từ) bên dưới!`,
+          stagedItems: [stagedFromImg],
+        });
+      }
+
+      return NextResponse.json({
+        success: false,
+        aiMovieAnalysis: imgAnalysis,
+        initialYoutubeQuery: imgAnalysis.movieTitle,
+        suggestedYoutubeCandidates: [],
+        message: imgAnalysis.movieTitle
+          ? `📸 Vision AI đã đọc ảnh nhận diện tên phim "${imgAnalysis.movieTitle}", nhưng hiện chưa thấy bản YouTube tiếng Việt dài >= 30 phút cho phép nhúng.`
+          : '⚠️ Chưa đọc được chữ tên phim rõ ràng từ ảnh chụp màn hình. Bạn hãy chụp rõ phần tiêu đề phim hoặc nhập thêm tên gợi ý.',
+      });
+    }
+
     if (!url || !url.trim()) {
       return NextResponse.json(
-        { error: 'Vui lòng cung cấp link Video / Reel / Fanpage hoặc YouTube hợp lệ!' },
+        { error: 'Vui lòng tải/dán ảnh chụp màn hình ở Phần 1 HOẶC cung cấp link Video / Reel ở Phần 2!' },
         { status: 400 }
       );
     }
@@ -874,7 +952,7 @@ export async function POST(req: Request) {
         seoArticle: autoAdSense.article,
         articleWordCount: autoAdSense.wordCount,
         category: autoCat,
-        poster: uploadedImage || topYt.thumbnail,
+        poster: topYt.thumbnail,
         duration: topYt.duration,
         channelName: autoChannel,
         channelUrl: refBlocked.channelUrl || '',

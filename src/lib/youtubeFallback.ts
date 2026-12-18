@@ -522,6 +522,15 @@ export async function findSafeVietnameseYoutubeFallbackAsync(params: {
   return null;
 }
 
+function normalizeVietPhrase(input = ''): string {
+  return String(input || '')
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 /**
  * Tìm danh sách 4-6 ứng viên YouTube tiếng Việt sạch, an toàn, 100% cho phép nhúng để Admin xem xét và tự chọn tay.
  */
@@ -537,32 +546,30 @@ export async function searchCleanVietnameseYoutubeCandidatesAsync(params: {
   const maxResults = Math.min(8, Math.max(1, params.maxResults || 6));
 
   const identity = extractMovieSearchIdentity(rawQuery);
-  const queryNorm = normalizeAsciiTokens(identity ? identity.coreTitle : rawQuery);
-  const queryTokens = queryNorm
-    .split(' ')
-    .filter((t) => t.length >= 2 && !STOP_TOKENS.has(t));
-  const effectiveQueryTokens =
-    queryTokens.length > 0 ? queryTokens : queryNorm.split(' ').filter((t) => t.length >= 2);
+  const coreRaw = identity ? identity.coreTitle : rawQuery;
+  const queryNorm = normalizeAsciiTokens(coreRaw);
+  const queryVietNorm = normalizeVietPhrase(coreRaw);
+  const allCoreTokens = queryNorm.split(' ').filter((t) => t.length >= 2);
+  const filteredTokens = allCoreTokens.filter((t) => !STOP_TOKENS.has(t));
+  const effectiveQueryTokens = filteredTokens.length >= 2 ? filteredTokens : allCoreTokens;
 
-  const searchQueries: string[] = [];
+  // Truy vấn #1 luôn là tên phim gốc sạch để YouTube Innertube ưu tiên khớp chính xác tên phim 100%
+  const searchQueries: string[] = [rawQuery];
   if (identity) {
     const marker = identity.markerDisplay ? ` ${identity.markerDisplay}` : '';
-    searchQueries.push(`${identity.coreTitle}${marker} thuyết minh trọn bộ`);
-    if (!/thuyết minh|vietsub|review|trọn bộ/i.test(rawQuery)) {
-      searchQueries.push(`${rawQuery} review phim full`);
-    }
-  } else {
-    searchQueries.push(
-      /thuyết minh|vietsub|trọn bộ|review/i.test(rawQuery)
-        ? rawQuery
-        : `${rawQuery} thuyết minh trọn bộ`
-    );
+    const qTronBo = `${identity.coreTitle}${marker} trọn bộ`;
+    if (!searchQueries.includes(qTronBo)) searchQueries.push(qTronBo);
+    const qThuyetMinh = `${identity.coreTitle}${marker} thuyết minh`;
+    if (!searchQueries.includes(qThuyetMinh)) searchQueries.push(qThuyetMinh);
+  } else if (!/thuyết minh|vietsub|trọn bộ|review/i.test(rawQuery)) {
+    searchQueries.push(`${rawQuery} trọn bộ`);
+    searchQueries.push(`${rawQuery} thuyết minh`);
   }
 
   const seenIds = new Set<string>();
-  const prelim: Array<RawYoutubeCandidate & { score: number }> = [];
+  const prelim: Array<RawYoutubeCandidate & { score: number; strongHit: boolean }> = [];
 
-  for (const q of searchQueries.slice(0, 2)) {
+  for (const q of searchQueries.slice(0, 3)) {
     try {
       const renderers = await fetchYoutubeInnertubeSearchItemsAsync(q, minDur >= 1200);
       for (const v of renderers) {
@@ -591,18 +598,55 @@ export async function searchCleanVietnameseYoutubeCandidatesAsync(params: {
         if (!hasViet) continue;
 
         const titleNorm = normalizeAsciiTokens(title);
+        const titleVietNorm = normalizeVietPhrase(title);
+        const exactVietHit = queryVietNorm.length >= 4 && titleVietNorm.includes(queryVietNorm);
+        const exactAsciiHit = queryNorm.length >= 4 && titleNorm.includes(queryNorm);
+
         const titleTokenSet = new Set(titleNorm.split(' ').filter(Boolean));
         let hitTokens = 0;
         for (const qt of effectiveQueryTokens) {
           if (titleTokenSet.has(qt)) hitTokens++;
         }
         const ratio = effectiveQueryTokens.length > 0 ? hitTokens / effectiveQueryTokens.length : 1;
-        // Khớp ít nhất 1 từ khóa chính của phim để luôn đưa ra danh sách gợi ý sát chủ đề
-        if (effectiveQueryTokens.length >= 2 && hitTokens === 0) continue;
+
+        // Chặn tuyệt đối các phim rác chỉ trùng 1-2 đại từ phổ biến ("anh ấy", "cô gái"...)
+        if (!exactVietHit && !exactAsciiHit) {
+          if (effectiveQueryTokens.length >= 4 && ratio < 0.55) continue;
+          if (effectiveQueryTokens.length === 3 && hitTokens < 2) continue;
+          if (effectiveQueryTokens.length === 2 && hitTokens < 2) continue;
+          if (effectiveQueryTokens.length === 1 && hitTokens < 1) continue;
+        }
+
+        let markerBonus = 0;
+        if (identity && identity.rangeStart !== null && identity.rangeEnd !== null) {
+          const reqStart = identity.rangeStart;
+          const reqEnd = identity.rangeEnd;
+          const candMarkerRe =
+            /\b(mua|season|ss|phan|part|tap|ep)\s*\.?\s*(\d{1,4})(?:\s*(?:[-–—+~]|den|va|to)\s*(\d{1,4}))?\b/g;
+          const candMarkers: Array<{ start: number; end: number }> = [];
+          let m: RegExpExecArray | null;
+          while ((m = candMarkerRe.exec(titleNorm)) !== null) {
+            let s = parseInt(m[2], 10);
+            let e = m[3] ? parseInt(m[3], 10) : s;
+            if (e < s) [s, e] = [e, s];
+            candMarkers.push({ start: s, end: e });
+          }
+          if (candMarkers.length > 0) {
+            const exactMarker = candMarkers.some((cm) => cm.start === reqStart && cm.end === reqEnd);
+            const supersetMarker = candMarkers.some((cm) => cm.start <= reqStart && cm.end >= reqEnd);
+            if (exactMarker) markerBonus = 30;
+            else if (supersetMarker) markerBonus = 24;
+            else markerBonus = -14;
+          } else if (/\b(full|tron bo)\b/.test(titleNorm) && durationSec >= 7200) {
+            markerBonus = 12;
+          }
+        }
 
         let score = Math.round(ratio * 55);
-        if (queryNorm && titleNorm.includes(queryNorm)) score += 35;
-        if (/\b(thuyet minh|long tieng)\b/.test(candNorm)) score += 12;
+        if (exactVietHit) score += 55;
+        else if (exactAsciiHit) score += 35;
+        score += markerBonus;
+        if (/\b(thuyet minh|long tieng)\b/.test(candNorm)) score += 10;
         if (/\b(full|tron bo)\b/.test(candNorm)) score += 10;
         score += Math.min(18, Math.floor(durationSec / 1800) * 2);
 
@@ -613,11 +657,13 @@ export async function searchCleanVietnameseYoutubeCandidatesAsync(params: {
           durationText: formatSecondsToDuration(durationSec),
           durationSec,
           score,
+          strongHit: exactVietHit || exactAsciiHit || ratio >= 0.75,
         });
       }
     } catch {}
 
-    if (prelim.length >= 14) break;
+    const strongCount = prelim.filter((p) => p.strongHit).length;
+    if (strongCount >= 5) break;
   }
 
   if (prelim.length === 0) return [];

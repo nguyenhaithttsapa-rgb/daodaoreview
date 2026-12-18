@@ -69,18 +69,127 @@ export default function AdminPage() {
   const [stagedPreviewIdx, setStagedPreviewIdx] = useState<number | null>(null);
   const [articleEditIdx, setArticleEditIdx] = useState<number | null>(null);
   const [articleWritingId, setArticleWritingId] = useState<string | null>(null);
+  const [section1Scanning, setSection1Scanning] = useState(false);
+  const [section1DragOver, setSection1DragOver] = useState(false);
+  const [section1Status, setSection1Status] = useState<string | null>(null);
   const [approving, setApproving] = useState(false);
   const [approveStatus, setApproveStatus] = useState<string | null>(null);
+
+  // Nén ảnh chụp màn hình giữ độ nét chữ cao (tối đa 1440px JPEG 0.88 ~ 150-280KB) để Vision AI đọc nhanh & không bao giờ vượt giới hạn tải
+  function compressScreenshotFile(file: File): Promise<string> {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onerror = () => reject(new Error('Không đọc được file ảnh'));
+      reader.onload = (ev) => {
+        const rawDataUrl = ev.target?.result as string;
+        const img = new window.Image();
+        img.onerror = () => resolve(rawDataUrl);
+        img.onload = () => {
+          const maxDim = 1440;
+          let { width, height } = img;
+          if (width > maxDim || height > maxDim) {
+            const scale = Math.min(maxDim / width, maxDim / height);
+            width = Math.round(width * scale);
+            height = Math.round(height * scale);
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          if (!ctx) {
+            resolve(rawDataUrl);
+            return;
+          }
+          ctx.drawImage(img, 0, 0, width, height);
+          resolve(canvas.toDataURL('image/jpeg', 0.88));
+        };
+        img.src = rawDataUrl;
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
+  async function applyScreenshotFile(file: File) {
+    if (!file || !file.type.startsWith('image/')) return;
+    const compressed = await compressScreenshotFile(file);
+    setUploadedImage(compressed);
+    setSection1Status('📸 Đã nhận ảnh chụp màn hình! Bấm nút "Quét Ảnh Tìm Phim YouTube & Viết Bài AdSense" ngay bên dưới.');
+  }
 
   function handleImageUpload(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
     if (!file) return;
-    const reader = new FileReader();
-    reader.onload = (event) => {
-      const base64 = event.target?.result as string;
-      setUploadedImage(base64);
-    };
-    reader.readAsDataURL(file);
+    void applyScreenshotFile(file);
+  }
+
+  function handleSection1Drop(e: React.DragEvent<HTMLDivElement>) {
+    e.preventDefault();
+    setSection1DragOver(false);
+    const file = e.dataTransfer?.files?.[0];
+    if (file && file.type.startsWith('image/')) {
+      void applyScreenshotFile(file);
+    }
+  }
+
+  function handleSection1Paste(e: React.ClipboardEvent<HTMLDivElement>) {
+    const items = e.clipboardData?.items;
+    if (!items) return;
+    for (let i = 0; i < items.length; i++) {
+      if (items[i].type.startsWith('image/')) {
+        const file = items[i].getAsFile();
+        if (file) {
+          e.preventDefault();
+          void applyScreenshotFile(file);
+          return;
+        }
+      }
+    }
+  }
+
+  // Luồng Phần 1 Độc Lập: Đọc ảnh chụp màn hình bằng Vision AI -> Tìm nguồn YouTube tiếng Việt sạch -> Tự động viết bài chuẩn AdSense & đưa xuống bảng Chờ Duyệt
+  async function handleScanScreenshotSection1() {
+    if (!uploadedImage) {
+      setSection1Status('⚠️ Bạn hãy chọn file ảnh, kéo thả ảnh hoặc bấm Ctrl+V dán ảnh chụp màn hình vào khung Phần 1 trước!');
+      return;
+    }
+    setSection1Scanning(true);
+    setSection1Status('🤖 Vision AI đang đọc chữ tên phim trên ảnh, tìm nguồn YouTube tiếng Việt sạch & viết bài phân tích chuẩn AdSense...');
+    setApproveStatus(null);
+    setPreviewEmbedId(null);
+    try {
+      const res = await fetch('/api/analyze-blocked-video', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          filmNameHint: reelCrawlFilmName.trim(),
+          channelHint: reelCrawlChannel.trim(),
+          categoryHint: reelCrawlCategory.trim(),
+          imageDataUrl: uploadedImage,
+          minDurationSec: ytMin30Min ? 1800 : 600,
+          autoStageAdSense: true,
+        }),
+      });
+      const data = await res.json();
+      if (data.success && data.analysis) {
+        const an = data.analysis;
+        setAiMovieAnalysis(an);
+        if (an.movieTitle) setYtSearchQuery(an.movieTitle);
+        setYtCandidates(an.candidates || []);
+        setSection1Status(data.message || null);
+        if (data.autoStagedItem) {
+          setStagedItems((prev) => {
+            const filtered = prev.filter((p) => p.url !== data.autoStagedItem.url);
+            return [data.autoStagedItem, ...filtered];
+          });
+        }
+      } else {
+        setSection1Status('⚠️ ' + (data.error || 'Không thể phân tích ảnh chụp màn hình'));
+      }
+    } catch (err: any) {
+      setSection1Status('⚠️ Lỗi kết nối khi quét ảnh: ' + (err?.message || ''));
+    } finally {
+      setSection1Scanning(false);
+    }
   }
 
   async function runReelCrawlerBot(overrides?: {
@@ -91,6 +200,10 @@ export default function AdminPage() {
     const activeUrl = (overrides?.url ?? reelCrawlUrl).trim();
     const activeChannel = (overrides?.channel ?? reelCrawlChannel).trim();
     const activeCaptionHint = (overrides?.captionHint ?? '').trim();
+    if (!activeUrl && uploadedImage) {
+      await handleScanScreenshotSection1();
+      return;
+    }
     if (!activeUrl) return;
 
     setReelCrawlLoading(true);
@@ -349,9 +462,9 @@ export default function AdminPage() {
       url: cand.originalUrl,
       embedUrl: cand.embedUrl,
       title: formattedTitle,
-      description: refBlocked?.description || '',
+      description: aiMovieAnalysis?.plotSummary || refBlocked?.description || '',
       category: cat,
-      poster: uploadedImage || cand.thumbnail,
+      poster: cand.thumbnail || uploadedImage,
       duration: cand.duration || '45:00',
       channelName: reelCrawlChannel.trim() || cand.channelName || 'YouTube Phim Việt',
       channelUrl: refBlocked?.channelUrl || '',
@@ -842,27 +955,43 @@ export default function AdminPage() {
           </a>
         </div>
 
-        {/* KHUNG TẢI LÊN / CHỌN HÌNH ẢNH CHỤP MÀN HÌNH REELS */}
-        <div className="bg-slate-950/60 border border-fuchsia-500/30 rounded-2xl p-4 sm:p-5 space-y-4">
+        {/* PHẦN 1 TỐI ƯU: CÀO & TÌM PHIM BẰNG HÌNH ẢNH CHỤP MÀN HÌNH -> TÌM NGUỒN YOUTUBE + BÀI PHÂN TÍCH CHUẨN ADSENSE */}
+        <div
+          tabIndex={0}
+          onPaste={handleSection1Paste}
+          onDragOver={(e) => {
+            e.preventDefault();
+            setSection1DragOver(true);
+          }}
+          onDragLeave={() => setSection1DragOver(false)}
+          onDrop={handleSection1Drop}
+          className={`bg-slate-950/75 border-2 rounded-2xl p-4 sm:p-5 space-y-4 transition focus:outline-none ${
+            section1DragOver
+              ? 'border-cyan-400 bg-cyan-950/30 shadow-[0_0_25px_rgba(34,211,238,0.25)]'
+              : 'border-fuchsia-500/40 hover:border-fuchsia-400/70'
+          }`}
+        >
           <div className="flex items-center justify-between flex-wrap gap-2">
-            <div className="flex items-center gap-2 text-white font-bold text-sm">
-              <ImageIcon className="w-4 h-4 text-fuchsia-400" />
-              <span>1. Tải lên / Chọn hình ảnh chụp màn hình chứa các video Reels</span>
+            <div className="flex items-center gap-2 text-white font-extrabold text-sm sm:text-base">
+              <ImageIcon className="w-5 h-5 text-cyan-400" />
+              <span>
+                1. Cào Tìm Phim Bằng Hình Ảnh Chụp Màn Hình (Tự Tìm Nguồn YouTube + Viết Bài Chuẩn AdSense)
+              </span>
             </div>
-            <span className="text-[11px] text-slate-400">
-              Chấp nhận ảnh PNG, JPG, WebP (Ảnh chụp tab Reels như mẫu bạn đã gửi)
+            <span className="px-2.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-500/40 text-[11px] text-cyan-300 font-bold">
+              Hỗ trợ bấm Ctrl + V dán ảnh trực tiếp • Kéo thả • Chọn file
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
-            <div className="md:col-span-8">
-              <label className="flex flex-col items-center justify-center border-2 border-dashed border-fuchsia-500/40 hover:border-fuchsia-400 rounded-2xl p-6 bg-slate-900/50 hover:bg-slate-900 cursor-pointer transition group text-center">
-                <Upload className="w-8 h-8 text-fuchsia-400 mb-2 group-hover:scale-110 transition transform" />
-                <span className="text-xs font-bold text-white">
-                  Bấm vào đây để chọn ảnh chụp màn hình Reels từ máy tính
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-stretch">
+            <div className="md:col-span-7 flex">
+              <label className="w-full flex flex-col items-center justify-center border-2 border-dashed border-fuchsia-500/40 hover:border-cyan-400 rounded-2xl p-5 bg-slate-900/60 hover:bg-slate-900 cursor-pointer transition group text-center">
+                <Upload className="w-8 h-8 text-cyan-400 mb-2 group-hover:scale-110 transition transform" />
+                <span className="text-xs sm:text-sm font-bold text-white">
+                  Bấm chọn ảnh, Kéo thả file, hoặc Click vào khung này rồi bấm <span className="text-cyan-300">Ctrl + V</span> để dán ảnh chụp màn hình
                 </span>
-                <span className="text-[11px] text-slate-400 mt-1">
-                  Hoặc kéo thả file ảnh màn hình vào đây
+                <span className="text-[11px] text-slate-400 mt-1.5">
+                  Chụp màn hình tab Facebook / TikTok / Reels (`Win + Shift + S`) ➔ Vision AI tự đọc tên phim, lọc sạch rác, tìm bản YouTube tiếng Việt sạch &amp; viết bài phân tích chuẩn Google AdSense (không cần dán link ở mục 2!)
                 </span>
                 <input
                   type="file"
@@ -873,33 +1002,205 @@ export default function AdminPage() {
               </label>
             </div>
 
-            <div className="md:col-span-4 flex flex-col items-center justify-center p-3 rounded-2xl bg-slate-900 border border-slate-800 min-h-[120px]">
+            <div className="md:col-span-5 flex flex-col justify-between p-3.5 rounded-2xl bg-slate-900/90 border border-slate-800 min-h-[150px] space-y-3">
               {uploadedImage ? (
-                <div className="space-y-2 text-center w-full">
-                  <div className="relative aspect-video w-full rounded-xl overflow-hidden border border-fuchsia-500/50 shadow-lg">
-                    <img src={uploadedImage} alt="Ảnh chụp màn hình Reels" className="w-full h-full object-cover" />
+                <>
+                  <div className="relative aspect-video w-full rounded-xl overflow-hidden border border-cyan-500/50 shadow-lg bg-black">
+                    <img src={uploadedImage} alt="Ảnh chụp màn hình phim" className="w-full h-full object-contain" />
                   </div>
                   <div className="flex items-center justify-between text-[11px] px-1">
                     <span className="text-emerald-400 font-bold flex items-center gap-1">
-                      <CheckCircle2 className="w-3.5 h-3.5" /> Đã chọn ảnh
+                      <CheckCircle2 className="w-3.5 h-3.5" /> Ảnh đã sẵn sàng quét AI
                     </span>
                     <button
                       type="button"
-                      onClick={() => setUploadedImage(null)}
-                      className="text-cyan-300 hover:underline"
+                      onClick={() => {
+                        setUploadedImage(null);
+                        setSection1Status(null);
+                      }}
+                      className="text-rose-400 hover:underline font-bold cursor-pointer"
                     >
                       Xóa ảnh
                     </button>
                   </div>
-                </div>
+                </>
               ) : (
-                <div className="text-center text-slate-500 text-xs space-y-1">
-                  <ImageIcon className="w-6 h-6 mx-auto opacity-40" />
-                  <span>Chưa có ảnh nào được chọn</span>
+                <div className="flex-1 flex flex-col items-center justify-center text-center text-slate-400 text-xs space-y-1.5 py-4">
+                  <ImageIcon className="w-7 h-7 mx-auto text-cyan-400/50" />
+                  <span className="font-semibold text-slate-300">Chưa có ảnh chụp màn hình</span>
+                  <span className="text-[11px] text-slate-500">Bấm Win+Shift+S chụp video rồi Ctrl+V dán vào đây</span>
+                </div>
+              )}
+
+              <div className="space-y-2 pt-1 border-t border-slate-800">
+                <label className="inline-flex items-center gap-1.5 text-[11px] text-slate-300 cursor-pointer select-none">
+                  <input
+                    type="checkbox"
+                    checked={ytMin30Min}
+                    onChange={(e) => setYtMin30Min(e.target.checked)}
+                    className="rounded border-slate-600 bg-slate-950 text-cyan-500 focus:ring-cyan-500"
+                  />
+                  <span>Ưu tiên phim dài &ge; 30 phút (100% nhúng được)</span>
+                </label>
+
+                <button
+                  type="button"
+                  onClick={handleScanScreenshotSection1}
+                  disabled={section1Scanning || !uploadedImage}
+                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-extrabold text-xs sm:text-sm bg-gradient-to-r from-cyan-500 via-blue-600 to-fuchsia-600 hover:from-cyan-400 hover:to-fuchsia-500 text-white shadow-xl shadow-cyan-950/50 transition disabled:opacity-40 cursor-pointer"
+                >
+                  <Sparkles className="w-4 h-4 shrink-0" />
+                  <span>
+                    {section1Scanning
+                      ? '🤖 Đang đọc ảnh, tìm YouTube & viết bài AdSense...'
+                      : '📸 Quét Ảnh ➔ Tìm Nguồn YouTube + Viết Bài AdSense'}
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          {section1Status && (
+            <div className="p-3.5 rounded-xl bg-cyan-950/50 border border-cyan-500/40 text-xs text-cyan-200 font-semibold flex items-start gap-2">
+              <Sparkles className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+              <span>{section1Status}</span>
+            </div>
+          )}
+
+          {/* HIỂN THỊ KẾT QUẢ ĐỌC ẢNH VISION AI & DANH SÁCH NGUỒN YOUTUBE NGAY TRONG PHẦN 1 (KHI QUÉT ẢNH ĐỘC LẬP) */}
+          {blockedItems.length === 0 && (aiMovieAnalysis?.movieTitle || ytCandidates.length > 0) && (
+            <div className="bg-slate-900/85 border border-cyan-500/40 rounded-2xl p-4 space-y-4">
+              {aiMovieAnalysis?.movieTitle && (
+                <div className="bg-slate-950/90 border border-emerald-500/40 rounded-xl p-3.5 space-y-2">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="px-2 py-0.5 rounded bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-[10px] font-extrabold">
+                      ✅ Vision AI Đọc Từ Ảnh Chụp
+                    </span>
+                    <strong className="text-sm text-white">{aiMovieAnalysis.movieTitle}</strong>
+                    {aiMovieAnalysis.episodeOrSeasonBadge && (
+                      <span className="px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 text-[10px] font-bold">
+                        {aiMovieAnalysis.episodeOrSeasonBadge}
+                      </span>
+                    )}
+                    <span className="px-2 py-0.5 rounded bg-purple-500/20 text-fuchsia-300 text-[10px] font-bold">
+                      {aiMovieAnalysis.category}
+                    </span>
+                    {aiMovieAnalysis.detectedChannel && (
+                      <span className="text-[11px] text-slate-400">
+                        • Kênh gốc trong ảnh: <strong className="text-slate-200">{aiMovieAnalysis.detectedChannel}</strong>
+                      </span>
+                    )}
+                  </div>
+                  {aiMovieAnalysis.plotSummary && (
+                    <p className="text-xs text-slate-200 leading-relaxed">
+                      <strong className="text-cyan-300">Phân tích cốt truyện: </strong>
+                      {aiMovieAnalysis.plotSummary}
+                    </p>
+                  )}
+                </div>
+              )}
+
+              {/* Ô tinh chỉnh tên phim tìm kiếm YouTube nếu muốn tìm thêm phần khác */}
+              <div className="flex flex-col sm:flex-row gap-2">
+                <input
+                  type="text"
+                  value={ytSearchQuery}
+                  onChange={(e) => setYtSearchQuery(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') {
+                      e.preventDefault();
+                      void handleSearchYoutubeReplacement();
+                    }
+                  }}
+                  placeholder="Tinh chỉnh tên phim để tìm thêm tập/phần khác trên YouTube..."
+                  className="flex-1 bg-slate-950 border border-cyan-500/40 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400"
+                />
+                <button
+                  type="button"
+                  onClick={() => handleSearchYoutubeReplacement()}
+                  disabled={ytSearchLoading}
+                  className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-extrabold transition disabled:opacity-50 whitespace-nowrap cursor-pointer"
+                >
+                  <Search className="w-3.5 h-3.5" />
+                  <span>{ytSearchLoading ? 'Đang tìm...' : '🔍 Tìm Thêm Tập Khác'}</span>
+                </button>
+              </div>
+
+              {ytCandidates.length > 0 && (
+                <div className="space-y-2">
+                  <div className="text-xs font-bold text-cyan-300">
+                    🎬 Các nguồn YouTube tiếng Việt sạch tìm thấy từ ảnh ({ytCandidates.length} video — Nguồn #1 đã được viết sẵn bài AdSense đưa xuống bảng Chờ Duyệt bên dưới):
+                  </div>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    {ytCandidates.map((cand, cIdx) => {
+                      const isPreviewOpen = previewEmbedId === cand.videoId;
+                      return (
+                        <div
+                          key={cand.videoId}
+                          className="bg-slate-950 border border-cyan-500/30 hover:border-cyan-400/70 rounded-2xl p-3 space-y-2.5 transition"
+                        >
+                          <div className="flex gap-3 items-start">
+                            <div className="w-28 aspect-video rounded-xl overflow-hidden bg-slate-900 border border-slate-800 shrink-0 relative">
+                              <img
+                                src={`https://i.ytimg.com/vi/${cand.videoId}/hqdefault.jpg`}
+                                alt={cand.title}
+                                className="w-full h-full object-cover"
+                              />
+                              <span className="absolute bottom-1 right-1 bg-black/85 px-1.5 py-0.5 rounded text-[10px] font-extrabold text-emerald-300">
+                                {cand.duration}
+                              </span>
+                            </div>
+                            <div className="flex-1 min-w-0 space-y-1">
+                              <span className="inline-block px-2 py-0.5 rounded bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-[10px] font-bold">
+                                #{cIdx + 1} • YouTube Việt • 100% Nhúng được
+                              </span>
+                              <h4 className="text-xs font-bold text-white line-clamp-2 leading-snug">
+                                {cand.title}
+                              </h4>
+                              <p className="text-[11px] text-slate-400 truncate">
+                                Kênh: <strong className="text-slate-200">{cand.channelName}</strong>
+                              </p>
+                            </div>
+                          </div>
+
+                          {isPreviewOpen && (
+                            <div className="aspect-video w-full rounded-xl overflow-hidden border border-cyan-500/40 bg-black">
+                              <iframe
+                                src={cand.embedUrl}
+                                title={cand.title}
+                                className="w-full h-full"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                                allowFullScreen
+                              />
+                            </div>
+                          )}
+
+                          <div className="flex items-center justify-between gap-2 pt-1 border-t border-slate-800/80">
+                            <button
+                              type="button"
+                              onClick={() => setPreviewEmbedId(isPreviewOpen ? null : cand.videoId)}
+                              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-cyan-300 text-xs font-bold cursor-pointer"
+                            >
+                              <Eye className="w-3.5 h-3.5" />
+                              <span>{isPreviewOpen ? 'Ẩn khung phát' : '▶ Xem thử'}</span>
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => handleStageYoutubeCandidate(cand)}
+                              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white text-xs font-extrabold cursor-pointer"
+                            >
+                              <CheckCircle2 className="w-3.5 h-3.5" />
+                              <span>Đưa Xuống Chờ Duyệt + Viết Bài AdSense</span>
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
               )}
             </div>
-          </div>
+          )}
         </div>
 
         {/* THÔNG TIN LINK FANPAGE & TÊN KÊNH TƯƠNG ỨNG */}
