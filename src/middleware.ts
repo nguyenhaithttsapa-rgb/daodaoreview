@@ -17,12 +17,9 @@ const PROTECTED_API_PREFIXES = [
 const VERIFIED_GOOD_BOT_RE =
   /Googlebot|Mediapartners-Google|AdsBot-Google|Google-Display-Ads-Bot|Google-InspectionTool|GoogleOther|Google-Extended|Google-Read-Aloud|Storebot-Google|Google-Safety|bingbot|msnbot|MicrosoftPreview|adidxbot|OAI-SearchBot|ChatGPT-User|GPTBot|PerplexityBot|Perplexity-User|ClaudeBot|Claude-Web|anthropic-ai|Applebot|facebookexternalhit|Facebot|meta-externalagent|Twitterbot|TelegramBot|Slackbot|Discordbot|WhatsApp|coccocbot|DuckDuckBot|YandexBot|Linespider|Zalo/i;
 
-// ASN chính chủ của Google, Microsoft/Bing, Apple, Meta, OpenAI (luôn cho phép 100%)
-const TRUSTED_CRAWLER_ASNS = new Set([15169, 396982, 16550, 36040, 36384, 36385, 8075, 8068, 714, 32934]);
-
-// ASN máy chủ VPS thuần túy hay bị thuê chạy botnet giả lập Mobile (đã loại trừ hoàn toàn Akamai/iCloud Private Relay & VPN cá nhân M247/Datacamp để không chặn nhầm Việt kiều)
+// ASN máy chủ VPS / Cloud Datacenter thuần túy hay bị thuê chạy botnet giả lập trình duyệt (đã loại trừ hoàn toàn iCloud Private Relay & ISP dân cư để không bao giờ chặn nhầm Việt kiều)
 const BARE_METAL_VPS_BOT_ASNS = new Set([
-  24940, // Hetzner Online GmbH (Frankfurt / Falkenstein)
+  24940, // Hetzner Online GmbH (Frankfurt / Falkenstein / Nuremberg)
   51167, // Contabo GmbH (Frankfurt / Nuremberg)
   14061, // DigitalOcean, LLC (FRA1 / NYC / AMS / LON)
   16276, // OVH SAS
@@ -30,6 +27,14 @@ const BARE_METAL_VPS_BOT_ASNS = new Set([
   12876, // Scaleway S.A.S.
   16509, // Amazon.com, Inc. (AWS eu-central-1 Frankfurt / us-east-1)
   14618, // Amazon.com, Inc.
+  396982, // Google Cloud Platform (GCP customer VMs - Googlebot thật dùng ASN 15169 + UA Googlebot)
+  8075, // Microsoft Azure customer VMs (Bingbot thật luôn có cf.client.bot / UA bingbot)
+  31898, // Oracle Cloud Infrastructure
+  45102, // Alibaba Cloud
+  132203, // Tencent Cloud
+  197540, // netcup GmbH (Germany VPS)
+  8560, // IONOS SE (Germany VPS)
+  63949, // Akamai Connected Cloud / Linode VPS
   202425, // IP Volume
   49505, // Selectel
   53667, // FranTech / BuyVM
@@ -75,11 +80,11 @@ export function middleware(req: NextRequest) {
   const cf = ((req as unknown as { cf?: CfRequestProps }).cf) || {};
   const asn = Number(cf.asn || 0);
   const asOrg = String(cf.asOrganization || '');
+  // Chỉ xác thực Good Bot khi Cloudflare xác nhận chữ ký bot thật (verifiedBot) hoặc User-Agent khai báo đúng chuẩn bot chính thống (Googlebot, AdsBot-Google, Mediapartners-Google, Bingbot, Facebook...).
+  // Tuyệt đối KHÔNG miễn trừ theo tên tập đoàn Cloud (Google Cloud / Microsoft Azure) khi mang User-Agent Chrome người thường để chặn triệt để bot thuê VPS GCP/Azure Frankfurt!
   const isVerifiedGoodBot =
     Boolean(cf.botManagement?.verifiedBot) ||
-    VERIFIED_GOOD_BOT_RE.test(ua) ||
-    TRUSTED_CRAWLER_ASNS.has(asn) ||
-    /\b(?:Google|Microsoft|OpenAI|Anthropic|Apple|Facebook|Meta)\b/i.test(asOrg);
+    VERIFIED_GOOD_BOT_RE.test(ua);
 
   // 1. Chặn ngay các scraper/headless bot rõ danh tính
   if (ua && !isVerifiedGoodBot && BLOCKED_SCRAPER_BOT_RE.test(ua)) {
@@ -93,7 +98,7 @@ export function middleware(req: NextRequest) {
     });
   }
 
-  // 2. Chặn dàn bot giả lập Mobile (ChromeMobile 147-155 / iOS & Android) bắn thẳng (Direct, không Referer, không ngôn ngữ tiếng Việt) từ nước ngoài (Frankfurt, US, EU, JP, IN...)
+  // 2. Chặn dàn bot thuê VPS / Cloud Datacenter nước ngoài (Frankfurt DE, Ashburn US, SG...) giả lập trình duyệt (cả Desktop lẫn Mobile) bắn thẳng không Referer, không tiếng Việt
   if (!isVerifiedGoodBot && req.method === 'GET' && !url.pathname.startsWith('/api/')) {
     const country = (req.headers.get('cf-ipcountry') || cf.country || '').toUpperCase();
     const referer = req.headers.get('referer') || '';
@@ -102,21 +107,22 @@ export function middleware(req: NextRequest) {
     const isMobileUa = /Mobile|Android|iPhone|iPad|CriOS/i.test(ua);
     const hasVietnameseLang = /\bvi\b/i.test(acceptLang);
 
-    const isForeignDirectNonViMobile =
+    const isForeignDirectNonVi =
       Boolean(country) &&
       country !== 'VN' &&
       country !== 'XX' &&
       country !== 'T1' &&
       !referer &&
       !hasVietnameseLang &&
-      isMobileUa &&
       !hasHumanCookie;
 
-    if (isForeignDirectNonViMobile) {
-      // Nếu IP xuất phát từ trạm máy chủ VPS thuần túy (Hetzner/Contabo/AWS Frankfurt, DigitalOcean, OVH...) mà giả danh điện thoại di động -> Chặn 403 ngay!
+    if (isForeignDirectNonVi) {
+      // Cả Desktop lẫn Mobile: nếu xuất phát từ trạm máy chủ VPS/Cloud thuần túy (Hetzner, Contabo, AWS, GCP, Azure, Netcup, IONOS, DigitalOcean, OVH...) -> Chặn 403 ngay!
       const isBareMetalVpsOrg =
         BARE_METAL_VPS_BOT_ASNS.has(asn) ||
-        /\b(?:Hetzner|Contabo|DigitalOcean|OVH|Vultr|Choopa|Scaleway|Amazon|Leaseweb|Clouvider|HostRoyale)\b/i.test(asOrg);
+        /\b(?:Hetzner|Contabo|DigitalOcean|OVH|Vultr|Choopa|Scaleway|Amazon|Google\s*Cloud|Microsoft\s*Corporation|Azure|Oracle|Alibaba|Tencent|netcup|IONOS|Linode|Leaseweb|Clouvider|HostRoyale|Datacamp|M247)\b/i.test(
+          asOrg
+        );
 
       if (isBareMetalVpsOrg) {
         return new NextResponse('Forbidden', {
@@ -129,8 +135,8 @@ export function middleware(req: NextRequest) {
         });
       }
 
-      // Việt kiều dùng mạng di động / Wi-Fi gia đình / iCloud Private Relay / VPN cá nhân tại 26 quốc gia hải ngoại -> Cho vào xem thẳng 100% không qua nút bấm phụ (đã có khóa e.isTrusted bảo vệ GA4)
-      if (!VIET_DIASPORA_COUNTRIES.has(country) && url.pathname.startsWith('/watch/')) {
+      // Việt kiều dùng mạng di động / Wi-Fi gia đình thật (Deutsche Telekom, Vodafone, Comcast, AT&T, SoftBank, KT...) tại 26 quốc gia hải ngoại -> Cho vào xem thẳng 100%!
+      if (isMobileUa && !VIET_DIASPORA_COUNTRIES.has(country) && url.pathname.startsWith('/watch/')) {
         return new NextResponse(buildHumanTapGateHtml(), {
           status: 200,
           headers: {
