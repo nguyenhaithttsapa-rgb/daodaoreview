@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11413812_82223642",
+    "slug": "arencia-sua-rua-mat-mochi-gao-xanh-tuoi-120g-lam-sach-cap-am-loai-bo-m-3642",
+    "title": "[Arencia] Sữa rửa mặt Mochi gạo xanh tươi 120g | Làm sạch, Cấp ẩm, loại bỏ mụn đầu đen Mùa 2: Xuyên Về Thời (Full Trọn Bộ 4:45:22)",
+    "description": "Trong \"Mùa 2: Xuyên Về Thời\", chúng ta được đưa đến một thế giới nơi thời gian không còn là một khái niệm cố định. Bối cảnh phim được đặt tại một ngôi làng nhỏ, nơi mà người phụ nữ tên là Kế đã quyết định trở về quê hương sau một thời gian dài ở thành phố. Cô đã gặp gỡ một người đàn ông trẻ tuổi và bắt đầu một cuộc sống mới tại đây. Nhịp độ cao trào của phim được tạo ra bởi sự chuyển động giữa quá khứ và hiện tại. Cảm xúc được mang lại cho người xem là sự bất ngờ và khám phá về cuộc sống của Kế và những người xung quanh. Khi xem bản dài trọn bộ, bạn sẽ được trải nghiệm một câu chuyện đầy thú vị và đầy cảm xúc.",
+    "thumbnail": "/api/thumbnail/1141381282223642",
+    "coverImage": "/api/thumbnail/1141381282223642",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-11413812_82223642",
+        "seriesId": "series-long-11413812_82223642",
+        "partNumber": 1,
+        "title": "[Arencia] Sữa rửa mặt Mochi gạo xanh tươi 120g | Làm sạch, Cấp ẩm, loại bỏ mụn đầu đen Mùa 2: Xuyên Về Thời (Full Trọn Bộ 4:45:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1141381282223642",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1141381282223642&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:45:22",
+        "thumbnail": "/api/thumbnail/1141381282223642",
+        "viewsCount": 47953,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-20701877_47270322",
     "slug": "cuoi-cung-cung-tu-tu-tien-tro-ve-do-thi-tin-xau-la-tu-vi-da-mat-sach-f-0322",
     "title": "CUỐI CÙNG CŨNG TỪ TU TIÊN TRỞ VỀ ĐÔ THỊ, TIN XẤU LÀ TU VI ĐÃ MẤT SẠCH! (Full Trọn Bộ 10:53:50)",
