@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24010663_60718522",
+    "slug": "2h13-tron-bo-phan-4-huyen-huyen-su-ton-cua-ta-la-de-nhat-nu-ma-dau-don-8522",
+    "title": "[2H13 • TRỌN BỘ PHẦN 4] Huyền Huyễn: Sư Tôn Của Ta Là Đệ Nhất Nữ Ma Đầu Đông Châu Bản Thuyết Minh Tiếng Việt (Full Trọn Bộ 2:13:11)",
+    "description": "\"[2H13 • TRỌN BỘ PHẦN 4] Huyền Huyễn: Sư Tôn Của Ta Là Đệ Nhất Nữ Ma Đầu Đông Châu Bản Thuyết Minh Tiếng Việt\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 13 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mỹ Nữ Trừng Trị Mãn Nhãn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2401066360718522",
+    "coverImage": "/api/thumbnail/2401066360718522",
+    "channelName": "Mỹ Nữ Trừng Trị Mãn Nhãn #281.2",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-24010663_60718522",
+        "seriesId": "series-long-24010663_60718522",
+        "partNumber": 1,
+        "title": "[2H13 • TRỌN BỘ PHẦN 4] Huyền Huyễn: Sư Tôn Của Ta Là Đệ Nhất Nữ Ma Đầu Đông Châu Bản Thuyết Minh Tiếng Việt (Full Trọn Bộ 2:13:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2401066360718522",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2401066360718522&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:13:11",
+        "thumbnail": "/api/thumbnail/2401066360718522",
+        "viewsCount": 25763,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-11997765_52706384",
     "slug": "vo-co-suc-manh-hon-nguoi-chong-lai-cung-chieu-het-nac-ca-dop-phim-full-6384",
     "title": "Vợ Có Sức Mạnh Hơn Người, Chồng Lại Cưng Chiều Hết Nấc! | Cá đớp phim (Full Trọn Bộ 40:52)",
