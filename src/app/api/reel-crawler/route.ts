@@ -46,6 +46,7 @@ interface CrawledVideo {
     resStatus?: number;
     finalUrl?: string;
     htmlLen?: number;
+    isLoginLockedNullVideo?: boolean;
   };
 }
 
@@ -366,6 +367,7 @@ async function crawlFacebookWithFetch(
             resStatus: meta.resStatus,
             finalUrl: meta.finalUrl,
             htmlLen: meta.html.length,
+            isLoginLockedNullVideo: meta.isLoginLockedNullVideo,
           },
         },
       ],
@@ -789,14 +791,24 @@ export async function POST(req: Request) {
     const firstBlockedRawText = blockedItems
       .map((b) => [b.rawCaption, b.detectedQuery].filter(Boolean).join('\n'))
       .find((t) => t && t.trim().length >= 3) || '';
+    const firstBlockedRemoteOgImage =
+      reels.find((rv) => rv?.ogMeta?.ogImage)?.ogMeta?.ogImage || undefined;
+    const isMetaNullPrivateVideo = Boolean(
+      reels.length === 1 &&
+        reels[0]?.ogMeta?.isLoginLockedNullVideo &&
+        !firstBlockedRawText &&
+        !firstBlockedRemoteOgImage
+    );
 
     const aiMovieAnalysis =
-      blockedItems.length > 0 && (firstBlockedRawText || filmName?.trim() || uploadedImage)
+      blockedItems.length > 0 &&
+      (firstBlockedRawText || filmName?.trim() || uploadedImage || firstBlockedRemoteOgImage)
         ? await analyzeMovieAndFindYoutubeAsync({
             rawText: firstBlockedRawText,
             filmNameHint: filmName?.trim() || '',
             channelHint: resolvedChannelName,
             imageDataUrl: uploadedImage || undefined,
+            remoteImageUrl: firstBlockedRemoteOgImage,
             minDurationSec: 1800,
           })
         : null;
@@ -817,6 +829,57 @@ export async function POST(req: Request) {
       }
     }
 
+    // Nếu từ link Reels bị chặn nhúng mà AI đã tự đọc được tên phim và tìm thấy bản YouTube tiếng Việt sạch:
+    // Tự động đưa ứng viên #1 kèm bài viết chuẩn AdSense xuống sẵn Danh Sách Chờ Duyệt để bạn xem xét & ấn Duyệt ngay!
+    if (addedItems.length === 0 && blockedItems.length > 0 && suggestedYoutubeCandidates.length > 0) {
+      const topYt = suggestedYoutubeCandidates[0];
+      const refBlocked = blockedItems[0];
+      const autoCat = aiMovieAnalysis?.category || refBlocked.category || 'Tu Tiên';
+      const autoTitle = `${aiMovieAnalysis?.movieTitle || topYt.title} (Full Trọn Bộ ${topYt.duration})`;
+      const autoChannel = channelName?.trim() || topYt.channelName || refBlocked.channelName || 'YouTube Phim Việt';
+      const autoDesc = aiMovieAnalysis?.plotSummary || refBlocked.description || '';
+      const autoAdSense = await generateAdSenseEditorialArticleAsync(getCloudflareEnv().AI, {
+        slug: `yt_${topYt.videoId}`,
+        title: autoTitle,
+        rawDescription: autoDesc,
+        channelName: autoChannel,
+        categories: [autoCat, 'Hoạt Hình 3D'],
+        duration: topYt.duration,
+        totalEpisodes: 1,
+      });
+
+      addedItems.push({
+        id: `yt_${topYt.videoId}`,
+        url: topYt.originalUrl,
+        title: autoTitle,
+        description: autoDesc,
+        seoArticle: autoAdSense.article,
+        articleWordCount: autoAdSense.wordCount,
+        category: autoCat,
+        poster: uploadedImage || topYt.thumbnail,
+        duration: topYt.duration,
+        channelName: autoChannel,
+        channelUrl: refBlocked.channelUrl || '',
+        platform: 'youtube',
+        aspectRatio: '16:9',
+        embedUrl: topYt.embedUrl,
+        replacedFromBlocked: true,
+      });
+
+      return NextResponse.json({
+        success: true,
+        foundCount: reels.length,
+        blockedCount,
+        blockedItems,
+        aiMovieAnalysis,
+        initialYoutubeQuery: firstQueryHint,
+        suggestedYoutubeCandidates,
+        channelName: autoChannel,
+        message: `🤖 Từ link Reels bị chặn nhúng, AI đã tự đọc tên phim "${aiMovieAnalysis?.movieTitle || topYt.title}", tự tìm nguồn YouTube tiếng Việt sạch (${topYt.duration}) và viết sẵn bài AdSense (${autoAdSense.wordCount} từ) bên dưới để bạn xem xét & ấn Duyệt!`,
+        stagedItems: addedItems,
+      });
+    }
+
     if (addedItems.length === 0) {
       if (blockedCount > 0 && duplicateCount === 0) {
         return NextResponse.json({
@@ -825,12 +888,15 @@ export async function POST(req: Request) {
           blockedCount,
           blockedItems,
           aiMovieAnalysis,
+          isMetaNullPrivateVideo,
           initialYoutubeQuery: firstQueryHint,
           suggestedYoutubeCandidates,
           ...(debug ? { debugMeta: reels[0]?.ogMeta, debugUrl: reels[0]?.url, isCloudflareRuntime } : {}),
-          message: aiMovieAnalysis?.movieTitle
-            ? `⚠️ Facebook chặn nhúng video này — 🤖 AI đã tự động phân tích tên phim "${aiMovieAnalysis.movieTitle}", tóm tắt cốt truyện và tìm được ${suggestedYoutubeCandidates.length} nguồn YouTube tiếng Việt sạch bên dưới!`
-            : `⚠️ Video Facebook này đang để chế độ Riêng tư / Nhóm kín (Facebook ẩn 100% tiêu đề & nội dung với máy chủ ngoài)! Bạn chỉ cần dán (Ctrl+V) ảnh chụp màn hình hoặc copy dòng caption từ tab Facebook vào khung AI bên dưới để AI tự phân tích tên phim & tìm nguồn YouTube.`,
+          message: isMetaNullPrivateVideo
+            ? `🔒 Riêng link "${targetUrl}" trả về "video: null" từ cơ sở dữ liệu Meta khi không đăng nhập (video thuộc Nhóm kín / Riêng tư / Đã gỡ nên máy chủ ngoài nhận 0 byte chữ & 0 byte ảnh). Với mọi link Reels công khai khác, Bot sẽ tự đọc tên phim từ link & ảnh bìa tự động 100%! Với riêng link nhóm kín này, bạn chỉ cần gõ tên phim hoặc bấm Ctrl+V dán ảnh chụp vào ô bên dưới.`
+            : aiMovieAnalysis?.movieTitle
+              ? `⚠️ Facebook chặn nhúng video này — 🤖 AI đã tự đọc tên phim "${aiMovieAnalysis.movieTitle}" từ link Reels nhưng trên YouTube hiện chưa có bản dài >= 30 phút khớp tên này. Bạn có thể bỏ tích ">= 30 phút" để tìm bản ngắn hơn hoặc bấm Cho phép nhúng thủ công.`
+              : `⚠️ Facebook khóa kín dữ liệu công khai của link này. Bạn hãy nhập tên phim hoặc dán (Ctrl+V) ảnh chụp màn hình vào ô bên dưới để tìm YouTube.`,
         });
       }
       if (duplicateCount > 0) {

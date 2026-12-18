@@ -3,6 +3,8 @@ import { getCloudflareEnv } from '@/lib/cfEnv';
 export const FB_BOT_UA = 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)';
 export const DISCORD_BOT_UA = 'Mozilla/5.0 (compatible; Discordbot/2.0; +https://discordapp.com)';
 export const TELEGRAM_BOT_UA = 'TelegramBot (like TwitterBot)';
+export const CHROME_DOC_UA =
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 export const CURL_UA = 'curl/8.4.0';
 
 export function decodeHtmlEntities(input: string): string {
@@ -139,13 +141,76 @@ export function isFacebookGenericBoilerplate(text?: string | null): boolean {
   return FB_GENERIC_BOILERPLATE_RE.test(trimmed) || FB_GENERIC_DESC_RE.test(trimmed);
 }
 
-async function fetchHtmlWithUa(targetUrl: string, ua: string, timeoutMs: number = 8000) {
+function extractRelayJsonMetadata(html: string): {
+  relayCaption: string;
+  relayOwnerName: string;
+  relayThumb: string;
+  isLoginLockedNullVideo: boolean;
+} {
+  if (!html || html.length < 5000) {
+    return { relayCaption: '', relayOwnerName: '', relayThumb: '', isLoginLockedNullVideo: false };
+  }
+
+  const isLoginLockedNullVideo =
+    /"result"\s*:\s*\{\s*"data"\s*:\s*\{\s*"video"\s*:\s*null\b/.test(html) &&
+    /"__typename"\s*:\s*"LoggedOutUser"/.test(html);
+
+  const decoded = html.replace(/\\u([0-9a-fA-F]{4})/g, (_, h) =>
+    String.fromCharCode(parseInt(h, 16))
+  );
+
+  let relayCaption = '';
+  const msgMatches = [
+    ...decoded.matchAll(/"message"\s*:\s*\{\s*"text"\s*:\s*"((?:[^"\\]|\\.)*)"/g),
+    ...decoded.matchAll(/"seo_title"\s*:\s*"((?:[^"\\]|\\.)*)"/g),
+    ...decoded.matchAll(/"creation_story"[\s\S]{0,1200}?"text"\s*:\s*"((?:[^"\\]|\\.)*)"/g),
+  ];
+  for (const m of msgMatches) {
+    const candidate = (m[1] || '')
+      .replace(/\\n/g, ' ')
+      .replace(/\\"/g, '"')
+      .replace(/\\\//g, '/')
+      .trim();
+    if (candidate.length >= 4 && !isFacebookGenericBoilerplate(candidate)) {
+      relayCaption = candidate;
+      break;
+    }
+  }
+
+  let relayOwnerName = '';
+  const ownerMatch =
+    decoded.match(/"video_owner"\s*:\s*\{[^{}]*"name"\s*:\s*"((?:[^"\\]|\\.)*)"/) ||
+    decoded.match(/"actors"\s*:\s*\[\s*\{[^{}]*"name"\s*:\s*"((?:[^"\\]|\\.)*)"/);
+  if (ownerMatch?.[1]) {
+    relayOwnerName = ownerMatch[1].replace(/\\"/g, '"').trim();
+  }
+
+  let relayThumb = '';
+  const thumbMatch = decoded.match(/"preferred_thumbnail"\s*:\s*\{\s*"image"\s*:\s*\{\s*"uri"\s*:\s*"([^"]+)"/);
+  if (thumbMatch?.[1]) {
+    relayThumb = thumbMatch[1].replace(/\\\//g, '/').replace(/&amp;/g, '&');
+  }
+
+  return { relayCaption, relayOwnerName, relayThumb, isLoginLockedNullVideo };
+}
+
+async function fetchHtmlWithUa(targetUrl: string, ua: string, timeoutMs: number = 8000, useSecFetchDoc = false) {
   let finalUrl = targetUrl;
   let html = '';
   let status = 0;
   try {
+    const headers: Record<string, string> = {
+      'User-Agent': ua,
+      'Accept-Language': 'vi-VN,vi;q=0.9,en-US;q=0.8',
+    };
+    if (useSecFetchDoc) {
+      headers['Accept'] = 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8';
+      headers['Sec-Fetch-Dest'] = 'document';
+      headers['Sec-Fetch-Mode'] = 'navigate';
+      headers['Sec-Fetch-Site'] = 'none';
+    }
     const res = await fetch(targetUrl, {
-      headers: { 'User-Agent': ua },
+      headers,
       redirect: 'follow',
       signal: AbortSignal.timeout(timeoutMs),
     });
@@ -158,6 +223,10 @@ async function fetchHtmlWithUa(targetUrl: string, ua: string, timeoutMs: number 
 
   const rawOgTitle = extractMetaContent(html, 'og:title');
   const rawOgDesc = extractMetaContent(html, 'og:description') || extractMetaContent(html, 'description');
+  const relay = extractRelayJsonMetadata(html);
+
+  const cleanTitle = isFacebookGenericBoilerplate(rawOgTitle) ? '' : rawOgTitle;
+  const cleanDesc = isFacebookGenericBoilerplate(rawOgDesc) ? '' : rawOgDesc;
 
   return {
     status,
@@ -165,10 +234,11 @@ async function fetchHtmlWithUa(targetUrl: string, ua: string, timeoutMs: number 
     html,
     ogUrl: extractMetaContent(html, 'og:url'),
     canonicalLink: extractCanonicalLink(html),
-    ogTitle: isFacebookGenericBoilerplate(rawOgTitle) ? '' : rawOgTitle,
-    ogDesc: isFacebookGenericBoilerplate(rawOgDesc) ? '' : rawOgDesc,
-    ogImage: extractMetaContent(html, 'og:image') || extractMetaContent(html, 'twitter:image'),
+    ogTitle: cleanTitle || (relay.relayCaption ? `${relay.relayCaption}${relay.relayOwnerName ? ` | ${relay.relayOwnerName}` : ''}` : ''),
+    ogDesc: cleanDesc || relay.relayCaption,
+    ogImage: extractMetaContent(html, 'og:image') || extractMetaContent(html, 'twitter:image') || relay.relayThumb,
     ogType: extractMetaContent(html, 'og:type'),
+    isLoginLockedNullVideo: relay.isLoginLockedNullVideo,
   };
 }
 
@@ -237,6 +307,7 @@ export async function resolveFacebookVideoUrlAsync(inputUrl: string): Promise<{
   html: string;
   channelDirectUrl: string;
   detectedChannelName: string;
+  isLoginLockedNullVideo?: boolean;
 }> {
   const trimmed = inputUrl.trim();
   if (!trimmed.includes('facebook.com') && !trimmed.includes('fb.watch')) {
@@ -296,33 +367,33 @@ export async function resolveFacebookVideoUrlAsync(inputUrl: string): Promise<{
     }
   }
 
-  // Tầng 3: Khi đã bóc được videoId nhưng trang gốc (/Page/videos/ID hoặc /share/) chưa nhả og:image / og:title trên Cloudflare IP,
-  // truy vấn thẳng endpoint chuẩn /watch/?v={videoId} (đã xác minh hoạt động 100% trên Cloudflare Workers!)
+  // Tầng 3: Khi đã bóc được videoId nhưng trang gốc (/Page/videos/ID, /reel/ID hoặc /share/) chưa nhả og:image / og:title trên Cloudflare IP:
+  // Thử lần lượt /watch/?v={id} (FB_BOT + DISCORD) VÀ /reel/{id}/ (DISCORD + CHROME_DOC Relay JSON) để bóc sạch mọi caption công khai!
   if (videoId && (!attempt.ogImage || !attempt.ogTitle)) {
-    const watchHydrate = await fetchHtmlWithUa(`https://www.facebook.com/watch/?v=${videoId}`, FB_BOT_UA, 8000);
-    if (watchHydrate.ogImage || watchHydrate.ogTitle) {
-      attempt = {
-        ...attempt,
-        status: watchHydrate.status || attempt.status,
-        ogUrl: watchHydrate.ogUrl || attempt.ogUrl,
-        ogTitle: watchHydrate.ogTitle || attempt.ogTitle,
-        ogDesc: watchHydrate.ogDesc || attempt.ogDesc,
-        ogImage: watchHydrate.ogImage || attempt.ogImage,
-        ogType: watchHydrate.ogType || attempt.ogType,
-        html: watchHydrate.html || attempt.html,
-      };
-    } else {
-      const discordHydrate = await fetchHtmlWithUa(`https://www.facebook.com/watch/?v=${videoId}`, DISCORD_BOT_UA, 8000);
-      if (discordHydrate.ogImage || discordHydrate.ogTitle) {
+    const hydrateTargets: Array<[string, string, boolean]> = [
+      [`https://www.facebook.com/watch/?v=${videoId}`, FB_BOT_UA, false],
+      [`https://www.facebook.com/watch/?v=${videoId}`, DISCORD_BOT_UA, false],
+      [`https://www.facebook.com/reel/${videoId}/`, DISCORD_BOT_UA, false],
+      [`https://www.facebook.com/reel/${videoId}/`, CHROME_DOC_UA, true],
+    ];
+
+    for (const [hUrl, hUa, useSec] of hydrateTargets) {
+      if (attempt.ogTitle && attempt.ogImage) break;
+      const hydrated = await fetchHtmlWithUa(hUrl, hUa, 7500, useSec);
+      if (hydrated.isLoginLockedNullVideo) {
+        attempt.isLoginLockedNullVideo = true;
+      }
+      if (hydrated.ogImage || hydrated.ogTitle || hydrated.ogDesc) {
         attempt = {
           ...attempt,
-          status: discordHydrate.status || attempt.status,
-          ogUrl: discordHydrate.ogUrl || attempt.ogUrl,
-          ogTitle: discordHydrate.ogTitle || attempt.ogTitle,
-          ogDesc: discordHydrate.ogDesc || attempt.ogDesc,
-          ogImage: discordHydrate.ogImage || attempt.ogImage,
-          ogType: discordHydrate.ogType || attempt.ogType,
-          html: discordHydrate.html || attempt.html,
+          status: hydrated.status || attempt.status,
+          ogUrl: hydrated.ogUrl || attempt.ogUrl,
+          ogTitle: attempt.ogTitle || hydrated.ogTitle,
+          ogDesc: attempt.ogDesc || hydrated.ogDesc,
+          ogImage: attempt.ogImage || hydrated.ogImage,
+          ogType: attempt.ogType || hydrated.ogType,
+          html: hydrated.html || attempt.html,
+          isLoginLockedNullVideo: Boolean(attempt.isLoginLockedNullVideo || hydrated.isLoginLockedNullVideo),
         };
       }
     }
@@ -366,5 +437,6 @@ export async function resolveFacebookVideoUrlAsync(inputUrl: string): Promise<{
     html: attempt.html,
     channelDirectUrl,
     detectedChannelName,
+    isLoginLockedNullVideo: Boolean(attempt.isLoginLockedNullVideo),
   };
 }

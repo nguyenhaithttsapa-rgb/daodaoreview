@@ -48,47 +48,93 @@ function decodeDataUrlToBytes(dataUrl: string): number[] | null {
   }
 }
 
+async function fetchRemoteImageAsBytesAndDataUrlAsync(remoteUrl?: string): Promise<{
+  bytes: number[] | null;
+  dataUrl: string | null;
+}> {
+  if (!remoteUrl || !remoteUrl.startsWith('http')) {
+    return { bytes: null, dataUrl: null };
+  }
+  try {
+    const res = await fetch(remoteUrl, {
+      headers: {
+        'User-Agent': 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)',
+      },
+      redirect: 'follow',
+      signal: AbortSignal.timeout(7000),
+    });
+    if (!res.ok) return { bytes: null, dataUrl: null };
+    const ab = await res.arrayBuffer();
+    if (ab.byteLength < 3000 || ab.byteLength > 1_850_000) {
+      return { bytes: null, dataUrl: null };
+    }
+    const u8 = new Uint8Array(ab);
+    const bytes = Array.from(u8);
+    let binary = '';
+    const chunkSize = 8192;
+    for (let i = 0; i < u8.length; i += chunkSize) {
+      binary += String.fromCharCode(...u8.subarray(i, i + chunkSize));
+    }
+    const ct = (res.headers.get('content-type') || 'image/jpeg').split(';')[0].trim();
+    const dataUrl = `data:${ct};base64,${btoa(binary)}`;
+    return { bytes, dataUrl };
+  } catch {
+    return { bytes: null, dataUrl: null };
+  }
+}
+
 async function extractTextFromScreenshotWithVisionAsync(
   ai: WorkersAiBinding,
-  imageDataUrl?: string
+  imageDataUrl?: string,
+  remoteImageUrl?: string
 ): Promise<string> {
-  if (!ai || !imageDataUrl) return '';
+  if (!ai || (!imageDataUrl && !remoteImageUrl)) return '';
+
+  let effectiveDataUrl = imageDataUrl || null;
+  let preloadedBytes: number[] | null = null;
+  if (!effectiveDataUrl && remoteImageUrl) {
+    const fetched = await fetchRemoteImageAsBytesAndDataUrlAsync(remoteImageUrl);
+    effectiveDataUrl = fetched.dataUrl;
+    preloadedBytes = fetched.bytes;
+  }
 
   // Thử Llama-3.2 Vision (hỗ trợ image_url data URI) rồi fallback sang LLaVA 1.5 (mảng byte)
-  try {
-    const visionRes = await ai.run('@cf/meta/llama-3.2-11b-vision-instruct', {
-      messages: [
-        {
-          role: 'user',
-          content: [
-            {
-              type: 'text',
-              text: 'Đọc toàn bộ chữ tiếng Việt xuất hiện trong ảnh chụp màn hình video Facebook/phim này: tên bộ phim, tiêu đề bài đăng, tên kênh, phụ đề trên khung hình và mô tả nội dung. Trả về nguyên văn tiếng Việt rõ ràng.',
-            },
-            {
-              type: 'image_url',
-              image_url: { url: imageDataUrl },
-            },
-          ],
-        },
-      ],
-      max_tokens: 450,
-    });
-    const txt = String(
-      (visionRes as any)?.response ||
-        (visionRes as any)?.choices?.[0]?.message?.content ||
-        ''
-    ).trim();
-    if (txt && txt.length >= 6) return txt;
-  } catch {}
+  if (effectiveDataUrl) {
+    try {
+      const visionRes = await ai.run('@cf/meta/llama-3.2-11b-vision-instruct', {
+        messages: [
+          {
+            role: 'user',
+            content: [
+              {
+                type: 'text',
+                text: 'Đọc toàn bộ chữ tiếng Việt xuất hiện trên ảnh bìa / khung hình video phim này: tên bộ phim, số tập/mùa, tiêu đề in trên poster và phụ đề. Trả về nguyên văn tiếng Việt rõ ràng.',
+              },
+              {
+                type: 'image_url',
+                image_url: { url: effectiveDataUrl },
+              },
+            ],
+          },
+        ],
+        max_tokens: 450,
+      });
+      const txt = String(
+        (visionRes as any)?.response ||
+          (visionRes as any)?.choices?.[0]?.message?.content ||
+          ''
+      ).trim();
+      if (txt && txt.length >= 6) return txt;
+    } catch {}
+  }
 
-  const imgBytes = decodeDataUrlToBytes(imageDataUrl);
+  const imgBytes = preloadedBytes || (effectiveDataUrl ? decodeDataUrlToBytes(effectiveDataUrl) : null);
   if (imgBytes) {
     try {
       const llavaRes = await ai.run('@cf/llava-hf/llava-1.5-7b-hf', {
         image: imgBytes,
         prompt:
-          'Read all visible Vietnamese text, movie title, channel name, caption, and subtitles in this screenshot and describe what movie scene is shown.',
+          'Read all visible Vietnamese text, movie title, episode number, and subtitles printed on this video poster image.',
         max_tokens: 350,
       });
       const txt = String((llavaRes as any)?.description || (llavaRes as any)?.response || '').trim();
@@ -121,6 +167,7 @@ export async function analyzeMovieAndFindYoutubeAsync(params: {
   filmNameHint?: string;
   channelHint?: string;
   imageDataUrl?: string;
+  remoteImageUrl?: string;
   minDurationSec?: number;
 }): Promise<AiMovieAnalysisResult> {
   const { AI } = getCloudflareEnv();
@@ -134,8 +181,17 @@ export async function analyzeMovieAndFindYoutubeAsync(params: {
     : String(params.filmNameHint || '').trim();
 
   let visionExtractedText = '';
-  if (params.imageDataUrl && (!cleanInputText || cleanInputText.length < 15)) {
-    visionExtractedText = await extractTextFromScreenshotWithVisionAsync(AI, params.imageDataUrl);
+  // Tự động dùng Vision AI đọc chữ in trên ảnh bìa og:image của link Reels (khi Reels chỉ gắn hashtag hoặc để trống caption!)
+  if (
+    (params.imageDataUrl || params.remoteImageUrl) &&
+    !cleanFilmHint &&
+    (!cleanInputText || cleanInputText.length < 25)
+  ) {
+    visionExtractedText = await extractTextFromScreenshotWithVisionAsync(
+      AI,
+      params.imageDataUrl,
+      params.remoteImageUrl
+    );
   }
 
   const combinedSource = [cleanFilmHint, cleanInputText, visionExtractedText]
