@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16068749_84382835",
+    "slug": "xem-tiep-tai-p4-tap-1-ma-chu-u-minh-gioi-nho-he-thong-phan-dien-vo-dic-2835",
+    "title": "Xem Tiếp tại P4 - Tập 1 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 1:46:44)",
+    "description": "Bộ phim \"Xem Tiếp tại P4 - Tập 1 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 46 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Lạc Vào Cổ Đại Mang Bếp Về Cổ Đại Review Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1606874984382835",
+    "coverImage": "/api/thumbnail/1606874984382835",
+    "channelName": "Lạc Vào Cổ Đại Mang Bếp Về Cổ Đại Review Phim #138.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-16068749_84382835",
+        "seriesId": "series-long-16068749_84382835",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P4 - Tập 1 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 1:46:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1606874984382835",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1606874984382835&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:46:44",
+        "thumbnail": "/api/thumbnail/1606874984382835",
+        "viewsCount": 1500,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-22935808_58086379",
     "slug": "phan-7-nhat-kiem-tram-thuong-khung-nu-de-may-man-nhat-duoc-ke-mu-cong--6379",
     "title": "Phần 7 | NHẤT KIẾM TRẢM THƯƠNG KHUNG | Nữ Đế May Mắn Nhặt Được Kẻ Mù Cõng Quan Tài, Hắn Có Một Kiếm Trảm Tận Chư Thần. (Full Trọn Bộ 2:51:35)",
@@ -119460,7 +119497,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "episodes": [
       {
         "id": "ep-long-25831872_65481143",
