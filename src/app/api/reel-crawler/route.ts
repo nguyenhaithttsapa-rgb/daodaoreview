@@ -2,11 +2,12 @@ import { NextResponse } from 'next/server';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { getSeriesApiPayloadAsync } from '@/lib/r2Store';
 import { isReelEmbeddable } from '@/lib/videoChecker';
-import { resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
+import { isFacebookGenericBoilerplate, resolveFacebookVideoUrlAsync } from '@/lib/facebookResolver';
 import { cleanCaption } from '@/lib/captionCleaner';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
 import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
+import { analyzeMovieAndFindYoutubeAsync } from '@/lib/aiMovieAnalyzer';
 import { searchCleanVietnameseYoutubeCandidatesAsync } from '@/lib/youtubeFallback';
 
 const FB_BOT_UA = 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)';
@@ -140,7 +141,10 @@ function parseFacebookMetaText(ogTitle: string, ogDesc: string): {
   description: string;
   detectedChannelName: string;
 } {
-  let titleText = ogTitle
+  const safeOgTitle = isFacebookGenericBoilerplate(ogTitle) ? '' : ogTitle;
+  const safeOgDesc = isFacebookGenericBoilerplate(ogDesc) ? '' : ogDesc;
+
+  let titleText = safeOgTitle
     .replace(
       /^\d[\d.,KMBkmb]*\s*(?:lượt xem|views?|likes?|lượt thích|cảm xúc|reactions?|bình luận|comments?)(?:\s*[·•|\-]\s*\d[\d.,KMBkmb]*\s*(?:lượt xem|views?|likes?|lượt thích|cảm xúc|reactions?|bình luận|comments?))*\s*[|·•\-]*\s*/i,
       ''
@@ -154,6 +158,7 @@ function parseFacebookMetaText(ogTitle: string, ogDesc: string): {
     if (
       tail.length >= 2 &&
       tail.length <= 60 &&
+      !isFacebookGenericBoilerplate(tail) &&
       !/^(facebook|facebook watch|reels|video)$/i.test(tail)
     ) {
       detectedChannelName = tail;
@@ -161,12 +166,14 @@ function parseFacebookMetaText(ogTitle: string, ogDesc: string): {
     }
   }
 
-  const descCleaned = ogDesc.trim();
+  if (isFacebookGenericBoilerplate(titleText)) titleText = '';
+
+  const descCleaned = safeOgDesc.trim();
   const baseText = descCleaned.length >= 8 ? descCleaned : titleText;
   const cleanedTitle = cleanCaption(baseText) || cleanCaption(titleText) || titleText;
 
   return {
-    rawCaption: cleanedTitle,
+    rawCaption: isFacebookGenericBoilerplate(cleanedTitle) ? '' : cleanedTitle,
     description: descCleaned || titleText,
     detectedChannelName,
   };
@@ -692,7 +699,7 @@ export async function POST(req: Request) {
         r.rawCaption &&
           r.rawCaption.length >= 4 &&
           !r.rawCaption.startsWith('http') &&
-          !/^(facebook|facebook watch|reels|video)$/i.test(r.rawCaption.trim())
+          !isFacebookGenericBoilerplate(r.rawCaption)
       );
 
       if (!baseFilm) {
@@ -779,16 +786,36 @@ export async function POST(req: Request) {
       addedItems.push(candidateObj);
     }
 
-    const firstQueryHint =
-      (filmName?.trim() || blockedItems.find((b) => b.detectedQuery)?.detectedQuery || '').trim();
-    const suggestedYoutubeCandidates =
-      blockedItems.length > 0 && firstQueryHint.length >= 2
-        ? await searchCleanVietnameseYoutubeCandidatesAsync({
-            query: firstQueryHint,
+    const firstBlockedRawText = blockedItems
+      .map((b) => [b.rawCaption, b.detectedQuery].filter(Boolean).join('\n'))
+      .find((t) => t && t.trim().length >= 3) || '';
+
+    const aiMovieAnalysis =
+      blockedItems.length > 0 && (firstBlockedRawText || filmName?.trim() || uploadedImage)
+        ? await analyzeMovieAndFindYoutubeAsync({
+            rawText: firstBlockedRawText,
+            filmNameHint: filmName?.trim() || '',
+            channelHint: resolvedChannelName,
+            imageDataUrl: uploadedImage || undefined,
             minDurationSec: 1800,
-            maxResults: 6,
           })
-        : [];
+        : null;
+
+    const firstQueryHint =
+      (aiMovieAnalysis?.movieTitle || filmName?.trim() || blockedItems.find((b) => b.detectedQuery)?.detectedQuery || '').trim();
+    const suggestedYoutubeCandidates = aiMovieAnalysis
+      ? aiMovieAnalysis.candidates
+      : [];
+
+    if (aiMovieAnalysis?.movieTitle && blockedItems.length > 0) {
+      blockedItems[0].detectedQuery = aiMovieAnalysis.movieTitle;
+      if (aiMovieAnalysis.plotSummary) {
+        blockedItems[0].description = aiMovieAnalysis.plotSummary;
+      }
+      if (aiMovieAnalysis.category) {
+        blockedItems[0].category = aiMovieAnalysis.category;
+      }
+    }
 
     if (addedItems.length === 0) {
       if (blockedCount > 0 && duplicateCount === 0) {
@@ -797,10 +824,13 @@ export async function POST(req: Request) {
           foundCount: reels.length,
           blockedCount,
           blockedItems,
+          aiMovieAnalysis,
           initialYoutubeQuery: firstQueryHint,
           suggestedYoutubeCandidates,
           ...(debug ? { debugMeta: reels[0]?.ogMeta, debugUrl: reels[0]?.url, isCloudflareRuntime } : {}),
-          message: `⚠️ Phát hiện ${blockedCount} video bị Facebook chặn nhúng ngoại trang hoặc chưa bật chế độ Công khai! Bạn hãy dùng khung bên dưới để tìm nguồn chuẩn tiếng Việt sạch trên YouTube thay thế, hoặc bấm nút "Cho phép nhúng" để đưa xuống xem xét & tự chỉnh sửa tay.`,
+          message: aiMovieAnalysis?.movieTitle
+            ? `⚠️ Facebook chặn nhúng video này — 🤖 AI đã tự động phân tích tên phim "${aiMovieAnalysis.movieTitle}", tóm tắt cốt truyện và tìm được ${suggestedYoutubeCandidates.length} nguồn YouTube tiếng Việt sạch bên dưới!`
+            : `⚠️ Video Facebook này đang để chế độ Riêng tư / Nhóm kín (Facebook ẩn 100% tiêu đề & nội dung với máy chủ ngoài)! Bạn chỉ cần dán (Ctrl+V) ảnh chụp màn hình hoặc copy dòng caption từ tab Facebook vào khung AI bên dưới để AI tự phân tích tên phim & tìm nguồn YouTube.`,
         });
       }
       if (duplicateCount > 0) {
@@ -809,6 +839,7 @@ export async function POST(req: Request) {
           foundCount: reels.length,
           blockedCount,
           blockedItems,
+          aiMovieAnalysis,
           initialYoutubeQuery: firstQueryHint,
           suggestedYoutubeCandidates,
           message: `ℹ️ Đã quét ${reels.length} video: ${duplicateCount} video đã tồn tại trên website từ trước${blockedCount > 0 ? `, ${blockedCount} video bị chặn nhúng` : ''}. Không có video mới cần thêm!`,
@@ -826,6 +857,7 @@ export async function POST(req: Request) {
       foundCount: reels.length,
       blockedCount,
       blockedItems,
+      aiMovieAnalysis,
       initialYoutubeQuery: firstQueryHint,
       suggestedYoutubeCandidates,
       channelName: resolvedChannelName || 'Đại Đạo Review',

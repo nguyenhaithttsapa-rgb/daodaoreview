@@ -53,6 +53,10 @@ export default function AdminPage() {
   // Danh sách video chờ duyệt & chỉnh sửa trước khi đưa vào web
   const [stagedItems, setStagedItems] = useState<any[]>([]);
   const [blockedItems, setBlockedItems] = useState<any[]>([]);
+  const [aiMovieAnalysis, setAiMovieAnalysis] = useState<any | null>(null);
+  const [aiHintText, setAiHintText] = useState('');
+  const [aiPastedImage, setAiPastedImage] = useState<string | null>(null);
+  const [aiAnalyzing, setAiAnalyzing] = useState(false);
   const [ytSearchQuery, setYtSearchQuery] = useState('');
   const [ytMin30Min, setYtMin30Min] = useState(true);
   const [ytSearchLoading, setYtSearchLoading] = useState(false);
@@ -81,6 +85,9 @@ export default function AdminPage() {
     setReelCrawlResult(null);
     setApproveStatus(null);
     setBlockedItems([]);
+    setAiMovieAnalysis(null);
+    setAiHintText('');
+    setAiPastedImage(null);
     setYtCandidates([]);
     setYtSearchStatus(null);
     setPreviewEmbedId(null);
@@ -110,16 +117,90 @@ export default function AdminPage() {
       }
       if (Array.isArray(data.blockedItems) && data.blockedItems.length > 0) {
         setBlockedItems(data.blockedItems);
+        if (data.aiMovieAnalysis) {
+          setAiMovieAnalysis(data.aiMovieAnalysis);
+        }
         setYtSearchQuery(data.initialYoutubeQuery || reelCrawlFilmName.trim() || '');
         if (Array.isArray(data.suggestedYoutubeCandidates) && data.suggestedYoutubeCandidates.length > 0) {
           setYtCandidates(data.suggestedYoutubeCandidates);
-          setYtSearchStatus(`✅ Đã tự động gợi ý ${data.suggestedYoutubeCandidates.length} nguồn YouTube tiếng Việt sạch & cho phép nhúng!`);
+          setYtSearchStatus(`✅ AI đã phân tích & tìm thấy ${data.suggestedYoutubeCandidates.length} nguồn YouTube tiếng Việt sạch cho phép nhúng!`);
         }
       }
     } catch (err: any) {
       setReelCrawlResult({ error: 'Lỗi khi kích hoạt bot: ' + err.message });
     } finally {
       setReelCrawlLoading(false);
+    }
+  }
+
+  function handlePasteScreenshotForAi(e: React.ClipboardEvent<HTMLTextAreaElement | HTMLDivElement>) {
+    const items = e.clipboardData?.items;
+    if (!items) return;
+    for (let i = 0; i < items.length; i++) {
+      const it = items[i];
+      if (it.type.startsWith('image/')) {
+        const file = it.getAsFile();
+        if (!file) continue;
+        e.preventDefault();
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          setAiPastedImage(ev.target?.result as string);
+        };
+        reader.readAsDataURL(file);
+        return;
+      }
+    }
+  }
+
+  async function handleRunAiAnalyzeBlockedVideo() {
+    const imageToUse = aiPastedImage || uploadedImage || undefined;
+    if (!aiHintText.trim() && !ytSearchQuery.trim() && !reelCrawlFilmName.trim() && !imageToUse) {
+      setYtSearchStatus('⚠️ Hãy dán dòng caption / tên phim từ tab Facebook hoặc bấm Ctrl+V dán ảnh chụp màn hình video vào ô bên trên để AI phân tích!');
+      return;
+    }
+    setAiAnalyzing(true);
+    setYtSearchStatus(null);
+    setPreviewEmbedId(null);
+    try {
+      const res = await fetch('/api/analyze-blocked-video', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          rawText: aiHintText.trim() || ytSearchQuery.trim(),
+          filmNameHint: reelCrawlFilmName.trim(),
+          channelHint: reelCrawlChannel.trim(),
+          imageDataUrl: imageToUse,
+          minDurationSec: ytMin30Min ? 1800 : 600,
+        }),
+      });
+      const data = await res.json();
+      if (data.success && data.analysis) {
+        const an = data.analysis;
+        setAiMovieAnalysis(an);
+        if (an.movieTitle) {
+          setYtSearchQuery(an.movieTitle);
+          setBlockedItems((prev) =>
+            prev.map((b, idx) =>
+              idx === 0
+                ? {
+                    ...b,
+                    detectedQuery: an.movieTitle,
+                    description: an.plotSummary || b.description,
+                    category: an.category || b.category,
+                  }
+                : b
+            )
+          );
+        }
+        setYtCandidates(an.candidates || []);
+        setYtSearchStatus(data.message || null);
+      } else {
+        setYtSearchStatus('⚠️ ' + (data.error || 'AI không thể phân tích'));
+      }
+    } catch (err: any) {
+      setYtSearchStatus('⚠️ Lỗi kết nối AI: ' + (err?.message || ''));
+    } finally {
+      setAiAnalyzing(false);
     }
   }
 
@@ -953,6 +1034,87 @@ export default function AdminPage() {
                   </div>
                 </div>
               ))}
+            </div>
+
+            {/* KHUNG AI PHÂN TÍCH TÊN PHIM, NỘI DUNG CỐT TRUYỆN & ĐỌC ẢNH CHỤP KHI FACEBOOK ẨN DỮ LIỆU */}
+            <div
+              onPaste={handlePasteScreenshotForAi}
+              className="bg-gradient-to-br from-purple-950/50 via-slate-900/90 to-cyan-950/40 border border-fuchsia-500/40 rounded-2xl p-4 space-y-3.5"
+            >
+              <div className="flex items-center justify-between flex-wrap gap-2">
+                <div className="flex items-center gap-2 text-sm font-bold text-fuchsia-300">
+                  <Bot className="w-4 h-4 text-fuchsia-400" />
+                  <span>🤖 AI Phân Tích Tên Phim, Nội Dung Cốt Truyện &amp; Tự Động Tìm Trên YouTube</span>
+                </div>
+                <span className="text-[11px] text-slate-400">
+                  Hỗ trợ copy chữ caption hoặc bấm <strong className="text-cyan-300">Ctrl + V</strong> dán ảnh chụp tab Facebook
+                </span>
+              </div>
+
+              {aiMovieAnalysis?.movieTitle && (
+                <div className="bg-slate-950/85 border border-emerald-500/40 rounded-xl p-3.5 space-y-2">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="px-2 py-0.5 rounded bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-[10px] font-extrabold">
+                      ✅ Tên Phim AI Nhận Diện
+                    </span>
+                    <strong className="text-sm text-white">{aiMovieAnalysis.movieTitle}</strong>
+                    {aiMovieAnalysis.episodeOrSeasonBadge && (
+                      <span className="px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 text-[10px] font-bold">
+                        {aiMovieAnalysis.episodeOrSeasonBadge}
+                      </span>
+                    )}
+                    <span className="px-2 py-0.5 rounded bg-purple-500/20 text-fuchsia-300 text-[10px] font-bold">
+                      {aiMovieAnalysis.category}
+                    </span>
+                  </div>
+                  {aiMovieAnalysis.plotSummary && (
+                    <p className="text-xs text-slate-200 leading-relaxed">
+                      <strong className="text-cyan-300">Tóm tắt nội dung: </strong>
+                      {aiMovieAnalysis.plotSummary}
+                    </p>
+                  )}
+                </div>
+              )}
+
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-3 items-start">
+                <div className="md:col-span-8 space-y-2">
+                  <textarea
+                    rows={2}
+                    value={aiHintText}
+                    onChange={(e) => setAiHintText(e.target.value)}
+                    onPaste={handlePasteScreenshotForAi}
+                    placeholder="Nếu link Facebook thuộc nhóm kín / ẩn tiêu đề: hãy copy dòng caption / phụ đề từ tab Facebook dán vào đây, HOẶC bấm Ctrl+V để dán thẳng ảnh chụp màn hình video..."
+                    className="w-full bg-slate-950 border border-fuchsia-500/40 rounded-xl p-2.5 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-fuchsia-400 resize-y"
+                  />
+                  {aiPastedImage && (
+                    <div className="flex items-center gap-3 bg-slate-950/80 border border-fuchsia-500/40 rounded-xl p-2">
+                      <img src={aiPastedImage} alt="Ảnh chụp dán Ctrl+V" className="w-20 h-12 object-cover rounded-lg border border-slate-700" />
+                      <span className="text-[11px] text-emerald-300 font-bold flex-1">
+                        📸 Đã nhận ảnh chụp màn hình (Vision AI sẽ đọc chữ trên ảnh)
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setAiPastedImage(null)}
+                        className="text-[11px] text-rose-400 hover:underline px-2 cursor-pointer"
+                      >
+                        Xóa ảnh
+                      </button>
+                    </div>
+                  )}
+                </div>
+
+                <div className="md:col-span-4">
+                  <button
+                    type="button"
+                    onClick={handleRunAiAnalyzeBlockedVideo}
+                    disabled={aiAnalyzing}
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-gradient-to-r from-fuchsia-600 via-purple-600 to-cyan-600 hover:from-fuchsia-500 hover:to-cyan-500 text-white text-xs font-extrabold shadow-lg shadow-fuchsia-950/50 transition disabled:opacity-50 cursor-pointer"
+                  >
+                    <Sparkles className="w-4 h-4 shrink-0" />
+                    <span>{aiAnalyzing ? '🤖 AI đang đọc & tìm YouTube...' : '🤖 AI Phân Tích & Tự Tìm YouTube'}</span>
+                  </button>
+                </div>
+              </div>
             </div>
 
             {/* Khung Tìm Kiếm Nguồn Chuẩn Tiếng Việt Sạch Trên YouTube Để Thay Thế */}

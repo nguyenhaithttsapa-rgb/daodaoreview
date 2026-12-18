@@ -126,6 +126,19 @@ export function extractVideoIdFromUrlOrHtml(candidates: string[], html: string =
   return '';
 }
 
+const FB_GENERIC_BOILERPLATE_RE =
+  /^(?:facebook|facebook\s*watch|video|reels?|log\s*in(?:\s*or\s*sign\s*up)?(?:\s*to\s*view)?|đăng\s*nhập(?:\s*facebook)?|discover\s*popular\s*videos(?:\s*\|\s*facebook)?|khám\s*phá\s*các\s*video\s*phổ\s*biến(?:\s*\|\s*facebook)?)$/i;
+
+const FB_GENERIC_DESC_RE =
+  /(?:video is the place to enjoy videos and shows together|watch the latest reels,\s*discover original shows|tab video là nơi để cùng thưởng thức các video và chương trình|xem thước phim mới nhất,\s*khám phá các chương trình nguyên tác|log in to facebook to start sharing and connecting|hãy đăng nhập facebook để bắt đầu chia sẻ)/i;
+
+export function isFacebookGenericBoilerplate(text?: string | null): boolean {
+  if (!text) return true;
+  const trimmed = text.trim();
+  if (!trimmed) return true;
+  return FB_GENERIC_BOILERPLATE_RE.test(trimmed) || FB_GENERIC_DESC_RE.test(trimmed);
+}
+
 async function fetchHtmlWithUa(targetUrl: string, ua: string, timeoutMs: number = 8000) {
   let finalUrl = targetUrl;
   let html = '';
@@ -143,14 +156,17 @@ async function fetchHtmlWithUa(targetUrl: string, ua: string, timeoutMs: number 
     }
   } catch {}
 
+  const rawOgTitle = extractMetaContent(html, 'og:title');
+  const rawOgDesc = extractMetaContent(html, 'og:description') || extractMetaContent(html, 'description');
+
   return {
     status,
     finalUrl,
     html,
     ogUrl: extractMetaContent(html, 'og:url'),
     canonicalLink: extractCanonicalLink(html),
-    ogTitle: extractMetaContent(html, 'og:title'),
-    ogDesc: extractMetaContent(html, 'og:description') || extractMetaContent(html, 'description'),
+    ogTitle: isFacebookGenericBoilerplate(rawOgTitle) ? '' : rawOgTitle,
+    ogDesc: isFacebookGenericBoilerplate(rawOgDesc) ? '' : rawOgDesc,
     ogImage: extractMetaContent(html, 'og:image') || extractMetaContent(html, 'twitter:image'),
     ogType: extractMetaContent(html, 'og:type'),
   };
