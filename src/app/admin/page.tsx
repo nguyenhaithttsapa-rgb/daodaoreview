@@ -52,6 +52,14 @@ export default function AdminPage() {
 
   // Danh sách video chờ duyệt & chỉnh sửa trước khi đưa vào web
   const [stagedItems, setStagedItems] = useState<any[]>([]);
+  const [blockedItems, setBlockedItems] = useState<any[]>([]);
+  const [ytSearchQuery, setYtSearchQuery] = useState('');
+  const [ytMin30Min, setYtMin30Min] = useState(true);
+  const [ytSearchLoading, setYtSearchLoading] = useState(false);
+  const [ytCandidates, setYtCandidates] = useState<any[]>([]);
+  const [ytSearchStatus, setYtSearchStatus] = useState<string | null>(null);
+  const [previewEmbedId, setPreviewEmbedId] = useState<string | null>(null);
+  const [stagedPreviewIdx, setStagedPreviewIdx] = useState<number | null>(null);
   const [approving, setApproving] = useState(false);
   const [approveStatus, setApproveStatus] = useState<string | null>(null);
 
@@ -70,6 +78,10 @@ export default function AdminPage() {
     setReelCrawlLoading(true);
     setReelCrawlResult(null);
     setApproveStatus(null);
+    setBlockedItems([]);
+    setYtCandidates([]);
+    setYtSearchStatus(null);
+    setPreviewEmbedId(null);
     try {
       const res = await fetch('/api/reel-crawler', {
         method: 'POST',
@@ -91,13 +103,111 @@ export default function AdminPage() {
         throw new Error(res.status === 504 ? 'Máy chủ phản hồi quá thời gian (504 Gateway Timeout). Bạn hãy thử cào từng link lẻ hoặc giảm tải!' : `Máy chủ trả về lỗi (${res.status}): ${resText.slice(0, 150)}`);
       }
       setReelCrawlResult(data);
-      if (data.success && data.stagedItems) {
+      if (Array.isArray(data.stagedItems) && data.stagedItems.length > 0) {
         setStagedItems(data.stagedItems);
+      }
+      if (Array.isArray(data.blockedItems) && data.blockedItems.length > 0) {
+        setBlockedItems(data.blockedItems);
+        setYtSearchQuery(data.initialYoutubeQuery || reelCrawlFilmName.trim() || '');
+        if (Array.isArray(data.suggestedYoutubeCandidates) && data.suggestedYoutubeCandidates.length > 0) {
+          setYtCandidates(data.suggestedYoutubeCandidates);
+          setYtSearchStatus(`✅ Đã tự động gợi ý ${data.suggestedYoutubeCandidates.length} nguồn YouTube tiếng Việt sạch & cho phép nhúng!`);
+        }
       }
     } catch (err: any) {
       setReelCrawlResult({ error: 'Lỗi khi kích hoạt bot: ' + err.message });
     } finally {
       setReelCrawlLoading(false);
+    }
+  }
+
+  async function handleSearchYoutubeReplacement(customQuery?: string) {
+    const q = (typeof customQuery === 'string' ? customQuery : ytSearchQuery).trim();
+    if (q.length < 2) {
+      setYtSearchStatus('⚠️ Bạn hãy nhập tên bộ phim (ít nhất 2 ký tự) vào ô tìm kiếm bên trên để tìm nguồn YouTube tiếng Việt sạch!');
+      return;
+    }
+    setYtSearchLoading(true);
+    setYtSearchStatus(null);
+    setPreviewEmbedId(null);
+    try {
+      const res = await fetch('/api/youtube-fallback-search', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          query: q,
+          minDurationSec: ytMin30Min ? 1800 : 600,
+        }),
+      });
+      const data = await res.json();
+      if (data.success) {
+        setYtCandidates(data.candidates || []);
+        setYtSearchStatus(data.message || null);
+      } else {
+        setYtSearchStatus('⚠️ ' + (data.error || 'Không thể tìm kiếm YouTube'));
+      }
+    } catch (err: any) {
+      setYtSearchStatus('⚠️ Lỗi kết nối khi tìm YouTube: ' + (err?.message || ''));
+    } finally {
+      setYtSearchLoading(false);
+    }
+  }
+
+  // Nút "Cho phép nhúng thủ công": đưa thẳng video Facebook đang bị cảnh báo xuống Danh Sách Chờ Duyệt để tự xem xét, sửa tên/link và tự ấn Duyệt
+  function handleForceAllowBlockedItem(blockedIdx: number) {
+    const target = blockedItems[blockedIdx];
+    if (!target) return;
+    const cat = reelCrawlCategory.trim() || target.category || 'Tu Tiên';
+    const manualFilmName = reelCrawlFilmName.trim() || ytSearchQuery.trim();
+    const resolvedTitle = manualFilmName
+      ? `${manualFilmName} - Review Tóm Tắt - ${cat} - Full Thuyết Minh`
+      : target.title;
+
+    setStagedItems((prev) => [
+      {
+        ...target,
+        title: resolvedTitle,
+        category: cat,
+        channelName: reelCrawlChannel.trim() || target.channelName || 'Đại Đạo Review',
+        poster: uploadedImage || target.poster || '/avatar.jpg',
+        manualOverride: true,
+      },
+      ...prev,
+    ]);
+    setBlockedItems((prev) => prev.filter((_, idx) => idx !== blockedIdx));
+  }
+
+  // Nút "Chọn nguồn YouTube tiếng Việt thay thế": đưa nguồn YouTube sạch xuống Danh Sách Chờ Duyệt để bạn xem xét, sửa tiêu đề/thể loại rồi tự ấn Duyệt
+  function handleStageYoutubeCandidate(cand: any) {
+    const refBlocked = blockedItems[0] || null;
+    const cat = reelCrawlCategory.trim() || refBlocked?.category || 'Tu Tiên';
+    const cleanBaseTitle = (reelCrawlFilmName.trim() || cand.title || ytSearchQuery.trim() || 'Phim Mới')
+      .replace(/\(Full[^)]*\)/gi, '')
+      .trim();
+    const formattedTitle = `${cleanBaseTitle} (Full Trọn Bộ ${cand.duration})`;
+
+    const stagedYtItem = {
+      id: `yt_${cand.videoId}`,
+      url: cand.originalUrl,
+      embedUrl: cand.embedUrl,
+      title: formattedTitle,
+      description: refBlocked?.description || '',
+      category: cat,
+      poster: uploadedImage || cand.thumbnail,
+      duration: cand.duration || '45:00',
+      channelName: reelCrawlChannel.trim() || cand.channelName || 'YouTube Phim Việt',
+      channelUrl: refBlocked?.channelUrl || '',
+      platform: 'youtube',
+      aspectRatio: '16:9',
+      replacedFromBlocked: true,
+    };
+
+    setStagedItems((prev) => {
+      const exists = prev.some((p) => p.url === stagedYtItem.url);
+      return exists ? prev : [stagedYtItem, ...prev];
+    });
+    if (blockedItems.length === 1) {
+      setBlockedItems([]);
     }
   }
 
@@ -113,6 +223,17 @@ export default function AdminPage() {
           newTitle = newTitle.replace(`Review Tóm Tắt - ${oldCat}`, `Review Tóm Tắt - ${value}`);
         }
         copy[index] = { ...current, category: value, title: newTitle };
+      } else if (field === 'url') {
+        const parsed = parseVideoUrl(value.trim());
+        const ytMatch = value.match(/(?:watch\?v=|embed\/|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+        copy[index] = {
+          ...current,
+          url: value,
+          embedUrl: parsed.embedUrl,
+          platform: parsed.platform,
+          aspectRatio: parsed.aspectRatio,
+          poster: ytMatch ? `/api/thumbnail/yt_${ytMatch[1]}` : current.poster,
+        };
       } else {
         copy[index] = { ...current, [field]: value };
       }
@@ -696,11 +817,200 @@ export default function AdminPage() {
           <div className={`p-4 rounded-2xl border text-xs font-semibold space-y-3 ${
             reelCrawlResult.success 
               ? 'bg-fuchsia-950/60 border-fuchsia-500/50 text-fuchsia-300' 
-              : 'bg-rose-950/60 border-cyan-500/50 text-rose-300'
+              : 'bg-amber-950/50 border-amber-500/50 text-amber-200'
           }`}>
             <div className="flex items-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-fuchsia-400 shrink-0" />
+              {reelCrawlResult.success ? (
+                <CheckCircle2 className="w-4 h-4 text-fuchsia-400 shrink-0" />
+              ) : (
+                <AlertCircle className="w-4 h-4 text-amber-400 shrink-0" />
+              )}
               <span>{reelCrawlResult.message || reelCrawlResult.error}</span>
+            </div>
+          </div>
+        )}
+
+        {/* BẢNG CỨU NGUỒN KHI FACEBOOK KHÔNG CHO NHÚNG: TÌM NGUỒN YOUTUBE TIẾNG VIỆT SẠCH HOẶC CHO PHÉP NHÚNG THỦ CÔNG */}
+        {blockedItems.length > 0 && (
+          <div className="bg-slate-950/90 border-2 border-amber-500/60 rounded-3xl p-5 sm:p-6 shadow-2xl space-y-5">
+            <div className="flex items-start justify-between flex-wrap gap-3 border-b border-slate-800 pb-4">
+              <div className="space-y-1">
+                <div className="flex items-center gap-2">
+                  <AlertCircle className="w-5 h-5 text-amber-400 shrink-0" />
+                  <h3 className="text-base sm:text-lg font-extrabold text-white">
+                    Xử Lý Video Bị Facebook Chặn Nhúng ({blockedItems.length} video)
+                  </h3>
+                </div>
+                <p className="text-xs text-slate-300">
+                  Bạn có thể <strong>1) Tìm & chọn nguồn chuẩn tiếng Việt sạch trên YouTube để thay thế</strong>, hoặc <strong>2) Bấm nút Cho Phép Nhúng</strong> để đưa xuống bảng chỉnh sửa bên dưới và tự ấn duyệt tay.
+                </p>
+              </div>
+            </div>
+
+            {/* Danh sách link bị chặn + Nút ấn Cho Phép Nhúng thủ công */}
+            <div className="space-y-2.5">
+              {blockedItems.map((bItem, bIdx) => (
+                <div
+                  key={`${bItem.id}-${bIdx}`}
+                  className="bg-slate-900/90 border border-amber-500/30 rounded-2xl p-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3"
+                >
+                  <div className="space-y-1 min-w-0">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="px-2 py-0.5 rounded-md bg-amber-500/20 border border-amber-500/40 text-amber-300 text-[10px] font-bold">
+                        FB Chặn Nhúng / Riêng Tư
+                      </span>
+                      <a
+                        href={bItem.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-xs text-cyan-400 hover:underline truncate inline-flex items-center gap-1 font-mono"
+                      >
+                        <span>{bItem.url}</span>
+                        <ExternalLink className="w-3 h-3 shrink-0" />
+                      </a>
+                    </div>
+                    <p className="text-xs text-slate-300 truncate">
+                      {bItem.detectedQuery
+                        ? `Tiêu đề nhận diện: "${bItem.detectedQuery}"`
+                        : 'Facebook đã ẩn tiêu đề công khai của video này — bạn hãy gõ tên phim vào ô tìm YouTube bên dưới hoặc bấm Cho Phép Nhúng để tự đặt tên.'}
+                    </p>
+                  </div>
+
+                  <div className="flex items-center gap-2 shrink-0">
+                    <button
+                      type="button"
+                      onClick={() => handleForceAllowBlockedItem(bIdx)}
+                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-500 hover:to-orange-500 text-white text-xs font-extrabold shadow-lg shadow-amber-950/50 transition cursor-pointer"
+                    >
+                      <ShieldCheck className="w-4 h-4" />
+                      <span>🔓 Cho Phép Nhúng (Xem Xét & Sửa Tay)</span>
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Khung Tìm Kiếm Nguồn Chuẩn Tiếng Việt Sạch Trên YouTube Để Thay Thế */}
+            <div className="bg-slate-900/70 border border-cyan-500/40 rounded-2xl p-4 space-y-4">
+              <div className="flex items-center justify-between flex-wrap gap-2">
+                <div className="flex items-center gap-2 text-sm font-bold text-cyan-300">
+                  <Search className="w-4 h-4 text-cyan-400" />
+                  <span>Tìm Thêm Nguồn Chuẩn Tiếng Việt Sạch Trên YouTube Để Thay Thế</span>
+                </div>
+                <label className="inline-flex items-center gap-1.5 text-[11px] text-slate-300 cursor-pointer select-none">
+                  <input
+                    type="checkbox"
+                    checked={ytMin30Min}
+                    onChange={(e) => setYtMin30Min(e.target.checked)}
+                    className="rounded border-slate-600 bg-slate-950 text-cyan-500 focus:ring-cyan-500"
+                  />
+                  <span>Chỉ lấy phim dài &ge; 30 phút (Sạch rác/OST, 100% nhúng được)</span>
+                </label>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-2.5">
+                <input
+                  type="text"
+                  value={ytSearchQuery}
+                  onChange={(e) => setYtSearchQuery(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') {
+                      e.preventDefault();
+                      handleSearchYoutubeReplacement();
+                    }
+                  }}
+                  placeholder="Nhập tên bộ phim tiếng Việt cần tìm trên YouTube (VD: Tiên Nghịch Tập 40, Nghịch Giang Hồ Mùa 3...)"
+                  className="flex-1 bg-slate-950 border border-cyan-500/40 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400"
+                />
+                <button
+                  type="button"
+                  onClick={() => handleSearchYoutubeReplacement()}
+                  disabled={ytSearchLoading}
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white text-xs sm:text-sm font-extrabold shadow-lg shadow-cyan-950/50 transition disabled:opacity-50 whitespace-nowrap cursor-pointer"
+                >
+                  <Search className="w-4 h-4" />
+                  <span>{ytSearchLoading ? 'Đang tìm & kiểm tra nhúng...' : '🔍 Tìm Nguồn YouTube Tiếng Việt'}</span>
+                </button>
+              </div>
+
+              {ytSearchStatus && (
+                <div className="text-xs text-cyan-200 bg-cyan-950/40 border border-cyan-500/30 rounded-xl px-3.5 py-2.5">
+                  {ytSearchStatus}
+                </div>
+              )}
+
+              {ytCandidates.length > 0 && (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1">
+                  {ytCandidates.map((cand) => {
+                    const isPreviewOpen = previewEmbedId === cand.videoId;
+                    return (
+                      <div
+                        key={cand.videoId}
+                        className="bg-slate-950 border border-cyan-500/30 hover:border-cyan-400/70 rounded-2xl p-3.5 space-y-3 transition shadow-lg"
+                      >
+                        <div className="flex gap-3 items-start">
+                          <div className="w-32 aspect-video rounded-xl overflow-hidden bg-slate-900 border border-slate-800 shrink-0 relative">
+                            <img
+                              src={`https://i.ytimg.com/vi/${cand.videoId}/hqdefault.jpg`}
+                              alt={cand.title}
+                              className="w-full h-full object-cover"
+                            />
+                            <span className="absolute bottom-1 right-1 bg-black/85 px-1.5 py-0.5 rounded text-[10px] font-extrabold text-emerald-300">
+                              {cand.duration}
+                            </span>
+                          </div>
+
+                          <div className="flex-1 min-w-0 space-y-1.5">
+                            <div className="flex items-center gap-1.5 flex-wrap">
+                              <span className="px-2 py-0.5 rounded bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-[10px] font-bold">
+                                ✅ YouTube Việt • Cho phép nhúng
+                              </span>
+                            </div>
+                            <h4 className="text-xs font-bold text-white line-clamp-2 leading-snug">
+                              {cand.title}
+                            </h4>
+                            <p className="text-[11px] text-slate-400 truncate">
+                              Kênh: <strong className="text-slate-200">{cand.channelName}</strong>
+                            </p>
+                          </div>
+                        </div>
+
+                        {isPreviewOpen && (
+                          <div className="aspect-video w-full rounded-xl overflow-hidden border border-cyan-500/40 bg-black">
+                            <iframe
+                              src={cand.embedUrl}
+                              title={cand.title}
+                              className="w-full h-full"
+                              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                              allowFullScreen
+                            />
+                          </div>
+                        )}
+
+                        <div className="flex items-center justify-between gap-2 pt-1 border-t border-slate-800/80">
+                          <button
+                            type="button"
+                            onClick={() => setPreviewEmbedId(isPreviewOpen ? null : cand.videoId)}
+                            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-cyan-300 text-xs font-bold transition cursor-pointer"
+                          >
+                            <Eye className="w-3.5 h-3.5" />
+                            <span>{isPreviewOpen ? 'Ẩn khung phát thử' : '▶ Xem thử nhúng'}</span>
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={() => handleStageYoutubeCandidate(cand)}
+                            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white text-xs font-extrabold shadow-md transition cursor-pointer"
+                          >
+                            <CheckCircle2 className="w-3.5 h-3.5" />
+                            <span>Chọn Thay Thế & Chỉnh Sửa</span>
+                          </button>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
             </div>
           </div>
         )}
@@ -753,22 +1063,76 @@ export default function AdminPage() {
                     </span>
                   </div>
 
-                  {/* Form Sửa Tên & Thể loại Trực Tiếp */}
+                  {/* Form Sửa Tên, Link Nguồn, Kênh & Thể loại Trực Tiếp */}
                   <div className="flex-1 space-y-2 min-w-0">
-                    <div>
-                      <div className="flex items-center justify-between text-[11px] font-bold text-slate-400 mb-1">
-                        <span>Tiêu đề (Sửa tại đây):</span>
+                    <div className="flex items-center justify-between gap-1 flex-wrap">
+                      <span className={`px-2 py-0.5 rounded text-[10px] font-bold ${
+                        item.platform === 'youtube'
+                          ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'
+                          : item.manualOverride
+                            ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40'
+                            : 'bg-fuchsia-500/20 text-fuchsia-300 border border-fuchsia-500/40'
+                      }`}>
+                        {item.platform === 'youtube'
+                          ? 'YouTube Tiếng Việt'
+                          : item.manualOverride
+                            ? 'FB Nhúng Thủ Công'
+                            : 'Facebook Embed'}
+                      </span>
+                      <div className="flex items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => setStagedPreviewIdx(stagedPreviewIdx === idx ? null : idx)}
+                          className="text-amber-300 hover:underline flex items-center gap-0.5 text-[10px] font-bold cursor-pointer"
+                        >
+                          <Eye className="w-3 h-3" /> {stagedPreviewIdx === idx ? 'Ẩn khung nhúng' : 'Test nhúng'}
+                        </button>
                         <a href={item.url} target="_blank" rel="noreferrer" className="text-cyan-400 hover:underline flex items-center gap-0.5 text-[10px]">
-                          <Play className="w-2.5 h-2.5" /> Xem thử
+                          <Play className="w-2.5 h-2.5" /> Link gốc
                         </a>
                       </div>
+                    </div>
+
+                    <div>
+                      <div className="text-[11px] font-bold text-slate-400 mb-1">
+                        Tiêu đề (Sửa tại đây):
+                      </div>
                       <textarea
-                        rows={3}
+                        rows={2}
                         value={item.title}
                         onChange={(e) => handleUpdateStagedItem(idx, 'title', e.target.value)}
                         className="w-full bg-slate-900 border border-slate-700 rounded-xl p-2 text-xs text-white focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 resize-none font-medium"
                       />
                     </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                      <input
+                        type="text"
+                        value={item.channelName || ''}
+                        onChange={(e) => handleUpdateStagedItem(idx, 'channelName', e.target.value)}
+                        placeholder="Tên kênh hiển thị"
+                        className="w-full bg-slate-900 border border-slate-700 rounded-xl px-2.5 py-1.5 text-[11px] text-slate-200 focus:outline-none focus:border-cyan-400"
+                      />
+                      <input
+                        type="text"
+                        value={item.url || ''}
+                        onChange={(e) => handleUpdateStagedItem(idx, 'url', e.target.value)}
+                        placeholder="Link nguồn phát (FB / YouTube)"
+                        className="w-full bg-slate-900 border border-slate-700 rounded-xl px-2.5 py-1.5 text-[11px] text-cyan-300 font-mono focus:outline-none focus:border-cyan-400"
+                      />
+                    </div>
+
+                    {stagedPreviewIdx === idx && item.embedUrl && (
+                      <div className="aspect-video w-full rounded-xl overflow-hidden border border-cyan-500/40 bg-black">
+                        <iframe
+                          src={item.embedUrl}
+                          title={item.title}
+                          className="w-full h-full"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                          allowFullScreen
+                        />
+                      </div>
+                    )}
 
                     <div className="flex items-center gap-2">
                       <select

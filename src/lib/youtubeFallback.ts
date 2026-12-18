@@ -483,3 +483,159 @@ export async function findSafeVietnameseYoutubeFallbackAsync(params: {
 
   return null;
 }
+
+/**
+ * Tìm danh sách 4-6 ứng viên YouTube tiếng Việt sạch, an toàn, 100% cho phép nhúng để Admin xem xét và tự chọn tay.
+ */
+export async function searchCleanVietnameseYoutubeCandidatesAsync(params: {
+  query: string;
+  minDurationSec?: number;
+  maxResults?: number;
+}): Promise<SafeYoutubeFallbackResult[]> {
+  const rawQuery = (params.query || '').trim();
+  if (rawQuery.length < 2) return [];
+
+  const minDur = typeof params.minDurationSec === 'number' ? params.minDurationSec : 1800;
+  const maxResults = Math.min(8, Math.max(1, params.maxResults || 6));
+
+  const identity = extractMovieSearchIdentity(rawQuery);
+  const queryNorm = normalizeAsciiTokens(identity ? identity.coreTitle : rawQuery);
+  const queryTokens = queryNorm
+    .split(' ')
+    .filter((t) => t.length >= 2 && !STOP_TOKENS.has(t));
+  const effectiveQueryTokens =
+    queryTokens.length > 0 ? queryTokens : queryNorm.split(' ').filter((t) => t.length >= 2);
+
+  const searchQueries: string[] = [];
+  if (identity) {
+    const marker = identity.markerDisplay ? ` ${identity.markerDisplay}` : '';
+    searchQueries.push(`${identity.coreTitle}${marker} thuyết minh trọn bộ`);
+    if (!/thuyết minh|vietsub|review|trọn bộ/i.test(rawQuery)) {
+      searchQueries.push(`${rawQuery} review phim full`);
+    }
+  } else {
+    searchQueries.push(
+      /thuyết minh|vietsub|trọn bộ|review/i.test(rawQuery)
+        ? rawQuery
+        : `${rawQuery} thuyết minh trọn bộ`
+    );
+  }
+
+  const spFilter = minDur >= 1200 ? `&sp=${YT_LONG_VIDEO_SP}` : '';
+  const seenIds = new Set<string>();
+  const prelim: Array<RawYoutubeCandidate & { score: number }> = [];
+
+  for (const q of searchQueries.slice(0, 2)) {
+    const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(
+      q
+    )}${spFilter}&hl=vi&gl=VN`;
+
+    try {
+      const res = await fetch(searchUrl, {
+        headers: {
+          'User-Agent': CHROME_UA,
+          'Accept-Language': 'vi-VN,vi;q=0.9',
+        },
+        signal: AbortSignal.timeout(9000),
+      });
+      if (!res.ok) continue;
+      const html = await res.text();
+      const m = html.match(/var ytInitialData\s*=\s*(\{[\s\S]*?\});<\/script>/);
+      if (!m) continue;
+
+      const data = JSON.parse(m[1]);
+      const sections =
+        data?.contents?.twoColumnSearchResultsRenderer?.primaryContents?.sectionListRenderer?.contents || [];
+
+      for (const sec of sections) {
+        const items = sec?.itemSectionRenderer?.contents || [];
+        for (const it of items) {
+          const v = it?.videoRenderer;
+          if (!v || !v.videoId || seenIds.has(v.videoId)) continue;
+          seenIds.add(v.videoId);
+
+          const durationText = v.lengthText?.simpleText || '';
+          const durationSec = parseDurationToSeconds(durationText);
+          if (durationSec < minDur) continue;
+
+          const title = (v.title?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
+          const channel = (v.ownerText?.runs || []).map((r: { text?: string }) => r.text || '').join('').trim();
+          const combinedRaw = `${title} ${channel}`;
+
+          // Lọc sạch rác, cờ bạc, nhạc/OST, cắt chữ lách bản quyền và video tiếng nước ngoài
+          if (UNSAFE_OR_TRASH_RE.test(combinedRaw)) continue;
+          if (/[a-zA-ZÀ-ỹ]-[a-zA-ZÀ-ỹ]-[a-zA-ZÀ-ỹ]/u.test(title)) continue;
+          if (FOREIGN_ONLY_RE.test(combinedRaw)) continue;
+
+          const candNorm = normalizeAsciiTokens(combinedRaw);
+          const hasViet =
+            VIET_DIACRITIC_RE.test(combinedRaw) ||
+            /\b(thuyet\s*minh|tron\s*bo|review\s*phim|hoat\s*hinh|vietsub|tap\s*\d|mua\s*\d|phan\s*\d)\b/i.test(
+              candNorm
+            );
+          if (!hasViet) continue;
+
+          const titleNorm = normalizeAsciiTokens(title);
+          const titleTokenSet = new Set(titleNorm.split(' ').filter(Boolean));
+          let hitTokens = 0;
+          for (const qt of effectiveQueryTokens) {
+            if (titleTokenSet.has(qt)) hitTokens++;
+          }
+          const ratio = effectiveQueryTokens.length > 0 ? hitTokens / effectiveQueryTokens.length : 1;
+          // Phải khớp ít nhất một nửa số từ khóa tên phim để danh sách gợi ý luôn sát nội dung
+          if (effectiveQueryTokens.length >= 2 && ratio < 0.5) continue;
+
+          let score = Math.round(ratio * 50);
+          if (queryNorm && titleNorm.includes(queryNorm)) score += 35;
+          if (/\b(thuyet minh|long tieng)\b/.test(candNorm)) score += 12;
+          if (/\b(full|tron bo)\b/.test(candNorm)) score += 10;
+          score += Math.min(18, Math.floor(durationSec / 1800) * 2);
+
+          prelim.push({
+            videoId: v.videoId,
+            title,
+            channel,
+            durationText: formatSecondsToDuration(durationSec),
+            durationSec,
+            score,
+          });
+        }
+      }
+    } catch {}
+
+    if (prelim.length >= 12) break;
+  }
+
+  if (prelim.length === 0) return [];
+  prelim.sort((a, b) => b.score - a.score);
+
+  // Kiểm tra song song quyền nhúng thực tế (oEmbed 200 + playableInEmbed: true) trên top 10 ứng viên
+  const topSlice = prelim.slice(0, 10);
+  const verifiedChecks = await Promise.all(
+    topSlice.map(async (cand) => {
+      const check = await verifyYoutubeEmbeddableAsync(cand.videoId);
+      return { cand, check };
+    })
+  );
+
+  const validResults: SafeYoutubeFallbackResult[] = [];
+  for (const { cand, check } of verifiedChecks) {
+    if (!check.ok) continue;
+    validResults.push({
+      videoId: cand.videoId,
+      originalUrl: `https://www.youtube.com/watch?v=${cand.videoId}`,
+      embedUrl: `https://www.youtube.com/embed/${cand.videoId}?rel=0&iv_load_policy=3&modestbranding=1`,
+      platform: 'youtube',
+      aspectRatio: '16:9',
+      title: check.officialTitle || cand.title,
+      channelName: check.authorName || cand.channel || 'YouTube Phim Việt',
+      duration: cand.durationText,
+      durationSec: cand.durationSec,
+      thumbnail: `/api/thumbnail/yt_${cand.videoId}`,
+      matchScore: cand.score,
+    });
+    if (validResults.length >= maxResults) break;
+  }
+
+  return validResults;
+}
