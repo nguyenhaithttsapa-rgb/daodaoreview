@@ -512,6 +512,7 @@ export async function POST(req: Request) {
       url,
       channelName,
       filmName,
+      rawCaptionHint,
       category,
       uploadedImage,
       maxVideos = 50,
@@ -525,7 +526,17 @@ export async function POST(req: Request) {
       );
     }
 
-    const targetUrl = url.trim();
+    // Nếu người dùng dán cả đoạn chữ caption lẫn link vào cùng 1 ô, tự động tách link và giữ phần chữ để AI đọc tên phim!
+    const rawUrlField = url.trim();
+    const embeddedLinkMatch = rawUrlField.match(/https?:\/\/[^\s"'<>]+/i);
+    const targetUrl = embeddedLinkMatch ? embeddedLinkMatch[0].trim() : rawUrlField;
+    const inlinePastedCaption = embeddedLinkMatch
+      ? rawUrlField.replace(embeddedLinkMatch[0], ' ').replace(/\s+/g, ' ').trim()
+      : '';
+    const externalCaptionHint = [String(rawCaptionHint || '').trim(), inlinePastedCaption]
+      .filter(Boolean)
+      .join('\n')
+      .trim();
 
     // 0. XỬ LÝ NHANH CHO LINK YOUTUBE
     if (targetUrl.includes('youtube.com') || targetUrl.includes('youtu.be')) {
@@ -788,9 +799,16 @@ export async function POST(req: Request) {
       addedItems.push(candidateObj);
     }
 
-    const firstBlockedRawText = blockedItems
-      .map((b) => [b.rawCaption, b.detectedQuery].filter(Boolean).join('\n'))
-      .find((t) => t && t.trim().length >= 3) || '';
+    const firstBlockedRawText =
+      [
+        externalCaptionHint,
+        blockedItems
+          .map((b) => [b.rawCaption, b.detectedQuery].filter(Boolean).join('\n'))
+          .find((t) => t && t.trim().length >= 3) || '',
+      ]
+        .filter(Boolean)
+        .join('\n')
+        .trim();
     const firstBlockedRemoteOgImage =
       reels.find((rv) => rv?.ogMeta?.ogImage)?.ogMeta?.ogImage || undefined;
     const isMetaNullPrivateVideo = Boolean(

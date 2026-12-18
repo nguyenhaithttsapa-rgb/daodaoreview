@@ -6,6 +6,9 @@ import { parseVideoUrl } from '@/lib/parser';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { PlusCircle, Link as LinkIcon, Film, CheckCircle2, AlertCircle, PlaySquare, Layers, Search, Bot, Trash2, ShieldCheck, Sparkles, Video, Upload, Image as ImageIcon, Eye, Play, ExternalLink } from 'lucide-react';
 
+const FB_BOOKMARKLET_CODE =
+  "javascript:(function(){try{var u=location.href;var main=document.querySelector('[role=\"main\"]')||document.body;var btns=main.querySelectorAll('div[role=\"button\"]');for(var i=0;i<btns.length;i++){var bt=(btns[i].innerText||'').trim();if(bt==='Xem thêm'||bt==='See more'){try{btns[i].click();}catch(e){}}}var dirs=main.querySelectorAll('div[dir=\"auto\"],span[dir=\"auto\"]');var lines=[];for(var j=0;j<dirs.length;j++){var t=(dirs[j].innerText||'').replace(/\\s+/g,' ').trim();if(t.length>=6&&t.length<=600&&!/^(Thích|Bình luận|Chia sẻ|Theo dõi|Đăng nhập|Xem thêm|Phát lại|Gửi|Reels)$/i.test(t)&&lines.indexOf(t)===-1){lines.push(t);if(lines.length>=6)break;}}var ch='';var hEls=main.querySelectorAll('h2 a,h3 a,a[role=\"link\"] span');for(var k=0;k<hEls.length;k++){var ct=(hEls[k].innerText||'').trim();if(ct.length>=2&&ct.length<=50&&!/^(Reels|Video|Theo dõi|Follow)$/i.test(ct)){ch=ct;break;}}var cap=lines.join(' | ').slice(0,900)||document.title||'';window.open('https://daodaoreview.com/admin?autoUrl='+encodeURIComponent(u)+'&autoText='+encodeURIComponent(cap)+'&autoChannel='+encodeURIComponent(ch),'_blank');}catch(err){alert('Lỗi đọc trang: '+err.message);}})();";
+
 export default function AdminPage() {
   const [seriesList, setSeriesList] = useState<Series[]>([]);
   const [loading, setLoading] = useState(true);
@@ -80,13 +83,22 @@ export default function AdminPage() {
     reader.readAsDataURL(file);
   }
 
-  async function runReelCrawlerBot() {
+  async function runReelCrawlerBot(overrides?: {
+    url?: string;
+    captionHint?: string;
+    channel?: string;
+  }) {
+    const activeUrl = (overrides?.url ?? reelCrawlUrl).trim();
+    const activeChannel = (overrides?.channel ?? reelCrawlChannel).trim();
+    const activeCaptionHint = (overrides?.captionHint ?? '').trim();
+    if (!activeUrl) return;
+
     setReelCrawlLoading(true);
     setReelCrawlResult(null);
     setApproveStatus(null);
     setBlockedItems([]);
     setAiMovieAnalysis(null);
-    setAiHintText('');
+    setAiHintText(activeCaptionHint);
     setAiPastedImage(null);
     setYtCandidates([]);
     setYtSearchStatus(null);
@@ -96,9 +108,10 @@ export default function AdminPage() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          url: reelCrawlUrl.trim(),
-          channelName: reelCrawlChannel.trim(),
+          url: activeUrl,
+          channelName: activeChannel,
           filmName: reelCrawlFilmName.trim(),
+          rawCaptionHint: activeCaptionHint || undefined,
           category: reelCrawlCategory.trim(),
           uploadedImage: uploadedImage || undefined,
           maxVideos: 50,
@@ -438,6 +451,25 @@ export default function AdminPage() {
 
   useEffect(() => {
     fetchSeries();
+    if (typeof window !== 'undefined') {
+      const sp = new URLSearchParams(window.location.search);
+      const autoUrl = (sp.get('autoUrl') || '').trim();
+      const autoText = (sp.get('autoText') || '').trim();
+      const autoChannel = (sp.get('autoChannel') || '').trim();
+      if (autoUrl) {
+        setReelCrawlUrl(autoUrl);
+        if (autoChannel) setReelCrawlChannel(autoChannel);
+        if (autoText) setAiHintText(autoText);
+        window.history.replaceState({}, '', '/admin');
+        setTimeout(() => {
+          void runReelCrawlerBot({
+            url: autoUrl,
+            captionHint: autoText,
+            channel: autoChannel,
+          });
+        }, 150);
+      }
+    }
   }, []);
 
   const filteredAdminSeries = useMemo(() => {
@@ -793,6 +825,21 @@ export default function AdminPage() {
               </p>
             </div>
           </div>
+
+          <a
+            ref={(el) => {
+              if (el) el.setAttribute('href', FB_BOOKMARKLET_CODE);
+            }}
+            onClick={(e) => {
+              e.preventDefault();
+              alert('👉 CÀI 1 LẦN DÙNG MÃI MÃI:\nBạn hãy nhấn giữ chuột KÉO nút vàng này THẢ lên Thanh Dấu Trang (Bookmarks Bar) của Chrome!\n\nKhi đang mở xem bất kỳ Reel nào trên Facebook (kể cả Nhóm kín / Riêng tư không cho máy chủ đọc link), bạn chỉ cần bấm 1 click vào nút này trên thanh dấu trang — Chrome sẽ tự động đọc tên phim ngay trên tab Facebook và mở Admin tự tìm bản YouTube tiếng Việt cho bạn!');
+            }}
+            draggable
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 text-xs font-extrabold shadow-lg shadow-amber-950/50 cursor-grab active:cursor-grabbing whitespace-nowrap"
+            title="Kéo thả nút này lên Thanh Dấu Trang Chrome"
+          >
+            <span>⚡ Cào Phim FB ➔ DaoDaoReview (Kéo lên Thanh Dấu Trang)</span>
+          </a>
         </div>
 
         {/* KHUNG TẢI LÊN / CHỌN HÌNH ẢNH CHỤP MÀN HÌNH REELS */}
@@ -944,7 +991,7 @@ export default function AdminPage() {
 
           <button
             type="button"
-            onClick={runReelCrawlerBot}
+            onClick={() => runReelCrawlerBot()}
             disabled={reelCrawlLoading}
             className="inline-flex items-center gap-2 px-8 py-3 rounded-2xl font-bold text-sm bg-gradient-to-r from-fuchsia-600 via-purple-600 to-indigo-600 hover:from-fuchsia-500 hover:to-indigo-500 text-white shadow-xl shadow-fuchsia-950/50 transition transform hover:-translate-y-0.5 disabled:opacity-50 whitespace-nowrap cursor-pointer"
           >
@@ -1046,9 +1093,20 @@ export default function AdminPage() {
                   <Bot className="w-4 h-4 text-fuchsia-400" />
                   <span>🤖 AI Phân Tích Tên Phim, Nội Dung Cốt Truyện &amp; Tự Động Tìm Trên YouTube</span>
                 </div>
-                <span className="text-[11px] text-slate-400">
-                  Hỗ trợ copy chữ caption hoặc bấm <strong className="text-cyan-300">Ctrl + V</strong> dán ảnh chụp tab Facebook
-                </span>
+                <a
+                  ref={(el) => {
+                    if (el) el.setAttribute('href', FB_BOOKMARKLET_CODE);
+                  }}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    alert('👉 Bạn hãy KÉO giữ chuột vào nút này rồi THẢ lên Thanh Dấu Trang (Bookmarks Bar) của Chrome!\n\nSau đó, khi đang xem bất kỳ Reel nào trên tab Facebook (kể cả Nhóm kín / Riêng tư), chỉ cần bấm 1 click vào nút trên thanh dấu trang: Chrome sẽ tự đọc tên phim ngay trên màn hình Facebook và mở Admin tự tìm YouTube cho bạn!');
+                  }}
+                  draggable
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/60 text-amber-200 text-[11px] font-extrabold shadow cursor-grab active:cursor-grabbing"
+                  title="Kéo thả nút này lên thanh dấu trang Chrome để cào 1-click mọi Reels nhóm kín trực tiếp từ tab Facebook"
+                >
+                  <span>⚡ Kéo Lên Thanh Dấu Trang: Cào Reels FB 1-Click</span>
+                </a>
               </div>
 
               {aiMovieAnalysis?.movieTitle && (
