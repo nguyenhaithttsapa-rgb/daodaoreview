@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10693252_22861322",
+    "slug": "phim-sieu-cuon-ban-gai-cam-may-26-lan-nhan-trai-khac-ngay-sinh-nhat-an-1322",
+    "title": "Phim Siêu Cuốn 푭풖풍풍 푻풓풐풏 푩풐 - 푻풉풖풚풆풕 푴풊풏풉 Bạn Gái Cầm Máy 26 Lần Nhắn Trai Khác Ngày Sinh Nhật, Anh Chia Tay (Full Trọn Bộ 2:05:46)",
+    "description": "Bộ phim \"Phim Siêu Cuốn 푭풖풍풍 푻풓풐풏 푩풐 - 푻풉풖풚풆풕 푴풊풏풉 Bạn Gái Cầm Máy 26 Lần Nhắn Trai Khác Ngày Sinh Nhật, Anh Chia Tay\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 5 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Vương Giả 3D Phàm Nhân Siêu Hot thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1069325222861322",
+    "coverImage": "/api/thumbnail/1069325222861322",
+    "channelName": "Vương Giả 3D Phàm Nhân Siêu Hot #213",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-18",
+    "episodes": [
+      {
+        "id": "ep-long-10693252_22861322",
+        "seriesId": "series-long-10693252_22861322",
+        "partNumber": 1,
+        "title": "Phim Siêu Cuốn 푭풖풍풍 푻풓풐풏 푩풐 - 푻풉풖풚풆풕 푴풊풏풉 Bạn Gái Cầm Máy 26 Lần Nhắn Trai Khác Ngày Sinh Nhật, Anh Chia Tay (Full Trọn Bộ 2:05:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1069325222861322",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1069325222861322&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:46",
+        "thumbnail": "/api/thumbnail/1069325222861322",
+        "viewsCount": 37489,
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "series-long-99101721_0757035",
     "slug": "tron-bo-phan-1-de-nhat-hoan-kho-kinh-su-mang-danh-cong-tu-an-choi-so-m-7035",
     "title": "[TRỌN BỘ PHẦN 1] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Mang danh công tử ăn chơi số một Kinh thành, ai ngờ Hứa Nhàn lại (Full Trọn Bộ 2:11:14)",
@@ -921,7 +958,7 @@
     "updatedAt": "2026-12-18",
     "episodes": [
       {
-        "id": "ep-yt--9YRgxidHEM",
+        "id": "ep-long-series-17975770_68124",
         "seriesId": "series-1797577068124",
         "partNumber": 1,
         "title": "Tân tinh",
