@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10705046_29014301",
+    "slug": "ai-bao-cong-tu-bot-khong-the-lam-trang-nguyen-full-tron-bo-32-54-4301",
+    "title": "Ai Bảo Công Tử Bột Không Thể Làm Trạng Nguyên ! (Full Trọn Bộ 32:54)",
+    "description": "Bộ phim \"Ai Bảo Công Tử Bột Không Thể Làm Trạng Nguyên !\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 32 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Gấu Béo TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1070504629014301",
+    "coverImage": "/api/thumbnail/1070504629014301",
+    "channelName": "Gấu Béo TV",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-10705046_29014301",
+        "seriesId": "series-long-10705046_29014301",
+        "partNumber": 1,
+        "title": "Ai Bảo Công Tử Bột Không Thể Làm Trạng Nguyên ! (Full Trọn Bộ 32:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1070504629014301",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1070504629014301&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "32:54",
+        "thumbnail": "/api/thumbnail/1070504629014301",
+        "viewsCount": 26102,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-11784807_37954497",
     "slug": "tieu-su-muoi-ma-gioi-gia-nhap-kiem-tong-ngheo-nhat-phan-1-tap-1-100-30-4497",
     "title": "Tiểu sư muội Ma giới gia nhập Kiếm Tông nghèo nhất — Phần 1 (Tập 1–100/300 tập) (Lồng Tiếng Việt Full HD) Ma (Full Trọn Bộ 1:31:17)",
