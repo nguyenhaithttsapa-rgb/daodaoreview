@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15046366_28284593",
+    "slug": "hong-trang-kiem-cot-tha-thi-thanh-phong-phan-1-noi-dung-ngay-dau-xuyen-4593",
+    "title": "Hồng Trang Kiếm Cốt: Thả Thí Thanh Phong | Phần 1 ️ Nội dung: Ngày đầu xuyên thư, Đường Tam Đường đã biết (Full Trọn Bộ 2:33:36)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Hồng Trang Kiếm Cốt: Thả Thí Thanh Phong | Phần 1 ️ Nội dung: Ngày đầu xuyên thư, Đường Tam Đường đã biết\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 33 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Lục Tử Huyên. náo thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1504636628284593",
+    "coverImage": "/api/thumbnail/1504636628284593",
+    "channelName": "Lục Tử Huyên. náo",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-15046366_28284593",
+        "seriesId": "series-long-15046366_28284593",
+        "partNumber": 1,
+        "title": "Hồng Trang Kiếm Cốt: Thả Thí Thanh Phong | Phần 1 ️ Nội dung: Ngày đầu xuyên thư, Đường Tam Đường đã biết (Full Trọn Bộ 2:33:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1504636628284593",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1504636628284593&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:33:36",
+        "thumbnail": "/api/thumbnail/1504636628284593",
+        "viewsCount": 38440,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-10864611_80701113",
     "slug": "mua-5-nghich-giang-ho-lay-chung-sinh-lam-ban-co-vo-su-giam-len-xuong-t-1113",
     "title": "Mùa 5 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ Võ sư giẫm lên xương trắng mà đi, phương sĩ ngự khí mà (Full Trọn Bộ 2:12:01)",
@@ -49059,7 +49096,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -74757,7 +74794,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -75264,7 +75301,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -167486,7 +167523,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
@@ -185176,7 +185213,7 @@
     ],
     "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-19",
     "episodes": [
       {
         "id": "ep-long-15978287_18747949",
