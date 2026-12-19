@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10212975_93895846",
+    "slug": "xuyen-toi-70-bia-do-dan-thanh-doan-sung-phan-3-bo-nay-hien-co-4-phan-s-5846",
+    "title": "Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 3) Bộ này hiện có 4 phần sắp có phần 5, đây là P3, tối sẽ lên P4. (Phần 1) (Full Trọn Bộ 3:03:04)",
+    "description": "\"Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 3) Bộ này hiện có 4 phần sắp có phần 5, đây là P3, tối sẽ lên P4. (Phần 1)\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 3 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Ô Long Cam Đào thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1021297593895846",
+    "coverImage": "/api/thumbnail/1021297593895846",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-10212975_93895846",
+        "seriesId": "series-long-10212975_93895846",
+        "partNumber": 1,
+        "title": "Xuyên Tới 70: Bia Đỡ Đạn Thành Đoàn Sủng (Phần 3) Bộ này hiện có 4 phần sắp có phần 5, đây là P3, tối sẽ lên P4. (Phần 1) (Full Trọn Bộ 3:03:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1021297593895846",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1021297593895846&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:03:04",
+        "thumbnail": "/api/thumbnail/1021297593895846",
+        "viewsCount": 3700,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-16373758_17703656",
     "slug": "phan-5-tu-tang-thien-cuu-tho-tro-ve-the-gian-duy-ta-vo-dich-van-co-xiu-3656",
     "title": "Phần 5 | Từ Táng Thiên Cựu Thổ Trở Về, Thế Gian Duy Ta Vô Địch Vạn Cổ. | Xíu Review Phim Hànquốc (Full Trọn Bộ 2:56:25)",
