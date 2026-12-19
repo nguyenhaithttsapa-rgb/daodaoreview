@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14504468_23170754",
+    "slug": "mang-linh-can-tam-thuong-thieu-nien-kho-tu-tien-dao-nghich-thien-cai-m-0754",
+    "title": "Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh | Lương Đình Mạnh (Full Trọn Bộ 53:51)",
+    "description": "Bộ phim \"Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 53 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Linh Anh Phim Hay thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1450446823170754",
+    "coverImage": "/api/thumbnail/1450446823170754",
+    "channelName": "Linh Anh Phim Hay",
+    "genres": [
+      "Donghua 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-14504468_23170754",
+        "seriesId": "series-long-14504468_23170754",
+        "partNumber": 1,
+        "title": "Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh | Lương Đình Mạnh (Full Trọn Bộ 53:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1450446823170754",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1450446823170754&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "53:51",
+        "thumbnail": "/api/thumbnail/1450446823170754",
+        "viewsCount": 20370,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-18971508_47935471",
     "slug": "phan-1-van-phap-tien-do-ta-co-mot-chiec-guong-am-duong-full-o-ytb-luu--5471",
     "title": "Phần 1-Vạn Pháp Tiên Đồ: Ta Có Một Chiếc Gương Âm Dương Full ở YTB Lưu Dị Review Đạm Đài Khuê trải qua lễ (Full Trọn Bộ 3:07:28)",
@@ -113386,7 +113423,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-19",
     "episodes": [
       {
         "id": "ep-long-17234135_55587452",
