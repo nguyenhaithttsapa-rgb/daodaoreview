@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11642404_19527164",
+    "slug": "full-nu-tong-tai-kieu-ngao-xuyen-khong-thanh-me-don-than-nuoi-con-tay--7164",
+    "title": "[Full] Nữ Tổng Tài Kiêu Ngạo Xuyên Không Thành Mẹ Đơn Thân Nuôi Con Tay Trắng Dùng Trí Tuệ Thương Trường Vực (Full Trọn Bộ 1:07:19)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[Full] Nữ Tổng Tài Kiêu Ngạo Xuyên Không Thành Mẹ Đơn Thân Nuôi Con Tay Trắng Dùng Trí Tuệ Thương Trường Vực\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Nhịp truyện dồn dập, cài cắm nhiều tình tiết vả mặt sảng khoái xen lẫn khoảnh khắc chữa lành cảm xúc, khiến người xem khó lòng rời mắt qua từng chặng diễn biến. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 7 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Bé Xinh rv thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1164240419527164",
+    "coverImage": "/api/thumbnail/1164240419527164",
+    "channelName": "Bé Xinh rv",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-11642404_19527164",
+        "seriesId": "series-long-11642404_19527164",
+        "partNumber": 1,
+        "title": "[Full] Nữ Tổng Tài Kiêu Ngạo Xuyên Không Thành Mẹ Đơn Thân Nuôi Con Tay Trắng Dùng Trí Tuệ Thương Trường Vực (Full Trọn Bộ 1:07:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1164240419527164",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1164240419527164&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:07:19",
+        "thumbnail": "/api/thumbnail/1164240419527164",
+        "viewsCount": 38188,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-11392812_48890064",
     "slug": "phan-2-bi-coi-la-phe-vat-han-bi-day-den-phe-dan-phong-nao-ngo-luyen-ho-0064",
     "title": "Phần 2 | Bị Coi Là Phế Vật, Hắn Bị Đày Đến Phế Đan Phòng, Nào Ngờ Luyện Hóa Phế Đan Thành Thần Dược! (Full Trọn Bộ 5:00:45)",
