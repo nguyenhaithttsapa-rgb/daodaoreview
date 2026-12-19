@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-35266431_40826987",
+    "slug": "thuong-thuc-ngay-bo-phim-u-minh-van-gioi-ma-chu-voi-tua-de-kich-hoat-h-6987",
+    "title": "Thưởng thức ngay bộ phim U Minh Vạn Giới Ma Chủ với tựa đề Kích Hoạt Hệ Thống Thiên Đại Phản Diện, Ta Trở (Full Trọn Bộ 2:23:02)",
+    "description": "\"Thưởng thức ngay bộ phim U Minh Vạn Giới Ma Chủ với tựa đề Kích Hoạt Hệ Thống Thiên Đại Phản Diện, Ta Trở\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản hiện tại đã tổng hợp 13 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 23 phút, âm thanh thuyết minh rõ ràng do kênh Tiểu Muội Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3526643140826987",
+    "coverImage": "/api/thumbnail/3526643140826987",
+    "channelName": "Tiểu Muội Review",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-35266431_40826987",
+        "seriesId": "series-long-35266431_40826987",
+        "partNumber": 1,
+        "title": "Thưởng thức ngay bộ phim U Minh Vạn Giới Ma Chủ với tựa đề Kích Hoạt Hệ Thống Thiên Đại Phản Diện, Ta Trở (Full Trọn Bộ 2:23:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3526643140826987",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3526643140826987&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:23:02",
+        "thumbnail": "/api/thumbnail/3526643140826987",
+        "viewsCount": 34874,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-14509640_50228106",
     "slug": "day-ra-bien-ai-toi-the-khai-hoang-nuoi-chien-than-phan-2-bi-ga-cho-tuo-8106",
     "title": "Đày Ra Biên Ải, Tội Thê Khai Hoang Nuôi Chiến Thần - Phần 2 Bị gả cho tướng sĩ biên ải, nàng dâu mạt thế dùng (Full Trọn Bộ 3:31:03)",
