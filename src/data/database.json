@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11392812_48890064",
+    "slug": "phan-2-bi-coi-la-phe-vat-han-bi-day-den-phe-dan-phong-nao-ngo-luyen-ho-0064",
+    "title": "Phần 2 | Bị Coi Là Phế Vật, Hắn Bị Đày Đến Phế Đan Phòng, Nào Ngờ Luyện Hóa Phế Đan Thành Thần Dược! (Full Trọn Bộ 5:00:45)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Phần 2 | Bị Coi Là Phế Vật, Hắn Bị Đày Đến Phế Đan Phòng, Nào Ngờ Luyện Hóa Phế Đan Thành Thần Dược!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 5 giờ trọn vẹn, âm thanh thuyết minh rõ ràng do kênh BaBi Vietsub thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1139281248890064",
+    "coverImage": "/api/thumbnail/1139281248890064",
+    "channelName": "BaBi Vietsub",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-11392812_48890064",
+        "seriesId": "series-long-11392812_48890064",
+        "partNumber": 1,
+        "title": "Phần 2 | Bị Coi Là Phế Vật, Hắn Bị Đày Đến Phế Đan Phòng, Nào Ngờ Luyện Hóa Phế Đan Thành Thần Dược! (Full Trọn Bộ 5:00:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1139281248890064",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1139281248890064&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:00:45",
+        "thumbnail": "/api/thumbnail/1139281248890064",
+        "viewsCount": 20520,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-17065438_07507735",
     "slug": "full-bo-vay-ngu-ren-lua-mem-min-kem-phu-kien-xuyen-khong-den-tien-gioi-7735",
     "title": "▶️ Full bộ: Váy ngủ ren lụa mềm mịn + Kèm phụ kiện Xuyên Không Đến Tiên Giới Thức Tỉnh Hệ Thống Vô Địch Tu Vi (Full Trọn Bộ 9:23:07)",
@@ -65797,7 +65834,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-19",
     "episodes": [
       {
         "id": "ep-long-16700699_27838812",
