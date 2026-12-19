@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24768780_66448725",
+    "slug": "phan-4-thap-nien-70-co-ut-duoc-ca-nha-cung-chieu-full-tron-bo-3-55-18-8725",
+    "title": "Phần 4: Thập Niên 70: Cô Út Được Cả Nhà Cưng Chiều! (Full Trọn Bộ 3:55:18)",
+    "description": "\"Phần 4: Thập Niên 70: Cô Út Được Cả Nhà Cưng Chiều!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 55 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thỏ Phim 0H thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2476878066448725",
+    "coverImage": "/api/thumbnail/2476878066448725",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-24768780_66448725",
+        "seriesId": "series-long-24768780_66448725",
+        "partNumber": 1,
+        "title": "Phần 4: Thập Niên 70: Cô Út Được Cả Nhà Cưng Chiều! (Full Trọn Bộ 3:55:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2476878066448725",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2476878066448725&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:55:18",
+        "thumbnail": "/api/thumbnail/2476878066448725",
+        "viewsCount": 216500,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-29449305_51140314_9",
     "slug": "phat-hien-chong-phan-boi-nang-mot-minh-den-iceland-ngam-cuc-quang-ca-d-3149",
     "title": "Phát Hiện Chồng Phản Bội, Nàng Một Mình Đến Iceland Ngắm Cực Quang! | Cá đớp phim (Full Trọn Bộ 1:01:47)",
