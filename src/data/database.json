@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11907563_20063446",
+    "slug": "xuyen-ve-nam-1996-co-quyet-dinh-mua-lai-can-nha-nat-re-mat-ai-ngo-trun-3446",
+    "title": "Xuyên về năm 1996, cô quyết định mua lại căn nhà nát rẻ mạt Ai ngờ trúng đất vàng, bất ngờ trở thành triệu (Full Trọn Bộ 3:01:41)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Xuyên về năm 1996, cô quyết định mua lại căn nhà nát rẻ mạt Ai ngờ trúng đất vàng, bất ngờ trở thành triệu\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 1 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh EC Game Online thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1190756320063446",
+    "coverImage": "/api/thumbnail/1190756320063446",
+    "channelName": "EC Game Online",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-19",
+    "episodes": [
+      {
+        "id": "ep-long-11907563_20063446",
+        "seriesId": "series-long-11907563_20063446",
+        "partNumber": 1,
+        "title": "Xuyên về năm 1996, cô quyết định mua lại căn nhà nát rẻ mạt Ai ngờ trúng đất vàng, bất ngờ trở thành triệu (Full Trọn Bộ 3:01:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1190756320063446",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1190756320063446&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:01:41",
+        "thumbnail": "/api/thumbnail/1190756320063446",
+        "viewsCount": 3100,
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "series-long-11823173_34495930",
     "slug": "tron-bo-lac-vao-hoang-dao-nuoi-toan-than-thu-thuong-co-lac-giua-hoang--5930",
     "title": "Trọn bộ | Lạc Vào Hoang Đảo, Nuôi Toàn Thần Thú Thượng Cổ Lạc giữa hoang đảo, anh bắt đầu khai hoang và nuôi (Full Trọn Bộ 1:23:51)",
