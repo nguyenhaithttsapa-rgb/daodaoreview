@@ -124,33 +124,50 @@ function main() {
     s.title = cleanAffiliateSpam(s.title);
     s.description = cleanAffiliateSpam(s.description);
 
-    const ownVid = (s.id || '').replace('series-long-', '').replace(/_/g, '');
-    const safeIdSuffix = ownVid.replace(/(\d{8})(?=\d)/g, '$1_');
-    if (s.id && s.id.startsWith('series-long-')) {
+    // BẢO TOÀN TUYỆT ĐỐI các bộ phim nhiều tập từ Web Admin, YouTube hoặc đã gắn Server dự phòng (series-yt-*, series-2am-*, series-<timestamp>, hoặc có tập ep-yt-*)!
+    const isLegacyFbLongEntry = Boolean(s.id && s.id.startsWith('series-long-'));
+    const hasCuratedOrYoutubeEpisodes =
+      !isLegacyFbLongEntry ||
+      (Array.isArray(s.episodes) &&
+        s.episodes.some(
+          (ep) =>
+            ep?.platform === 'youtube' ||
+            String(ep?.id || '').startsWith('ep-yt-') ||
+            String(ep?.embedUrl || '').includes('youtube.com/embed/')
+        ));
+
+    if (!hasCuratedOrYoutubeEpisodes) {
+      const ownVid = (s.id || '').replace('series-long-', '').replace(/_/g, '');
+      const safeIdSuffix = ownVid.replace(/(\d{8})(?=\d)/g, '$1_');
       s.id = `series-long-${safeIdSuffix}`;
-    }
-    if (s.thumbnail && s.thumbnail.startsWith('/thumbnails/')) {
-      s.thumbnail = `/api/thumbnail/${ownVid}`;
-      s.coverImage = `/api/thumbnail/${ownVid}`;
-    }
-    // Tìm đúng episode gốc của chính series này
-    let ownEp = (s.episodes || []).find(ep => (ep.id && ep.id.replace(/_/g, '').includes(ownVid)) || (ep.originalUrl && ep.originalUrl.includes(ownVid)));
-    if (!ownEp && s.episodes && s.episodes.length > 0) {
-      ownEp = s.episodes[s.episodes.length - 1];
-    }
-    if (ownEp) {
-      if (ownEp.thumbnail && ownEp.thumbnail.startsWith('/thumbnails/')) {
-        ownEp.thumbnail = `/api/thumbnail/${ownVid}`;
+      if (s.thumbnail && s.thumbnail.startsWith('/thumbnails/')) {
+        s.thumbnail = `/api/thumbnail/${ownVid}`;
+        s.coverImage = `/api/thumbnail/${ownVid}`;
       }
-      ownEp = {
-        ...ownEp,
-        id: `ep-long-${safeIdSuffix}`,
-        seriesId: s.id,
-        partNumber: 1,
-        title: s.title
-      };
-      s.episodes = [ownEp];
-      s.totalEpisodes = 1;
+      let ownEp = (s.episodes || []).find(
+        (ep) =>
+          (ep.id && ep.id.replace(/_/g, '').includes(ownVid)) ||
+          (ep.originalUrl && ep.originalUrl.includes(ownVid))
+      );
+      if (!ownEp && s.episodes && s.episodes.length > 0) {
+        ownEp = s.episodes[0];
+      }
+      if (ownEp) {
+        if (ownEp.thumbnail && ownEp.thumbnail.startsWith('/thumbnails/')) {
+          ownEp.thumbnail = `/api/thumbnail/${ownVid}`;
+        }
+        ownEp = {
+          ...ownEp,
+          id: `ep-long-${safeIdSuffix}`,
+          seriesId: s.id,
+          partNumber: 1,
+          title: s.title,
+        };
+        s.episodes = [ownEp];
+        s.totalEpisodes = 1;
+      }
+    } else if (Array.isArray(s.episodes)) {
+      s.totalEpisodes = s.episodes.length;
     }
     cleanedDb.push(s);
   }
