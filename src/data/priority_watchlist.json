@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "ac-y-xinh-dep-ac-y-dep-de-tron-bo-tap-1-15-thuyet-minh",
+    "seriesId": "series-yt-ac-y-xinh-dep-2026",
+    "displayName": "Ác Ý Xinh Đẹp (Ác Ý Đẹp Đẽ - 漂亮的恶意)",
+    "currentMaxEpisode": 15,
+    "minDurationSec": 420,
+    "mustMatchPattern": "(ác\\s*ý\\s*(xinh\\s*đẹp|đẹp\\s*đẽ)|漂亮的恶意|cô\\s*du\\s*học\\s*sinh\\s*không\\s*tầm\\s*thường)",
+    "preferredChannels": [
+      "Nữ Cường Kể Chuyện",
+      "Phim AI Vietsub",
+      "PHIM NGẮN VIETSUB (JENA)",
+      "Vườn hoa Tulip nhỏ",
+      "3008's home",
+      "Short Drama Film",
+      "REVIEW PHIM NGẮN"
+    ],
+    "queryTemplates": [
+      "Ác Ý Xinh Đẹp Tập {ep} Nữ Cường Kể Chuyện",
+      "Ác Ý Xinh Đẹp Tập {ep}",
+      "Ác Ý Đẹp Đẽ Tập {ep} vietsub",
+      "Sự Ác Ý Đẹp Đẽ Tập {ep}",
+      "Cô Du Học Sinh Không Tầm Thường Tập {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-20T13:40:00.000Z",
+    "lastCheckedAt": "2026-12-20T13:42:27.974Z",
+    "lastEpisodeAddedAt": "2026-12-20T13:01:00.000Z"
+  },
+  {
+    "slug": "hoan-doi-co-the-nu-sinh-nhat-nhat-ky-hoan-doi-than-xac-tap-1-8",
+    "seriesId": "series-yt-hoan-doi-nu-sinh-nhat-2026",
+    "displayName": "Hoán Đổi Cơ Thể Nữ Sinh Nhật (和樱花妹互换身体的日常)",
+    "currentMaxEpisode": 8,
+    "minDurationSec": 360,
+    "mustMatchPattern": "(hoán\\s*đổi\\s*(cơ\\s*thể|thân\\s*xác|linh\\s*hồn).*(nữ\\s*sinh\\s*nhật|gái\\s*nhật|cô\\s*gái\\s*nhật|sakura|hoa\\s*anh\\s*đào)|和樱花妹互换身体的日常)",
+    "preferredChannels": [
+      "MNU Studios",
+      "Mộng Cảnh TV",
+      "Tiểu Nữ Họ Ngô",
+      "Mèo Hen Drama",
+      "DuzMi Vietsub",
+      "Tiểu Vương Vương Vietsub",
+      "NT Sub"
+    ],
+    "queryTemplates": [
+      "Nhật Ký Hoán Đổi Thân Xác Với Nữ Sinh Nhật Bản Tập {ep}",
+      "Hoán Đổi Cơ Thể Nữ Sinh Nhật Tập {ep}",
+      "Hoán Đổi Thân Xác Với Nữ Sinh Nhật Tập {ep}",
+      "Nhật Ký Hoán Đổi Thân Xác Với Gái Nhật Tập {ep}",
+      "和樱花妹互换身体的日常 Tập {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-20T13:40:00.000Z",
+    "lastCheckedAt": "2026-12-20T13:42:31.021Z",
+    "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
+  }
+]

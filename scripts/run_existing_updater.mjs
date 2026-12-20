@@ -27,10 +27,13 @@ function runScriptOnce(scriptPath, args = []) {
 
 async function loop() {
   console.log(`================================================================================`);
-  console.log(`🛡️ [SUPERVISOR] CÀO TẬP MỚI + BÁC SĨ VIDEO CŨ + PHỦ BÀI ADSENSE 45% (4 TẦNG)`);
+  console.log(`🛡️ [SUPERVISOR] SĂN TẬP MỚI ƯU TIÊN + BÁC SĨ VIDEO + PHỦ BÀI ADSENSE 45% + CÀO KÊNH`);
   console.log(`================================================================================\n`);
 
   while (true) {
+    console.log(`[SUPERVISOR] 🎯 [ƯU TIÊN #1] Đang quét tập mới cho danh sách phim theo dõi đặc biệt (scripts/crawl_priority_watchlist.mjs)...`);
+    await runScriptOnce('scripts/crawl_priority_watchlist.mjs');
+
     console.log(`[SUPERVISOR] 🩺 Đang tuần tra sức khỏe 60 video cũ (scripts/dead_video_doctor.mjs)...`);
     await runScriptOnce('scripts/dead_video_doctor.mjs', ['--batch=60']);
 
