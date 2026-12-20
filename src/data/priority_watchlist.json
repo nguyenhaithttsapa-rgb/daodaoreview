@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:50:02.535Z",
+    "lastCheckedAt": "2026-12-20T16:01:53.769Z",
     "lastEpisodeAddedAt": "2026-12-20T13:01:00.000Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:50:05.242Z",
+    "lastCheckedAt": "2026-12-20T16:01:56.402Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:50:07.908Z",
+    "lastCheckedAt": "2026-12-20T16:01:58.919Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:50:09.876Z",
+    "lastCheckedAt": "2026-12-20T16:02:00.947Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   },
   {
@@ -136,7 +136,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:50:11.860Z",
+    "lastCheckedAt": "2026-12-20T16:02:03.036Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -164,14 +164,14 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:50:14.681Z",
+    "lastCheckedAt": "2026-12-20T16:02:05.515Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
     "slug": "xuan-trieu-noi-rung-tham-son-da-xuan-trieu-tron-bo-70-tap",
     "seriesId": "series-yt-xuan-trieu-noi-rung-tham-son-da-xuan-trieu-2026",
     "displayName": "Xuân Triều Nơi Rừng Thẳm / Sơn Dã Xuân Triều (山野春潮)",
-    "currentMaxEpisode": 1,
+    "currentMaxEpisode": 2,
     "markerKind": "part",
     "excludePattern": "(niệm\\s*niệm\\s*xuân\\s*triều|xuân\\s*trong\\s*rừng\\s*thẳm|karaoke|thúy\\s*nga|paris\\s*by\\s*night)",
     "minDurationSec": 1800,
@@ -192,7 +192,33 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:58:00.000Z",
-    "lastEpisodeAddedAt": "2026-12-20T15:58:00.000Z"
+    "lastCheckedAt": "2026-12-20T16:02:08.609Z",
+    "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
+  },
+  {
+    "slug": "shame-than-bai-danh-liet-vet-nho-tap-1-8-vietsub",
+    "seriesId": "series-yt-shame-than-bai-danh-liet-2026",
+    "displayName": "SHAME • Thân Bại Danh Liệt (SHAME 身败名裂)",
+    "currentMaxEpisode": 8,
+    "excludePattern": "(avicii|tv\\s*girl|lyrics|truyện\\s*audio|am\\s*ni\\s*cô|roblox|scp\\s*3008)",
+    "minDurationSec": 360,
+    "mustMatchPattern": "(\\bshame\\b.*(thân\\s*bại\\s*danh\\s*liệt|vết\\s*nhơ|vạch\\s*trần\\s*nam\\s*thần|chloe|gabriel|vietsub|tập)|thân\\s*bại\\s*danh\\s*liệt.*shame)",
+    "preferredChannels": [
+      "myeng",
+      "PHIM NGẮN VIETSUB (JENA)",
+      "3008's home",
+      "waffle hạt dẻ nhà Sóc",
+      "Phim AI Vietsub"
+    ],
+    "queryTemplates": [
+      "SHAME Tập {ep} Vietsub",
+      "SHAME Thân Bại Danh Liệt Tập {ep}",
+      "SHAME Vết Nhơ Tập {ep}",
+      "SHAME Cô Nàng Chuyển Trường Tập {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-20T16:06:00.000Z",
+    "lastCheckedAt": "2026-12-20T16:06:00.000Z",
+    "lastEpisodeAddedAt": "2026-12-20T16:06:00.000Z"
   }
 ]
