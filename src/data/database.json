@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17400100_37833009",
+    "slug": "bo-phim-p1-nhi-thieu-gia-bi-gai-bay-bat-gian-o-lau-xanh-han-mot-tay-na-3009",
+    "title": "Bộ phim: P1 Nhị Thiếu Gia Bị Gài Bẫy Bắt Gian Ở Lầu Xanh, Hắn Một Tay Nắm Trọn Lục Phiến Môn Đánh Gục Tông Sư (Full Trọn Bộ 9:24:58)",
+    "description": "Bộ phim \"Bộ phim: P1 Nhị Thiếu Gia Bị Gài Bẫy Bắt Gian Ở Lầu Xanh, Hắn Một Tay Nắm Trọn Lục Phiến Môn Đánh Gục Tông Sư\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 9 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tu La Quy Lai Kịch Tính thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1740010037833009",
+    "coverImage": "/api/thumbnail/1740010037833009",
+    "channelName": "Tu La Quy Lai Kịch Tính #119.2",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-17400100_37833009",
+        "seriesId": "series-long-17400100_37833009",
+        "partNumber": 1,
+        "title": "Bộ phim: P1 Nhị Thiếu Gia Bị Gài Bẫy Bắt Gian Ở Lầu Xanh, Hắn Một Tay Nắm Trọn Lục Phiến Môn Đánh Gục Tông Sư (Full Trọn Bộ 9:24:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1740010037833009",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1740010037833009&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:24:58",
+        "thumbnail": "/api/thumbnail/1740010037833009",
+        "viewsCount": 57861,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-17296370_01588498",
     "slug": "xem-tiep-tai-p7-tap-2-ma-chu-u-minh-gioi-nho-he-thong-phan-dien-vo-dic-8498",
     "title": "Xem Tiếp tại P7 - Tập 2 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 1:15:34)",
