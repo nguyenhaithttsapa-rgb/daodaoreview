@@ -78,14 +78,8 @@ function jaccardSimilarity(tokensA, tokensB) {
   return inter / (setA.size + setB.size - inter);
 }
 
-function main() {
-  const db = JSON.parse(fs.readFileSync(DB_PATH, 'utf-8'));
-  const existingArticles = fs.existsSync(ARTICLES_PATH)
-    ? JSON.parse(fs.readFileSync(ARTICLES_PATH, 'utf-8'))
-    : {};
-
-  // Xét nhóm 250 phim mới nạp gần nhất ở đầu danh sách (Newest First)
-  const recentWindow = db.slice(0, 260);
+function selectTop10(db, existingArticles, windowSize) {
+  const recentWindow = db.slice(0, windowSize);
   const candidates = [];
 
   for (let idx = 0; idx < recentWindow.length; idx++) {
@@ -107,7 +101,7 @@ function main() {
     let score = 0;
     score += Math.min(durSec / 1800, 6) * 10; // tối đa 60đ cho phim dài 3h+
     score += Math.min(cleanTitle.length, 280) * 0.25; // tiêu đề/mô tả càng nhiều chi tiết cốt truyện càng cao
-    score += Math.max(0, 260 - idx) * 0.12; // ưu tiên phim mới đăng
+    score += Math.max(0, windowSize - idx) * 0.12; // ưu tiên phim mới đăng
     if ((s.totalEpisodes || 1) > 1) score += 12;
     if (/trọn bộ|full/i.test(cleanTitle)) score += 10;
     // Ưu tiên cao cho các bộ Tu Tiên / Huyền Huyễn dài kỳ có tên riêng & số mùa/phần (nhóm kéo 90%+ click từ Google Search & AI Overviews)
@@ -147,6 +141,22 @@ function main() {
 
     selected.push(c);
     motifCounts[c.motif] = count + 1;
+  }
+
+  return selected;
+}
+
+function main() {
+  const db = JSON.parse(fs.readFileSync(DB_PATH, 'utf-8'));
+  const existingArticles = fs.existsSync(ARTICLES_PATH)
+    ? JSON.parse(fs.readFileSync(ARTICLES_PATH, 'utf-8'))
+    : {};
+
+  // Xét nhóm 260 phim mới nạp gần nhất ở đầu danh sách (Newest First), tự mở rộng cửa sổ nếu nhóm đầu đã phủ đủ bài SEO
+  let selected = [];
+  for (const windowSize of [260, 600, 1200, 2500, db.length]) {
+    selected = selectTop10(db, existingArticles, Math.min(windowSize, db.length));
+    if (selected.length >= 10 || windowSize >= db.length) break;
   }
 
   console.log(JSON.stringify(selected.map(({ tokens, ...rest }) => rest), null, 2));
