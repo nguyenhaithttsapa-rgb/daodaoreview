@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19367113_47700697",
+    "slug": "phan-3-pas-1-cuu-duoc-co-vo-khong-ngo-nang-lai-la-nu-de-toi-cao-full-b-0697",
+    "title": "\"Phần 3 (pas 1): Cứu Được Cô Vợ: Không Ngờ Nàng Lại Là Nữ Đế Tối Cao\" Full bộ: Đầm ngủ lụa thoáng mát sẵn (Full Trọn Bộ 2:01:22)",
+    "description": "Bộ phim \"\"Phần 3 (pas 1): Cứu Được Cô Vợ: Không Ngờ Nàng Lại Là Nữ Đế Tối Cao\" Full bộ: Đầm ngủ lụa thoáng mát sẵn\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 1 phút, âm thanh thuyết minh rõ ràng do kênh Vạn Cổ Thần Đế Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1936711347700697",
+    "coverImage": "/api/thumbnail/1936711347700697",
+    "channelName": "Vạn Cổ Thần Đế Review #164",
+    "genres": [
+      "Huyền Ảo",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-19367113_47700697",
+        "seriesId": "series-long-19367113_47700697",
+        "partNumber": 1,
+        "title": "\"Phần 3 (pas 1): Cứu Được Cô Vợ: Không Ngờ Nàng Lại Là Nữ Đế Tối Cao\" Full bộ: Đầm ngủ lụa thoáng mát sẵn (Full Trọn Bộ 2:01:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1936711347700697",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1936711347700697&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:22",
+        "thumbnail": "/api/thumbnail/1936711347700697",
+        "viewsCount": 26172,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-14173699_13194328",
     "slug": "phan-40-nhat-kiem-truong-sinh-tu-ten-tap-dich-khong-linh-can-ta-dung-t-4328",
     "title": "Phần 40 | NHẤT KIẾM TRƯỜNG SINH | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh. (Full Trọn Bộ 2:34:53)",
@@ -254597,7 +254634,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-16058152_47957740",
