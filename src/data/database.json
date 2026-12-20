@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-10929062_36708417",
+    "slug": "phim-moi-2026-lat-do-vuong-quyen-tap-14-sieu-pham-phim-co-trang-trung--8417",
+    "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 14 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Áo Giữ Nhiệt (Full Trọn Bộ 2:06:46)",
+    "description": "Trong \"Phim Mới 2026 Lật Đổ Vương Quyền - Tập 14 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Áo Giữ Nhiệt\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Âm mưu đan xen duyên phận tạo nên chiều sâu kịch tính, mang đến những cao trào vừa gay cấn vừa giàu cảm xúc. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 6 phút, âm thanh thuyết minh rõ ràng do kênh Rạp Phim Trong Mơ thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1092906236708417",
+    "coverImage": "/api/thumbnail/1092906236708417",
+    "channelName": "Rạp Phim Trong Mơ",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-16613999_82380584",
+        "seriesId": "series-long-10929062_36708417",
+        "partNumber": 1,
+        "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 11 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Mua 1 | Rạp Phim Trong Mơ (Full Trọn Bộ 2:06:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1661399982380584",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1661399982380584&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:31",
+        "thumbnail": "/api/thumbnail/1661399982380584",
+        "viewsCount": 46398,
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-10929062_36708417",
+        "seriesId": "series-long-10929062_36708417",
+        "partNumber": 2,
+        "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 14 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Áo Giữ Nhiệt (Full Trọn Bộ 2:06:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1092906236708417",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1092906236708417&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:46",
+        "thumbnail": "/api/thumbnail/1092906236708417",
+        "viewsCount": 28334,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-77912509_4793856",
     "slug": "phan-24-xuyen-khong-ve-thoi-loan-tu-ten-du-con-thanh-ba-chu-mot-phuong-3856",
     "title": "Phần 24 | Xuyên Không Về Thời Loạn, Từ Tên Du Côn Thành Bá Chủ Một Phương | Hà Nhân Vietsub Mọi người nếu (Full Trọn Bộ 54:23)",
@@ -67014,9 +67065,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-16613999_82380584",
@@ -67031,6 +67082,20 @@
         "thumbnail": "/api/thumbnail/1661399982380584",
         "viewsCount": 46398,
         "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "ep-long-10929062_36708417",
+        "seriesId": "series-long-16613999_82380584",
+        "partNumber": 2,
+        "title": "Phim Mới 2026 Lật Đổ Vương Quyền - Tập 14 Siêu Phẩm Phim Cổ Trang Trung Quốc Lồng Tiếng Hay Nhất Áo Giữ Nhiệt (Full Trọn Bộ 2:06:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1092906236708417",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1092906236708417&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:46",
+        "thumbnail": "/api/thumbnail/1092906236708417",
+        "viewsCount": 28334,
+        "publishedAt": "2026-12-20"
       }
     ]
   },
