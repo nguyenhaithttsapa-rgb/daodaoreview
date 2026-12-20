@@ -1,5 +1,95 @@
 [
   {
+    "id": "series-yt-seoul-dam-chat-son-dong-2026",
+    "slug": "seoul-dam-chat-son-dong-phai-long-tieu-thu-tai-phiet-o-seoul-tap-1-20",
+    "title": "Seoul Đậm Chất Sơn Đông (Tập 1–20 Đang Cập Nhật) | Phải Lòng Tiểu Thư Tài Phiệt Ở Seoul (Full 2:37:16)",
+    "description": "Bộ phim \"Seoul Đậm Chất Sơn Đông\" (tên khác: Phải Lòng Tiểu Thư Tài Phiệt Ở Seoul / Seoul Hôm Nay, Anh Gặp Em / Seoul Hôm Nay Hơi Ngổ Ngáo - 首尔今天有点鲁, Top 6 Phim AI Siêu Thực cuối năm 2026 đạt 89,2 điểm nhiệt độ) kể về chàng sinh viên thể thao chuyên tán thủ quê Sơn Đông Tề Chính Dương (齐正阳) sang học viện quý tộc Diệu Thành tại Seoul trao đổi. Ngay ngày đầu tiên hỏng bánh xe vali và chạm mặt đại tiểu thư tài phiệt kiêm Hội trưởng Hội học sinh Khương Thế Lâm / Kang Se-rin (姜世琳), tính cách bộc trực, nghĩa khí và thực tế đậm chất Sơn Đông của cậu liên tiếp phá vỡ mọi mô-típ hào môn K-drama truyền thống, mở ra chuyện tình học đường vừa hài hước vừa ngọt ngào giữa hai nền văn hóa.",
+    "thumbnail": "/api/thumbnail/yt_F0IEMMWMI7I",
+    "channelName": "Lam Ảnh • Hoạt Hình Minh Quân",
+    "categories": [
+      "Hài Hước",
+      "Đô Thị",
+      "Ngôn Tình - Tổng Tài",
+      "Phim Dài Full"
+    ],
+    "totalEpisodes": 5,
+    "totalViews": 68500,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-yt-F0IEMMWMI7I",
+        "seriesId": "series-yt-seoul-dam-chat-son-dong-2026",
+        "partNumber": 1,
+        "title": "Phần 1 (Tập 1–9): Seoul Đậm Chất Sơn Đông - Phải Lòng Tiểu Thư Tài Phiệt Ở Seoul",
+        "originalUrl": "https://www.youtube.com/watch?v=F0IEMMWMI7I",
+        "embedUrl": "https://www.youtube.com/embed/F0IEMMWMI7I?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "54:01",
+        "viewsCount": 19200,
+        "thumbnail": "/api/thumbnail/yt_F0IEMMWMI7I",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-6g3x8L5Riq8",
+        "seriesId": "series-yt-seoul-dam-chat-son-dong-2026",
+        "partNumber": 2,
+        "title": "Phần 2 (Tập 10–18): Seoul Đậm Chất Sơn Đông - Phải Lòng Tiểu Thư Tài Phiệt Ở Seoul",
+        "originalUrl": "https://www.youtube.com/watch?v=6g3x8L5Riq8",
+        "embedUrl": "https://www.youtube.com/embed/6g3x8L5Riq8?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:24:19",
+        "viewsCount": 16400,
+        "thumbnail": "/api/thumbnail/yt_6g3x8L5Riq8",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-ppDi5afYTKY",
+        "seriesId": "series-yt-seoul-dam-chat-son-dong-2026",
+        "partNumber": 3,
+        "title": "Phần 3 (Tập 19–20 Mới Nhất): Seoul Đậm Chất Sơn Đông - Lời Tỏ Tình Ở Seoul",
+        "originalUrl": "https://www.youtube.com/watch?v=ppDi5afYTKY",
+        "embedUrl": "https://www.youtube.com/embed/ppDi5afYTKY?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "18:56",
+        "viewsCount": 14100,
+        "thumbnail": "/api/thumbnail/yt_ppDi5afYTKY",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-e5_ovTCPh0Y",
+        "seriesId": "series-yt-seoul-dam-chat-son-dong-2026",
+        "partNumber": 4,
+        "title": "Server 4 (Dự Phòng Full Tập 1–13): Sang Hàn Quốc Du Học, Tôi Khiến Hội Trưởng Lạnh Lùng Rung Động",
+        "originalUrl": "https://www.youtube.com/watch?v=e5_ovTCPh0Y",
+        "embedUrl": "https://www.youtube.com/embed/e5_ovTCPh0Y?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:28:11",
+        "viewsCount": 10300,
+        "thumbnail": "/api/thumbnail/yt_e5_ovTCPh0Y",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-hmiFUMHynlQ",
+        "seriesId": "series-yt-seoul-dam-chat-son-dong-2026",
+        "partNumber": 5,
+        "title": "Server 5 (Dự Phòng Tập 1–10): Seoul Hôm Nay, Anh Gặp Em",
+        "originalUrl": "https://www.youtube.com/watch?v=hmiFUMHynlQ",
+        "embedUrl": "https://www.youtube.com/embed/hmiFUMHynlQ?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:03:00",
+        "viewsCount": 8500,
+        "thumbnail": "/api/thumbnail/yt_hmiFUMHynlQ",
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-21337397_97513705",
     "slug": "phan-7-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-3705",
     "title": "Phần 7 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:53:25)",

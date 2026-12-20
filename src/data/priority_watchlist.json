@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:28:18.590Z",
+    "lastCheckedAt": "2026-12-20T15:35:34.216Z",
     "lastEpisodeAddedAt": "2026-12-20T13:01:00.000Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:28:21.742Z",
+    "lastCheckedAt": "2026-12-20T15:35:37.089Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:28:24.290Z",
+    "lastCheckedAt": "2026-12-20T15:35:39.622Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,34 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:28:26.596Z",
+    "lastCheckedAt": "2026-12-20T15:35:41.766Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
+  },
+  {
+    "slug": "seoul-dam-chat-son-dong-phai-long-tieu-thu-tai-phiet-o-seoul-tap-1-20",
+    "seriesId": "series-yt-seoul-dam-chat-son-dong-2026",
+    "displayName": "Seoul Đậm Chất Sơn Đông (首尔今天有点鲁)",
+    "currentMaxEpisode": 20,
+    "minDurationSec": 360,
+    "mustMatchPattern": "(phải\\s*lòng\\s*tiểu\\s*thư\\s*tài\\s*phiệt\\s*ở\\s*seoul|seoul\\s*hôm\\s*nay\\s*(hơi\\s*(đậm\\s*chất\\s*sơn\\s*đông|ngổ\\s*ngáo)|,?\\s*anh\\s*gặp\\s*em)|sang\\s*hàn\\s*quốc\\s*du\\s*học.*hội\\s*trưởng\\s*lạnh\\s*lùng|首[尔爾]今天有[点點][鲁魯])",
+    "preferredChannels": [
+      "Lam Ảnh",
+      "Hoạt Hình Minh Quân",
+      "REVIEW PHIM NGẮN",
+      "Cổ Mộng Ký",
+      "Phim AI Vietsub",
+      "MNU Studios"
+    ],
+    "queryTemplates": [
+      "Phải Lòng Tiểu Thư Tài Phiệt Ở Seoul Tập {ep}",
+      "Seoul Hôm Nay Hơi Ngổ Ngáo Tập {ep}",
+      "Seoul Hôm Nay Anh Gặp Em Tập {ep}",
+      "Seoul Đậm Chất Sơn Đông Tập {ep}",
+      "首尔今天有点鲁 Tập {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-20T15:32:00.000Z",
+    "lastCheckedAt": "2026-12-20T15:35:43.796Z",
+    "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   }
 ]
