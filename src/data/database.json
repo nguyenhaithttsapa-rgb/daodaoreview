@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11425475_48537907",
+    "slug": "phim-hay-ket-dep-hon-ngot-phan-2-lac-vao-kinh-nghe-nguyen-om-em-vao-lo-7907",
+    "title": "(PHIM HAY, KẾT ĐẸP, HÔN NGỌT, PHẦN 2) - Lạc Vào Kinh Nghê, Nguyện Ôm Em Vào Lòng. (Full Trọn Bộ 3:04:07)",
+    "description": "Trong \"(PHIM HAY, KẾT ĐẸP, HÔN NGỌT, PHẦN 2) - Lạc Vào Kinh Nghê, Nguyện Ôm Em Vào Lòng.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 4 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chang Hiện Đại thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1142547548537907",
+    "coverImage": "/api/thumbnail/1142547548537907",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-11425475_48537907",
+        "seriesId": "series-long-11425475_48537907",
+        "partNumber": 1,
+        "title": "(PHIM HAY, KẾT ĐẸP, HÔN NGỌT, PHẦN 2) - Lạc Vào Kinh Nghê, Nguyện Ôm Em Vào Lòng. (Full Trọn Bộ 3:04:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1142547548537907",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1142547548537907&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:04:07",
+        "thumbnail": "/api/thumbnail/1142547548537907",
+        "viewsCount": 49900,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-17111150_14090325",
     "slug": "bach-y-de-phan-cuoi-xiu-review-phim-hanquoc-full-tron-bo-2-33-10-0325",
     "title": "Bạch Y Đế phần cuối | Xíu Review Phim Hànquốc (Full Trọn Bộ 2:33:10)",
