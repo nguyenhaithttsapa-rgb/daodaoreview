@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10580264_33472820",
+    "slug": "khong-ngo-han-pham-vua-thoat-khoi-ho-bang-da-mang-ve-luu-ly-khuan-hoan-2820",
+    "title": "Không ngờ Hàn Phàm vừa thoát khỏi hồ băng đã mang về Lưu Ly Khuẩn Hoàng vô giá, từ kẻ không linh căn một bước (Full Trọn Bộ 2:26:00)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Không ngờ Hàn Phàm vừa thoát khỏi hồ băng đã mang về Lưu Ly Khuẩn Hoàng vô giá, từ kẻ không linh căn một bước\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 26 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Xoài Riviu Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1058026433472820",
+    "coverImage": "/api/thumbnail/1058026433472820",
+    "channelName": "Xoài Riviu Phim",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-10580264_33472820",
+        "seriesId": "series-long-10580264_33472820",
+        "partNumber": 1,
+        "title": "Không ngờ Hàn Phàm vừa thoát khỏi hồ băng đã mang về Lưu Ly Khuẩn Hoàng vô giá, từ kẻ không linh căn một bước (Full Trọn Bộ 2:26:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1058026433472820",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1058026433472820&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:26:00",
+        "thumbnail": "/api/thumbnail/1058026433472820",
+        "viewsCount": 25000,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-24789743_69259085",
     "slug": "phim-hay-tron-bo-sai-nguoi-dung-duyen-phim-thuyet-minh-moi-nhat-phim-a-9085",
     "title": "Phim hay trọn bộ Sai người đúng duyên, phim thuyết minh mới nhất, phim AI | Happy Green (Full Trọn Bộ 1:47:21)",
