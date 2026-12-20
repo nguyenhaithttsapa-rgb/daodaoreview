@@ -1,5 +1,133 @@
 [
   {
+    "id": "series-yt-hoa-si-truyen-tranh-khao-co-2026",
+    "slug": "hoa-si-truyen-tranh-khao-co-truyen-tranh-thanh-that-tron-bo-thuyet-minh",
+    "title": "Họa Sĩ Truyện Tranh Khảo Cổ (Trọn Bộ Mùa 1) | Bị Tưởng Là Kẻ Trộm Mộ, Truyện Tranh Thành Thật (Full 3:56:18)",
+    "description": "Bộ phim \"Họa Sĩ Truyện Tranh Khảo Cổ\" (tên khác: Bị Tưởng Là Kẻ Trộm Mộ Họa Sĩ Truyện Tranh Gánh Cả Đoàn Khảo Cổ / Truyện Tranh Thành Thật, Họa Sĩ Bị Nghi Trộm Mộ - 垫底漫画家：靠考古一战成名 / 神级考古：我的漫画竟成真了, Top 7 Phim AI Siêu Thực cuối năm 2026 đạt 87,7 điểm nhiệt độ) theo chân họa sĩ Tần Phong (秦风) xuyên không 5 năm tới thế giới bị đứt gãy lịch sử cổ đại, vẽ bộ truyện giả tưởng Đạo Mộ Thủ Trát để mưu sinh. Khi buổi livestream quốc gia khai quật lăng mộ Hán đế phát hiện cơ quan ngầm, cấu trúc cổ mộ và loài Đạt Phổ Quỷ Trùng giống hệt từng trang truyện của anh, Tần Phong lập tức bị cả mạng xã hội nghi là siêu trộm mộ và được Giáo sư Giang mời thẳng vào đội khảo cổ xuống địa cung giải mã sát cục ngàn năm.",
+    "thumbnail": "/api/thumbnail/yt_22YakkuIdr4",
+    "channelName": "Cu Tèo Vietsub • Đậu Đậu Vietsub • Tửu Lâu Review",
+    "categories": [
+      "Bí Ẩn",
+      "Hành Động",
+      "Huyền Huyễn",
+      "Kịch Tính",
+      "Phim Dài Full"
+    ],
+    "totalEpisodes": 5,
+    "totalViews": 139500,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-yt-oBsikWiHvo0",
+        "seriesId": "series-yt-hoa-si-truyen-tranh-khao-co-2026",
+        "partNumber": 1,
+        "title": "Phần 1 (Server Chính Marathon Tiếng Việt 3h56p): Bí Ẩn Cổ Mộ - Mọi Thứ Ta Vẽ Đều Biến Thành Đồ Thật",
+        "originalUrl": "https://www.youtube.com/watch?v=oBsikWiHvo0",
+        "embedUrl": "https://www.youtube.com/embed/oBsikWiHvo0?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:56:18",
+        "viewsCount": 25200,
+        "thumbnail": "/api/thumbnail/yt_oBsikWiHvo0",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-zbHYLRY26ak",
+        "seriesId": "series-yt-hoa-si-truyen-tranh-khao-co-2026",
+        "partNumber": 2,
+        "title": "Server 2 (Full Lồng Tiếng 2h41p): Bị Tưởng Là Kẻ Trộm Mộ, Họa Sĩ Truyện Tranh Gánh Đoàn Khảo Cổ Mộ Hán",
+        "originalUrl": "https://www.youtube.com/watch?v=zbHYLRY26ak",
+        "embedUrl": "https://www.youtube.com/embed/zbHYLRY26ak?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:41:31",
+        "viewsCount": 52900,
+        "thumbnail": "/api/thumbnail/yt_zbHYLRY26ak",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-gZASjo4gZIs",
+        "seriesId": "series-yt-hoa-si-truyen-tranh-khao-co-2026",
+        "partNumber": 3,
+        "title": "Server 3 (Full Thuyết Minh 2h13p): Truyện Tranh Thành Thật, Họa Sĩ Bị Nghi Trộm Mộ Sau Livestream Khảo Cổ",
+        "originalUrl": "https://www.youtube.com/watch?v=gZASjo4gZIs",
+        "embedUrl": "https://www.youtube.com/embed/gZASjo4gZIs?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:13:36",
+        "viewsCount": 59300,
+        "thumbnail": "/api/thumbnail/yt_gZASjo4gZIs",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-h7nlzPSRyJM",
+        "seriesId": "series-yt-hoa-si-truyen-tranh-khao-co-2026",
+        "partNumber": 4,
+        "title": "Server 4 (Dự Phòng Thuyết Minh 2h41p): Họa Sĩ Truyện Tranh Khảo Cổ Mộ Hán",
+        "originalUrl": "https://www.youtube.com/watch?v=h7nlzPSRyJM",
+        "embedUrl": "https://www.youtube.com/embed/h7nlzPSRyJM?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:41:07",
+        "viewsCount": 1400,
+        "thumbnail": "/api/thumbnail/yt_h7nlzPSRyJM",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-22YakkuIdr4",
+        "seriesId": "series-yt-hoa-si-truyen-tranh-khao-co-2026",
+        "partNumber": 5,
+        "title": "Server 5 [Bản Gốc AI Live-Action Mới Ra 3h48p - Raw]: Họa Sĩ Truyện Tranh Khảo Cổ (垫底漫画家：靠考古一战成名)",
+        "originalUrl": "https://www.youtube.com/watch?v=22YakkuIdr4",
+        "embedUrl": "https://www.youtube.com/embed/22YakkuIdr4?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:48:51",
+        "viewsCount": 700,
+        "thumbnail": "/api/thumbnail/yt_22YakkuIdr4",
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14254720_72250976",
+    "slug": "mua-6-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-ful-0976",
+    "title": "Mùa 6 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:25:38)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Mùa 6 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên?\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản hiện tại đã tổng hợp 37 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 25 phút, âm thanh thuyết minh rõ ràng do kênh Review Phim Hay thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1425472072250976",
+    "coverImage": "/api/thumbnail/1425472072250976",
+    "channelName": "Review Phim Hay",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-14254720_72250976",
+        "seriesId": "series-long-14254720_72250976",
+        "partNumber": 1,
+        "title": "Mùa 6 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:25:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1425472072250976",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1425472072250976&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:25:38",
+        "thumbnail": "/api/thumbnail/1425472072250976",
+        "viewsCount": 47121,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-23610542_87978528",
     "slug": "phan-5-co-gai-bi-that-lac-tro-ve-thuc-tinh-khong-gian-sss-va-nghe-duoc-8528",
     "title": "Phần 5 - Cô Gái Bị Thất Lạc Trở Về, Thức Tỉnh Không Gian SSS Và Nghe Được Vạn Vật Cùng xem trọn bộ hành trình (Full Trọn Bộ 2:34:51)",
@@ -57480,7 +57608,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -63244,7 +63372,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -70725,7 +70853,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -72907,7 +73035,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -74227,7 +74355,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -79296,7 +79424,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -79823,7 +79951,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -87356,7 +87484,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -88031,7 +88159,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -89132,7 +89260,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -90796,7 +90924,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -91323,7 +91451,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -98996,7 +99124,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -101173,7 +101301,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -104511,7 +104639,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -108009,7 +108137,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -110106,7 +110234,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -129160,7 +129288,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -129687,7 +129815,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -131167,7 +131295,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -131694,7 +131822,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -137084,7 +137212,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -148433,7 +148561,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -155783,7 +155911,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -165883,7 +166011,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -167131,7 +167259,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -174836,7 +174964,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -190075,7 +190203,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -190602,7 +190730,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -196826,7 +196954,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -214631,7 +214759,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -239229,7 +239357,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -247058,7 +247186,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -250522,7 +250650,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -251049,7 +251177,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -251817,7 +251945,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",

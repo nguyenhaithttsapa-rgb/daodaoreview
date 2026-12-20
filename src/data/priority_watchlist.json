@@ -138,5 +138,33 @@
     "addedAt": "2026-12-20T15:32:00.000Z",
     "lastCheckedAt": "2026-12-20T15:35:43.796Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
+  },
+  {
+    "slug": "hoa-si-truyen-tranh-khao-co-truyen-tranh-thanh-that-tron-bo-thuyet-minh",
+    "seriesId": "series-yt-hoa-si-truyen-tranh-khao-co-2026",
+    "displayName": "Họa Sĩ Truyện Tranh Khảo Cổ (垫底漫画家：靠考古一战成名)",
+    "currentMaxEpisode": 1,
+    "markerKind": "part",
+    "excludePattern": "(vẽ\\s*nên\\s*hầm\\s*ngục|kẹt\\s*trong\\s*tranh\\s*31\\s*năm|toàn\\s*dân\\s*tiến\\s*hóa\\s*ngự\\s*thú)",
+    "minDurationSec": 2400,
+    "mustMatchPattern": "(họa\\s*sĩ\\s*truyện\\s*tranh.*(khảo\\s*cổ|trộm\\s*mộ)|truyện\\s*tranh\\s*thành\\s*thật.*(khảo\\s*cổ|trộm\\s*mộ)|bí\\s*ẩn\\s*c[ổố]\\s*mộ.*mọi\\s*thứ\\s*ta\\s*vẽ|(垫底漫画家|神级考古|盗墓手札成真))",
+    "preferredChannels": [
+      "Cu Tèo Vietsub",
+      "Đậu Đậu Vietsub",
+      "Tửu Lâu Review",
+      "Rổ Review Phim",
+      "Phim AI Vietsub"
+    ],
+    "queryTemplates": [
+      "Họa Sĩ Truyện Tranh Khảo Cổ Phần {ep}",
+      "Bị Tưởng Là Kẻ Trộm Mộ Họa Sĩ Truyện Tranh Phần {ep}",
+      "Truyện Tranh Thành Thật Họa Sĩ Bị Nghi Trộm Mộ Phần {ep}",
+      "Bí Ẩn Cổ Mộ Mọi Thứ Ta Vẽ Đều Biến Thành Đồ Thật Phần {ep}",
+      "Khảo Cổ Thần Cấp Truyện Tranh Thành Thật Mùa {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-20T15:46:00.000Z",
+    "lastCheckedAt": "2026-12-20T15:46:00.000Z",
+    "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   }
 ]
