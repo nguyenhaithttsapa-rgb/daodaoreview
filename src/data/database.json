@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21337397_97513705",
+    "slug": "phan-7-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-3705",
+    "title": "Phần 7 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:53:25)",
+    "description": "Trong \"Phần 7 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 53 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Kaylin thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2133739797513705",
+    "coverImage": "/api/thumbnail/2133739797513705",
+    "channelName": "Kaylin",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-21337397_97513705",
+        "seriesId": "series-long-21337397_97513705",
+        "partNumber": 1,
+        "title": "Phần 7 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:53:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2133739797513705",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2133739797513705&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:53:25",
+        "thumbnail": "/api/thumbnail/2133739797513705",
+        "viewsCount": 28094,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-29084749_58789439_8",
     "slug": "phan-11-vo-dich-tieu-su-khai-cuc-ho-tong-diet-the-de-nu-tap-01-149-lu--4398",
     "title": "Phần 11 | Vô Địch Tiêu Sư, Khai Cục Hộ Tống Diệt Thế Đế Nữ (Tập 01 - 149) | Lữ Quán Review (Full Trọn Bộ 2:00:44)",
@@ -92578,7 +92615,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-11303727_92914658",
