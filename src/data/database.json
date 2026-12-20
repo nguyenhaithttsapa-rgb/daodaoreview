@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16756990_97356692",
+    "slug": "xem-full-tai-yt-ha-nhan-xuyen-khong-phan-1-xuyen-khong-30-nam-bi-coi-l-6692",
+    "title": "Xem Full tại YT - Hà Nhân Xuyên Không Phần 1 : Xuyên Không 30 Năm Bị Coi Là Phế Vật - Thực Ra Ta Có Hệ Thống (Full Trọn Bộ 1:07:48)",
+    "description": "Bộ phim \"Xem Full tại YT - Hà Nhân Xuyên Không Phần 1 : Xuyên Không 30 Năm Bị Coi Là Phế Vật - Thực Ra Ta Có Hệ Thống\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 7 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh TTP Reviews thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1675699097356692",
+    "coverImage": "/api/thumbnail/1675699097356692",
+    "channelName": "TTP Reviews",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-16756990_97356692",
+        "seriesId": "series-long-16756990_97356692",
+        "partNumber": 1,
+        "title": "Xem Full tại YT - Hà Nhân Xuyên Không Phần 1 : Xuyên Không 30 Năm Bị Coi Là Phế Vật - Thực Ra Ta Có Hệ Thống (Full Trọn Bộ 1:07:48)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1675699097356692",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1675699097356692&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:07:48",
+        "thumbnail": "/api/thumbnail/1675699097356692",
+        "viewsCount": 22000,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-yt_uBxH4TdB1t8",
     "slug": "vu-dong-can-khon-phan-7-tap-1-6-thuyet-minh-full-4k-vu-dong-can-khon-f-b1t8",
     "title": "Vũ Động Càn Khôn Phần 7 Tập 1 - 6 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 17:32:03)",
