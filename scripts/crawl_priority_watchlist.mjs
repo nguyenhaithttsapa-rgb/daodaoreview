@@ -152,19 +152,29 @@ function extractEpisodeCoverage(title = '', markerKind = 'any') {
 }
 
 async function pingIndexNow(urls) {
-  try {
-    await fetch('https://api.indexnow.org/indexnow', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        host: 'daodaoreview.com',
-        key: '658f4f839c1f40499809d65d6a6b8c4a',
-        keyLocation: 'https://daodaoreview.com/658f4f839c1f40499809d65d6a6b8c4a.txt',
-        urlList: urls,
-      }),
-      signal: AbortSignal.timeout(8000),
-    });
-  } catch {}
+  const payload = JSON.stringify({
+    host: 'daodaoreview.com',
+    key: '5d1a03a3348433d435e89b34514de8f0',
+    keyLocation: 'https://daodaoreview.com/5d1a03a3348433d435e89b34514de8f0.txt',
+    urlList: [...new Set(urls)],
+  });
+  const headers = { 'Content-Type': 'application/json; charset=utf-8' };
+  const endpoints = ['https://www.bing.com/indexnow', 'https://api.indexnow.org/indexnow'];
+  await Promise.allSettled(
+    endpoints.map(async (endpoint) => {
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers,
+          body: payload,
+          signal: AbortSignal.timeout(8000),
+        });
+        console.log(`📡 [IndexNow] ${endpoint} -> HTTP ${res.status}`);
+      } catch (err) {
+        console.warn(`⚠️ [IndexNow] ${endpoint} error:`, err?.message || err);
+      }
+    })
+  );
 }
 
 async function main() {
@@ -326,7 +336,14 @@ async function main() {
     fs.writeFileSync(DB_PATH, JSON.stringify(db, null, 2), 'utf8');
     console.log(`🚀 Đang đồng bộ ${totalAddedEpisodes} tập ưu tiên mới lên Cloudflare R2...`);
     execSync('node scripts/sync_to_r2.mjs --data-only', { stdio: 'inherit' });
-    await pingIndexNow([...new Set(['https://daodaoreview.com/', ...touchedWatchUrls])]);
+    await pingIndexNow([
+      ...new Set([
+        'https://daodaoreview.com/',
+        'https://daodaoreview.com/priority-sitemap.xml',
+        'https://daodaoreview.com/feed.xml',
+        ...touchedWatchUrls,
+      ]),
+    ]);
   }
 }
 

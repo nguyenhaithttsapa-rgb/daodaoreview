@@ -17,6 +17,24 @@ import {
 } from '@/lib/store';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { Episode, SeoArticle, Series } from '@/types/video';
+import priorityWatchlistData from '@/data/priority_watchlist.json';
+
+function prioritizeCompactList(compactList: Series[]): Series[] {
+  const prioritySlugs = (Array.isArray(priorityWatchlistData) ? priorityWatchlistData : [])
+    .filter((w) => w && w.active !== false && w.slug)
+    .map((w) => w.slug)
+    .reverse();
+  if (prioritySlugs.length === 0) return compactList;
+
+  const prioritySet = new Set(prioritySlugs);
+  const bySlug = new Map<string, Series>();
+  for (const s of compactList) {
+    if (s && s.slug && !bySlug.has(s.slug)) bySlug.set(s.slug, s);
+  }
+  const pinned = prioritySlugs.map((sl) => bySlug.get(sl)).filter(Boolean) as Series[];
+  if (pinned.length === 0) return compactList;
+  return [...pinned, ...compactList.filter((s) => s && s.slug && !prioritySet.has(s.slug))];
+}
 
 function compactSeriesItem(s: Series): Series {
   const eps = Array.isArray(s.episodes) ? s.episodes : [];
@@ -49,12 +67,13 @@ function buildHomeSsrFromCompact(
   compactList: Series[],
   existingHome?: Partial<HomeSsrPayload> | null
 ): HomeSsrPayload {
-  const initialSeries = compactList.slice(0, 48).map((s) => ({
+  const prioritized = prioritizeCompactList(compactList);
+  const initialSeries = prioritized.slice(0, 48).map((s) => ({
     ...s,
     description: s.description ? s.description.slice(0, 120) : '',
     episodes: (s.episodes || []).slice(0, 1),
   }));
-  const seoLinks = compactList.slice(0, 300).map((s) => ({
+  const seoLinks = prioritized.slice(0, 300).map((s) => ({
     slug: s.slug,
     title: (s.title || '').slice(0, 90),
   }));
@@ -67,7 +86,7 @@ function buildHomeSsrFromCompact(
 }
 
 function buildSitemapSlugsFromCompact(compactList: Series[]): SitemapSlugItem[] {
-  return compactList
+  return prioritizeCompactList(compactList)
     .filter((s) => s && s.slug)
     .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
 }

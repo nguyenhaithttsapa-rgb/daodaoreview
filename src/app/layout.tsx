@@ -48,6 +48,9 @@ export const metadata: Metadata = {
   alternates: {
     // Next.js tự động xuất <link rel="canonical" href="https://daodaoreview.com/"> ở trang chủ và cho phép trang con /watch/[slug] ghi đè canonical riêng
     canonical: 'https://daodaoreview.com/',
+    types: {
+      'application/rss+xml': 'https://daodaoreview.com/feed.xml',
+    },
   },
   robots: {
     index: true,

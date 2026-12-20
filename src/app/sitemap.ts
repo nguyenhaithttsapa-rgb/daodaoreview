@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { getHubsIndexAsync, getSitemapSlugsAsync } from '@/lib/r2Store';
 import { CATEGORY_HUBS } from '@/lib/hubConfig';
+import priorityWatchlistData from '@/data/priority_watchlist.json';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 600;
@@ -9,6 +10,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://daodaoreview.com';
   const now = new Date();
 
+  const prioritySlugs = (Array.isArray(priorityWatchlistData) ? priorityWatchlistData : [])
+    .filter((w) => w && w.active !== false && w.slug)
+    .map((w) => w.slug)
+    .reverse();
+  const emittedSlugs = new Set<string>();
+
   const sitemapUrls: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
@@ -16,6 +23,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'hourly',
       priority: 1,
     },
+  ];
+
+  // Đẩy các URL phim ưu tiên theo dõi đặc biệt lên ngay đầu Sitemap với priority 1.0
+  for (const slug of prioritySlugs) {
+    if (emittedSlugs.has(slug)) continue;
+    emittedSlugs.add(slug);
+    sitemapUrls.push({
+      url: `${baseUrl}/watch/${slug}`,
+      lastModified: now,
+      changeFrequency: 'hourly',
+      priority: 1.0,
+    });
+  }
+
+  sitemapUrls.push(
     {
       url: `${baseUrl}/bo-phim`,
       lastModified: now,
@@ -51,8 +73,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.4,
-    },
-  ];
+    }
+  );
 
   for (const cat of CATEGORY_HUBS) {
     sitemapUrls.push({
@@ -78,7 +100,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
 
     for (const series of items) {
-      if (series && series.slug) {
+      if (series && series.slug && !emittedSlugs.has(series.slug)) {
+        emittedSlugs.add(series.slug);
         sitemapUrls.push({
           url: `${baseUrl}/watch/${series.slug}`,
           lastModified: new Date(series.updatedAt || now),

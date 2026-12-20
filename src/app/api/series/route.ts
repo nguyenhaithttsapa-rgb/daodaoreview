@@ -11,6 +11,7 @@ import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { countWords, enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
 import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
+import { pingIndexNowUrlsAsync } from '@/lib/indexNow';
 
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
@@ -91,6 +92,12 @@ export async function POST(req: Request) {
     };
 
     const saved = await adminCreateSeriesAsync(newSeries, adsenseRes.article);
+    await pingIndexNowUrlsAsync([
+      'https://daodaoreview.com/',
+      'https://daodaoreview.com/priority-sitemap.xml',
+      'https://daodaoreview.com/feed.xml',
+      `https://daodaoreview.com/watch/${saved.slug}`,
+    ]);
     return NextResponse.json(saved, { status: 201 });
   } catch (error: any) {
     return NextResponse.json(

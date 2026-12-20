@@ -7,6 +7,7 @@ import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { countWords, enrichMovieSummaryWithAI } from '@/lib/summaryEnricher';
 import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
+import { pingIndexNowUrlsAsync } from '@/lib/indexNow';
 import { SeoArticle, Series } from '@/types/video';
 
 export async function POST(req: Request) {
@@ -22,6 +23,7 @@ export async function POST(req: Request) {
       typeof payload === 'string' ? JSON.parse(payload) : await new Response(payload).json();
 
     let addedCount = 0;
+    const approvedUrls: string[] = [];
     const effectiveChannelName = channelName?.trim() || 'Đại Đạo Review';
 
     for (const item of items) {
@@ -121,6 +123,7 @@ export async function POST(req: Request) {
 
       await adminCreateSeriesAsync(newFilm, finalSeoArticle);
       db.unshift(newFilm);
+      approvedUrls.push(`https://daodaoreview.com/watch/${newFilm.slug}`);
       addedCount++;
 
       // Tự động đưa kênh Facebook nguồn của phim vừa duyệt vào danh sách cào nhẹ trên R2 (kể cả khi tập vừa duyệt được cứu qua YouTube)
@@ -144,6 +147,15 @@ export async function POST(req: Request) {
           }).catch(() => false);
         }
       }
+    }
+
+    if (addedCount > 0) {
+      await pingIndexNowUrlsAsync([
+        'https://daodaoreview.com/',
+        'https://daodaoreview.com/priority-sitemap.xml',
+        'https://daodaoreview.com/feed.xml',
+        ...approvedUrls,
+      ]);
     }
 
     return NextResponse.json({

@@ -7,6 +7,7 @@ import { isReelEmbeddable } from '@/lib/videoChecker';
 import { findSafeVietnameseYoutubeFallbackAsync } from '@/lib/youtubeFallback';
 import { getCloudflareEnv } from '@/lib/cfEnv';
 import { generateAdSenseEditorialArticleAsync } from '@/lib/adsenseArticleGenerator';
+import { pingIndexNowUrlsAsync } from '@/lib/indexNow';
 import { Episode, Series } from '@/types/video';
 
 export async function POST(req: Request) {
@@ -91,6 +92,13 @@ export async function POST(req: Request) {
     if (!success) {
       return NextResponse.json({ error: 'Lỗi khi lưu tập mới' }, { status: 500 });
     }
+
+    await pingIndexNowUrlsAsync([
+      'https://daodaoreview.com/',
+      'https://daodaoreview.com/priority-sitemap.xml',
+      'https://daodaoreview.com/feed.xml',
+      `https://daodaoreview.com/watch/${detail.slug}`,
+    ]);
 
     return NextResponse.json(newEpisode, { status: 201 });
   } catch (error: any) {

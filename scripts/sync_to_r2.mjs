@@ -10,6 +10,7 @@ const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
 const DB_PATH = path.resolve('src/data/database.json');
 const REDIRECTS_PATH = path.resolve('src/data/slug_redirects.json');
 const SEO_ARTICLES_PATH = path.resolve('src/data/seo_articles.json');
+const PRIORITY_WATCHLIST_PATH = path.resolve('src/data/priority_watchlist.json');
 const THUMB_DIR = path.resolve('public/thumbnails');
 const MANIFEST_PATH = path.resolve('src/data/r2_sync_manifest.json');
 
@@ -287,6 +288,27 @@ async function main() {
 
   console.log(`🎬 Loaded ${totalSeries} series & ${Object.keys(seoArticlesMap).length} SEO articles.`);
 
+  // 0a. Đọc danh sách phim VIP ưu tiên (giữ nguyên URL/slug, chỉ ghim lên top #1–#4 trên SSR, Sitemap & Video Sitemap)
+  const prioritySlugs = fs.existsSync(PRIORITY_WATCHLIST_PATH)
+    ? JSON.parse(fs.readFileSync(PRIORITY_WATCHLIST_PATH, 'utf8'))
+        .filter((w) => w && w.active !== false && w.slug)
+        .map((w) => w.slug)
+        .reverse()
+    : [];
+  const prioritySlugSet = new Set(prioritySlugs);
+  const seriesBySlugMap = new Map();
+  for (const s of allSeries) {
+    if (s && s.slug && !seriesBySlugMap.has(s.slug)) seriesBySlugMap.set(s.slug, s);
+  }
+  const prioritySeriesList = prioritySlugs.map((sl) => seriesBySlugMap.get(sl)).filter(Boolean);
+  const prioritizedSeries = [
+    ...prioritySeriesList,
+    ...allSeries.filter((s) => s && s.slug && !prioritySlugSet.has(s.slug)),
+  ];
+  if (prioritySeriesList.length > 0) {
+    console.log(`⭐ Pinned ${prioritySeriesList.length} priority watchlist movies to top #1–#${prioritySeriesList.length} for SSR & Sitemaps.`);
+  }
+
   // 0. Build Hubs Index (Franchise Hubs) & Lightweight Edge Search Index
   const hubsIndex = buildHubsIndex(allSeries);
   const hubsIndexStr = JSON.stringify(hubsIndex);
@@ -294,7 +316,7 @@ async function main() {
   const edgeSearchIndexStr = JSON.stringify(edgeSearchIndex);
 
   // 1. Build home-ssr.json (kèm sẵn Top 12 Reels, Top 12 Hệ Liệt và Tổng số phim để Trang Chủ tải 0 KB JSON ngầm!)
-  const initialSeries = allSeries.slice(0, 48).map((s) => ({
+  const initialSeries = prioritizedSeries.slice(0, 48).map((s) => ({
     id: s.id,
     slug: s.slug,
     title: s.title,
@@ -308,7 +330,7 @@ async function main() {
     updatedAt: s.updatedAt,
     episodes: (s.episodes || []).slice(0, 1),
   }));
-  const seoLinks = allSeries.slice(0, 300).map((s) => ({
+  const seoLinks = prioritizedSeries.slice(0, 300).map((s) => ({
     slug: s.slug,
     title: (s.title || '').slice(0, 90),
   }));
@@ -412,12 +434,12 @@ function buildVideoSitemapXml(seriesList) {
   return lines.join('\n');
 }
 
-  // 3. Build sitemap-slugs.json & video-sitemap.xml
-  const sitemapList = allSeries
+  // 3. Build sitemap-slugs.json & video-sitemap.xml (ghim 4 phim VIP lên đầu tiên)
+  const sitemapList = prioritizedSeries
     .filter((s) => s && s.slug)
     .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
   const sitemapStr = JSON.stringify(sitemapList);
-  const videoSitemapStr = buildVideoSitemapXml(allSeries);
+  const videoSitemapStr = buildVideoSitemapXml(prioritizedSeries);
   const redirectsStr = JSON.stringify(slugRedirectMap);
 
   const metaPayloads = [
@@ -565,7 +587,20 @@ function buildVideoSitemapXml(seriesList) {
       }
     }
 
-    const precomputedRelated = [...sameMovieMatches, ...sameChannelMatches].slice(0, 10);
+    let precomputedRelated = [...sameMovieMatches, ...sameChannelMatches].slice(0, 10);
+    if (prioritySlugSet.has(s.slug)) {
+      const peerPriorityCards = prioritySeriesList
+        .filter((ps) => ps.slug !== s.slug)
+        .map((ps) => toLiteCard(ps, false));
+      const seenRel = new Set([s.slug]);
+      precomputedRelated = [...peerPriorityCards, ...precomputedRelated]
+        .filter((item) => {
+          if (!item || !item.slug || seenRel.has(item.slug)) return false;
+          seenRel.add(item.slug);
+          return true;
+        })
+        .slice(0, 10);
+    }
 
     shardMaps.get(shardKey)[s.slug] = {
       series: s,

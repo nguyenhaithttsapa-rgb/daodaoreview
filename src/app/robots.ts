@@ -15,13 +15,15 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'PerplexityBot', 'Google-Extended'],
-        allow: ['/', '/watch/', '/bo-phim/', '/the-loai/', '/llms.txt', '/sitemap.xml', '/video-sitemap.xml'],
+        allow: ['/', '/watch/', '/bo-phim/', '/the-loai/', '/llms.txt', '/sitemap.xml', '/priority-sitemap.xml', '/video-sitemap.xml', '/feed.xml'],
         disallow: ['/admin/'],
       },
     ],
     sitemap: [
+      'https://daodaoreview.com/priority-sitemap.xml',
       'https://daodaoreview.com/sitemap.xml',
       'https://daodaoreview.com/video-sitemap.xml',
+      'https://daodaoreview.com/feed.xml',
     ],
   };
 }
