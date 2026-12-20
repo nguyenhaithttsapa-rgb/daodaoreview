@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:35:34.216Z",
+    "lastCheckedAt": "2026-12-20T15:50:02.535Z",
     "lastEpisodeAddedAt": "2026-12-20T13:01:00.000Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:35:37.089Z",
+    "lastCheckedAt": "2026-12-20T15:50:05.242Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:35:39.622Z",
+    "lastCheckedAt": "2026-12-20T15:50:07.908Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:35:41.766Z",
+    "lastCheckedAt": "2026-12-20T15:50:09.876Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   },
   {
@@ -136,7 +136,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:35:43.796Z",
+    "lastCheckedAt": "2026-12-20T15:50:11.860Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -164,7 +164,35 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-20T15:46:00.000Z",
+    "lastCheckedAt": "2026-12-20T15:50:14.681Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
+  },
+  {
+    "slug": "xuan-trieu-noi-rung-tham-son-da-xuan-trieu-tron-bo-70-tap",
+    "seriesId": "series-yt-xuan-trieu-noi-rung-tham-son-da-xuan-trieu-2026",
+    "displayName": "Xuân Triều Nơi Rừng Thẳm / Sơn Dã Xuân Triều (山野春潮)",
+    "currentMaxEpisode": 1,
+    "markerKind": "part",
+    "excludePattern": "(niệm\\s*niệm\\s*xuân\\s*triều|xuân\\s*trong\\s*rừng\\s*thẳm|karaoke|thúy\\s*nga|paris\\s*by\\s*night)",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "(sơn\\s*dã\\s*xuân\\s*triều|xuân\\s*triều\\s*nơi\\s*(rừng\\s*thẳm|sơn\\s*dã)|xuân\\s*tình\\s*sơn\\s*dã|sơn\\s*cư\\s*tứ\\s*quý|山野春潮)",
+    "preferredChannels": [
+      "Tam Giới Review",
+      "CHIC LOVE DRAMA VNI",
+      "CineNova AI",
+      "Mộng Uyển Sub",
+      "Họa Ngôn Hiên - 画言轩",
+      "Hết Cứu Studio"
+    ],
+    "queryTemplates": [
+      "Sơn Dã Xuân Triều Mùa {ep}",
+      "Xuân Triều Nơi Sơn Dã Phần {ep}",
+      "Sơn Dã Xuân Triều Phiên Ngoại Phần {ep}",
+      "Sơn Cư Tứ Quý Sơn Dã Xuân Triều Phần {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-20T15:58:00.000Z",
+    "lastCheckedAt": "2026-12-20T15:58:00.000Z",
+    "lastEpisodeAddedAt": "2026-12-20T15:58:00.000Z"
   }
 ]
