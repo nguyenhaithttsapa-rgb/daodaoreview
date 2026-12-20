@@ -135,11 +135,14 @@ async function searchYoutubeInnertube(query) {
   }
 }
 
-function extractEpisodeCoverage(title = '') {
-  // Bỏ qua tập lẻ cắt nhỏ kiểu 10.1, 15.2 để chỉ lấy tập hoàn chỉnh
-  if (/\b(?:tập|tap|ep)\s*\d+\.\d+\b/i.test(title)) return null;
+function extractEpisodeCoverage(title = '', markerKind = 'any') {
+  // Bỏ qua tập lẻ cắt nhỏ kiểu 10.1, 15.2 để chỉ lấy tập/phần hoàn chỉnh
+  if (/\b(?:tập|tap|ep|phần|phan|mùa|mua)\s*\d+\.\d+\b/i.test(title)) return null;
 
-  const rangeRe = /\b(?:tập|tap|ep)\s*(\d{1,3})(?:\s*[-–+~đếnvàto]+\s*(\d{1,3}))?\b/i;
+  const rangeRe =
+    markerKind === 'part'
+      ? /\b(?:phần|phan|mùa|mua|p)\s*(\d{1,3})(?:\s*[-–+~đếnvàto]+\s*(\d{1,3}))?\b/i
+      : /\b(?:tập|tap|ep|phần|phan|mùa|mua)\s*(\d{1,3})(?:\s*[-–+~đếnvàto]+\s*(\d{1,3}))?\b/i;
   const m = title.match(rangeRe);
   if (!m) return null;
   let start = parseInt(m[1], 10);
@@ -219,8 +222,12 @@ async function main() {
           if (!VIET_RE.test(combined)) continue;
           if (!mustMatchRe.test(cand.title)) continue;
 
-          const cov = extractEpisodeCoverage(cand.title);
+          if (item.excludePattern && new RegExp(item.excludePattern, 'i').test(combined)) continue;
+
+          const cov = extractEpisodeCoverage(cand.title, item.markerKind || 'any');
           if (!cov) continue;
+          // Chỉ nhận tập lẻ hoặc gộp tối đa 3 tập kế tiếp (chặn các bản gộp kiểu Tập 1-348 làm nhảy vọt số tập!)
+          if (cov.end - cov.start > 3 || cov.end > item.currentMaxEpisode + 3) continue;
           // Phải bao phủ đúng targetEp và tiến xa hơn currentMaxEpisode
           if (cov.start > targetEp || cov.end < targetEp || cov.end <= item.currentMaxEpisode) {
             continue;
@@ -287,8 +294,8 @@ async function main() {
 
       // Cập nhật hiển thị số tập mới nhất trên tiêu đề hiển thị nhưng TUYỆT ĐỐI GIỮ NGUYÊN 100% SLUG/URL!
       series.title = series.title.replace(
-        /Tập\s*1[–-]\d+/i,
-        `Tập 1–${picked.cov.end}`
+        /(?:Tập|Phần)\s*1[–-]\d+/i,
+        (match) => `${match.startsWith('P') || match.startsWith('p') ? 'Phần' : 'Tập'} 1–${picked.cov.end}`
       );
 
       // Đưa bộ vừa có tập mới lên vị trí đầu trang chủ
