@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:09:25.651Z",
+    "lastCheckedAt": "2026-12-20T14:28:18.590Z",
     "lastEpisodeAddedAt": "2026-12-20T13:01:00.000Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:09:28.982Z",
+    "lastCheckedAt": "2026-12-20T14:28:21.742Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,35 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:09:31.596Z",
-    "lastEpisodeAddedAt": "2026-12-20T14:03:02.824Z"
+    "lastCheckedAt": "2026-12-20T14:28:24.290Z",
+    "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
+  },
+  {
+    "slug": "chang-ve-si-khong-de-dung-ve-si-khong-de-choc-tron-bo-phan-1-4",
+    "seriesId": "series-yt-chang-ve-si-khong-de-dung-2026",
+    "displayName": "Chàng Vệ Sĩ Không Dễ Đụng (退役归来这个保镖不好惹)",
+    "currentMaxEpisode": 4,
+    "markerKind": "part",
+    "excludePattern": "(nhạc\\s*chế|parody|audio\\s*tập)",
+    "minDurationSec": 3600,
+    "mustMatchPattern": "(vệ\\s*sĩ\\s*(này\\s*)?không\\s*dễ\\s*(đụng|chọc)|vệ\\s*sĩ\\s*bí\\s*ẩn.*đặc\\s*vụ\\s*giải\\s*ngũ|cao\\s*thủ\\s*vệ\\s*sĩ\\s*giải\\s*ngũ.*bánh\\s*bao|bán\\s*bánh\\s*bao.*cao\\s*thủ\\s*giải\\s*nghệ|退役归来.*保镖不好惹)",
+    "preferredChannels": [
+      "Anh DuDu Phim",
+      "Kenia Review Phim",
+      "Cô BuBu Phim",
+      "Diện Diện Chill Phim",
+      "THẦN GIÓ REVIEW",
+      "Thợ Rèn Review"
+    ],
+    "queryTemplates": [
+      "Vệ Sĩ Không Dễ Chọc Phần {ep}",
+      "Chàng Vệ Sĩ Không Dễ Đụng Phần {ep}",
+      "Vệ Sĩ Bí Ẩn Đặc Vụ Giải Ngũ Phần {ep}",
+      "Vệ Sĩ Bí Ẩn Chiến Thần Xuất Ngũ Full P{ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-20T14:25:00.000Z",
+    "lastCheckedAt": "2026-12-20T14:28:26.596Z",
+    "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   }
 ]

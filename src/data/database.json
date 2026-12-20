@@ -1,5 +1,96 @@
 [
   {
+    "id": "series-yt-chang-ve-si-khong-de-dung-2026",
+    "slug": "chang-ve-si-khong-de-dung-ve-si-khong-de-choc-tron-bo-phan-1-4",
+    "title": "Chàng Vệ Sĩ Không Dễ Đụng (Trọn Bộ Phần 1–4) | Xuất Ngũ Trở Về Vệ Sĩ Này Không Dễ Chọc (Full Thuyết Minh 9:54:17)",
+    "description": "Bộ phim \"Chàng Vệ Sĩ Không Dễ Đụng\" (tên khác: Vệ Sĩ Không Dễ Chọc / Vệ Sĩ Bí Ẩn - 退役归来，这个保镖不好惹, Top 5 Phim AI Siêu Thực cuối năm 2026 đạt 92,5 điểm nhiệt độ) theo chân Trần Vân Đông (陈云东), cựu tinh anh đặc chủng đỉnh cao xuất ngũ trở về thành phố sống bình lặng nương tựa cùng cô em gái nhỏ. Cơ duyên đưa đẩy anh nhận lời làm vệ sĩ cận thân cho nữ tổng tài lạnh lùng Trương Vũ Hàm (张宇涵). Giữa vòng vây tranh đoạt thương trường và những cạm bẫy hiểm độc của giới hào môn ở hai mùa đầu, Trần Vân Đông liên tiếp hóa giải sát cục bằng kỹ năng cận chiến sắc bén và trí phán đoán già dặn. Bước sang Mùa 3 và Mùa 4, anh chủ động rút khỏi chốn hào môn để mở một tiệm bánh bao dân dã nơi góc phố, nhưng vẫn âm thầm cung cấp manh mối phá giải các vụ trọng án phức tạp và bảo vệ những người thân yêu.",
+    "thumbnail": "/api/thumbnail/yt_Ldfba_FZG5o",
+    "channelName": "Anh DuDu Phim • Cô BuBu Phim",
+    "categories": [
+      "Hành Động",
+      "Đô Thị",
+      "Kịch Tính",
+      "Ngôn Tình - Tổng Tài",
+      "Phim Dài Full"
+    ],
+    "totalEpisodes": 5,
+    "totalViews": 46500,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-yt-Ldfba_FZG5o",
+        "seriesId": "series-yt-chang-ve-si-khong-de-dung-2026",
+        "partNumber": 1,
+        "title": "Phần 1: Chàng Vệ Sĩ Không Dễ Đụng - Xuất Ngũ Trở Về Bảo Vệ Nữ Tổng Tài (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=Ldfba_FZG5o",
+        "embedUrl": "https://www.youtube.com/embed/Ldfba_FZG5o?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:05:19",
+        "viewsCount": 18900,
+        "thumbnail": "/api/thumbnail/yt_Ldfba_FZG5o",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-RaZkZEmgaF0",
+        "seriesId": "series-yt-chang-ve-si-khong-de-dung-2026",
+        "partNumber": 2,
+        "title": "Phần 2: Chàng Vệ Sĩ Không Dễ Đụng - Phá Giải Bẫy Ngầm Hào Môn (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=RaZkZEmgaF0",
+        "embedUrl": "https://www.youtube.com/embed/RaZkZEmgaF0?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:31:31",
+        "viewsCount": 16800,
+        "thumbnail": "/api/thumbnail/yt_RaZkZEmgaF0",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-KDPDtUJKrhg",
+        "seriesId": "series-yt-chang-ve-si-khong-de-dung-2026",
+        "partNumber": 3,
+        "title": "Phần 3: Chàng Vệ Sĩ Không Dễ Đụng - Rời Hào Môn Mở Quán Bánh Bao (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=KDPDtUJKrhg",
+        "embedUrl": "https://www.youtube.com/embed/KDPDtUJKrhg?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:17:32",
+        "viewsCount": 14700,
+        "thumbnail": "/api/thumbnail/yt_KDPDtUJKrhg",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-qpm4ylZcmSQ",
+        "seriesId": "series-yt-chang-ve-si-khong-de-dung-2026",
+        "partNumber": 4,
+        "title": "Phần 4 Mới Nhất: Chàng Vệ Sĩ Không Dễ Đụng - Ông Chủ Quán Bánh Bao Phá Trọng Án (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=qpm4ylZcmSQ",
+        "embedUrl": "https://www.youtube.com/embed/qpm4ylZcmSQ?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:35:09",
+        "viewsCount": 12600,
+        "thumbnail": "/api/thumbnail/yt_qpm4ylZcmSQ",
+        "publishedAt": "2026-12-20"
+      },
+      {
+        "id": "ep-yt-BD1fuIDfOV4",
+        "seriesId": "series-yt-chang-ve-si-khong-de-dung-2026",
+        "partNumber": 5,
+        "title": "Server 5 (Bản Gộp Marathon Full Phần 1+2+3+4): Vệ Sĩ Không Dễ Chọc (Trọn Bộ 9h54p)",
+        "originalUrl": "https://www.youtube.com/watch?v=BD1fuIDfOV4",
+        "embedUrl": "https://www.youtube.com/embed/BD1fuIDfOV4?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "9:54:17",
+        "viewsCount": 10500,
+        "thumbnail": "/api/thumbnail/yt_BD1fuIDfOV4",
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-11474171_28111733",
     "slug": "full-me-chong-nang-dau-dat-nhau-ra-rieng-tranh-canh-bat-hoa-suyt-gap-r-1733",
     "title": "[Full] Mẹ chồng nàng dâu dắt nhau ra riêng tránh cảnh bất hòa, suýt gặp rắc rối chuyện tiền bạc và điều bất (Full Trọn Bộ 4:10:28)",
