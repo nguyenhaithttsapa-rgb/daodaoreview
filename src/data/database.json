@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18276330_58498495",
+    "slug": "anh-dao-xuan-muon-chap-niem-hoa-ngoc-can-phan-2-pho-vong-can-x-thinh-v-8495",
+    "title": "《ANH ĐÀO XUÂN MUỘN, CHẤP NIỆM HÓA NGỌC CẨN - Phần 2》 _ Phó Vọng Cẩn x Thịnh Vãn Anh _ Nội dung: Thịnh Vãn Anh (Full Trọn Bộ 2:03:40)",
+    "description": "\"《ANH ĐÀO XUÂN MUỘN, CHẤP NIỆM HÓA NGỌC CẨN - Phần 2》 _ Phó Vọng Cẩn x Thịnh Vãn Anh _ Nội dung: Thịnh Vãn Anh\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 3 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Fuong mê AI 1 thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1827633058498495",
+    "coverImage": "/api/thumbnail/1827633058498495",
+    "channelName": "Fuong mê AI 1",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-18276330_58498495",
+        "seriesId": "series-long-18276330_58498495",
+        "partNumber": 1,
+        "title": "《ANH ĐÀO XUÂN MUỘN, CHẤP NIỆM HÓA NGỌC CẨN - Phần 2》 _ Phó Vọng Cẩn x Thịnh Vãn Anh _ Nội dung: Thịnh Vãn Anh (Full Trọn Bộ 2:03:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1827633058498495",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1827633058498495&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:03:40",
+        "thumbnail": "/api/thumbnail/1827633058498495",
+        "viewsCount": 3600,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-yt_lULN65lZsTQ",
     "slug": "ky-hop-dong-cuoi-ceo-ac-ma-de-cuu-ba-co-tuong-ban-doi-minh-ai-ngo-anh--zstq",
     "title": "Ký hợp đồng cưới CEO ác ma để cứu bà, cô tưởng bán đời mình, ai ngờ anh đã đợi cô cả ngàn năm! (Full Trọn Bộ 2:10:35)",
