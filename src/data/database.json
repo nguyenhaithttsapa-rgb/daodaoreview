@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17198305_82415077",
+    "slug": "mua-2-nhat-mong-thanh-huyen-tieu-su-muoi-doan-sung-nhat-kiem-pha-cuu-t-5077",
+    "title": "Mùa 2 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai (Full Trọn Bộ 3:18:05)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Mùa 2 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 8 phần/tập liền mạch với tổng thời lượng khoảng 3 giờ 18 phút, âm thanh thuyết minh rõ ràng do kênh Huyết Lang Vương Quyền Review Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1719830582415077",
+    "coverImage": "/api/thumbnail/1719830582415077",
+    "channelName": "Huyết Lang Vương Quyền Review Phim #232.3",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-17198305_82415077",
+        "seriesId": "series-long-17198305_82415077",
+        "partNumber": 1,
+        "title": "Mùa 2 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai (Full Trọn Bộ 3:18:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1719830582415077",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1719830582415077&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:18:05",
+        "thumbnail": "/api/thumbnail/1719830582415077",
+        "viewsCount": 2400,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-23260474_28172890",
     "slug": "phan-8-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-2890",
     "title": "Phần 8 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 3:20:10)",
@@ -64268,7 +64305,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -123902,7 +123939,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -137611,7 +137648,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -198074,7 +198111,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -210784,7 +210821,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -234448,7 +234485,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -238148,7 +238185,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
