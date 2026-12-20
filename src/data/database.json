@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-93980304_8841014",
+    "slug": "khi-dinh-menh-go-cua-cau-chuyen-bat-dau-phim-hay-tron-bo-nguoi-thua-ke-1014",
+    "title": "Khi định mệnh gõ cửa, câu chuyện bắt đầu_Phim hay trọn bộ Người thừa kế_Phim thuyết minh mời nhất | News 36 (Full Trọn Bộ 2:05:42)",
+    "description": "\"Khi định mệnh gõ cửa, câu chuyện bắt đầu_Phim hay trọn bộ Người thừa kế_Phim thuyết minh mời nhất\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 5 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh News 36 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/939803048841014",
+    "coverImage": "/api/thumbnail/939803048841014",
+    "channelName": "News 36",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-93980304_8841014",
+        "seriesId": "series-long-93980304_8841014",
+        "partNumber": 1,
+        "title": "Khi định mệnh gõ cửa, câu chuyện bắt đầu_Phim hay trọn bộ Người thừa kế_Phim thuyết minh mời nhất | News 36 (Full Trọn Bộ 2:05:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=939803048841014",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D939803048841014&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:05:42",
+        "thumbnail": "/api/thumbnail/939803048841014",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-14855125_82962573",
     "slug": "phim-hay-tron-bo-vuong-gia-thuan-lo-anh-sang-diu-dang-xuat-hien-khi-ta-2573",
     "title": "Phim hay trọn bộ Vương gia thuận lộ, Ánh sáng dịu dàng xuất hiện khi ta cần nhất, Phim thuyết minh mới nhất (Full Trọn Bộ 2:09:21)",
