@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12179293_07490222",
+    "slug": "tron-bo-phan-4-de-nhat-hoan-kho-kinh-su-muon-danh-hoang-de-gom-tien-da-0222",
+    "title": "[TRỌN BỘ PHẦN 4] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Mượn danh hoàng đế gom tiền, dẫn Thanh Phong Doanh dẹp hào cường (Full Trọn Bộ 2:07:47)",
+    "description": "\"[TRỌN BỘ PHẦN 4] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Mượn danh hoàng đế gom tiền, dẫn Thanh Phong Doanh dẹp hào cường\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Đối mặt với cạm bẫy quyền mưu và sự đố kỵ chốn hoàng thành, nhân vật chính dùng mưu lược sắc bén cùng khí phách kiên định để lật tẩy kẻ gian, bảo vệ người thân cận và khẳng định vị thế vững chắc. Âm mưu đan xen duyên phận tạo nên chiều sâu kịch tính, mang đến những cao trào vừa gay cấn vừa giàu cảm xúc. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 7 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thanh Phong Vietsub thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1217929307490222",
+    "coverImage": "/api/thumbnail/1217929307490222",
+    "channelName": "Thanh Phong Vietsub",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-12179293_07490222",
+        "seriesId": "series-long-12179293_07490222",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHẦN 4] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Mượn danh hoàng đế gom tiền, dẫn Thanh Phong Doanh dẹp hào cường (Full Trọn Bộ 2:07:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1217929307490222",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1217929307490222&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:07:47",
+        "thumbnail": "/api/thumbnail/1217929307490222",
+        "viewsCount": 26690,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-11960005_63383470",
     "slug": "full-tieu-cuong-thi-ech-man-phim-al-full-tron-bo-5-30-25-3470",
     "title": "Full: Tiểu Cương Thi | Ếch Mần Phim Al (Full Trọn Bộ 5:30:25)",
