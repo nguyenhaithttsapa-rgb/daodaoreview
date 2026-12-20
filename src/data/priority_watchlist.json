@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:05:00.234Z",
+    "lastCheckedAt": "2026-12-20T14:09:25.651Z",
     "lastEpisodeAddedAt": "2026-12-20T13:01:00.000Z"
   },
   {
@@ -52,20 +52,21 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:05:03.198Z",
+    "lastCheckedAt": "2026-12-20T14:09:28.982Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
     "slug": "mang-vu-khi-hien-dai-vao-thoi-tong-doi-dac-nhiem-xuyen-khong-phan-1-12",
     "seriesId": "series-yt-mang-vu-khi-thoi-tong-2026",
     "displayName": "Mang Vũ Khí Hiện Đại Vào Thời Tống (持械入宋)",
-    "currentMaxEpisode": 12,
+    "currentMaxEpisode": 16,
     "markerKind": "part",
-    "excludePattern": "(bản\\s*3d|phiên\\s*bản\\s*hoạt\\s*hình|audio\\s*tập|ha\\s*viet|haviet)",
+    "excludePattern": "(bản\\s*3d|phiên\\s*bản\\s*hoạt\\s*hình|audio\\s*tập)",
     "minDurationSec": 5400,
     "mustMatchPattern": "(mang\\s*(theo\\s*)?(khẩu\\s*súng|vũ\\s*khí).*nhà\\s*tống|cầm\\s*súng.*nhà\\s*tống|đội\\s*đặc\\s*nhi[ệê]m\\s*xuyên\\s*không\\s*(về\\s*)?(đại|bắc|thời)\\s*tống|持械入宋)",
     "preferredChannels": [
       "Diệp Quân Review Phim",
+      "HaViet video",
       "Lâm Anh Review",
       "An Khánh Reivew",
       "Báo Đốm Review",
@@ -80,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-20T14:05:06.174Z",
+    "lastCheckedAt": "2026-12-20T14:09:31.596Z",
     "lastEpisodeAddedAt": "2026-12-20T14:03:02.824Z"
   }
 ]
