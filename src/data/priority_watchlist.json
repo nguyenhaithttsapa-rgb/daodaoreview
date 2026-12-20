@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:01:53.769Z",
+    "lastCheckedAt": "2026-12-20T16:10:36.088Z",
     "lastEpisodeAddedAt": "2026-12-20T13:01:00.000Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:01:56.402Z",
+    "lastCheckedAt": "2026-12-20T16:10:38.770Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:01:58.919Z",
+    "lastCheckedAt": "2026-12-20T16:10:41.132Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:02:00.947Z",
+    "lastCheckedAt": "2026-12-20T16:10:43.042Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   },
   {
@@ -136,7 +136,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:02:03.036Z",
+    "lastCheckedAt": "2026-12-20T16:10:44.898Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -164,7 +164,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:02:05.515Z",
+    "lastCheckedAt": "2026-12-20T16:10:47.360Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
@@ -192,7 +192,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:02:08.609Z",
+    "lastCheckedAt": "2026-12-20T16:10:50.201Z",
     "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
   },
   {
@@ -218,7 +218,35 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:06:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:06:00.000Z",
+    "lastCheckedAt": "2026-12-20T16:10:51.917Z",
     "lastEpisodeAddedAt": "2026-12-20T16:06:00.000Z"
+  },
+  {
+    "slug": "ta-o-han-quoc-lam-oppa-toi-lam-oppa-o-han-quoc-tron-bo-mua-1-2",
+    "seriesId": "series-yt-ta-o-han-quoc-lam-oppa-2026",
+    "displayName": "Ta Ở Hàn Quốc Làm Oppa (俺在韩国当欧巴)",
+    "currentMaxEpisode": 2,
+    "markerKind": "part",
+    "excludePattern": "(nhạc\\s*chế|karaoke|ost|mv\\s*lyrics)",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "((ta|tôi)\\s*(ở\\s*hàn\\s*quốc\\s*làm|là|làm)\\s*oppa(\\s*ở\\s*hàn\\s*quốc)?|gọi\\s*tôi\\s*là\\s*oppa\\s*hàn\\s*quốc|俺在[韩韓][国國][当當][欧歐]巴)",
+    "preferredChannels": [
+      "Huyền Sam Tv",
+      "THẦN GIÓ REVIEW 🔽",
+      "Tài Phiệt Review",
+      "Phim AI Vietsub",
+      "Như Hoa Review Phim",
+      "Dramafy"
+    ],
+    "queryTemplates": [
+      "Tôi Làm Oppa Ở Hàn Quốc Phần {ep}",
+      "Tôi Làm Oppa Ở Hàn Quốc Mùa {ep}",
+      "Tôi Là Oppa Ở Hàn Quốc Phần {ep}",
+      "Ta Ở Hàn Quốc Làm Oppa Phần {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-20T16:14:00.000Z",
+    "lastCheckedAt": "2026-12-20T16:14:00.000Z",
+    "lastEpisodeAddedAt": "2026-12-20T16:14:00.000Z"
   }
 ]
