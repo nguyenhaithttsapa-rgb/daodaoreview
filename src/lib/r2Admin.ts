@@ -1,5 +1,11 @@
 import { getCloudflareEnv, R2Bucket } from '@/lib/cfEnv';
-import { getSlugShardKey, HomeSsrPayload, SitemapSlugItem, WatchSeriesPayload } from '@/lib/r2Store';
+import {
+  getSlugShardKey,
+  HomeSsrPayload,
+  invalidateWatchPayloadCache,
+  SitemapSlugItem,
+  WatchSeriesPayload,
+} from '@/lib/r2Store';
 import {
   addEpisodeToSeries,
   addSeries,
@@ -86,6 +92,7 @@ async function writeR2Json(r2: R2Bucket, key: string, data: unknown, cacheContro
 }
 
 async function syncCompactHomeSitemap(r2: R2Bucket, compactList: Series[]) {
+  invalidateWatchPayloadCache();
   const existingHome = await readR2Json<Partial<HomeSsrPayload> | null>(r2, 'data/home-ssr.json', null);
   await Promise.all([
     writeR2Json(r2, 'data/series-compact.json', compactList, 'public, max-age=30'),
