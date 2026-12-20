@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24789743_69259085",
+    "slug": "phim-hay-tron-bo-sai-nguoi-dung-duyen-phim-thuyet-minh-moi-nhat-phim-a-9085",
+    "title": "Phim hay trọn bộ Sai người đúng duyên, phim thuyết minh mới nhất, phim AI | Happy Green (Full Trọn Bộ 1:47:21)",
+    "description": "Bộ phim \"Phim hay trọn bộ Sai người đúng duyên\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Nhịp truyện dồn dập, cài cắm nhiều tình tiết vả mặt sảng khoái xen lẫn khoảnh khắc chữa lành cảm xúc, khiến người xem khó lòng rời mắt qua từng chặng diễn biến. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 47 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Happy Green thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2478974369259085",
+    "coverImage": "/api/thumbnail/2478974369259085",
+    "channelName": "Happy Green",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-20",
+    "episodes": [
+      {
+        "id": "ep-long-24789743_69259085",
+        "seriesId": "series-long-24789743_69259085",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Sai người đúng duyên, phim thuyết minh mới nhất, phim AI | Happy Green (Full Trọn Bộ 1:47:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2478974369259085",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2478974369259085&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:47:21",
+        "thumbnail": "/api/thumbnail/2478974369259085",
+        "viewsCount": 28196,
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "series-long-93980304_8841014",
     "slug": "khi-dinh-menh-go-cua-cau-chuyen-bat-dau-phim-hay-tron-bo-nguoi-thua-ke-1014",
     "title": "Khi định mệnh gõ cửa, câu chuyện bắt đầu_Phim hay trọn bộ Người thừa kế_Phim thuyết minh mời nhất | News 36 (Full Trọn Bộ 2:05:42)",
