@@ -16,7 +16,7 @@ const PROTECTED_API_PREFIXES = [
 
 // Whitelist tuyệt đối 100% các bot tìm kiếm, quảng cáo AdSense, AI Search & mạng xã hội hợp lệ
 const VERIFIED_GOOD_BOT_RE =
-  /Googlebot|Mediapartners-Google|AdsBot-Google|Google-Display-Ads-Bot|Google-InspectionTool|GoogleOther|Google-Extended|Google-Read-Aloud|Storebot-Google|Google-Safety|bingbot|msnbot|MicrosoftPreview|adidxbot|OAI-SearchBot|ChatGPT-User|GPTBot|PerplexityBot|Perplexity-User|ClaudeBot|Claude-Web|anthropic-ai|Applebot|facebookexternalhit|Facebot|meta-externalagent|Twitterbot|TelegramBot|Slackbot|Discordbot|WhatsApp|coccocbot|DuckDuckBot|YandexBot|Linespider|Zalo/i;
+  /Googlebot|Mediapartners-Google|AdsBot-Google|Google-Display-Ads-Bot|Google-InspectionTool|GoogleOther|Google-Extended|Google-Read-Aloud|Storebot-Google|Google-Safety|bingbot|msnbot|BingPreview|MicrosoftPreview|adidxbot|IndexNow|OAI-SearchBot|ChatGPT-User|GPTBot|PerplexityBot|Perplexity-User|ClaudeBot|Claude-Web|anthropic-ai|Applebot|facebookexternalhit|Facebot|meta-externalagent|Twitterbot|TelegramBot|Slackbot|Discordbot|WhatsApp|coccocbot|DuckDuckBot|YandexBot|Linespider|Zalo/i;
 
 // ASN máy chủ VPS / Cloud Datacenter thuần túy hay bị thuê chạy botnet giả lập trình duyệt (đã loại trừ hoàn toàn iCloud Private Relay & ISP dân cư để không bao giờ chặn nhầm Việt kiều)
 const BARE_METAL_VPS_BOT_ASNS = new Set([
@@ -67,9 +67,17 @@ function buildHumanTapGateHtml(): string {
 export function middleware(req: NextRequest) {
   const url = req.nextUrl;
   const host = (req.headers.get('host') || url.hostname || '').toLowerCase();
+  const hostOnly = host.split(':')[0];
+  const isProdDomain = hostOnly === 'daodaoreview.com' || hostOnly === 'www.daodaoreview.com';
+  const xfp = (req.headers.get('x-forwarded-proto') || '').split(',')[0].trim().toLowerCase();
+  const cfVisitor = req.headers.get('cf-visitor') || '';
+  const isPlainHttp =
+    xfp === 'http' ||
+    /"scheme"\s*:\s*"http"/i.test(cfVisitor) ||
+    (!xfp && !cfVisitor && url.protocol === 'http:');
 
-  // Chuyển hướng 301 vĩnh viễn www.daodaoreview.com -> daodaoreview.com để tránh trùng lặp SEO
-  if (host === 'www.daodaoreview.com' || host.startsWith('www.daodaoreview.com:')) {
+  // Chuyển hướng 301 vĩnh viễn http:// -> https:// và www.daodaoreview.com -> daodaoreview.com (1 bước duy nhất, tránh trùng lặp SEO trên Bing & Google)
+  if (isProdDomain && (hostOnly === 'www.daodaoreview.com' || isPlainHttp)) {
     const redirectUrl = new URL(req.url);
     redirectUrl.protocol = 'https:';
     redirectUrl.hostname = 'daodaoreview.com';
