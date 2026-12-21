@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11156111_84863775",
+    "slug": "phan-4-xuyen-khong-tu-tien-tro-ve-the-gioi-mat-the-mua-1-4-khi-the-gio-3775",
+    "title": "[PHẦN 4] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với (Full Trọn Bộ 3:01:05)",
+    "description": "Trong thế giới tu tiên huyền bí, nơi mà người ta tin rằng có thể đạt được sự bất tử và quyền lực tối thượng thông qua việc tu luyện, một biến cố lớn đã xảy ra khi thời đại tận thế bắt đầu. Trong bối cảnh này, nhân vật chính của chúng ta phải đối mặt với một hành trình sinh tồn đầy kịch tính. Cô ấy là một người phụ nữ thông thường, không có bất kỳ kỹ năng đặc biệt nào, nhưng cô ấy đã quyết định tham gia vào thế giới tu tiên để tìm kiếm một cuộc sống tốt đẹp hơn. Khi bắt đầu, nhân vật chính phải đối mặt với một thế giới đầy thách thức và nguy hiểm. Cô ấy phải học cách tự vệ và tìm kiếm nguồn lực để tồn tại trong một thế giới nơi mà người ta sẵn sàng giết chóc để đạt được mục tiêu.",
+    "thumbnail": "/api/thumbnail/1115611184863775",
+    "coverImage": "/api/thumbnail/1115611184863775",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-11156111_84863775",
+        "seriesId": "series-long-11156111_84863775",
+        "partNumber": 1,
+        "title": "[PHẦN 4] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với (Full Trọn Bộ 3:01:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1115611184863775",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1115611184863775&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:01:05",
+        "thumbnail": "/api/thumbnail/1115611184863775",
+        "viewsCount": 49029,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-10045319_72384673",
     "slug": "tro-lai-80-khong-muon-ga-cho-chong-truoc-phan-2-bo-nay-co-2-phan-ai-ch-4673",
     "title": "Trở Lại 80: Không Muốn Gả Cho Chồng Trước (Phần 2) Bộ này có 2 phần, ai chưa xem P1 thì ghé qua đây nha, hiện (Full Trọn Bộ 2:11:03)",
