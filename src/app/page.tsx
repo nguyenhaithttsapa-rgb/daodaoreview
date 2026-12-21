@@ -75,6 +75,9 @@ export default async function Home() {
           <li>
             <Link href="/bo-phim">Tổng Hợp Hệ Liệt Phim Dài Kỳ Trọn Bộ</Link>
           </li>
+          <li>
+            <Link href="/muc-luc">Mục Lục Toàn Bộ Kho Phim &amp; Bài Phân Tích Chuyên Sâu</Link>
+          </li>
           {CATEGORY_HUBS.map((cat) => (
             <li key={cat.slug}>
               <Link href={`/the-loai/${cat.slug}`}>{cat.seoTitle}</Link>

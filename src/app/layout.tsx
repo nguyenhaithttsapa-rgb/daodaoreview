@@ -165,6 +165,8 @@ export default function RootLayout({
             <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
               <p>© 2026 Dao Dao Review. Trang tổng hợp video nhúng trực tiếp từ các nền tảng mạng xã hội.</p>
               <nav aria-label="Thông tin pháp lý và liên hệ" className="flex flex-wrap justify-center gap-4">
+                <Link href="/bo-phim" className="hover:text-cyan-400 transition-colors">Hệ liệt trọn bộ</Link>
+                <Link href="/muc-luc" className="hover:text-cyan-400 transition-colors">Mục lục toàn kho phim</Link>
                 <Link href="/about" className="hover:text-cyan-400 transition-colors">Giới thiệu</Link>
                 <Link href="/privacy-policy" className="hover:text-cyan-400 transition-colors">Chính sách bảo mật</Link>
                 <Link href="/terms" className="hover:text-cyan-400 transition-colors">Điều khoản</Link>

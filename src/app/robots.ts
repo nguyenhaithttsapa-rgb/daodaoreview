@@ -15,7 +15,7 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'PerplexityBot', 'Google-Extended'],
-        allow: ['/', '/watch/', '/bo-phim/', '/the-loai/', '/llms.txt', '/sitemap.xml', '/priority-sitemap.xml', '/video-sitemap.xml', '/feed.xml'],
+        allow: ['/', '/watch/', '/bo-phim/', '/muc-luc', '/the-loai/', '/llms.txt', '/sitemap.xml', '/priority-sitemap.xml', '/video-sitemap.xml', '/feed.xml'],
         disallow: ['/admin/'],
       },
     ],

@@ -77,6 +77,18 @@ export async function GET() {
     '<changefreq>hourly</changefreq>',
     '<priority>1.0</priority>',
     '</url>',
+    '<url>',
+    `<loc>${baseUrl}/muc-luc</loc>`,
+    `<lastmod>${nowIso}</lastmod>`,
+    '<changefreq>hourly</changefreq>',
+    '<priority>0.98</priority>',
+    '</url>',
+    '<url>',
+    `<loc>${baseUrl}/bo-phim</loc>`,
+    `<lastmod>${nowIso}</lastmod>`,
+    '<changefreq>daily</changefreq>',
+    '<priority>0.98</priority>',
+    '</url>',
   ];
 
   const emitted = new Set<string>();

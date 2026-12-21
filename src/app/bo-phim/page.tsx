@@ -68,9 +68,15 @@ export default async function FranchiseDirectoryPage() {
           Tổng hợp <strong className="text-cyan-300">{franchises.length} bộ phim nhiều phần/mùa</strong> đã được hệ thống tự động gom nhóm và sắp xếp tuần tự từ Phần 1 / Mùa 1 tới phần mới nhất, giúp bạn theo dõi liền mạch hàng chục giờ thuyết minh không lo nhảy tập hay lạc mất phần tiếp theo.
         </p>
 
-        {/* Thanh chuyển nhanh sang các Trang Thể Loại */}
+        {/* Thanh chuyển nhanh sang Mục Lục Toàn Kho & các Trang Thể Loại */}
         <div className="flex flex-wrap items-center gap-2 pt-2">
-          <span className="text-xs font-semibold text-slate-400 mr-1">Khám phá theo thể loại:</span>
+          <Link
+            href="/muc-luc"
+            className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-cyan-600/25 to-purple-600/25 hover:from-cyan-600/40 hover:to-purple-600/40 border border-cyan-400/50 text-xs font-extrabold text-cyan-200 transition"
+          >
+            📖 Mục Lục Toàn Bộ 5.200+ Phim &amp; Bài Phân Tích
+          </Link>
+          <span className="text-xs font-semibold text-slate-400 mx-1">Thể loại:</span>
           {CATEGORY_HUBS.map((cat) => (
             <Link
               key={cat.slug}

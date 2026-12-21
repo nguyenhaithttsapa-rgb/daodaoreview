@@ -290,36 +290,70 @@ export default async function CategoryHubPage({ params, searchParams }: Category
           })}
         </div>
 
-        {/* Phân trang chuẩn SEO */}
-        {totalPages > 1 && (
-          <div className="flex items-center justify-center gap-3 pt-4">
-            {pageNum > 1 && (
-              <Link
-                href={
-                  pageNum === 2
-                    ? `/the-loai/${catDef.slug}`
-                    : `/the-loai/${catDef.slug}?page=${pageNum - 1}`
-                }
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-sm font-semibold text-slate-200 transition"
-              >
-                <ChevronLeft className="w-4 h-4" />
-                <span>Trang trước</span>
-              </Link>
-            )}
-            <span className="px-4 py-2 rounded-xl bg-cyan-950/60 border border-cyan-500/30 text-sm font-bold text-cyan-300">
-              Trang {pageNum} / {totalPages}
-            </span>
-            {pageNum < totalPages && (
-              <Link
-                href={`/the-loai/${catDef.slug}?page=${pageNum + 1}`}
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-600 to-purple-600 hover:from-cyan-500 hover:to-purple-500 text-sm font-bold text-white shadow-md transition"
-              >
-                <span>Trang tiếp</span>
-                <ChevronRight className="w-4 h-4" />
-              </Link>
-            )}
-          </div>
-        )}
+        {/* Phân trang chuẩn SEO rút phẳng độ sâu Click (Click-Depth <= 2-3 cho Googlebot & Độc giả) */}
+        {totalPages > 1 && (() => {
+          const pageSet = new Set<number>();
+          for (let p = 1; p <= Math.min(4, totalPages); p++) pageSet.add(p);
+          for (let p = Math.max(1, pageNum - 3); p <= Math.min(totalPages, pageNum + 3); p++) {
+            pageSet.add(p);
+          }
+          for (let p = 10; p < totalPages; p += 5) pageSet.add(p);
+          pageSet.add(totalPages);
+          const sortedPages = Array.from(pageSet).sort((a, b) => a - b);
+          const buildHref = (p: number) =>
+            p <= 1 ? `/the-loai/${catDef.slug}` : `/the-loai/${catDef.slug}?page=${p}`;
+
+          return (
+            <nav
+              aria-label={`Phân trang thể loại ${catDef.label}`}
+              className="flex flex-wrap items-center justify-center gap-2 pt-4"
+            >
+              {pageNum > 1 && (
+                <Link
+                  href={buildHref(pageNum - 1)}
+                  className="min-h-[38px] inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs sm:text-sm font-semibold text-slate-200 transition"
+                >
+                  <ChevronLeft className="w-4 h-4" />
+                  <span>Trước</span>
+                </Link>
+              )}
+
+              {sortedPages.map((p, idx) => {
+                const prevP = idx > 0 ? sortedPages[idx - 1] : 0;
+                const showGap = prevP > 0 && p - prevP > 1;
+                const isActive = p === pageNum;
+                return (
+                  <span key={p} className="inline-flex items-center gap-2">
+                    {showGap && (
+                      <span className="text-slate-500 text-xs select-none px-0.5">…</span>
+                    )}
+                    <Link
+                      href={buildHref(p)}
+                      aria-current={isActive ? 'page' : undefined}
+                      className={`min-h-[38px] min-w-[38px] px-3 py-2 rounded-xl text-xs sm:text-sm font-bold inline-flex items-center justify-center border transition ${
+                        isActive
+                          ? 'bg-gradient-to-r from-cyan-600 to-purple-600 border-cyan-400 text-white shadow-[0_0_12px_rgba(6,182,212,0.4)]'
+                          : 'bg-slate-900/90 hover:bg-slate-800 border-slate-800 hover:border-cyan-500/40 text-slate-300 hover:text-cyan-300'
+                      }`}
+                    >
+                      {p}
+                    </Link>
+                  </span>
+                );
+              })}
+
+              {pageNum < totalPages && (
+                <Link
+                  href={buildHref(pageNum + 1)}
+                  className="min-h-[38px] inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-gradient-to-r from-cyan-600 to-purple-600 hover:from-cyan-500 hover:to-purple-500 text-xs sm:text-sm font-bold text-white shadow-md transition"
+                >
+                  <span>Tiếp</span>
+                  <ChevronRight className="w-4 h-4" />
+                </Link>
+              )}
+            </nav>
+          );
+        })()}
       </section>
     </div>
   );

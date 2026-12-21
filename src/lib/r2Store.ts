@@ -22,6 +22,84 @@ import bundledSlugRedirects from '@/data/slug_redirects.json';
 const LOCAL_SLUG_REDIRECTS = bundledSlugRedirects as Record<string, string>;
 let isolateRedirectsCache: { ts: number; data: Record<string, string> } | null = null;
 
+export interface SeoArticleIndexEntry {
+  slug: string;
+  headline?: string;
+  updatedAt?: string;
+}
+
+let isolateSeoArticlesIndexCache: {
+  ts: number;
+  map: Map<string, SeoArticleIndexEntry>;
+} | null = null;
+
+export async function getSeoArticlesIndexMapAsync(): Promise<Map<string, SeoArticleIndexEntry>> {
+  const now = Date.now();
+  if (isolateSeoArticlesIndexCache && now - isolateSeoArticlesIndexCache.ts < 60000) {
+    return isolateSeoArticlesIndexCache.map;
+  }
+
+  const map = new Map<string, SeoArticleIndexEntry>();
+  const { R2_BUCKET } = getCloudflareEnv();
+
+  if (R2_BUCKET) {
+    try {
+      const [idxObj, adminObj] = await Promise.all([
+        R2_BUCKET.get('data/seo-articles-index.json'),
+        R2_BUCKET.get('data/admin-seo-articles.json'),
+      ]);
+      if (idxObj) {
+        const list = await idxObj.json<SeoArticleIndexEntry[]>();
+        if (Array.isArray(list)) {
+          for (const item of list) {
+            if (item?.slug) {
+              map.set(item.slug, {
+                slug: item.slug,
+                headline: item.headline,
+                updatedAt: item.updatedAt,
+              });
+            }
+          }
+        }
+      }
+      if (adminObj) {
+        const adminMap = await adminObj.json<Record<string, SeoArticle>>();
+        if (adminMap && typeof adminMap === 'object') {
+          for (const [slug, art] of Object.entries(adminMap)) {
+            if (slug && art) {
+              map.set(slug, {
+                slug,
+                headline: art.headline,
+                updatedAt: art.updatedAt,
+              });
+            }
+          }
+        }
+      }
+    } catch {}
+    isolateSeoArticlesIndexCache = { ts: now, map };
+    return map;
+  }
+
+  // Local dev fallback
+  try {
+    const fs = await import('fs');
+    const path = await import('path');
+    const p = path.resolve(process.cwd(), 'src/data/seo_articles.json');
+    if (fs.existsSync(p)) {
+      const raw = JSON.parse(fs.readFileSync(p, 'utf8')) as Record<string, SeoArticle>;
+      for (const [slug, art] of Object.entries(raw || {})) {
+        if (slug && art) {
+          map.set(slug, { slug, headline: art.headline, updatedAt: art.updatedAt });
+        }
+      }
+    }
+  } catch {}
+
+  isolateSeoArticlesIndexCache = { ts: now, map };
+  return map;
+}
+
 async function getSlugRedirectsMapAsync(): Promise<Record<string, string>> {
   const now = Date.now();
   if (isolateRedirectsCache && now - isolateRedirectsCache.ts < 60000) {
