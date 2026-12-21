@@ -1,10 +1,12 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { Bookmark, Check, Share2, ThumbsUp } from 'lucide-react';
+import { Bookmark, BellRing, Check, Share2, ThumbsUp } from 'lucide-react';
 import { Series } from '@/types/video';
 import { useUserLibrary } from '@/hooks/useUserLibrary';
 import { trackGaEvent } from '@/lib/analytics';
+import { openMovieRequestModal } from '@/components/MovieRequestModal';
+import { formatCleanHeadline } from '@/lib/titleFormatter';
 
 interface WatchActionButtonsProps {
   series: Series;
@@ -129,6 +131,22 @@ export default function WatchActionButtons({ series, episodeId }: WatchActionBut
             <span>Chia sẻ</span>
           </>
         )}
+      </button>
+
+      <button
+        type="button"
+        onClick={() =>
+          openMovieRequestModal({
+            requestType: 'report_episode',
+            movieName: formatCleanHeadline(series.title),
+            sourceSlug: series.slug,
+          })
+        }
+        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/35 hover:border-amber-400 text-amber-200 transition cursor-pointer"
+        title="Báo tập mới hoặc yêu cầu bộ phim khác"
+      >
+        <BellRing className="w-4 h-4 text-amber-400" />
+        <span>Báo tập mới / Yêu cầu</span>
       </button>
     </div>
   );

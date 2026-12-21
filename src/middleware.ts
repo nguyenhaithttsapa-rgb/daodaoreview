@@ -160,10 +160,13 @@ export function middleware(req: NextRequest) {
 
   const isAdminWriteOnSeries =
     url.pathname.startsWith('/api/series') && req.method !== 'GET';
+  const isAdminManageMovieRequests =
+    url.pathname.startsWith('/api/movie-requests') && req.method !== 'POST';
 
   if (
     url.pathname.startsWith('/admin') ||
     isAdminWriteOnSeries ||
+    isAdminManageMovieRequests ||
     PROTECTED_API_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))
   ) {
     const basicAuth = req.headers.get('authorization');

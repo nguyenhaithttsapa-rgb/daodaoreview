@@ -4,7 +4,7 @@ import { useState, useEffect, useMemo, useRef } from 'react';
 import { Series } from '@/types/video';
 import { parseVideoUrl } from '@/lib/parser';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
-import { PlusCircle, Link as LinkIcon, Film, CheckCircle2, AlertCircle, PlaySquare, Layers, Search, Bot, Trash2, ShieldCheck, Sparkles, Video, Upload, Image as ImageIcon, Eye, Play, ExternalLink, RefreshCw, Pause, Stethoscope } from 'lucide-react';
+import { PlusCircle, Link as LinkIcon, Film, CheckCircle2, AlertCircle, PlaySquare, Layers, Search, Bot, Trash2, ShieldCheck, Sparkles, Video, Upload, Image as ImageIcon, Eye, Play, ExternalLink, RefreshCw, Pause, Stethoscope, Lightbulb, BellRing } from 'lucide-react';
 
 const FB_BOOKMARKLET_CODE =
   "javascript:(function(){try{var u=location.href;var main=document.querySelector('[role=\"main\"]')||document.body;var btns=main.querySelectorAll('div[role=\"button\"]');for(var i=0;i<btns.length;i++){var bt=(btns[i].innerText||'').trim();if(bt==='Xem thêm'||bt==='See more'){try{btns[i].click();}catch(e){}}}var dirs=main.querySelectorAll('div[dir=\"auto\"],span[dir=\"auto\"]');var lines=[];for(var j=0;j<dirs.length;j++){var t=(dirs[j].innerText||'').replace(/\\s+/g,' ').trim();if(t.length>=6&&t.length<=600&&!/^(Thích|Bình luận|Chia sẻ|Theo dõi|Đăng nhập|Xem thêm|Phát lại|Gửi|Reels)$/i.test(t)&&lines.indexOf(t)===-1){lines.push(t);if(lines.length>=6)break;}}var ch='';var hEls=main.querySelectorAll('h2 a,h3 a,a[role=\"link\"] span');for(var k=0;k<hEls.length;k++){var ct=(hEls[k].innerText||'').trim();if(ct.length>=2&&ct.length<=50&&!/^(Reels|Video|Theo dõi|Follow)$/i.test(ct)){ch=ct;break;}}var cap=lines.join(' | ').slice(0,900)||document.title||'';window.open('https://daodaoreview.com/admin?autoUrl='+encodeURIComponent(u)+'&autoText='+encodeURIComponent(cap)+'&autoChannel='+encodeURIComponent(ch),'_blank');}catch(err){alert('Lỗi đọc trang: '+err.message);}})();";
@@ -69,6 +69,12 @@ export default function AdminPage() {
   const [adsenseCov, setAdsenseCov] = useState<any>(null);
   const [adsenseWritingBatch, setAdsenseWritingBatch] = useState(false);
   const [adsenseStatusMsg, setAdsenseStatusMsg] = useState<string | null>(null);
+
+  // Hộp thư Khán Giả Yêu Cầu Phim & Báo Tập Mới (lưu trên Cloudflare R2 data/movie-requests.json)
+  const [movieRequests, setMovieRequests] = useState<any[]>([]);
+  const [movieReqPendingCount, setMovieReqPendingCount] = useState(0);
+  const [movieReqLoading, setMovieReqLoading] = useState(false);
+  const reelCrawlerSectionRef = useRef<HTMLDivElement | null>(null);
 
   // Bot Cào Tự Động Facebook Reels Theo Kênh / URL / Hình Ảnh
   const [reelCrawlUrl, setReelCrawlUrl] = useState('');
@@ -759,10 +765,72 @@ export default function AdminPage() {
     }
   }
 
+  async function loadMovieRequests() {
+    setMovieReqLoading(true);
+    try {
+      const res = await fetch('/api/movie-requests', { cache: 'no-store' });
+      const data = await res.json();
+      if (data?.ok && Array.isArray(data.items)) {
+        setMovieRequests(data.items);
+        setMovieReqPendingCount(typeof data.pendingCount === 'number' ? data.pendingCount : 0);
+      }
+    } catch {
+    } finally {
+      setMovieReqLoading(false);
+    }
+  }
+
+  async function handleToggleMovieRequestStatus(id: string, nextStatus: 'pending' | 'done') {
+    try {
+      const res = await fetch('/api/movie-requests', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id, status: nextStatus }),
+      });
+      const data = await res.json();
+      if (data?.ok && Array.isArray(data.items)) {
+        setMovieRequests(data.items);
+        setMovieReqPendingCount(data.pendingCount || 0);
+      }
+    } catch {}
+  }
+
+  async function handleDeleteMovieRequest(id?: string, clearDone?: boolean) {
+    try {
+      const qs = clearDone ? '?clearDone=1' : `?id=${encodeURIComponent(id || '')}`;
+      const res = await fetch(`/api/movie-requests${qs}`, { method: 'DELETE' });
+      const data = await res.json();
+      if (data?.ok && Array.isArray(data.items)) {
+        setMovieRequests(data.items);
+        setMovieReqPendingCount(data.pendingCount || 0);
+      }
+    } catch {}
+  }
+
+  function handleSendRequestToCrawler(reqItem: any) {
+    const cleanMovie = String(reqItem?.movieName || '').trim();
+    const refUrl = String(reqItem?.referenceUrl || '').trim();
+    setReelCrawlFilmName(cleanMovie);
+    setYtSearchQuery(cleanMovie);
+    setAiMovieAnalysis({
+      movieTitle: cleanMovie,
+      category: 'Đô Thị',
+      plotSummary: reqItem?.note ? `Ghi chú khán giả: ${reqItem.note}` : '',
+    });
+    if (refUrl) {
+      setReelCrawlUrl(refUrl);
+    }
+    reelCrawlerSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (cleanMovie.length >= 2) {
+      void handleSearchYoutubeReplacement(cleanMovie);
+    }
+  }
+
   useEffect(() => {
     fetchSeries();
     void loadDeadLinkDoctorStatus();
     void loadAdSenseCoverageStatus();
+    void loadMovieRequests();
     if (typeof window !== 'undefined') {
       const sp = new URLSearchParams(window.location.search);
       const autoUrl = (sp.get('autoUrl') || '').trim();
@@ -1053,6 +1121,167 @@ export default function AdminPage() {
         <div className="px-4 py-2 rounded-2xl bg-cyan-950/60 border border-cyan-500/40 text-cyan-300 text-xs font-bold">
           {loading ? '⏳ Đang tải kho phim...' : `🎬 ${seriesList.length.toLocaleString()} bộ phim (Cloudflare R2)`}
         </div>
+      </div>
+
+      {/* HỘP THƯ KHÁN GIẢ YÊU CẦU PHIM MỚI & BÁO TẬP MỚI (CLOUDFLARE R2) */}
+      <div className="bg-gradient-to-r from-fuchsia-950/45 via-slate-900 to-cyan-950/40 border-2 border-cyan-500/45 rounded-3xl p-5 sm:p-7 shadow-2xl space-y-4">
+        <div className="flex items-start justify-between flex-wrap gap-3">
+          <div className="flex items-start gap-3">
+            <div className="p-3 rounded-2xl bg-gradient-to-br from-cyan-500 to-purple-600 text-white shadow-lg shrink-0">
+              <Lightbulb className="w-6 h-6" />
+            </div>
+            <div>
+              <div className="flex items-center flex-wrap gap-2">
+                <h2 className="text-base sm:text-xl font-bold text-white">
+                  Hộp Thư Khán Giả Yêu Cầu Phim &amp; Báo Tập Mới
+                </h2>
+                <span
+                  className={`px-2.5 py-0.5 rounded-full text-[11px] font-extrabold ${
+                    movieReqPendingCount > 0
+                      ? 'bg-amber-400 text-slate-950'
+                      : 'bg-slate-800 text-slate-300'
+                  }`}
+                >
+                  {movieReqPendingCount} chờ xử lý / {movieRequests.length} tổng
+                </span>
+              </div>
+              <p className="text-xs text-slate-300 mt-1">
+                Khán giả bấm nút <strong>&ldquo;Yêu Cầu Phim&rdquo;</strong> trên thanh điều hướng hoặc <strong>&ldquo;Báo tập mới&rdquo;</strong> dưới khung xem phim sẽ gửi thẳng về đây. Bấm 1 chạm để đẩy tên phim xuống Bot tìm nguồn YouTube tiếng Việt sạch!
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-2">
+            {movieRequests.some((x) => x.status === 'done') && (
+              <button
+                type="button"
+                onClick={() => void handleDeleteMovieRequest(undefined, true)}
+                className="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-semibold text-slate-300 transition cursor-pointer"
+              >
+                🧹 Dọn mục đã xong
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => void loadMovieRequests()}
+              disabled={movieReqLoading}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-cyan-950/80 hover:bg-cyan-900 border border-cyan-500/40 text-xs font-bold text-cyan-200 transition cursor-pointer"
+            >
+              <RefreshCw className={`w-3.5 h-3.5 ${movieReqLoading ? 'animate-spin' : ''}`} />
+              <span>Làm mới</span>
+            </button>
+          </div>
+        </div>
+
+        {movieRequests.length === 0 ? (
+          <div className="p-4 rounded-2xl bg-slate-950/70 border border-slate-800 text-xs text-slate-400 text-center">
+            Hiện chưa có yêu cầu phim mới nào từ khán giả. Khi khán giả gửi yêu cầu, danh sách sẽ hiển thị ngay tại đây.
+          </div>
+        ) : (
+          <div className="space-y-2 max-h-80 overflow-y-auto pr-1">
+            {movieRequests.map((reqItem) => {
+              const isDone = reqItem.status === 'done';
+              return (
+                <div
+                  key={reqItem.id}
+                  className={`p-3.5 rounded-2xl border flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition ${
+                    isDone
+                      ? 'bg-slate-950/50 border-slate-800/80 opacity-65'
+                      : 'bg-slate-950/90 border-cyan-500/35'
+                  }`}
+                >
+                  <div className="space-y-1 min-w-0">
+                    <div className="flex items-center flex-wrap gap-2">
+                      <span
+                        className={`px-2 py-0.5 rounded text-[10px] font-extrabold uppercase ${
+                          reqItem.requestType === 'report_episode'
+                            ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40'
+                            : 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/40'
+                        }`}
+                      >
+                        {reqItem.requestType === 'report_episode' ? '🔔 Báo tập mới / Nguồn' : '💡 Yêu cầu phim mới'}
+                      </span>
+                      <strong className="text-sm text-white break-words">{reqItem.movieName}</strong>
+                      {reqItem.country && (
+                        <span className="px-1.5 py-0.5 rounded bg-slate-800 text-[10px] font-mono text-slate-300">
+                          {reqItem.country}
+                        </span>
+                      )}
+                      <span className="text-[11px] text-slate-500">
+                        {new Date(reqItem.createdAt).toLocaleString('vi-VN')}
+                      </span>
+                    </div>
+
+                    {reqItem.note && (
+                      <p className="text-xs text-slate-300 leading-relaxed">
+                        Ghi chú: {reqItem.note}
+                      </p>
+                    )}
+
+                    <div className="flex items-center flex-wrap gap-3 text-[11px]">
+                      {reqItem.referenceUrl && (
+                        <a
+                          href={reqItem.referenceUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-fuchsia-300 hover:underline inline-flex items-center gap-1 truncate max-w-xs"
+                        >
+                          <ExternalLink className="w-3 h-3" />
+                          <span>Link khán giả đính kèm</span>
+                        </a>
+                      )}
+                      {reqItem.sourceSlug && (
+                        <a
+                          href={`/watch/${reqItem.sourceSlug}`}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-cyan-400 hover:underline inline-flex items-center gap-1"
+                        >
+                          <BellRing className="w-3 h-3" />
+                          <span>Từ trang: /watch/{reqItem.sourceSlug}</span>
+                        </a>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="flex items-center flex-wrap gap-2 shrink-0">
+                    <button
+                      type="button"
+                      onClick={() => handleSendRequestToCrawler(reqItem)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-cyan-600 to-purple-600 hover:from-cyan-500 hover:to-purple-500 text-white text-xs font-bold shadow transition cursor-pointer"
+                    >
+                      <Search className="w-3.5 h-3.5" />
+                      <span>Tìm Nguồn YouTube</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() =>
+                        void handleToggleMovieRequestStatus(reqItem.id, isDone ? 'pending' : 'done')
+                      }
+                      className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                        isDone
+                          ? 'bg-slate-900 border-slate-700 text-slate-300 hover:text-white'
+                          : 'bg-emerald-600/20 border-emerald-500/45 text-emerald-300 hover:bg-emerald-600/35'
+                      }`}
+                    >
+                      {isDone ? '↩ Mở lại' : '✅ Đã xử lý'}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => void handleDeleteMovieRequest(reqItem.id)}
+                      className="p-1.5 rounded-xl bg-rose-950/60 hover:bg-rose-900/70 border border-rose-500/35 text-rose-300 transition cursor-pointer"
+                      title="Xóa yêu cầu này"
+                    >
+                      <Trash2 className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
       </div>
 
       {/* SECTION TIẾN ĐỘ ĐỘ PHỦ BÀI PHÂN TÍCH CHUYÊN SÂU 550–750 TỪ CHUẨN GOOGLE ADSENSE */}
@@ -1602,7 +1831,10 @@ export default function AdminPage() {
       </div>
 
       {/* SECTION BOT CÀO REELS THEO HÌNH ẢNH & POSTER (REEL POSTER CRAWLER BOT) */}
-      <div className="bg-gradient-to-r from-fuchsia-950/40 via-slate-900 to-purple-950/40 border-2 border-fuchsia-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-5">
+      <div
+        ref={reelCrawlerSectionRef}
+        className="bg-gradient-to-r from-fuchsia-950/40 via-slate-900 to-purple-950/40 border-2 border-fuchsia-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-5"
+      >
         <div className="flex items-center justify-between flex-wrap gap-4">
           <div className="flex items-center gap-3">
             <div className="p-3 rounded-2xl bg-gradient-to-br from-fuchsia-600 to-purple-600 text-white shadow-lg shadow-fuchsia-950/50">

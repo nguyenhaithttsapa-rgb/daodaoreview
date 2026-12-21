@@ -5,6 +5,7 @@ import VideoPlayer from '@/components/VideoPlayer';
 import {
   Play,
   Sparkles,
+  Flame,
   Eye,
   Layers,
   Clock,
@@ -12,6 +13,7 @@ import {
   Filter,
   X,
   ChevronRight,
+  ChevronLeft,
   Tv,
   BookOpen,
   Loader2,
@@ -27,6 +29,7 @@ import { useUserLibrary } from '@/hooks/useUserLibrary';
 import { Series } from '@/types/video';
 import { FeaturedHubCard, ShortEpisodeCard } from '@/lib/r2Store';
 import { CATEGORY_HUBS, getCategoryHubByLabel } from '@/lib/hubConfig';
+import { TOP_AI_2026_MOVIES } from '@/lib/topAi2026Config';
 import { getSafeThumbnail, getFallbackPoster } from '@/lib/thumbnailHelper';
 import {
   extractFranchiseGroupKey,
@@ -79,6 +82,13 @@ export default function HomePageClient({
   const [isLoadingMore, setIsLoadingMore] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
   const didMountUrlSync = useRef(false);
+  const topAiScrollRef = useRef<HTMLDivElement | null>(null);
+
+  const scrollTopAiShelf = (dir: 'left' | 'right') => {
+    if (!topAiScrollRef.current) return;
+    const delta = dir === 'left' ? -560 : 560;
+    topAiScrollRef.current.scrollBy({ left: delta, behavior: 'smooth' });
+  };
 
   // Đồng bộ tham số /?q=... và /?cat=... khi mở từ thanh tìm kiếm 404 hoặc Google Sitelinks SearchAction
   useEffect(() => {
@@ -379,6 +389,133 @@ export default function HomePageClient({
             })}
           </div>
         </div>
+
+        {/* KỆ ĐẶC BIỆT: TOP 10 SIÊU PHẨM PHIM AI SIÊU THỰC HOT NHẤT 2026 (GIỮ NGUYÊN 100% URL GỐC) */}
+        {!hasActiveSearch && activeCategory === 'Tất cả' && (
+          <section
+            aria-label="Top 10 Siêu Phẩm Phim AI Hot Nhất 2026"
+            className="bg-gradient-to-br from-[#120726]/90 via-[#0a0514]/95 to-slate-950 border border-fuchsia-500/35 rounded-3xl p-4 sm:p-5 shadow-[0_0_30px_rgba(217,70,239,0.14)] space-y-3.5"
+          >
+            <div className="flex items-center justify-between gap-3 flex-wrap">
+              <div className="flex items-center gap-2.5">
+                <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 via-rose-500 to-fuchsia-600 flex items-center justify-center shadow-[0_0_15px_rgba(244,63,94,0.5)] flex-shrink-0">
+                  <Flame className="w-5 h-5 text-white fill-white" />
+                </div>
+                <div>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <h2 className="text-base sm:text-xl font-extrabold text-white tracking-tight">
+                      Top 10 Siêu Phẩm Phim AI Siêu Thực Hot Nhất 2026
+                    </h2>
+                    <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-amber-500/20 text-amber-300 border border-amber-400/40">
+                      Đủ 10/10 Bộ • Đa Server
+                    </span>
+                  </div>
+                  <p className="text-xs text-slate-400 mt-0.5">
+                    Bảng xếp hạng phim ngắn AI người thật gây sốt Douyin &amp; Bilibili — thuyết minh/Vietsub trọn bộ kèm bài phân tích chuyên sâu.
+                  </p>
+                </div>
+              </div>
+
+              <div className="hidden sm:flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => scrollTopAiShelf('left')}
+                  aria-label="Cuộn sang trái"
+                  className="p-2 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-purple-500/30 hover:border-cyan-400 text-slate-200 transition cursor-pointer"
+                >
+                  <ChevronLeft className="w-4 h-4 text-cyan-400" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scrollTopAiShelf('right')}
+                  aria-label="Cuộn sang phải"
+                  className="p-2 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-purple-500/30 hover:border-cyan-400 text-slate-200 transition cursor-pointer"
+                >
+                  <ChevronRight className="w-4 h-4 text-cyan-400" />
+                </button>
+              </div>
+            </div>
+
+            <div
+              ref={topAiScrollRef}
+              className="flex gap-3.5 overflow-x-auto pb-2 pt-1 scrollbar-none snap-x snap-mandatory"
+            >
+              {TOP_AI_2026_MOVIES.map((item) => {
+                const isTop3 = item.rank <= 3;
+                const rankGradient =
+                  item.rank === 1
+                    ? 'from-amber-400 via-yellow-500 to-orange-600 text-slate-950 shadow-[0_0_15px_rgba(245,158,11,0.7)]'
+                    : item.rank === 2
+                      ? 'from-cyan-300 via-cyan-400 to-blue-600 text-slate-950 shadow-[0_0_14px_rgba(34,211,238,0.6)]'
+                      : item.rank === 3
+                        ? 'from-fuchsia-400 via-pink-500 to-purple-600 text-white shadow-[0_0_14px_rgba(217,70,239,0.6)]'
+                        : 'from-slate-800 to-purple-950 text-cyan-200 border border-cyan-500/35';
+
+                return (
+                  <Link
+                    key={item.slug}
+                    href={`/watch/${item.slug}`}
+                    className={`group snap-start flex-shrink-0 w-[230px] sm:w-[250px] rounded-2xl overflow-hidden bg-slate-900/85 border transition duration-300 hover:-translate-y-1 flex flex-col justify-between ${
+                      isTop3
+                        ? 'border-amber-400/45 hover:border-amber-300 hover:shadow-[0_0_24px_rgba(245,158,11,0.28)]'
+                        : 'border-purple-500/30 hover:border-cyan-400/70 hover:shadow-[0_0_22px_rgba(6,182,212,0.22)]'
+                    }`}
+                  >
+                    <div>
+                      <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
+                        <img
+                          src={getSafeThumbnail(item.thumbnail, item.slug)}
+                          alt={`${item.title} - Top ${item.rank} Phim AI 2026`}
+                          loading={item.rank <= 4 ? 'eager' : 'lazy'}
+                          decoding="async"
+                          onError={(e) => {
+                            const target = e.currentTarget;
+                            target.onerror = null;
+                            target.src = getFallbackPoster(item.slug);
+                          }}
+                          className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent" />
+
+                        <span
+                          className={`absolute top-2 left-2 px-2.5 py-0.5 rounded-lg bg-gradient-to-r ${rankGradient} text-xs font-black tracking-tight`}
+                        >
+                          TOP #{item.rank}
+                        </span>
+
+                        <span className="absolute top-2 right-2 px-2 py-0.5 rounded-lg bg-black/80 backdrop-blur-md border border-rose-500/45 text-[11px] font-bold text-amber-300 flex items-center gap-1">
+                          <span>🔥</span>
+                          <span>{item.heatScore}đ</span>
+                        </span>
+
+                        <span className="absolute bottom-2 left-2 right-2 flex items-center justify-between gap-1.5 text-[10px]">
+                          <span className="px-2 py-0.5 rounded bg-cyan-950/90 border border-cyan-500/40 text-cyan-200 font-bold truncate">
+                            {item.episodeBadge}
+                          </span>
+                          <span className="w-6 h-6 rounded-full bg-cyan-500/90 text-white flex items-center justify-center shadow group-hover:scale-110 transition flex-shrink-0">
+                            <Play className="w-3 h-3 fill-white ml-0.5" />
+                          </span>
+                        </span>
+                      </div>
+
+                      <div className="p-3 space-y-1">
+                        <div className="text-[10px] font-bold uppercase tracking-wider text-fuchsia-300 truncate">
+                          {item.tag}
+                        </div>
+                        <h3 className="text-sm font-extrabold text-white group-hover:text-cyan-300 line-clamp-1 transition">
+                          {item.title}
+                        </h3>
+                        <p className="text-[11px] text-slate-400 line-clamp-1">
+                          {item.originalTitle}
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
 
         {/* KỆ HỆ LIỆT PHIM DÀI KỲ TRỌN BỘ (TRANG TRỤ CỘT SEO MỚI) */}
         {!hasActiveSearch && activeCategory === 'Tất cả' && featuredHubs.length > 0 && (
