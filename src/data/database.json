@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11812357_31263260",
+    "slug": "phan-1-xuyen-khong-tu-tien-tro-ve-the-gioi-mat-the-mua-1-4-khi-the-gio-3260",
+    "title": "[PHẦN 1] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với (Full Trọn Bộ 5:54:27)",
+    "description": "Trong \"[PHẦN 1] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 54 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1181235731263260",
+    "coverImage": "/api/thumbnail/1181235731263260",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-11812357_31263260",
+        "seriesId": "series-long-11812357_31263260",
+        "partNumber": 1,
+        "title": "[PHẦN 1] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với (Full Trọn Bộ 5:54:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1181235731263260",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1181235731263260&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:54:27",
+        "thumbnail": "/api/thumbnail/1181235731263260",
+        "viewsCount": 34852,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-11974124_29472132",
     "slug": "ten-phim-anh-sang-quoc-trieu-toi-mang-xuong-theu-dai-duong-ve-hien-dai-2132",
     "title": "Tên Phim: Ánh Sáng Quốc Triều, Tôi Mang Xưởng Thêu Đại Đường Về Hiện Đại Cấn Chỉ × Đại Đường thời Trinh (Full Trọn Bộ 2:48:25)",
