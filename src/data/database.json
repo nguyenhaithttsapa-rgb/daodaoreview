@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10045319_72384673",
+    "slug": "tro-lai-80-khong-muon-ga-cho-chong-truoc-phan-2-bo-nay-co-2-phan-ai-ch-4673",
+    "title": "Trở Lại 80: Không Muốn Gả Cho Chồng Trước (Phần 2) Bộ này có 2 phần, ai chưa xem P1 thì ghé qua đây nha, hiện (Full Trọn Bộ 2:11:03)",
+    "description": "Bộ phim \"Trở Lại 80: Không Muốn Gả Cho Chồng Trước (Phần 2)\" là một phần tiếp theo của câu chuyện về cuộc sống và tình cảm của các nhân vật. Cốt truyện xoay quanh một cô gái trẻ sống trong thời kỳ 80, khi xã hội vẫn còn mang nặng ảnh hưởng của truyền thống. Cô gái này đã kết hôn với một người đàn ông, nhưng cảm thấy không hạnh phúc và muốn có cuộc sống độc lập. Tuy nhiên, cô phải đối mặt với sự phản đối và áp lực từ gia đình và xã hội. Bộ phim mang lại cho người xem một cảm giác hồi hộp và bất ngờ với những biến cố bất ngờ. Mặc dù không rõ ràng về việc liệu phần tiếp theo sẽ được thực hiện hay không, nhưng phần 2 đã mang lại một trải nghiệm xem thú vị và hấp dẫn. Với thời lượng 2 giờ 11 phút, bộ phim đã tạo ra một câu chuyện đầy đủ và sâu sắc, mang lại cho người xem những cảm xúc mạnh mẽ và khó quên.",
+    "thumbnail": "/api/thumbnail/1004531972384673",
+    "coverImage": "/api/thumbnail/1004531972384673",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-10045319_72384673",
+        "seriesId": "series-long-10045319_72384673",
+        "partNumber": 1,
+        "title": "Trở Lại 80: Không Muốn Gả Cho Chồng Trước (Phần 2) Bộ này có 2 phần, ai chưa xem P1 thì ghé qua đây nha, hiện (Full Trọn Bộ 2:11:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1004531972384673",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1004531972384673&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:11:03",
+        "thumbnail": "/api/thumbnail/1004531972384673",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-10472991_81770305",
     "slug": "full-phan-2-nhan-lam-an-nhan-trot-trao-ca-tam-chan-tinh-meo-me-phim-fu-0305",
     "title": "Full Phần 2: Nhận Lầm Ân Nhân Trót Trao Cả Tấm Chân Tình | Meo Mê Phim (Full Trọn Bộ 2:42:18)",
