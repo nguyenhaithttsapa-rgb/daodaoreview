@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-11950006_19878620",
+    "slug": "truc-tiep-giai-dau-dinh-phong-dai-hoi-2026-chung-ket-sieu-cap-thoi-gia-8620",
+    "title": "[Trực Tiếp] Giải Đấu – Đỉnh Phong Đại Hội 2026 Chung Kết - Siêu Cấp Thời Gian: 14h00p ngày 20/12/2026. (Full Trọn Bộ 1:49:06)",
+    "description": "Trong \"[Trực Tiếp] Giải Đấu – Đỉnh Phong Đại Hội 2026 Chung Kết - Siêu Cấp Thời Gian: 14h00p ngày 20/12/2026.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 49 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Quá Phê vì Tân Thiên Long 3D thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1195000619878620",
+    "coverImage": "/api/thumbnail/1195000619878620",
+    "channelName": "Quá Phê vì Tân Thiên Long 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-11950006_19878620",
+        "seriesId": "series-long-11950006_19878620",
+        "partNumber": 1,
+        "title": "[Trực Tiếp] Giải Đấu – Đỉnh Phong Đại Hội 2026 Chung Kết - Siêu Cấp Thời Gian: 14h00p ngày 20/12/2026. (Full Trọn Bộ 1:49:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1195000619878620",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1195000619878620&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:49:06",
+        "thumbnail": "/api/thumbnail/1195000619878620",
+        "viewsCount": 7900,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "series-long-46161856_85297821",
+    "slug": "truc-tiep-giai-dau-dinh-phong-dai-hoi-2026-vong-loai-2-sieu-cap-bang-g-7821",
+    "title": "[Trực Tiếp] Giải Đấu – Đỉnh Phong Đại Hội 2026 Vòng Loại 2 - Siêu Cấp - Bảng G,H Thời Gian: 19h00p ngày 18/12/2026. (Full Trọn Bộ 1:52:58)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[Trực Tiếp] Giải Đấu – Đỉnh Phong Đại Hội 2026 Vòng Loại 2 - Siêu Cấp - Bảng G,H Thời Gian: 19h00p ngày 18/12/2026.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 52 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Quá Phê vì Tân Thiên Long 3D thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/4616185685297821",
+    "coverImage": "/api/thumbnail/4616185685297821",
+    "channelName": "Quá Phê vì Tân Thiên Long 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-46161856_85297821",
+        "seriesId": "series-long-46161856_85297821",
+        "partNumber": 1,
+        "title": "[Trực Tiếp] Giải Đấu – Đỉnh Phong Đại Hội 2026 Vòng Loại 2 - Siêu Cấp - Bảng G,H Thời Gian: 19h00p ngày 18/12/2026. (Full Trọn Bộ 1:52:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4616185685297821",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4616185685297821&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:52:58",
+        "thumbnail": "/api/thumbnail/4616185685297821",
+        "viewsCount": 7400,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-16442352_47023579",
     "slug": "phan-3-mang-tu-duy-vuot-thoi-dai-vao-kinh-doanh-cap-vo-chong-tre-tu-ta-3579",
     "title": "Phần 3 Mang tư duy vượt thời đại vào kinh doanh, cặp vợ chồng trẻ tự tay sáng chế xe điện và mỹ phẩm, gây (Full Trọn Bộ 2:31:42)",
