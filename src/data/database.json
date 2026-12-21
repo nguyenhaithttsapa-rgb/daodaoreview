@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14952516_45458715",
+    "slug": "tron-bo-phan-7-de-nhat-hoan-kho-kinh-su-khui-dau-co-luong-thuc-san-pha-8715",
+    "title": "[TRỌN BỘ PHẦN 7] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Khui đầu cơ lương thực, san phẳng sào huyệt bằng hỏa dược, lật án (Full Trọn Bộ 2:40:05)",
+    "description": "Trong phần thứ 7 của loạt phim Đệ Nhất Hoàng Khố Kinh Sư, chúng ta sẽ tiếp tục khám phá những bí ẩn và mưu mô phức tạp của thế giới. Nhân vật chính, một chuyên gia phá án tài giỏi, đã quyết định khui đầu những cơ quan lương thực và san phẳng những sào huyệt tội phạm bằng cách sử dụng hỏa dược. Mục tiêu của anh ta không chỉ dừng lại ở việc lật án gian lận khoa cử, mà còn tiến vào Quỷ Thị, nơi mà những bí ẩn và mưu mô phức tạp nhất chờ đợi anh ta. Phần 7 này của loạt phim sẽ mang đến một trải nghiệm xem phim đầy cảm xúc và căng thẳng. Với thời lượng 2 giờ 40 phút, người xem sẽ được theo dõi một cuộc chiến đấu không ngừng nghỉ của nhân vật chính trong việc phá án và lật kèo. Cảnh hình ảnh và âm thanh sẽ được dựng lên một cách sống động, khiến người xem cảm thấy như đang tham gia vào thế giới của nhân vật chính.",
+    "thumbnail": "/api/thumbnail/1495251645458715",
+    "coverImage": "/api/thumbnail/1495251645458715",
+    "channelName": "Não Phẳng Studio",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-14952516_45458715",
+        "seriesId": "series-long-14952516_45458715",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHẦN 7] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Khui đầu cơ lương thực, san phẳng sào huyệt bằng hỏa dược, lật án (Full Trọn Bộ 2:40:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1495251645458715",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1495251645458715&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:40:05",
+        "thumbnail": "/api/thumbnail/1495251645458715",
+        "viewsCount": 45384,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-11443803_08577829",
     "slug": "co-doc-truong-sinh-tap-1-song-cang-lau-cang-co-doc-full-tron-bo-2-04-3-7829",
     "title": "CÔ ĐỘC TRƯỜNG SINH | TẬP 1 — Sống càng lâu, càng cô độc! (Full Trọn Bộ 2:04:34)",
