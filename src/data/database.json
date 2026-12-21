@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10259509_90034796",
+    "slug": "ai-cung-nghi-ca-map-la-ba-chu-khong-biet-so-ai-cho-den-khi-nhin-vao-do-4796",
+    "title": "Ai cũng nghĩ cá mập là bá chủ không biết sợ ai, cho đến khi nhìn vào đời sống thật vừa hiểm hóc vừa \"khó đỡ\" (Full Trọn Bộ 43:18)",
+    "description": "Bộ phim này kể về thế giới dưới đáy biển sâu nơi 7 quái kiệt sống. Trong đó có Cá mập trắng lớn, một sinh vật mạnh mẽ và nhanh nhẹn, được coi là bá chủ của đáy biển. Tuy nhiên, ngoài vẻ ngoài mạnh mẽ, Cá mập trắng lớn còn phải đối mặt với nhiều khó khăn và thách thức trong cuộc sống của mình. Khi xem bộ phim này, bạn sẽ được trải nghiệm một thế giới đầy thú vị và bất ngờ. Câu chuyện được kể một cách nhanh chóng và đầy hấp dẫn, giúp bạn không thể rời mắt khỏi màn hình. Mỗi quái kiệt dưới đáy biển sâu đều có một đặc điểm riêng biệt, giúp bạn hiểu được cuộc sống và thách thức của chúng.",
+    "thumbnail": "/api/thumbnail/1025950990034796",
+    "coverImage": "/api/thumbnail/1025950990034796",
+    "channelName": "AI Mỗi Ngày",
+    "genres": [
+      "Xuyên Không Niên Đại",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-10259509_90034796",
+        "seriesId": "series-long-10259509_90034796",
+        "partNumber": 1,
+        "title": "Ai cũng nghĩ cá mập là bá chủ không biết sợ ai, cho đến khi nhìn vào đời sống thật vừa hiểm hóc vừa \"khó đỡ\" (Full Trọn Bộ 43:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1025950990034796",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1025950990034796&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "43:18",
+        "thumbnail": "/api/thumbnail/1025950990034796",
+        "viewsCount": 46000,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-16927028_91738266",
     "slug": "quan-pho-suon-bo-moi-mo-nhat-dinh-phai-thu-khi-den-nam-cali-garlic-noo-8266",
     "title": "Quán Phở Sườn Bò Mới Mở Nhất Định Phải Thử Khi Đến Nam Cali - Garlic & Noodle, Bò Lúc Lắc | KT Food Tiệm này (Full Trọn Bộ 41:09)",
