@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20838811_05661021",
+    "slug": "xuyen-thanh-nu-phu-ganh-vac-dan-em-tho-co-gai-ban-linh-vua-gat-bo-moi--1021",
+    "title": "Xuyên thành nữ phụ gánh vác đàn em thơ, cô gái bản lĩnh vừa gạt bỏ mọi kẻ ngáng đường, vừa đưa cả nhà vươn lên sung túc! (Full Trọn Bộ 1:22:18)",
+    "description": "Trong thế giới hiện đại, có một cô gái trẻ đầy bản lĩnh và quyết tâm. Cô không chỉ phải đối mặt với những khó khăn trong cuộc sống hàng ngày mà còn phải chịu đựng sự kỳ thị và bất công từ những người xung quanh. Cô gái này đã quyết định cởi bỏ những định kiến và bước vào một thế giới mới, nơi cô có thể thể hiện bản thân và tìm kiếm sự công bằng. Khi xem bộ phim này, bạn sẽ được trải nghiệm một cuộc phiêu lưu đầy cảm xúc và bất ngờ. Với thời lượng 1 giờ 22 phút, bạn sẽ được theo dõi hành trình của cô gái trẻ và thấy cô gạt bỏ mọi kẻ ngáng đường, đưa cả nhà vươn lên sung túc. Cảm xúc và sự bất ngờ sẽ được mang lại cho bạn trong suốt bộ phim này.",
+    "thumbnail": "/api/thumbnail/2083881105661021",
+    "coverImage": "/api/thumbnail/2083881105661021",
+    "channelName": "Trùng Sinh Revieww",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-20838811_05661021",
+        "seriesId": "series-long-20838811_05661021",
+        "partNumber": 1,
+        "title": "Xuyên thành nữ phụ gánh vác đàn em thơ, cô gái bản lĩnh vừa gạt bỏ mọi kẻ ngáng đường, vừa đưa cả nhà vươn lên sung túc! (Full Trọn Bộ 1:22:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2083881105661021",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2083881105661021&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:22:18",
+        "thumbnail": "/api/thumbnail/2083881105661021",
+        "viewsCount": 53190,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-16458052_00629044",
     "slug": "nu-bac-si-phu-khoa-dua-don-ly-hon-cho-chong-quyet-dinh-danh-trong-tam--9044",
     "title": "Nữ bác sĩ phụ khoa đưa đơn ly hôn cho chồng, quyết định dành trọng tâm cuộc sống cho bản thân và công việc (Full Trọn Bộ 2:07:39)",
