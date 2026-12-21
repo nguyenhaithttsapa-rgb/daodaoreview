@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11681317_45954274",
+    "slug": "ac-nhan-mat-tri-nho-va-man-tu-va-cuc-gat-tu-phan-dien-mau-lanh-bien-th-4274",
+    "title": "Ác Nhân Mất Trí Nhớ Và Màn Tự Vả Cực Gắt Từ Phản Diện Máu Lạnh Biến Thành Người Chồng Cuồng Vợ, Độc Tôn Cưng (Full Trọn Bộ 5:25:12)",
+    "description": "\"Ác Nhân Mất Trí Nhớ Và Màn Tự Vả Cực Gắt Từ Phản Diện Máu Lạnh Biến Thành Người Chồng Cuồng Vợ, Độc Tôn Cưng\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Đối mặt với cạm bẫy quyền mưu và sự đố kỵ chốn hoàng thành, nhân vật chính dùng mưu lược sắc bén cùng khí phách kiên định để lật tẩy kẻ gian, bảo vệ người thân cận và khẳng định vị thế vững chắc. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 25 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim Ngôn Tình thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1168131745954274",
+    "coverImage": "/api/thumbnail/1168131745954274",
+    "channelName": "Phim Ngôn Tình",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-11681317_45954274",
+        "seriesId": "series-long-11681317_45954274",
+        "partNumber": 1,
+        "title": "Ác Nhân Mất Trí Nhớ Và Màn Tự Vả Cực Gắt Từ Phản Diện Máu Lạnh Biến Thành Người Chồng Cuồng Vợ, Độc Tôn Cưng (Full Trọn Bộ 5:25:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1168131745954274",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1168131745954274&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:25:12",
+        "thumbnail": "/api/thumbnail/1168131745954274",
+        "viewsCount": 43847,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-18287348_21537266",
     "slug": "full-phan-2-xuyen-ve-vung-tuyet-lanh-35-do-co-mo-khong-gian-day-vat-tu-7266",
     "title": "[FULL] Phần 2 Xuyên về vùng tuyết lạnh -35 độ Cô mở không gian đầy vật tư sống sung túc, nên duyên cùng chàng (Full Trọn Bộ 2:08:10)",
