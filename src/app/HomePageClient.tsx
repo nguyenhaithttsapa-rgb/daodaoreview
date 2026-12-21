@@ -369,7 +369,7 @@ export default function HomePageClient({
             </div>
           </div>
 
-          {/* Danh mục nhanh */}
+          {/* Danh mục nhanh (Mobile tap target >= 38px dễ chạm 1 ngón cái) */}
           <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none text-xs sm:text-sm font-medium text-slate-300">
             {CATEGORIES_LIST.map((cat) => {
               const isActive = activeCategory === cat;
@@ -377,7 +377,7 @@ export default function HomePageClient({
                 <button
                   key={cat}
                   onClick={() => handleSelectCategory(cat)}
-                  className={`px-4 py-1.5 rounded-xl transition whitespace-nowrap cursor-pointer ${
+                  className={`min-h-[38px] px-4 py-2 rounded-xl transition whitespace-nowrap cursor-pointer ${
                     isActive
                       ? 'bg-gradient-to-r from-cyan-600 to-purple-600 text-white font-bold shadow-[0_0_15px_rgba(168,85,247,0.5)] border-transparent'
                       : 'bg-slate-950 hover:bg-slate-800 border border-slate-800 text-slate-300'
@@ -387,6 +387,28 @@ export default function HomePageClient({
                 </button>
               );
             })}
+          </div>
+
+          {/* Lối tắt nhanh trên Mobile & Tablet (khi Sidebar trái ẩn) giúp độc giả mở lại Lịch sử xem & Hệ liệt trọn bộ trong 1 chạm */}
+          <div className="flex xl:hidden items-center gap-2 overflow-x-auto pt-0.5 scrollbar-none text-xs font-bold">
+            <Link
+              href="/bo-phim"
+              className="min-h-[36px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-950/70 border border-cyan-500/35 text-cyan-300 whitespace-nowrap"
+            >
+              <span>📚 Hệ Liệt Trọn Bộ</span>
+            </Link>
+            <Link
+              href="/history"
+              className="min-h-[36px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-950/60 border border-purple-500/30 text-fuchsia-200 whitespace-nowrap"
+            >
+              <span>🕒 Lịch Sử Xem ({mounted ? history.length : 0})</span>
+            </Link>
+            <Link
+              href="/favorites"
+              className="min-h-[36px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-pink-300 whitespace-nowrap"
+            >
+              <span>❤️ Đã Lưu ({mounted ? favorites.length : 0})</span>
+            </Link>
           </div>
         </div>
 

@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import UserInteractions from '@/components/UserInteractions';
 import WatchActionButtons from '@/components/WatchActionButtons';
+import WatchQuickNavigator from '@/components/WatchQuickNavigator';
 import SeoArticleView from '@/components/SeoArticleView';
 import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { countWords, enrichMovieSummary } from '@/lib/summaryEnricher';
@@ -428,13 +429,13 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
       />
-      {/* Breadcrumb Navigation */}
-      <div className="flex items-center gap-2 text-sm text-slate-400 mb-4 overflow-hidden text-ellipsis whitespace-nowrap">
+      {/* Breadcrumb Navigation gọn gàng trên Mobile để khung Video nằm trọn ngay trong màn hình đầu tiên */}
+      <div className="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-400 mb-2.5 sm:mb-4 overflow-hidden text-ellipsis whitespace-nowrap">
         <Link href="/" className="hover:text-white transition">Trang chủ</Link>
         {franchiseHub && (
           <>
@@ -457,9 +458,9 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         </span>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        {/* Cột chính: Trình phát Video + Thông tin */}
-        <div className="lg:col-span-2 space-y-6">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
+        {/* Cột chính: Trình phát Video + Chọn Tập Nhanh + Thông tin */}
+        <div className="lg:col-span-2 space-y-4 sm:space-y-6">
           {/* Trình phát Video Nhúng tích hợp vuốt chuyển phim tuần tự (hoặc khung chờ thêm tập đầu tiên nếu bộ phim mới tạo chưa gán tập) */}
           {currentEpisode ? (
             <VideoPlayer
@@ -497,79 +498,34 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
             </div>
           )}
           
-          {/* Bộ điều hướng chuyển phim tuần tự Trước / Sau */}
-          <div className="w-full space-y-2 mt-2">
-            <div className="grid grid-cols-2 gap-3">
-              <Link 
-                href={`/watch/${prevSeries.slug}`}
-                className="group flex items-center gap-3 p-3 rounded-2xl bg-[#0a0514]/90 hover:bg-[#160a2c] border border-cyan-500/30 hover:border-cyan-400 transition-all shadow-[0_0_15px_rgba(6,182,212,0.15)] hover:shadow-[0_0_20px_rgba(6,182,212,0.3)] min-w-0"
-              >
-                <div className="w-10 h-10 rounded-xl bg-cyan-950/80 border border-cyan-500/40 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
-                  <ChevronLeft className="w-5 h-5 text-cyan-400" />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div className="text-[11px] text-cyan-400 font-semibold tracking-wider uppercase">
-                    ❮ PHIM TRƯỚC
-                  </div>
-                  <div className="text-sm font-bold text-white truncate group-hover:text-cyan-300 transition-colors">
-                    {prevSeries.title}
-                  </div>
-                </div>
-              </Link>
-
-              <Link 
-                href={`/watch/${nextSeries.slug}`}
-                className="group flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#0a0514]/90 hover:bg-[#160a2c] border border-purple-500/30 hover:border-purple-400 transition-all shadow-[0_0_15px_rgba(168,85,247,0.15)] hover:shadow-[0_0_20px_rgba(168,85,247,0.3)] min-w-0 text-right"
-              >
-                <div className="min-w-0 flex-1">
-                  <div className="text-[11px] text-fuchsia-400 font-semibold tracking-wider uppercase">
-                    PHIM TIẾP THEO ❯
-                  </div>
-                  <div className="text-sm font-bold text-white truncate group-hover:text-fuchsia-300 transition-colors">
-                    {nextSeries.title}
-                  </div>
-                </div>
-                <div className="w-10 h-10 rounded-xl bg-purple-950/80 border border-purple-500/40 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
-                  <ChevronRight className="w-5 h-5 text-fuchsia-400" />
-                </div>
-              </Link>
-            </div>
-
-            {/* Chỉ dẫn cử chỉ vuốt thông minh & Minh bạch nguồn nhúng */}
-            <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-purple-950/20 border border-purple-500/20 text-xs text-slate-400">
-              <div className="flex items-center gap-2 text-cyan-400">
-                <Sparkles className="w-4 h-4 animate-pulse" />
-                <span>
-                  {currentEpisode
-                    ? `Video minh họa nhúng công khai từ ${currentEpisode.platform === 'youtube' ? 'YouTube' : 'Facebook'} • Hỗ trợ vuốt đổi bài review`
-                    : 'Hồ sơ bài phân tích & giới thiệu tác phẩm • Đang cập nhật nguồn video'}
-                </span>
-              </div>
-              <span className="text-slate-400 font-mono text-[11px] bg-purple-900/40 px-2 py-0.5 rounded border border-purple-500/20">
-                Bài #{validIndex + 1}/{totalSeries}
-              </span>
-            </div>
-          </div>
-
+          {/* KHUNG CHỌN NHANH TẬP CÙNG BỘ & PHIM LIÊN QUAN NGAY DƯỚI VIDEO (ĐẶC BIỆT TỐI ƯU CHO MOBILE & ADSENSE UX) */}
+          <WatchQuickNavigator
+            seriesSlug={series.slug}
+            seriesTitle={cleanDisplayTitle(series.title)}
+            episodes={episodesList}
+            currentPartNumber={currentEpisode?.partNumber || 1}
+            relatedSeries={relatedSeries}
+            franchiseHub={franchiseHub}
+          />
 
           {/* Tiêu đề & Tác vụ */}
           <div className="space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                <h1 className="text-xl sm:text-3xl font-bold text-white tracking-tight leading-snug">
                   {cleanDisplayTitle(currentEpisode?.title || series.title)}
                 </h1>
-                <p className="text-sm text-slate-400 mt-2">
+                <p className="text-xs sm:text-sm text-slate-400 mt-1.5">
                   Thuộc bộ: <span className="text-slate-200 font-medium">{cleanDisplayTitle(series.title)}</span> • Đăng ngày {currentEpisode?.publishedAt || series.updatedAt || '2026-12-18'}
                 </p>
-              <div className="mt-4"><UserInteractions series={series} currentPart={currentEpisode?.partNumber || 1} /></div>
-</div>
+                <div className="mt-3.5"><UserInteractions series={series} currentPart={currentEpisode?.partNumber || 1} /></div>
+              </div>
 
               {/* Nút chuyển tập kế tiếp nhanh */}
               {nextEpisode && (
                 <Link
                   href={`/watch/${series.slug}?part=${nextEpisode.partNumber}`}
-                  className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-600 to-purple-600 hover:from-cyan-500 hover:to-purple-500 shadow-[0_0_15px_rgba(6,182,212,0.4)] text-white text-base font-semibold px-4 py-2 rounded-xl shadow-lg transition self-start sm:self-auto"
+                  className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-600 to-purple-600 hover:from-cyan-500 hover:to-purple-500 shadow-[0_0_15px_rgba(6,182,212,0.4)] text-white text-sm sm:text-base font-semibold px-4 py-2.5 rounded-xl transition self-start sm:self-auto"
                 >
                   <span>Tập Tiếp ({nextEpisode.partNumber})</span>
                   <ChevronRight className="w-4 h-4" />
@@ -578,9 +534,9 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
             </div>
 
             {/* Kênh & Tương tác */}
-            <div className="flex flex-wrap items-center justify-between gap-4 p-4 rounded-xl bg-[#0a0514]/60 backdrop-blur-md border border-purple-900/40">
+            <div className="flex flex-wrap items-center justify-between gap-3 p-3.5 sm:p-4 rounded-xl bg-[#0a0514]/60 backdrop-blur-md border border-purple-900/40">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-purple-900/30 border border-purple-500/20 overflow-hidden border border-slate-700">
+                <div className="w-10 h-10 rounded-full bg-purple-900/30 border border-purple-500/20 overflow-hidden">
                   <img
                     src={series.channelAvatar || '/avatar.jpg'}
                     alt={series.channelName}
@@ -588,15 +544,68 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
                   />
                 </div>
                 <div>
-                  <h4 className="text-base font-bold text-white flex items-center gap-1.5">
+                  <h4 className="text-sm sm:text-base font-bold text-white flex items-center gap-1.5">
                     <span>{series.channelName}</span>
                     <CheckCircle2 className="w-3.5 h-3.5 text-cyan-400" />
                   </h4>
-                  <p className="text-sm text-slate-400">Review Hoạt Hình Chuyên Nghiệp</p>
+                  <p className="text-xs sm:text-sm text-slate-400">Review Hoạt Hình Chuyên Nghiệp</p>
                 </div>
               </div>
 
               <WatchActionButtons series={series} episodeId={currentEpisode?.id || series.id} />
+            </div>
+
+            {/* Bộ điều hướng chuyển sang Bộ phim khác trong kho (đặt sau khung Tập cùng bộ để không bấm nhầm trên Mobile) */}
+            <div className="w-full space-y-2">
+              <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
+                <Link
+                  href={`/watch/${prevSeries.slug}`}
+                  className="group flex items-center gap-2.5 p-2.5 sm:p-3 rounded-2xl bg-[#0a0514]/90 hover:bg-[#160a2c] border border-cyan-500/25 hover:border-cyan-400 transition-all min-w-0"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-cyan-950/80 border border-cyan-500/40 flex items-center justify-center flex-shrink-0">
+                    <ChevronLeft className="w-4 h-4 text-cyan-400" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="text-[10px] sm:text-[11px] text-cyan-400 font-semibold tracking-wider uppercase">
+                      ❮ BỘ KHÁC TRƯỚC ĐÓ
+                    </div>
+                    <div className="text-xs sm:text-sm font-bold text-white truncate group-hover:text-cyan-300 transition-colors">
+                      {prevSeries.title}
+                    </div>
+                  </div>
+                </Link>
+
+                <Link
+                  href={`/watch/${nextSeries.slug}`}
+                  className="group flex items-center justify-between gap-2.5 p-2.5 sm:p-3 rounded-2xl bg-[#0a0514]/90 hover:bg-[#160a2c] border border-purple-500/25 hover:border-purple-400 transition-all min-w-0 text-right"
+                >
+                  <div className="min-w-0 flex-1">
+                    <div className="text-[10px] sm:text-[11px] text-fuchsia-400 font-semibold tracking-wider uppercase">
+                      BỘ KHÁC TIẾP THEO ❯
+                    </div>
+                    <div className="text-xs sm:text-sm font-bold text-white truncate group-hover:text-fuchsia-300 transition-colors">
+                      {nextSeries.title}
+                    </div>
+                  </div>
+                  <div className="w-9 h-9 rounded-xl bg-purple-950/80 border border-purple-500/40 flex items-center justify-center flex-shrink-0">
+                    <ChevronRight className="w-4 h-4 text-fuchsia-400" />
+                  </div>
+                </Link>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 rounded-xl bg-purple-950/20 border border-purple-500/20 text-[11px] sm:text-xs text-slate-400">
+                <div className="flex items-center gap-1.5 text-cyan-400">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>
+                    {currentEpisode
+                      ? `Nguồn nhúng công khai từ ${currentEpisode.platform === 'youtube' ? 'YouTube' : 'Facebook'} • Hỗ trợ nút tua ±10s & hẹn giờ tắt`
+                      : 'Hồ sơ bài phân tích & giới thiệu tác phẩm • Đang cập nhật nguồn video'}
+                  </span>
+                </div>
+                <span className="text-slate-400 font-mono text-[11px] bg-purple-900/40 px-2 py-0.5 rounded border border-purple-500/20">
+                  Bài #{validIndex + 1}/{totalSeries}
+                </span>
+              </div>
             </div>
 
             {/* Khung Chấm Điểm Đánh Giá Biên Tập & Tín Hiệu Tác Giả E-E-A-T */}

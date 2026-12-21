@@ -86,12 +86,12 @@ export default function WatchActionButtons({ series, episodeId }: WatchActionBut
   const saved = mounted && isFavorite(series.id);
 
   return (
-    <div className="flex flex-wrap items-center gap-2 text-sm font-semibold">
+    <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-semibold">
       <button
         type="button"
         onClick={handleLike}
         aria-pressed={liked}
-        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg border transition cursor-pointer ${
+        className={`min-h-[38px] flex items-center gap-1.5 px-3 py-2 rounded-xl border transition cursor-pointer ${
           liked
             ? 'bg-cyan-500/20 border-cyan-400 text-cyan-200 shadow-[0_0_12px_rgba(6,182,212,0.35)]'
             : 'bg-purple-900/30 hover:bg-cyan-900/40 border-purple-500/20 hover:border-cyan-500/40 text-slate-200'
@@ -105,7 +105,7 @@ export default function WatchActionButtons({ series, episodeId }: WatchActionBut
         type="button"
         onClick={handleBookmark}
         aria-pressed={saved}
-        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg border transition cursor-pointer ${
+        className={`min-h-[38px] flex items-center gap-1.5 px-3 py-2 rounded-xl border transition cursor-pointer ${
           saved
             ? 'bg-fuchsia-500/20 border-fuchsia-400 text-fuchsia-200 shadow-[0_0_12px_rgba(217,70,239,0.3)]'
             : 'bg-purple-900/30 hover:bg-purple-800/40 border-purple-500/20 hover:border-fuchsia-500/40 text-slate-200'
@@ -118,7 +118,7 @@ export default function WatchActionButtons({ series, episodeId }: WatchActionBut
       <button
         type="button"
         onClick={handleShare}
-        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-900/30 hover:bg-cyan-900/40 border border-purple-500/20 hover:border-cyan-500/40 text-slate-200 transition cursor-pointer"
+        className="min-h-[38px] flex items-center gap-1.5 px-3 py-2 rounded-xl bg-purple-900/30 hover:bg-cyan-900/40 border border-purple-500/20 hover:border-cyan-500/40 text-slate-200 transition cursor-pointer"
       >
         {copied ? (
           <>
@@ -142,7 +142,7 @@ export default function WatchActionButtons({ series, episodeId }: WatchActionBut
             sourceSlug: series.slug,
           })
         }
-        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/35 hover:border-amber-400 text-amber-200 transition cursor-pointer"
+        className="min-h-[38px] flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/35 hover:border-amber-400 text-amber-200 transition cursor-pointer"
         title="Báo tập mới hoặc yêu cầu bộ phim khác"
       >
         <BellRing className="w-4 h-4 text-amber-400" />
