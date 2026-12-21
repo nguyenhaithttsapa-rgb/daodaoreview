@@ -22,82 +22,86 @@ import bundledSlugRedirects from '@/data/slug_redirects.json';
 const LOCAL_SLUG_REDIRECTS = bundledSlugRedirects as Record<string, string>;
 let isolateRedirectsCache: { ts: number; data: Record<string, string> } | null = null;
 
-export interface SeoArticleIndexEntry {
+export interface CatalogDirectoryLiteItem {
+  id: string;
   slug: string;
+  title: string;
   headline?: string;
-  updatedAt?: string;
+  hasArticle?: boolean;
+  category?: string;
+  duration?: string;
+  totalEpisodes: number;
+  channelName: string;
 }
 
-let isolateSeoArticlesIndexCache: {
-  ts: number;
-  map: Map<string, SeoArticleIndexEntry>;
-} | null = null;
+export interface CatalogDirectoryPagePayload {
+  totalItems: number;
+  totalWithArticle: number;
+  totalPages: number;
+  pageNum: number;
+  startIdx: number;
+  items: CatalogDirectoryLiteItem[];
+}
 
-export async function getSeoArticlesIndexMapAsync(): Promise<Map<string, SeoArticleIndexEntry>> {
+const isolateCatalogPageCache = new Map<
+  number,
+  { ts: number; data: CatalogDirectoryPagePayload }
+>();
+
+export async function getCatalogDirectoryPageAsync(
+  requestedPage: number
+): Promise<CatalogDirectoryPagePayload> {
+  const safeReq = Math.max(1, Math.min(200, Math.floor(requestedPage) || 1));
   const now = Date.now();
-  if (isolateSeoArticlesIndexCache && now - isolateSeoArticlesIndexCache.ts < 60000) {
-    return isolateSeoArticlesIndexCache.map;
+  const cached = isolateCatalogPageCache.get(safeReq);
+  if (cached && now - cached.ts < 60000) {
+    return cached.data;
   }
 
-  const map = new Map<string, SeoArticleIndexEntry>();
   const { R2_BUCKET } = getCloudflareEnv();
-
   if (R2_BUCKET) {
     try {
-      const [idxObj, adminObj] = await Promise.all([
-        R2_BUCKET.get('data/seo-articles-index.json'),
-        R2_BUCKET.get('data/admin-seo-articles.json'),
-      ]);
-      if (idxObj) {
-        const list = await idxObj.json<SeoArticleIndexEntry[]>();
-        if (Array.isArray(list)) {
-          for (const item of list) {
-            if (item?.slug) {
-              map.set(item.slug, {
-                slug: item.slug,
-                headline: item.headline,
-                updatedAt: item.updatedAt,
-              });
-            }
-          }
-        }
+      let obj = await R2_BUCKET.get(`data/catalog-pages/page-${safeReq}.json`);
+      if (!obj && safeReq !== 1) {
+        obj = await R2_BUCKET.get('data/catalog-pages/page-1.json');
       }
-      if (adminObj) {
-        const adminMap = await adminObj.json<Record<string, SeoArticle>>();
-        if (adminMap && typeof adminMap === 'object') {
-          for (const [slug, art] of Object.entries(adminMap)) {
-            if (slug && art) {
-              map.set(slug, {
-                slug,
-                headline: art.headline,
-                updatedAt: art.updatedAt,
-              });
-            }
-          }
+      if (obj) {
+        const data = await obj.json<CatalogDirectoryPagePayload>();
+        if (isolateCatalogPageCache.size >= 12) {
+          const oldest = isolateCatalogPageCache.keys().next().value;
+          if (oldest) isolateCatalogPageCache.delete(oldest);
         }
+        isolateCatalogPageCache.set(data.pageNum || safeReq, { ts: now, data });
+        return data;
       }
     } catch {}
-    isolateSeoArticlesIndexCache = { ts: now, map };
-    return map;
   }
 
-  // Local dev fallback
-  try {
-    const fs = await import('fs');
-    const path = await import('path');
-    const p = path.resolve(process.cwd(), 'src/data/seo_articles.json');
-    if (fs.existsSync(p)) {
-      const raw = JSON.parse(fs.readFileSync(p, 'utf8')) as Record<string, SeoArticle>;
-      for (const [slug, art] of Object.entries(raw || {})) {
-        if (slug && art) {
-          map.set(slug, { slug, headline: art.headline, updatedAt: art.updatedAt });
-        }
-      }
-    }
-  } catch {}
+  // Local dev fallback (or if R2 pre-sliced page not yet synced)
+  const PAGE_SIZE = 200;
+  const slugs = await getSitemapSlugsAsync();
+  const totalItems = slugs.length;
+  const totalPages = Math.max(1, Math.ceil(totalItems / PAGE_SIZE));
+  const pageNum = Math.min(totalPages, safeReq);
+  const startIdx = (pageNum - 1) * PAGE_SIZE;
+  const items: CatalogDirectoryLiteItem[] = slugs
+    .slice(startIdx, startIdx + PAGE_SIZE)
+    .map((s) => ({
+      id: s.slug,
+      slug: s.slug,
+      title: s.slug.replace(/-+/g, ' '),
+      totalEpisodes: 1,
+      channelName: 'Đao Đao Review',
+    }));
 
-  isolateSeoArticlesIndexCache = { ts: now, map };
-  return map;
+  return {
+    totalItems,
+    totalWithArticle: 0,
+    totalPages,
+    pageNum,
+    startIdx,
+    items,
+  };
 }
 
 async function getSlugRedirectsMapAsync(): Promise<Record<string, string>> {

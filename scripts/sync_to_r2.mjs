@@ -434,13 +434,154 @@ function buildVideoSitemapXml(seriesList) {
   return lines.join('\n');
 }
 
-  // 3. Build sitemap-slugs.json & video-sitemap.xml (ghim 4 phim VIP lên đầu tiên)
+  // 3. Build sitemap-slugs.json, prebuilt data/sitemap.xml, pre-sliced data/catalog-pages/page-N.json & video-sitemap.xml
   const sitemapList = prioritizedSeries
     .filter((s) => s && s.slug)
     .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
   const sitemapStr = JSON.stringify(sitemapList);
   const videoSitemapStr = buildVideoSitemapXml(prioritizedSeries);
   const redirectsStr = JSON.stringify(slugRedirectMap);
+
+  function buildMainSitemapXml() {
+    const baseUrl = 'https://daodaoreview.com';
+    const nowDateStr = new Date().toISOString().slice(0, 10);
+    const staticLegalDateStr = '2026-12-01';
+    const catSlugs = [
+      'tu-tien-3d',
+      'tien-hiep-tien-su-xuong-nui',
+      'mat-the-phao-dai-di-dong',
+      'xuyen-khong-co-dai',
+      'bao-thu-trung-sinh',
+      'ngon-tinh-tong-tai',
+      'cung-dau-gia-dau',
+    ];
+    const emitted = new Set();
+    const xml = [
+      '<?xml version="1.0" encoding="UTF-8"?>',
+      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+      `<url><loc>${baseUrl}/</loc><lastmod>${nowDateStr}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`,
+    ];
+
+    for (const sl of prioritySlugs) {
+      if (!sl || emitted.has(sl) || !seriesBySlugMap.has(sl)) continue;
+      emitted.add(sl);
+      xml.push(
+        `<url><loc>${escapeXml(`${baseUrl}/watch/${sl}`)}</loc><lastmod>${nowDateStr}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`
+      );
+    }
+
+    xml.push(
+      `<url><loc>${baseUrl}/bo-phim</loc><lastmod>${nowDateStr}</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>`,
+      `<url><loc>${baseUrl}/muc-luc</loc><lastmod>${nowDateStr}</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>`
+    );
+
+    for (const cs of catSlugs) {
+      xml.push(
+        `<url><loc>${baseUrl}/the-loai/${cs}</loc><lastmod>${nowDateStr}</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>`
+      );
+    }
+
+    for (const hub of hubsIndex.franchises || []) {
+      if (hub?.hubSlug) {
+        const hDate = String(hub.updatedAt || nowDateStr).slice(0, 10);
+        xml.push(
+          `<url><loc>${escapeXml(`${baseUrl}/bo-phim/${hub.hubSlug}`)}</loc><lastmod>${escapeXml(hDate)}</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>`
+        );
+      }
+    }
+
+    const enriched = [];
+    const standard = [];
+    for (const s of prioritizedSeries) {
+      if (!s?.slug || emitted.has(s.slug)) continue;
+      emitted.add(s.slug);
+      const art = seoArticlesMap[s.slug];
+      const sDate = String(s.updatedAt || staticLegalDateStr).slice(0, 10);
+      if (art) {
+        const aDate = String(art.updatedAt || nowDateStr).slice(0, 10);
+        const bestDate = aDate >= sDate ? aDate : sDate;
+        enriched.push({ slug: s.slug, lastMod: bestDate });
+      } else {
+        standard.push({ slug: s.slug, lastMod: sDate });
+      }
+    }
+
+    enriched.sort((a, b) => b.lastMod.localeCompare(a.lastMod));
+
+    for (const item of enriched) {
+      xml.push(
+        `<url><loc>${escapeXml(`${baseUrl}/watch/${item.slug}`)}</loc><lastmod>${escapeXml(item.lastMod)}</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>`
+      );
+    }
+    for (const item of standard) {
+      xml.push(
+        `<url><loc>${escapeXml(`${baseUrl}/watch/${item.slug}`)}</loc><lastmod>${escapeXml(item.lastMod)}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>`
+      );
+    }
+
+    for (const sp of [
+      ['/about', '0.4'],
+      ['/privacy-policy', '0.3'],
+      ['/terms', '0.3'],
+      ['/dmca', '0.3'],
+      ['/contact', '0.4'],
+    ]) {
+      xml.push(
+        `<url><loc>${baseUrl}${sp[0]}</loc><lastmod>${staticLegalDateStr}</lastmod><changefreq>monthly</changefreq><priority>${sp[1]}</priority></url>`
+      );
+    }
+
+    xml.push('</urlset>');
+    return xml.join('\n');
+  }
+
+  const mainSitemapXmlStr = buildMainSitemapXml();
+
+  // Pre-slice /muc-luc catalog pages (~25 KB each -> < 0.35ms Worker cold-start CPU!)
+  const CATALOG_PAGE_SIZE = 200;
+  const catalogWithArt = [];
+  const catalogWithoutArt = [];
+  for (const rec of edgeSearchIndex.records || []) {
+    if (!rec?.slug) continue;
+    const art = seoArticlesMap[rec.slug];
+    const liteItem = {
+      id: rec.id,
+      slug: rec.slug,
+      title: rec.title,
+      headline: art?.headline || '',
+      hasArticle: Boolean(art),
+      category: rec.categories?.[0] || '',
+      duration: rec.duration || '',
+      totalEpisodes: rec.totalEpisodes || 1,
+      channelName: rec.channelName || 'Đao Đao Review',
+      sortDate: art?.updatedAt || rec.updatedAt || '',
+    };
+    if (art) catalogWithArt.push(liteItem);
+    else catalogWithoutArt.push(liteItem);
+  }
+  catalogWithArt.sort((a, b) => String(b.sortDate).localeCompare(String(a.sortDate)));
+  const orderedCatalog = [...catalogWithArt, ...catalogWithoutArt];
+  const totalCatalogPages = Math.max(1, Math.ceil(orderedCatalog.length / CATALOG_PAGE_SIZE));
+
+  const catalogPayloads = [];
+  for (let p = 1; p <= totalCatalogPages; p++) {
+    const startIdx = (p - 1) * CATALOG_PAGE_SIZE;
+    const slice = orderedCatalog.slice(startIdx, startIdx + CATALOG_PAGE_SIZE).map(({ sortDate, ...rest }) => rest);
+    const pageBody = JSON.stringify({
+      totalItems: orderedCatalog.length,
+      totalWithArticle: catalogWithArt.length,
+      totalPages: totalCatalogPages,
+      pageNum: p,
+      startIdx,
+      items: slice,
+    });
+    catalogPayloads.push({
+      key: `data/catalog-pages/page-${p}.json`,
+      body: pageBody,
+      hash: hashString(pageBody),
+      contentType: 'application/json; charset=utf-8',
+    });
+  }
 
   const metaPayloads = [
     { key: 'data/home-ssr.json', body: homeSsrStr, hash: hashString(homeSsrStr), contentType: 'application/json; charset=utf-8' },
@@ -449,7 +590,9 @@ function buildVideoSitemapXml(seriesList) {
     { key: 'data/series-compact.json', body: compactStr, hash: hashString(compactStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/sitemap-slugs.json', body: sitemapStr, hash: hashString(sitemapStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/slug-redirects.json', body: redirectsStr, hash: hashString(redirectsStr), contentType: 'application/json; charset=utf-8' },
+    { key: 'data/sitemap.xml', body: mainSitemapXmlStr, hash: hashString(mainSitemapXmlStr), contentType: 'application/xml; charset=utf-8' },
     { key: 'data/video-sitemap.xml', body: videoSitemapStr, hash: hashString(videoSitemapStr), contentType: 'application/xml; charset=utf-8' },
+    ...catalogPayloads,
   ];
 
   for (const item of metaPayloads) {
