@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15097172_07872572",
+    "slug": "full-phat-chau-dut-doan-nang-lac-vong-xuyen-mieu-miu-vietsub-mieu-miu--2572",
+    "title": "[FULL] Phật Châu Đứt Đoạn Nàng Lạc Vong Xuyên | Miêu Miu Vietsub | Miêu Miu Vietsub (Full Trọn Bộ 1:22:07)",
+    "description": "\"[FULL] Phật Châu Đứt Đoạn Nàng Lạc Vong Xuyên | Miêu Miu Vietsub\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 22 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Miêu Miu Vietsub thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1509717207872572",
+    "coverImage": "/api/thumbnail/1509717207872572",
+    "channelName": "Miêu Miu Vietsub",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-15097172_07872572",
+        "seriesId": "series-long-15097172_07872572",
+        "partNumber": 1,
+        "title": "[FULL] Phật Châu Đứt Đoạn Nàng Lạc Vong Xuyên | Miêu Miu Vietsub | Miêu Miu Vietsub (Full Trọn Bộ 1:22:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1509717207872572",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1509717207872572&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:07",
+        "thumbnail": "/api/thumbnail/1509717207872572",
+        "viewsCount": 23649,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-14928800_32226317",
     "slug": "review-phim-hay-tron-bo-moi-nhat-hay-nhat-2026-tiem-phim-cua-miu-full--6317",
     "title": "REVIEW PHIM HAY TRỌN BỘ MỚI NHẤT HAY NHẤT 2026 | Tiệm Phim Của Miu (Full Trọn Bộ 1:16:08)",
