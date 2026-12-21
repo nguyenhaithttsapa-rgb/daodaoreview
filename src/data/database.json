@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18676132_94522585",
+    "slug": "phan-3-xuyen-khong-tu-tien-tro-ve-the-gioi-mat-the-mua-1-4-khi-the-gio-2585",
+    "title": "[PHẦN 3] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với (Full Trọn Bộ 3:26:34)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[PHẦN 3] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 26 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1867613294522585",
+    "coverImage": "/api/thumbnail/1867613294522585",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-18676132_94522585",
+        "seriesId": "series-long-18676132_94522585",
+        "partNumber": 1,
+        "title": "[PHẦN 3] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với (Full Trọn Bộ 3:26:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1867613294522585",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1867613294522585&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:26:34",
+        "thumbnail": "/api/thumbnail/1867613294522585",
+        "viewsCount": 32866,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-10055163_79108960",
     "slug": "son-bong-3ce-glazy-lip-phan-2-ket-nam-nam-xa-cach-chieu-chieu-lai-ve-b-8960",
     "title": "Son Bóng 3CE Glazy Lip Phần 2[KẾT] Năm Năm Xa Cách, Chiêu Chiêu Lại Về Bên Anh! (Full Trọn Bộ 4:15:23)",
