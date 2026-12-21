@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12050929_28634929",
+    "slug": "phan-2-xuyen-khong-tu-tien-tro-ve-the-gioi-mat-the-mua-1-4-khi-the-gio-4929",
+    "title": "[PHẦN 2] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với (Full Trọn Bộ 3:30:49)",
+    "description": "\"[PHẦN 2] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1205092928634929",
+    "coverImage": "/api/thumbnail/1205092928634929",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-12050929_28634929",
+        "seriesId": "series-long-12050929_28634929",
+        "partNumber": 1,
+        "title": "[PHẦN 2] XUYÊN KHÔNG TU TIÊN – TRỞ VỀ THẾ GIỚI MẠT THẾ | MÙA 1–4 Khi thế giới tu tiên huyền bí giao thoa với (Full Trọn Bộ 3:30:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1205092928634929",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1205092928634929&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:30:49",
+        "thumbnail": "/api/thumbnail/1205092928634929",
+        "viewsCount": 27186,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-2am-1532408092117472",
     "slug": "nu-hoc-ba-thoi-bao-cap-vua-on-thi-dai-hoc-vua-len-ke-hoach-dua-ca-gia-toc-doi-doi-review-tom-tat-phim-ngan-full-thuyet-minh-7472",
     "title": "Nữ Học Bá Thời Bao Cấp, Vừa Ôn Thi Đại Học Vừa Lên Kế Hoạch Đưa Cả Gia Tộc Đổi Đời! - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
