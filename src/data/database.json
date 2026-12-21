@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18287348_21537266",
+    "slug": "full-phan-2-xuyen-ve-vung-tuyet-lanh-35-do-co-mo-khong-gian-day-vat-tu-7266",
+    "title": "[FULL] Phần 2 Xuyên về vùng tuyết lạnh -35 độ Cô mở không gian đầy vật tư sống sung túc, nên duyên cùng chàng (Full Trọn Bộ 2:08:10)",
+    "description": "Bộ phim \"[FULL] Phần 2 Xuyên về vùng tuyết lạnh -35 độ Cô mở không gian đầy vật tư sống sung túc, nên duyên cùng chàng\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 8 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Trùng Sinh Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1828734821537266",
+    "coverImage": "/api/thumbnail/1828734821537266",
+    "channelName": "Trùng Sinh Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-18287348_21537266",
+        "seriesId": "series-long-18287348_21537266",
+        "partNumber": 1,
+        "title": "[FULL] Phần 2 Xuyên về vùng tuyết lạnh -35 độ Cô mở không gian đầy vật tư sống sung túc, nên duyên cùng chàng (Full Trọn Bộ 2:08:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1828734821537266",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1828734821537266&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:08:10",
+        "thumbnail": "/api/thumbnail/1828734821537266",
+        "viewsCount": 32770,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-99508363_6737171",
     "slug": "bo-nay-co-nhieu-phien-ban-nha-nhung-minh-thay-phien-ban-nay-dep-nhat-n-7171",
     "title": "bộ này có nhiều phiên bản nha, nhưng mình thấy phiên bản này đẹp nhất nha, cũng mới ra luôn. (Full Trọn Bộ 3:10:00)",
