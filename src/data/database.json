@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-yt_WRAEnnRC-QM",
+    "slug": "bi-co-em-gia-ham-hai-bo-me-ruong-ray-thien-kim-vua-roi-di-da-duoc-ba-n-rcqm",
+    "title": "Bị cô em giả hãm hại bố mẹ ruồng rẫy, thiên kim vừa rời đi đã được bà ngoại siêu giàu cưng hết mực! (Full Trọn Bộ 47:07)",
+    "description": "Bộ phim \"Bị cô em giả hãm hại bố mẹ ruồng rẫy, thiên kim vừa rời đi đã được bà ngoại siêu giàu cưng hết mực!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 47 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh List phim hay nhất năm thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/yt_WRAEnnRC-QM",
+    "coverImage": "/api/thumbnail/yt_WRAEnnRC-QM",
+    "channelName": "List phim hay nhất năm",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-yt_WRAEnnRC-QM",
+        "seriesId": "series-long-yt_WRAEnnRC-QM",
+        "partNumber": 1,
+        "title": "Bị cô em giả hãm hại bố mẹ ruồng rẫy, thiên kim vừa rời đi đã được bà ngoại siêu giàu cưng hết mực! (Full Trọn Bộ 47:07)",
+        "originalUrl": "https://www.youtube.com/watch?v=WRAEnnRC-QM",
+        "embedUrl": "https://www.youtube.com/embed/WRAEnnRC-QM?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "47:07",
+        "thumbnail": "/api/thumbnail/yt_WRAEnnRC-QM",
+        "viewsCount": 54664,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-22258738_74989415",
     "slug": "full-chong-tong-tai-doi-ly-hon-co-dut-khoat-ky-don-nhan-ngay-2-ty-tien-9415",
     "title": "[Full] Chồng Tổng Tài Đòi Ly Hôn, Cô Dứt Khoát Ký Đơn Nhận Ngay 2 Tỷ Tiền Bồi Thường Rồi Thoải Mái Đi Tìm (Full Trọn Bộ 2:12:27)",
@@ -14622,18 +14659,18 @@
     ],
     "totalEpisodes": 1,
     "featured": false,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-21",
     "episodes": [
       {
-        "id": "ep-long-series-17975770_68124",
+        "id": "ep-yt-qrB70E2GbqQ",
         "seriesId": "series-1797577068124",
         "partNumber": 1,
         "title": "Tân tinh",
-        "originalUrl": "https://www.youtube.com/watch?v=u7REQB6gV4Q",
-        "embedUrl": "https://www.youtube.com/embed/u7REQB6gV4Q?rel=0&iv_load_policy=3&modestbranding=1",
+        "originalUrl": "https://www.youtube.com/watch?v=qrB70E2GbqQ",
+        "embedUrl": "https://www.youtube.com/embed/qrB70E2GbqQ?rel=0&iv_load_policy=3&modestbranding=1",
         "platform": "youtube",
         "aspectRatio": "16:9",
-        "duration": "8:24:54",
+        "duration": "3:09:47",
         "thumbnail": "/api/thumbnail/1797577068124",
         "viewsCount": 25000,
         "publishedAt": "2026-12-18"
