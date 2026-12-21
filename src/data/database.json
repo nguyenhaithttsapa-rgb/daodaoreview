@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19216400_99204849",
+    "slug": "full-chong-dua-tieu-tam-va-con-rieng-ve-si-nhuc-vo-ngheo-ai-ngo-co-lua-4849",
+    "title": "[Full] Chồng Đưa Tiểu Tam Và Con Riêng Về Sỉ Nhục Vợ Nghèo, Ai Ngờ Cô Lửa Mạng Lược THIÊN KIM TẬP ĐOÀN TỶ ĐÔ (Full Trọn Bộ 2:21:37)",
+    "description": "Trong \"[Full] Chồng Đưa Tiểu Tam Và Con Riêng Về Sỉ Nhục Vợ Nghèo, Ai Ngờ Cô Lửa Mạng Lược THIÊN KIM TẬP ĐOÀN TỶ ĐÔ\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 21 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chị Đại Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1921640099204849",
+    "coverImage": "/api/thumbnail/1921640099204849",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-19216400_99204849",
+        "seriesId": "series-long-19216400_99204849",
+        "partNumber": 1,
+        "title": "[Full] Chồng Đưa Tiểu Tam Và Con Riêng Về Sỉ Nhục Vợ Nghèo, Ai Ngờ Cô Lửa Mạng Lược THIÊN KIM TẬP ĐOÀN TỶ ĐÔ (Full Trọn Bộ 2:21:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1921640099204849",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1921640099204849&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:21:37",
+        "thumbnail": "/api/thumbnail/1921640099204849",
+        "viewsCount": 52644,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-2am-2379594889510391",
     "slug": "phim-hay-0391",
     "title": "Phim hay",
