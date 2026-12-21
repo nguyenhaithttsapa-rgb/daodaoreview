@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12106831_51915264",
+    "slug": "co-dau-tram-ky-nuoi-chong-thanh-thu-phu-tap-3-nha-vo-dich-tan-thu-to-k-5264",
+    "title": "Cô Dâu Trăm Ký Nuôi Chồng Thành Thủ Phụ – Tập 3 Nhà vô địch tán thủ Tô Kim Ngọc xuyên thành cô dâu nặng trăm (Full Trọn Bộ 45:09)",
+    "description": "Trong \"Cô Dâu Trăm Ký Nuôi Chồng Thành Thủ Phụ – Tập 3 Nhà vô địch tán thủ Tô Kim Ngọc xuyên thành cô dâu nặng trăm\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản trọn bộ có thời lượng khoảng 45 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thống Soái Vô Địch Siêu Cuốn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1210683151915264",
+    "coverImage": "/api/thumbnail/1210683151915264",
+    "channelName": "Thống Soái Vô Địch Siêu Cuốn #183.5",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-12106831_51915264",
+        "seriesId": "series-long-12106831_51915264",
+        "partNumber": 1,
+        "title": "Cô Dâu Trăm Ký Nuôi Chồng Thành Thủ Phụ – Tập 3 Nhà vô địch tán thủ Tô Kim Ngọc xuyên thành cô dâu nặng trăm (Full Trọn Bộ 45:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1210683151915264",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1210683151915264&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "45:09",
+        "thumbnail": "/api/thumbnail/1210683151915264",
+        "viewsCount": 27860,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-15142322_80888564",
     "slug": "hai-my-nhan-hai-lua-chon-hai-cuoc-doi-full-tron-bo-1-41-39-8564",
     "title": "HAI MỸ NHÂN – HAI LỰA CHỌN – HAI CUỘC ĐỜI! (Full Trọn Bộ 1:41:39)",
