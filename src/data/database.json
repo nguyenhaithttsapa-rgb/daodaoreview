@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14748462_01473918",
+    "slug": "thai-pho-co-dai-xuyen-khong-den-hien-dai-chi-de-tim-lai-nguoi-vo-nam-x-3918",
+    "title": "Thái Phó Cổ Đại Xuyên Không Đến Hiện Đại, Chỉ Để Tìm Lại Người Vợ Năm Xưa! | Cá đớp phim (Full Trọn Bộ 2:08:01)",
+    "description": "\"Thái Phó Cổ Đại Xuyên Không Đến Hiện Đại, Chỉ Để Tìm Lại Người Vợ Năm Xưa!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 8 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Cá đớp phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1474846201473918",
+    "coverImage": "/api/thumbnail/1474846201473918",
+    "channelName": "Cá đớp phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-14748462_01473918",
+        "seriesId": "series-long-14748462_01473918",
+        "partNumber": 1,
+        "title": "Thái Phó Cổ Đại Xuyên Không Đến Hiện Đại, Chỉ Để Tìm Lại Người Vợ Năm Xưa! | Cá đớp phim (Full Trọn Bộ 2:08:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1474846201473918",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1474846201473918&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:08:01",
+        "thumbnail": "/api/thumbnail/1474846201473918",
+        "viewsCount": 2900,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-11681317_45954274",
     "slug": "ac-nhan-mat-tri-nho-va-man-tu-va-cuc-gat-tu-phan-dien-mau-lanh-bien-th-4274",
     "title": "Ác Nhân Mất Trí Nhớ Và Màn Tự Vả Cực Gắt Từ Phản Diện Máu Lạnh Biến Thành Người Chồng Cuồng Vợ, Độc Tôn Cưng (Full Trọn Bộ 5:25:12)",
