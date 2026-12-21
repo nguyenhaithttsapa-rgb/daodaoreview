@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11443803_08577829",
+    "slug": "co-doc-truong-sinh-tap-1-song-cang-lau-cang-co-doc-full-tron-bo-2-04-3-7829",
+    "title": "CÔ ĐỘC TRƯỜNG SINH | TẬP 1 — Sống càng lâu, càng cô độc! (Full Trọn Bộ 2:04:34)",
+    "description": "Cô độc trường sinh, một hiện thực đáng sợ mà bất kỳ ai cũng mong muốn tránh khỏi. Nhưng khi phải chứng kiến người thân, người bạn thân thiết lần lượt rời xa, người ở lại chỉ còn một mình bước tiếp giữa sự cô đơn và tuyệt vọng. Cô độc trường sinh không chỉ là một trạng thái tâm lý mà còn là một điều kiện sống khắc nghiệt. Trong thế giới này, người ta phải vật lộn để sống sót, và chỉ có những người mạnh mẽ và kiên cường mới có thể tồn tại. Nhịp độ cao trào của Cô độc trường sinh là một điều đáng kinh ngạc. Mỗi tập phim đều mang lại một cảm xúc mới, một trải nghiệm mới cho người xem. Với thời lượng 2 giờ 4 phút, bộ phim này sẽ đưa bạn vào một thế giới đầy khó khăn và thử thách, nhưng cũng đầy cảm xúc và ý nghĩa. Mỗi cảnh phim đều được xây dựng một cách cẩn thận, từng chi tiết đều mang lại một cảm giác chân thực và gần gũi.",
+    "thumbnail": "/api/thumbnail/1144380308577829",
+    "coverImage": "/api/thumbnail/1144380308577829",
+    "channelName": "Hàn Quyết Tiên Hiệp",
+    "genres": [
+      "Huyền Huyễn Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-11443803_08577829",
+        "seriesId": "series-long-11443803_08577829",
+        "partNumber": 1,
+        "title": "CÔ ĐỘC TRƯỜNG SINH | TẬP 1 — Sống càng lâu, càng cô độc! (Full Trọn Bộ 2:04:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1144380308577829",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1144380308577829&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:04:34",
+        "thumbnail": "/api/thumbnail/1144380308577829",
+        "viewsCount": 2600,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-16170656_26004984",
     "slug": "fugmdjqk4dreview-phim-tho-mo-vo-song-tron-bo-chang-trai-so-huu-vien-ng-4984",
     "title": "fugmDjQK4DREVIEW PHIM THỢ MỎ VÔ SONG.TRỌN BỘ Chàng trai sở hữu viên ngọc có thể xuyên thời không và cách anh (Full Trọn Bộ 2:40:13)",
