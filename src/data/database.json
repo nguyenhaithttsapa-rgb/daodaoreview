@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22405322_06881530",
+    "slug": "sieu-pham-do-hoa-cuc-dinh-xuyen-khong-thanh-thanh-ta-khien-tam-gioi-ru-1530",
+    "title": "Siêu Phẩm Đồ Hoạ Cực Đỉnh - Xuyên Không Thành Thánh Ta Khiến Tam Giới Run Sợ. (Full Trọn Bộ 7:45:10)",
+    "description": "Trong Siêu Phẩm Đồ Hoạ Cực Đỉnh - Xuyên Không Thành Thánh Ta Khiến Tam Giới Run Sợ, chúng ta được chứng kiến một thế giới nơi các vật phẩm hàng ngày có khả năng siêu nhiên. Nhân vật chính, một người đàn ông bình thường, đã vô tình được tặng một thùng sữa tươi Vinamilk Green Farm cao đạm. Khi anh uống sữa, anh phát hiện ra mình có khả năng siêu phàm, có thể điều khiển các đồ vật và tạo ra những hiệu ứng kỳ diệu. Khi biết được khả năng của mình, nhân vật chính quyết định sử dụng nó để trở thành một vị thánh và khiến cho cả ba thế giới run sợ. Với sự hỗ trợ của thùng sữa, anh đã tạo ra những điều kỳ diệu và trở thành một biểu tượng của sức mạnh. Tuy nhiên, với sức mạnh lớn đi kèm cũng là những nguy cơ tiềm ẩn, nhân vật chính phải đối mặt với những thử thách và quyết định xem liệu anh có thể sử dụng sức mạnh của mình một cách có trách nhiệm hay không.",
+    "thumbnail": "/api/thumbnail/2240532206881530",
+    "coverImage": "/api/thumbnail/2240532206881530",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-22405322_06881530",
+        "seriesId": "series-long-22405322_06881530",
+        "partNumber": 1,
+        "title": "Siêu Phẩm Đồ Hoạ Cực Đỉnh - Xuyên Không Thành Thánh Ta Khiến Tam Giới Run Sợ. (Full Trọn Bộ 7:45:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2240532206881530",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2240532206881530&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:45:10",
+        "thumbnail": "/api/thumbnail/2240532206881530",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-19094091_33552203",
     "slug": "man-giau-than-phan-dinh-cao-co-lao-cong-am-tham-che-giau-tin-mang-thai-2203",
     "title": "Màn giấu thân phận đỉnh cao Cô lao công âm thầm che giấu tin mang thai, anh chàng ngày ngày đi xe cà tàng đón (Full Trọn Bộ 2:05:26)",
