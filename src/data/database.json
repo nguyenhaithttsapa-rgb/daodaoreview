@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14906303_02493147",
+    "slug": "ao-khoac-da-xuyen-khong-ve-thap-nien-70-co-gai-so-huu-he-thong-diem-da-3147",
+    "title": "Áo khoác dạ XUYÊN KHÔNG VỀ THẬP NIÊN 70, CÔ GÁI SỞ HỮU HỆ THỐNG ĐIỂM DANH, LẬT NGƯỢC SỐ PHẬN! (Full Trọn Bộ 7:59:33)",
+    "description": "\"Áo khoác dạ XUYÊN KHÔNG VỀ THẬP NIÊN 70, CÔ GÁI SỞ HỮU HỆ THỐNG ĐIỂM DANH, LẬT NGƯỢC SỐ PHẬN!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 59 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiên Tần Bất Hủ: Xuyên Không Đến Cổ Đại thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1490630302493147",
+    "coverImage": "/api/thumbnail/1490630302493147",
+    "channelName": "Tiên Tần Bất Hủ: Xuyên Không Đến Cổ Đại",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-14906303_02493147",
+        "seriesId": "series-long-14906303_02493147",
+        "partNumber": 1,
+        "title": "Áo khoác dạ XUYÊN KHÔNG VỀ THẬP NIÊN 70, CÔ GÁI SỞ HỮU HỆ THỐNG ĐIỂM DANH, LẬT NGƯỢC SỐ PHẬN! (Full Trọn Bộ 7:59:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1490630302493147",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1490630302493147&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:59:33",
+        "thumbnail": "/api/thumbnail/1490630302493147",
+        "viewsCount": 1200,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-86385978_3106430",
     "slug": "review-full-tron-bo-nu-tong-tai-xuyen-khong-mang-he-thong-ve-co-dai-tu-6430",
     "title": "Review Full Trọn Bộ Nữ Tổng Tài Xuyên Không Mang Hệ Thống Về Cổ Đại Từ Nhà Nát Khởi Nghiệp Làm Giàu Thần Tốc (Full Trọn Bộ 2:29:18)",
