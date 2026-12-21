@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11914091_76911042",
+    "slug": "tron-bo-mua-5-phim-nha-ai-xuyen-khong-lai-bi-ep-ke-thua-vi-tri-thieu-c-1042",
+    "title": "TRỌN BỘ MÙA 5 - PHIM NHÀ AI XUYÊN KHÔNG LẠI BỊ ÉP KẾ THỪA VỊ TRÍ THIẾU CHỦ THẾ NÀY ỦNG HỘ AD NHA: Nội dung (Full Trọn Bộ 2:32:26)",
+    "description": "Trong \"MÙA 5 - PHIM NHÀ AI XUYÊN KHÔNG LẠI BỊ ÉP KẾ THỪA VỊ TRÍ THIẾU CHỦ THẾ NÀY ỦNG HỘ AD NHA: Nội dung\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 32 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reel by Tiểu Hổ Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1191409176911042",
+    "coverImage": "/api/thumbnail/1191409176911042",
+    "channelName": "Reel by Tiểu Hổ Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-21",
+    "episodes": [
+      {
+        "id": "ep-long-11914091_76911042",
+        "seriesId": "series-long-11914091_76911042",
+        "partNumber": 1,
+        "title": "TRỌN BỘ MÙA 5 - PHIM NHÀ AI XUYÊN KHÔNG LẠI BỊ ÉP KẾ THỪA VỊ TRÍ THIẾU CHỦ THẾ NÀY ỦNG HỘ AD NHA: Nội dung (Full Trọn Bộ 2:32:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1191409176911042",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1191409176911042&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:32:26",
+        "thumbnail": "/api/thumbnail/1191409176911042",
+        "viewsCount": 2500,
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "series-long-14014926_45256921",
     "slug": "ca-cong-ty-xon-xao-don-co-nang-bat-ca-hai-tay-voi-hai-nguoi-giong-het--6921",
     "title": "Cả công ty xôn xao đồn cô nàng bắt cá hai tay với hai người giống hệt nhau, đâu ai ngờ một người là phó tổng (Full Trọn Bộ 2:30:34)",
