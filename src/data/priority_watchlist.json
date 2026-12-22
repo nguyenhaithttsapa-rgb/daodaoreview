@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:07.292Z",
+    "lastCheckedAt": "2026-12-22T14:17:49.752Z",
     "lastEpisodeAddedAt": "2026-12-22T08:49:23.460Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:11.199Z",
+    "lastCheckedAt": "2026-12-22T14:17:53.270Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:14.510Z",
+    "lastCheckedAt": "2026-12-22T14:17:56.485Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:17.181Z",
+    "lastCheckedAt": "2026-12-22T14:17:59.120Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   },
   {
@@ -136,7 +136,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:20.142Z",
+    "lastCheckedAt": "2026-12-22T14:18:01.639Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -164,7 +164,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:23.265Z",
+    "lastCheckedAt": "2026-12-22T14:18:04.656Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
@@ -192,7 +192,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:26.361Z",
+    "lastCheckedAt": "2026-12-22T14:18:08.362Z",
     "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
   },
   {
@@ -218,7 +218,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:06:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:28.608Z",
+    "lastCheckedAt": "2026-12-22T14:18:11.094Z",
     "lastEpisodeAddedAt": "2026-12-22T13:43:37.951Z"
   },
   {
@@ -246,7 +246,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:14:00.000Z",
-    "lastCheckedAt": "2026-12-22T14:08:30.778Z",
+    "lastCheckedAt": "2026-12-22T14:18:13.711Z",
     "lastEpisodeAddedAt": "2026-12-20T16:14:00.000Z"
   },
   {
@@ -269,7 +269,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:03:14.129Z",
-    "lastCheckedAt": "2026-12-22T14:08:33.047Z",
+    "lastCheckedAt": "2026-12-22T14:18:15.867Z",
     "lastEpisodeAddedAt": "2026-12-22T13:03:14.130Z"
   },
   {
@@ -293,7 +293,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:40:56.930Z",
-    "lastCheckedAt": "2026-12-22T14:08:34.839Z",
+    "lastCheckedAt": "2026-12-22T14:18:17.681Z",
     "lastEpisodeAddedAt": "2026-12-22T13:40:56.931Z"
   },
   {
@@ -316,7 +316,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:45:13.152Z",
-    "lastCheckedAt": "2026-12-22T14:08:35.927Z",
+    "lastCheckedAt": "2026-12-22T14:18:18.810Z",
     "lastEpisodeAddedAt": "2026-12-22T13:45:13.153Z"
   },
   {
@@ -340,7 +340,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:53:05.140Z",
-    "lastCheckedAt": "2026-12-22T14:08:37.315Z",
+    "lastCheckedAt": "2026-12-22T14:18:19.954Z",
     "lastEpisodeAddedAt": "2026-12-22T13:53:05.141Z"
   },
   {
@@ -359,7 +359,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T14:05:42.412Z",
-    "lastCheckedAt": "2026-12-22T14:08:38.803Z",
+    "lastCheckedAt": "2026-12-22T14:18:21.310Z",
     "lastEpisodeAddedAt": "2026-12-22T14:05:42.413Z"
   },
   {
@@ -385,7 +385,30 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T14:15:35.465Z",
-    "lastCheckedAt": "2026-12-22T14:15:35.467Z",
+    "lastCheckedAt": "2026-12-22T14:18:21.852Z",
     "lastEpisodeAddedAt": "2026-12-22T14:15:35.467Z"
+  },
+  {
+    "slug": "full-bo-buoc-nham-luong-duyen-nham-duyen-troi-dinh-tron-bo-roi-khong-c-1719",
+    "seriesId": "series-long-17066514_34181719",
+    "displayName": "Buộc Nhầm Lương Duyên (Thôi Duật Đường × Tạ Nghi Ca)",
+    "currentMaxEpisode": 2,
+    "markerKind": "part",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "(buộc\\s*nhầm\\s*lương\\s*duyên|trói\\s*nhầm\\s*lương\\s*duyên|thôi\\s*duật\\s*đường.*tạ\\s*nghi\\s*ca)",
+    "preferredChannels": [
+      "MyHope",
+      "XingXingTV2",
+      "Mộng Uyển Sub",
+      "THẦN GIÓ REVIEW"
+    ],
+    "queryTemplates": [
+      "Buộc Nhầm Lương Duyên Phần {ep}",
+      "Trói Nhầm Lương Duyên Phần {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-22T15:54:53.228Z",
+    "lastCheckedAt": "2026-12-22T15:54:53.230Z",
+    "lastEpisodeAddedAt": "2026-12-22T15:54:53.230Z"
   }
 ]

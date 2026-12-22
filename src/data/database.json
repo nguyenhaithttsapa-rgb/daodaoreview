@@ -1,5 +1,114 @@
 [
   {
+    "id": "series-long-17066514_34181719",
+    "slug": "full-bo-buoc-nham-luong-duyen-nham-duyen-troi-dinh-tron-bo-roi-khong-c-1719",
+    "title": "Buộc Nhầm Lương Duyên (Đã Full 2 Phần) | Thôi Duật Đường × Tạ Nghi Ca - Nhầm Duyên Trời Định (Full Trọn Bộ 5:10:57)",
+    "description": "Vì hệ thống liên kết nhầm người ngay ngày đầu tiên xuyên không, Tạ Nghi Ca bất đắc dĩ phải thực hiện nhiệm vụ cưỡng hôn dưới tàng cây lê giữa chốn đông người — và vô tình cướp mất nụ hôn đầu của Thôi Duật Đường, tông tử Thanh Hà Thôi thị nổi tiếng nghiêm cẩn giữ hàng ngàn điều gia quy. Từ màn trói nhầm dở khóc dở cười ấy, cả hai bước vào mối lương duyên trời định vừa hài hước vừa ngọt ngào trọn vẹn cả 2 Phần.",
+    "thumbnail": "/api/thumbnail/1706651434181719",
+    "coverImage": "/api/thumbnail/1706651434181719",
+    "channelName": "Reel by Hani Mê Phim AI",
+    "genres": [
+      "Xuyên Không",
+      "Cổ Đại",
+      "Hệ Thống",
+      "Sủng Ngọt"
+    ],
+    "categories": [
+      "Xuyên Không - Cổ Đại",
+      "Ngôn Tình - Tổng Tài",
+      "Cung Đấu - Gia Đấu"
+    ],
+    "totalEpisodes": 6,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-17066514_34181719",
+        "seriesId": "series-long-17066514_34181719",
+        "partNumber": 1,
+        "title": "Phần 1: Buộc Nhầm Lương Duyên (Nhầm Duyên Trời Định) - Tạ Nghi Ca × Thôi Duật Đường (Full 5:10:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1706651434181719",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1706651434181719&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:10:57",
+        "thumbnail": "/api/thumbnail/1706651434181719",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-79NWjgRXsOg",
+        "seriesId": "series-long-17066514_34181719",
+        "partNumber": 2,
+        "title": "Phần 2 (Mùa Cuối Full 4h34p): Lỡ Gửi Tương Tư, Buộc Nhầm Lương Duyên Phần 2 (Full 4:34:34)",
+        "originalUrl": "https://www.youtube.com/watch?v=79NWjgRXsOg",
+        "embedUrl": "https://www.youtube.com/embed/79NWjgRXsOg?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "4:34:34",
+        "thumbnail": "/api/thumbnail/yt_79NWjgRXsOg",
+        "viewsCount": 165000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-bzfv7LiUt4w",
+        "seriesId": "series-long-17066514_34181719",
+        "partNumber": 3,
+        "title": "Phần 2 (Server 2 MyHope): Buộc Nhầm Lương Duyên Phần 2 (Full 3:55:25)",
+        "originalUrl": "https://www.youtube.com/watch?v=bzfv7LiUt4w",
+        "embedUrl": "https://www.youtube.com/embed/bzfv7LiUt4w?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:55:25",
+        "thumbnail": "/api/thumbnail/yt_bzfv7LiUt4w",
+        "viewsCount": 124000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-t4HXFE7Y2r0",
+        "seriesId": "series-long-17066514_34181719",
+        "partNumber": 4,
+        "title": "Phần 2 (Server 3 XingXingTV2): Trói Nhầm Lương Duyên FULL Mùa 2 (Full 3:15:33)",
+        "originalUrl": "https://www.youtube.com/watch?v=t4HXFE7Y2r0",
+        "embedUrl": "https://www.youtube.com/embed/t4HXFE7Y2r0?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:15:33",
+        "thumbnail": "/api/thumbnail/yt_t4HXFE7Y2r0",
+        "viewsCount": 89000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-39p6rpjWbgk",
+        "seriesId": "series-long-17066514_34181719",
+        "partNumber": 5,
+        "title": "Mùa Cuối (Server 4 Mộng Uyển Sub): Buộc Nhầm Mối Lương Duyên FULL (Full 3:07:40)",
+        "originalUrl": "https://www.youtube.com/watch?v=39p6rpjWbgk",
+        "embedUrl": "https://www.youtube.com/embed/39p6rpjWbgk?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:07:40",
+        "thumbnail": "/api/thumbnail/yt_39p6rpjWbgk",
+        "viewsCount": 72000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-nOyrjK8ymd0",
+        "seriesId": "series-long-17066514_34181719",
+        "partNumber": 6,
+        "title": "Bản Gộp Phần 1 + 2 (Thần Gió Review): Trói Nhầm Lương Duyên Bản Full (Full 4:25:24)",
+        "originalUrl": "https://www.youtube.com/watch?v=nOyrjK8ymd0",
+        "embedUrl": "https://www.youtube.com/embed/nOyrjK8ymd0?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "4:25:24",
+        "thumbnail": "/api/thumbnail/yt_nOyrjK8ymd0",
+        "viewsCount": 94000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-yt_7k4TMJc2t6U",
     "slug": "tron-bo-phan-1-7-xuyen-thanh-toi-the-luu-day-bien-quan-khai-hoang-nuoi-2t6u",
     "title": "Trọn bộ Phần 1-7: Xuyên Thành Tội Thê Lưu Đày Biên Quan, Khai Hoang Nuôi Chiến Thần! | Thị Nở Vietsub (Full Trọn Bộ 7:40:57)",
@@ -5000,43 +5109,6 @@
         "duration": "2:07:08",
         "thumbnail": "/api/thumbnail/1489674645919668",
         "viewsCount": 107000,
-        "publishedAt": "2026-12-22"
-      }
-    ]
-  },
-  {
-    "id": "series-long-17066514_34181719",
-    "slug": "full-bo-buoc-nham-luong-duyen-nham-duyen-troi-dinh-tron-bo-roi-khong-c-1719",
-    "title": "Full Bộ || BUỘC NHẦM LƯƠNG DUYÊN (Nhầm Duyên Trời Định). (TRỌN BỘ RỒI KHÔNG CÓ PHẦN 2 ĐÂU) | Hani Mê Phim AI (Full Trọn Bộ 5:10:57)",
-    "description": "Trong \"Bộ || BUỘC NHẦM LƯƠNG DUYÊN (Nhầm Duyên Trời Định). (TRỌN BỘ RỒI KHÔNG CÓ PHẦN 2 ĐÂU)\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 10 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reel by Hani Mê Phim AI thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1706651434181719",
-    "coverImage": "/api/thumbnail/1706651434181719",
-    "channelName": "Reel by Hani Mê Phim AI",
-    "genres": [
-      "Phim Ngắn",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-12-22",
-    "episodes": [
-      {
-        "id": "ep-long-17066514_34181719",
-        "seriesId": "series-long-17066514_34181719",
-        "partNumber": 1,
-        "title": "Full Bộ || BUỘC NHẦM LƯƠNG DUYÊN (Nhầm Duyên Trời Định). (TRỌN BỘ RỒI KHÔNG CÓ PHẦN 2 ĐÂU) | Hani Mê Phim AI (Full Trọn Bộ 5:10:57)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1706651434181719",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1706651434181719&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "16:9",
-        "duration": "5:10:57",
-        "thumbnail": "/api/thumbnail/1706651434181719",
-        "viewsCount": 1100,
         "publishedAt": "2026-12-22"
       }
     ]
