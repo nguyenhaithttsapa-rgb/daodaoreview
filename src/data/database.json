@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17196533_43160132",
+    "slug": "phan-2-sep-dung-tha-thinh-em-chi-muon-kiem-tien-full-tron-bo-5-02-58-0132",
+    "title": "Phần 2: Sếp Đừng Thả Thính, Em Chỉ Muốn Kiếm Tiền! (Full Trọn Bộ 5:02:58)",
+    "description": "Trong \"Phần 2: Sếp Đừng Thả Thính, Em Chỉ Muốn Kiếm Tiền!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 2 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thỏ Phim 0H thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1719653343160132",
+    "coverImage": "/api/thumbnail/1719653343160132",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-17196533_43160132",
+        "seriesId": "series-long-17196533_43160132",
+        "partNumber": 1,
+        "title": "Phần 2: Sếp Đừng Thả Thính, Em Chỉ Muốn Kiếm Tiền! (Full Trọn Bộ 5:02:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1719653343160132",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1719653343160132&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:02:58",
+        "thumbnail": "/api/thumbnail/1719653343160132",
+        "viewsCount": 18200,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-15061828_91636373",
     "slug": "mot-lan-gui-nham-tin-nhan-co-gai-vo-tinh-gap-duoc-chong-tuong-lai-ca-d-6373",
     "title": "Một Lần Gửi Nhầm Tin Nhắn, Cô Gái Vô Tình Gặp Được Chồng Tương Lai! | Cá đớp phim (Full Trọn Bộ 2:04:26)",
