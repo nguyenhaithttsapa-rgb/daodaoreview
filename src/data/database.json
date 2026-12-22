@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-94541229_8566658",
+    "slug": "ngu-linh-so-thu-p1-xiu-review-phim-hanquoc-full-tron-bo-2-24-43-6658",
+    "title": "Ngự Linh Sở Thú p1 | Xíu Review Phim Hànquốc (Full Trọn Bộ 2:24:43)",
+    "description": "\"Ngự Linh Sở Thú p1\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Xíu Review Phim 3D Tu Tiên thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/945412298566658",
+    "coverImage": "/api/thumbnail/945412298566658",
+    "channelName": "Xíu Review Phim 3D Tu Tiên",
+    "genres": [
+      "Hoạt Hình 3D Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-94541229_8566658",
+        "seriesId": "series-long-94541229_8566658",
+        "partNumber": 1,
+        "title": "Ngự Linh Sở Thú p1 | Xíu Review Phim Hànquốc (Full Trọn Bộ 2:24:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=945412298566658",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D945412298566658&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:24:43",
+        "thumbnail": "/api/thumbnail/945412298566658",
+        "viewsCount": 41460,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-15638616_15556220",
     "slug": "full-tuong-co-chong-tong-tai-cung-chieu-het-muc-nu-hoa-si-bong-hoang-h-6220",
     "title": "FULL] Tưởng có chồng Tổng tài cưng chiều hết mực Nữ họa sĩ bỗng hoảng hốt khi phát hiện anh đang kiểm soát (Full Trọn Bộ 1:29:47)",
