@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-40713159_15496527_8",
+    "slug": "that-nghiep-tui-chang-co-bao-nhieu-tien-luc-than-bat-ngo-duoc-goi-di-t-5278",
+    "title": "Thất nghiệp, túi chẳng có bao nhiêu tiền, Lục Thần bất ngờ được gọi đi thi giám định cổ vật. (Full Trọn Bộ 1:54:26)",
+    "description": "Bộ phim \"Thất nghiệp, túi chẳng có bao nhiêu tiền, Lục Thần bất ngờ được gọi đi thi giám định cổ vật.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 54 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Ếch Mần Phim Al thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/40713159154965278",
+    "coverImage": "/api/thumbnail/40713159154965278",
+    "channelName": "Ếch Mần Phim Al",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-40713159_15496527_8",
+        "seriesId": "series-long-40713159_15496527_8",
+        "partNumber": 1,
+        "title": "Thất nghiệp, túi chẳng có bao nhiêu tiền, Lục Thần bất ngờ được gọi đi thi giám định cổ vật. (Full Trọn Bộ 1:54:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=40713159154965278",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D40713159154965278&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:54:26",
+        "thumbnail": "/api/thumbnail/40713159154965278",
+        "viewsCount": 24274,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-23681508_36960482",
     "slug": "review-phim-full-bo-he-thong-diem-danh-noi-dung-phim-lam-giang-xuyen-k-0482",
     "title": "Review Phim Full Bộ: Hệ thống điểm danh Nội dung phim: Lâm Giang xuyên không đến thế giới tu tiên, vì thiên (Full Trọn Bộ 2:37:22)",
