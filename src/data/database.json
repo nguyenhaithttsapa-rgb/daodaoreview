@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20378094_60510680",
+    "slug": "thanh-khu-audio-tap-29-thu-duoc-tron-bo-hinh-y-quyen-tai-chien-hac-lon-0680",
+    "title": "Thánh Khư Audio - Tập 29 - Thu Được Trọn Bộ Hình Ý Quyền - Tái Chiến Hắc Long Thái Tử Nam Hải - H2X Audio (Full Trọn Bộ 1:22:13)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Thánh Khư Audio - Tập 29 - Thu Được Trọn Bộ Hình Ý Quyền - Tái Chiến Hắc Long Thái Tử Nam Hải - H2X Audio\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 22 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh H2X Audio thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2037809460510680",
+    "coverImage": "/api/thumbnail/2037809460510680",
+    "channelName": "H2X Audio",
+    "genres": [
+      "Hồn Sư Đỉnh Cao",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-20378094_60510680",
+        "seriesId": "series-long-20378094_60510680",
+        "partNumber": 1,
+        "title": "Thánh Khư Audio - Tập 29 - Thu Được Trọn Bộ Hình Ý Quyền - Tái Chiến Hắc Long Thái Tử Nam Hải - H2X Audio (Full Trọn Bộ 1:22:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2037809460510680",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2037809460510680&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:13",
+        "thumbnail": "/api/thumbnail/2037809460510680",
+        "viewsCount": 24294,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-17873084_25654700",
     "slug": "mua-21-thai-huyen-thai-chau-truyen-tran-truong-an-nguoi-da-van-nam-kho-4700",
     "title": "Mùa 21 | Thái Huyền Thai Châu Truyện Trần Trường An, người đã vạn năm không thể tu luyện, bị sư phụ đuổi khỏi sư môn. (Full Trọn Bộ 2:16:02)",
