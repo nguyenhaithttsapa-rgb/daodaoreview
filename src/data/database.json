@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16684143_98011897",
+    "slug": "mua-27-tro-tan-cuu-chau-cuu-chau-chim-trong-bien-lua-thien-ha-dai-loan-1897",
+    "title": "MÙA 27 | TRO TÀN CỬU CHÂU ️ Cửu Châu chìm trong biển lửa, thiên hạ đại loạn, anh hùng xuất thế! (Full Trọn Bộ 2:09:15)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"MÙA 27 | TRO TÀN CỬU CHÂU ️ Cửu Châu chìm trong biển lửa, thiên hạ đại loạn, anh hùng xuất thế!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 9 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Sammi Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1668414398011897",
+    "coverImage": "/api/thumbnail/1668414398011897",
+    "channelName": "Sammi Review",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-16684143_98011897",
+        "seriesId": "series-long-16684143_98011897",
+        "partNumber": 1,
+        "title": "MÙA 27 | TRO TÀN CỬU CHÂU ️ Cửu Châu chìm trong biển lửa, thiên hạ đại loạn, anh hùng xuất thế! (Full Trọn Bộ 2:09:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1668414398011897",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1668414398011897&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:09:15",
+        "thumbnail": "/api/thumbnail/1668414398011897",
+        "viewsCount": 88000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-18670055_77784155",
     "slug": "full-bo-bom-tan-hoat-hinh-3d-gia-dinh-bi-am-toan-ta-thuc-tinh-linh-thu-4155",
     "title": "Full bộ: Bom tấn hoạt hình 3D: Gia Đình Bị Ám Toán Ta Thức Tỉnh Linh Thú Cấp Thần Cửu Vỹ Thiên Hồ Từng... | Lê Hoài (Full Trọn Bộ 8:28:37)",
@@ -44003,7 +44040,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-43038925_66576547",
