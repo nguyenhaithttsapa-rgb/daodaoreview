@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23519125_98987025",
+    "slug": "thuc-tinh-thap-dien-diem-la-tay-cam-o-giay-do-hieu-lenh-bach-quy-ta-vo-7025",
+    "title": "Thức tỉnh thập điện diêm la: tay cầm ô giấy đỏ hiệu lệnh bách quỷ, ta vô địch càn quét thiên hạ - full phần (Full Trọn Bộ 14:13:56)",
+    "description": "Trong thế giới dị năng đầy rẫy hiểm nguy, chàng trai trẻ giang viêm bất ngờ thức tỉnh và phát hiện ra rằng mình có khả năng kiểm soát và điều khiển các quỷ dữ. Anh trở thành một chiến binh mạnh mẽ và bất bại, với tay cầm ô giấy đỏ hiệu lệnh bách quỷ, anh có thể dễ dàng tiêu diệt bất kỳ kẻ thù nào. Tuy nhiên, với khả năng này cũng mang lại cho anh một trọng trách nặng nề, đó là bảo vệ thế giới khỏi các mối đe dọa từ các thế lực tối黒. Nhịp độ cao trào của bộ phim diễn ra khi giang viêm phải đối mặt với các thử thách và khó khăn ngày càng tăng, đồng thời phải quyết định giữa việc sử dụng khả năng của mình để bảo vệ thế giới hoặc theo đuổi quyền lực và danh vọng. Bộ phim mang lại cho người xem một cảm giác hứng thú và hồi hộp, với các cảnh chiến đấu và hành động đầy sức mạnh và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/2351912598987025",
+    "coverImage": "/api/thumbnail/2351912598987025",
+    "channelName": "Huyền Huyễn 3D Tiên Nghịch Siêu Nét #76.2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-23519125_98987025",
+        "seriesId": "series-long-23519125_98987025",
+        "partNumber": 1,
+        "title": "Thức tỉnh thập điện diêm la: tay cầm ô giấy đỏ hiệu lệnh bách quỷ, ta vô địch càn quét thiên hạ - full phần (Full Trọn Bộ 14:13:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2351912598987025",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2351912598987025&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "14:13:56",
+        "thumbnail": "/api/thumbnail/2351912598987025",
+        "viewsCount": 21622,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-27056076_09891764",
     "slug": "mua-1-mua-3-giac-tinh-thap-dien-diem-la-ta-chinh-la-hong-tan-quy-tien--1764",
     "title": "Mùa 1 - Mùa 3 | Giác Tỉnh Thập Điện Diêm La, Ta Chính Là Hồng Tán Quỷ Tiên Dị năng giả Giang Diêm thức tỉnh (Full Trọn Bộ 11:01:27)",
@@ -108127,7 +108164,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11303727_92914658",
