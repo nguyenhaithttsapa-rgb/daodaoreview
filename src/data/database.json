@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29809198_20203310_9",
+    "slug": "phan-9-phieu-mieu-tong-vo-han-hop-thanh-dai-de-hadin-hune-full-tron-bo-3109",
+    "title": "Phần 9 - Phiêu Miểu Tông - Vô Hạn Hợp Thành Đại Đế | Hadin Hune (Full Trọn Bộ 2:58:59)",
+    "description": "Trong \"Phần 9 - Phiêu Miểu Tông - Vô Hạn Hợp Thành Đại Đế\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 58 phút, âm thanh thuyết minh rõ ràng do kênh Kiếm Hiệp 3D thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/29809198202033109",
+    "coverImage": "/api/thumbnail/29809198202033109",
+    "channelName": "Kiếm Hiệp 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-29809198_20203310_9",
+        "seriesId": "series-long-29809198_20203310_9",
+        "partNumber": 1,
+        "title": "Phần 9 - Phiêu Miểu Tông - Vô Hạn Hợp Thành Đại Đế | Hadin Hune (Full Trọn Bộ 2:58:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29809198202033109",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29809198202033109&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:58:59",
+        "thumbnail": "/api/thumbnail/29809198202033109",
+        "viewsCount": 26254,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-20378094_60510680",
     "slug": "thanh-khu-audio-tap-29-thu-duoc-tron-bo-hinh-y-quyen-tai-chien-hac-lon-0680",
     "title": "Thánh Khư Audio - Tập 29 - Thu Được Trọn Bộ Hình Ý Quyền - Tái Chiến Hắc Long Thái Tử Nam Hải - H2X Audio (Full Trọn Bộ 1:22:13)",
@@ -47113,7 +47150,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-17635801_34824700",
