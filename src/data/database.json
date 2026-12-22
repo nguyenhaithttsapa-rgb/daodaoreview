@@ -1,5 +1,135 @@
 [
   {
+    "id": "series-long-11596924_16987836",
+    "slug": "phan-9-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-7836",
+    "title": "Phần 9 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật | Thế Giới Donghua 3D (Full Trọn Bộ 2:16:27)",
+    "description": "Trong \"Phần 9 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản hiện tại đã tổng hợp 5 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 16 phút, âm thanh thuyết minh rõ ràng do kênh Linh Giới 3D thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1159692416987836",
+    "coverImage": "/api/thumbnail/1159692416987836",
+    "channelName": "Linh Giới 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-29289821_13734823_9",
+        "seriesId": "series-long-11596924_16987836",
+        "partNumber": 1,
+        "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. | Lục Tử Huyên. náo (Full Trọn Bộ 2:19:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29289821137348239",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29289821137348239&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:57",
+        "thumbnail": "/api/thumbnail/29289821137348239",
+        "viewsCount": 19631,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11359516_46083893",
+        "seriesId": "series-long-11596924_16987836",
+        "partNumber": 2,
+        "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. | Hạ Tử Yên. tĩnh (Full Trọn Bộ 2:17:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1135951646083893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1135951646083893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:47",
+        "thumbnail": "/api/thumbnail/1135951646083893",
+        "viewsCount": 41114,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-10811911_61600150",
+        "seriesId": "series-long-11596924_16987836",
+        "partNumber": 3,
+        "title": "Phần 5 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. | Bạch Nguyệt Cầm. kỳ (Full Trọn Bộ 3:48:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1081191161600150",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1081191161600150&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:48:14",
+        "thumbnail": "/api/thumbnail/1081191161600150",
+        "viewsCount": 50922,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "ep-long-11302292_79394037",
+        "seriesId": "series-long-11596924_16987836",
+        "partNumber": 4,
+        "title": "Phần 7 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật Áo ba lỗ nữ BYJANE, Áo 2 dây | Nạp Lan Khanh. khách (Full Trọn Bộ 2:16:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1130229279394037",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1130229279394037&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:09",
+        "thumbnail": "/api/thumbnail/1130229279394037",
+        "viewsCount": 43430,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11596924_16987836",
+        "seriesId": "series-long-11596924_16987836",
+        "partNumber": 5,
+        "title": "Phần 9 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật | Thế Giới Donghua 3D (Full Trọn Bộ 2:16:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1159692416987836",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159692416987836&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:27",
+        "thumbnail": "/api/thumbnail/1159692416987836",
+        "viewsCount": 31144,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-22487771_09022574",
+    "slug": "xuyen-khong-mat-the-ta-so-huu-he-thong-tich-tru-nghich-tap-doi-doi-pha-2574",
+    "title": "Xuyên Không Mạt Thế: Ta Sở Hữu Hệ Thống Tích Trữ, Nghịch Tập Đổi Đời Phần 1 | FULL Cảm ơn bạn đã xem phim (Full Trọn Bộ 8:02:58)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Xuyên Không Mạt Thế: Ta Sở Hữu Hệ Thống Tích Trữ, Nghịch Tập Đổi Đời Phần 1\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 8 giờ 2 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Linh Giới 3D thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2248777109022574",
+    "coverImage": "/api/thumbnail/2248777109022574",
+    "channelName": "Linh Giới 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-22487771_09022574",
+        "seriesId": "series-long-22487771_09022574",
+        "partNumber": 1,
+        "title": "Xuyên Không Mạt Thế: Ta Sở Hữu Hệ Thống Tích Trữ, Nghịch Tập Đổi Đời Phần 1 | FULL Cảm ơn bạn đã xem phim (Full Trọn Bộ 8:02:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2248777109022574",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2248777109022574&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:02:58",
+        "thumbnail": "/api/thumbnail/2248777109022574",
+        "viewsCount": 44501,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-14211972_76449123",
     "slug": "vu-dong-can-khon-phan-4-tap-1-2-thuyet-minh-full-hd-phim-hoat-hinh-3d--9123",
     "title": "Vũ Động Càn Khôn (Phần 4) - Tập 1 + 2 Thuyết Minh FULL HD Phim Hoạt Hình 3D Hay | Bố Bỉm Sữa (Full Trọn Bộ 39:11)",
@@ -68467,9 +68597,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-29289821_13734823_9",
@@ -68526,6 +68656,20 @@
         "thumbnail": "/api/thumbnail/1130229279394037",
         "viewsCount": 43430,
         "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11596924_16987836",
+        "seriesId": "series-long-10811911_61600150",
+        "partNumber": 5,
+        "title": "Phần 9 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật | Thế Giới Donghua 3D (Full Trọn Bộ 2:16:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1159692416987836",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159692416987836&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:27",
+        "thumbnail": "/api/thumbnail/1159692416987836",
+        "viewsCount": 31144,
+        "publishedAt": "2026-12-22"
       }
     ]
   },
@@ -82878,9 +83022,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-29289821_13734823_9",
@@ -82937,6 +83081,20 @@
         "thumbnail": "/api/thumbnail/1130229279394037",
         "viewsCount": 43430,
         "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11596924_16987836",
+        "seriesId": "series-long-11359516_46083893",
+        "partNumber": 5,
+        "title": "Phần 9 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật | Thế Giới Donghua 3D (Full Trọn Bộ 2:16:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1159692416987836",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159692416987836&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:27",
+        "thumbnail": "/api/thumbnail/1159692416987836",
+        "viewsCount": 31144,
+        "publishedAt": "2026-12-22"
       }
     ]
   },
@@ -85219,9 +85377,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-29289821_13734823_9",
@@ -85278,6 +85436,20 @@
         "thumbnail": "/api/thumbnail/1130229279394037",
         "viewsCount": 43430,
         "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11596924_16987836",
+        "seriesId": "series-long-11302292_79394037",
+        "partNumber": 5,
+        "title": "Phần 9 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật | Thế Giới Donghua 3D (Full Trọn Bộ 2:16:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1159692416987836",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159692416987836&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:27",
+        "thumbnail": "/api/thumbnail/1159692416987836",
+        "viewsCount": 31144,
+        "publishedAt": "2026-12-22"
       }
     ]
   },
@@ -86010,9 +86182,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-29289821_13734823_9",
@@ -86069,6 +86241,20 @@
         "thumbnail": "/api/thumbnail/1130229279394037",
         "viewsCount": 43430,
         "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "ep-long-11596924_16987836",
+        "seriesId": "series-long-29289821_13734823_9",
+        "partNumber": 5,
+        "title": "Phần 9 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật | Thế Giới Donghua 3D (Full Trọn Bộ 2:16:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1159692416987836",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159692416987836&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:27",
+        "thumbnail": "/api/thumbnail/1159692416987836",
+        "viewsCount": 31144,
+        "publishedAt": "2026-12-22"
       }
     ]
   },
@@ -92399,7 +92585,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-28420379_16129872",
