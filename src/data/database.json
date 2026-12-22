@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18856255_89298539",
+    "slug": "ban-full-phan-17-tu-bao-bon-edgar-full-tron-bo-5-12-07-8539",
+    "title": "Bản full: Phần 17 - Tụ Bảo Bồn | Edgar (Full Trọn Bộ 5:12:07)",
+    "description": "Bản full: Phần 17 - Tụ Bảo Bồn bắt đầu khi một nhóm người đến thăm một ngôi làng nhỏ, nơi họ được chào đón nồng nhiệt bởi người dân địa phương. Tuy nhiên, mọi thứ trở nên phức tạp khi họ phát hiện ra một kho báu lớn được giấu sâu trong lòng đất. Kho báu này là một trong những điều bí ẩn nhất của làng và người dân địa phương quyết tâm bảo vệ nó bằng mọi giá. Trong khi đó, một số người trong nhóm bắt đầu nghi ngờ về ý định thật sự của những người khác, tạo ra một sự bất an và xung đột trong nhóm. Khi xung đột ngày càng tăng, nhóm người phải đối mặt với những thử thách và nguy hiểm không thể đoán trước. Nhịp độ cao trào của phim tạo ra một cảm giác hồi hộp và bất an cho người xem, khiến họ không thể rời mắt khỏi màn hình. Dù có thời lượng lên tới 5 giờ 12 phút, Bản full: Phần 17 - Tụ Bảo Bồn vẫn mang lại một trải nghiệm xem hấp dẫn và đầy thú vị.",
+    "thumbnail": "/api/thumbnail/1885625589298539",
+    "coverImage": "/api/thumbnail/1885625589298539",
+    "channelName": "Trùm Đoản Kịch Trọng Sinh Hot Trend #123.2",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-18856255_89298539",
+        "partNumber": 1,
+        "title": "Bản full: Phần 17 - Tụ Bảo Bồn | Edgar (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/1885625589298539",
+        "viewsCount": 30982,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-17563503_45923533",
     "slug": "phan-18-tu-bao-tien-bon-than-gioi-thien-tap-01-152-lu-quan-review-full-3533",
     "title": "Phần 18 | Tụ Bảo Tiên Bồn: Thần Giới Thiên (Tập 01 - 152) | Lữ Quán Review (Full Trọn Bộ 2:38:11)",
