@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-93312296_5768611",
+    "slug": "tron-bo-muon-dam-ngan-ha-lam-vuong-mien-cua-ta-me-phim-full-tron-bo-2--8611",
+    "title": "TRỌN BỘ: MUÔN DẶM NGÂN HÀ LÀM VƯƠNG MIỆN CỦA TA | Mê phim (Full Trọn Bộ 2:40:35)",
+    "description": "Bộ phim \"MUÔN DẶM NGÂN HÀ LÀM VƯƠNG MIỆN CỦA TA\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 40 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reel by Review Phim Ngắn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/933122965768611",
+    "coverImage": "/api/thumbnail/933122965768611",
+    "channelName": "Reel by Review Phim Ngắn",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-93312296_5768611",
+        "seriesId": "series-long-93312296_5768611",
+        "partNumber": 1,
+        "title": "TRỌN BỘ: MUÔN DẶM NGÂN HÀ LÀM VƯƠNG MIỆN CỦA TA | Mê phim (Full Trọn Bộ 2:40:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=933122965768611",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D933122965768611&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:40:35",
+        "thumbnail": "/api/thumbnail/933122965768611",
+        "viewsCount": 10000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-22142476_12787252",
     "slug": "full-bo-chi-em-lien-thu-chay-tron-hai-anh-em-tong-tai-khong-chiu-buong-7252",
     "title": "Full Bộ || Chị Em Liên Thủ Chạy Trốn, Hai Anh Em Tổng Tài Không Chịu Buông Tay. (Full Trọn Bộ 2:07:20)",
