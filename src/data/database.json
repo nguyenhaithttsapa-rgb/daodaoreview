@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-46763073_95980029",
+    "slug": "ngay-luc-nay-cac-chuyen-gia-he-thong-bvdk-tam-anh-ha-noi-cap-nhat-cac--0029",
+    "title": "Ngay lúc này, các chuyên gia Hệ thống BVĐK Tâm Anh Hà Nội cập nhật các công nghệ nhãn khoa hiện đại đang được (Full Trọn Bộ 1:00:45)",
+    "description": "Trong thế giới hiện đại, nơi công nghệ phát triển nhanh chóng, các chuyên gia tại Hệ thống BVĐK Tâm Anh Hà Nội đã cập nhật các công nghệ nhãn khoa hiện đại để chẩn đoán và phát hiện sớm các bệnh lý mắt ở người cao tuổi. Tuy nhiên, không ai có thể lường trước được việc một công nghệ mới, được quảng cáo là có thể chữa trị các bệnh lý mắt một cách hiệu quả, sẽ gây ra những hậu quả không lường trước được. Khi công nghệ mới này được áp dụng, một loạt các biến cố bất ngờ đã xảy ra, khiến cho cả bệnh viện và các chuyên gia phải đối mặt với những thách thức không thể ngờ tới. Với nhịp độ cao trào và cảm xúc mãnh liệt, bộ phim \"Ngay lúc này\" sẽ đưa người xem vào một thế giới đầy bất ngờ và thú vị. Hãy xem thử xem điều gì sẽ xảy ra khi công nghệ mới này được áp dụng.",
+    "thumbnail": "/api/thumbnail/4676307395980029",
+    "coverImage": "/api/thumbnail/4676307395980029",
+    "channelName": "NghịchThiên Review",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-46763073_95980029",
+        "seriesId": "series-long-46763073_95980029",
+        "partNumber": 1,
+        "title": "Ngay lúc này, các chuyên gia Hệ thống BVĐK Tâm Anh Hà Nội cập nhật các công nghệ nhãn khoa hiện đại đang được (Full Trọn Bộ 1:00:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4676307395980029",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4676307395980029&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:45",
+        "thumbnail": "/api/thumbnail/4676307395980029",
+        "viewsCount": 12000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-83662958_6200847",
+    "slug": "xem-tiep-tai-nhat-kiem-truong-sinh-tu-ten-tap-dich-khong-linh-can-ta-d-0847",
+    "title": "Xem Tiếp tại Nhất Kiếm Trường Sinh | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên (Full Trọn Bộ 33:11)",
+    "description": "Trong thế giới huyền bí của Tu Chân, một truyền thuyết cổ xưa đã được lưu truyền về một kiếm trường sinh có khả năng tái tạo bản thân. Nhưng khi kiếm trường sinh bị đánh cắp, người chủ nhân của nó, một chàng trai trẻ có khả năng đặc biệt, đã phải đối mặt với nguy hiểm và thử thách. Anh ta đã bắt đầu hành trình tìm kiếm kiếm trường sinh và trả thù những kẻ đã gây ra sự cố. Nhịp độ cao trào của phim đã mang lại cho người xem một trải nghiệm đầy cảm xúc và bất ngờ. Mỗi bước chuyển tiếp của câu chuyện đã tạo ra một sự bất ngờ mới, khiến người xem không thể rời mắt khỏi màn hình. Với diễn biến đầy hấp dẫn và hình ảnh 3D sống động, phim đã mang lại một trải nghiệm xem phim độc đáo và thú vị.",
+    "thumbnail": "/api/thumbnail/836629586200847",
+    "coverImage": "/api/thumbnail/836629586200847",
+    "channelName": "NghịchThiên Review",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-83662958_6200847",
+        "seriesId": "series-long-83662958_6200847",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại Nhất Kiếm Trường Sinh | Từ Tên Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên (Full Trọn Bộ 33:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=836629586200847",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D836629586200847&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "33:11",
+        "thumbnail": "/api/thumbnail/836629586200847",
+        "viewsCount": 23782,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-22248549_84771741",
     "slug": "16-mua-6-p6-ep741-800-thien-dao-du-do-pham-nhan-van-dao-thien-dao-sup--1741",
     "title": "[16+] Mùa 6 - P6 (EP741-800) | Thiên Đạo Dư Đồ: Phàm Nhân Vấn Đạo Thiên đạo sụp đổ, tàn đạo sót lại nơi nhân (Full Trọn Bộ 54:16)",
@@ -112189,7 +112263,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -162450,7 +162524,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -167782,7 +167856,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -167973,7 +168047,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -168164,7 +168238,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -168355,7 +168429,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -168546,7 +168620,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -168774,7 +168848,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -174698,7 +174772,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -174889,7 +174963,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -274574,7 +274648,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
@@ -274765,7 +274839,7 @@
     ],
     "totalEpisodes": 12,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-14370163_58481302",
