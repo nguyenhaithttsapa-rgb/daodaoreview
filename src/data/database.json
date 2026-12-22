@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17455016_07209586",
+    "slug": "co-nang-suc-manh-phi-thuong-cam-dua-tien-nhua-quet-sach-quy-vuc-full-t-9586",
+    "title": "Cô Nàng Sức Mạnh Phi Thường: Cầm Đũa Tiên Nhựa Quét Sạch Quỷ Vực! (Full Trọn Bộ 30:00)",
+    "description": "Trong \"Cô Nàng Sức Mạnh Phi Thường: Cầm Đũa Tiên Nhựa Quét Sạch Quỷ Vực!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Góc Nhỏ Màn Ảnh thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1745501607209586",
+    "coverImage": "/api/thumbnail/1745501607209586",
+    "channelName": "Góc Nhỏ Màn Ảnh",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-17455016_07209586",
+        "seriesId": "series-long-17455016_07209586",
+        "partNumber": 1,
+        "title": "Cô Nàng Sức Mạnh Phi Thường: Cầm Đũa Tiên Nhựa Quét Sạch Quỷ Vực! (Full Trọn Bộ 30:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1745501607209586",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1745501607209586&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1745501607209586",
+        "viewsCount": 36112,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-13680563_22004168",
     "slug": "xuyen-khong-vao-tro-choi-quy-di-ta-thiet-ke-pho-ban-kinh-di-lat-nguoc--4168",
     "title": "Xuyên không vào trò chơi quỷ dị, ta thiết kế phó bản kinh dị lật ngược thế cờ full phần 1-3. (Full Trọn Bộ 8:50:50)",
