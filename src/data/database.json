@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17944520_58221497",
+    "slug": "mua-21-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-fu-1497",
+    "title": "Mùa 21 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:24:44)",
+    "description": "Bộ phim \"Mùa 21 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên?\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 37 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 24 phút, âm thanh thuyết minh rõ ràng do kênh Ken mê phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1794452058221497",
+    "coverImage": "/api/thumbnail/1794452058221497",
+    "channelName": "Ken mê phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-17944520_58221497",
+        "seriesId": "series-long-17944520_58221497",
+        "partNumber": 1,
+        "title": "Mùa 21 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:24:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1794452058221497",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1794452058221497&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:24:44",
+        "thumbnail": "/api/thumbnail/1794452058221497",
+        "viewsCount": 7400,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-18433196_93641202",
     "slug": "full-dinh-cao-chan-ai-cuoc-doi-trai-qua-giong-bao-hon-nhan-moi-nhan-ra-1202",
     "title": "FULL Đỉnh cao chân ái cuộc đời Trải qua giông bão hôn nhân mới nhận ra người cũ mới là báu vật không gì đánh đổi! (Full Trọn Bộ 2:01:42)",
