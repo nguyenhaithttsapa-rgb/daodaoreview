@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-45009599_33490797",
+    "slug": "tron-bo-phan-13-doc-si-dai-can-thien-co-de-tam-duong-muu-mot-nguoi-mot-0797",
+    "title": "[TRỌN BỘ PHẦN 13] ĐỘC SĨ ĐẠI CÀN, THIÊN CỔ ĐỆ TAM DƯƠNG MƯU ️ Một người một ô, ném lựu đạn nổ tung cổng nhà (Full Trọn Bộ 5:32:32)",
+    "description": "Trong \"[TRỌN BỘ PHẦN 13] ĐỘC SĨ ĐẠI CÀN, THIÊN CỔ ĐỆ TAM DƯƠNG MƯU ️ Một người một ô, ném lựu đạn nổ tung cổng nhà\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 32 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/4500959933490797",
+    "coverImage": "/api/thumbnail/4500959933490797",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-45009599_33490797",
+        "seriesId": "series-long-45009599_33490797",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHẦN 13] ĐỘC SĨ ĐẠI CÀN, THIÊN CỔ ĐỆ TAM DƯƠNG MƯU ️ Một người một ô, ném lựu đạn nổ tung cổng nhà (Full Trọn Bộ 5:32:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4500959933490797",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4500959933490797&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:32:32",
+        "thumbnail": "/api/thumbnail/4500959933490797",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-17645772_35240591",
     "slug": "xuyen-khong-ve-thoi-chien-quoc-cong-ton-tiet-van-dung-kien-thuc-hien-d-0591",
     "title": "Xuyên không về thời Chiến Quốc, Công Tôn Tiết vận dụng kiến thức hiện đại để giúp nước Triệu trở nên hùng mạnh. (Full Trọn Bộ 2:12:59)",
