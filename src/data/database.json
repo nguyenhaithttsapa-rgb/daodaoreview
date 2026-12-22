@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12155284_31002530",
+    "slug": "sieu-hai-nu-9-bao-doi-nhat-lich-su-xuyen-khong-thanh-nu-am-ve-moi-3-ng-2530",
+    "title": "Siêu Hài - Nữ 9 Báo Đời Nhất Lịch Sử - Xuyên Không Thành Nữ Ám Vệ, Mới 3 Ngày Đã Phá Nửa Phủ Công Chúa. (Full Trọn Bộ 2:06:50)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Siêu Hài - Nữ 9 Báo Đời Nhất Lịch Sử - Xuyên Không Thành Nữ Ám Vệ, Mới 3 Ngày Đã Phá Nửa Phủ Công Chúa.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 6 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1215528431002530",
+    "coverImage": "/api/thumbnail/1215528431002530",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-12155284_31002530",
+        "seriesId": "series-long-12155284_31002530",
+        "partNumber": 1,
+        "title": "Siêu Hài - Nữ 9 Báo Đời Nhất Lịch Sử - Xuyên Không Thành Nữ Ám Vệ, Mới 3 Ngày Đã Phá Nửa Phủ Công Chúa. (Full Trọn Bộ 2:06:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1215528431002530",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1215528431002530&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:50",
+        "thumbnail": "/api/thumbnail/1215528431002530",
+        "viewsCount": 52769,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-11563325_77014967",
     "slug": "em-gai-trong-sinh-cuop-than-phan-va-hon-phu-nao-nao-ngo-chi-gai-la-lao-4967",
     "title": "Em Gái Trọng Sinh Cuớp Thân Phận Và Hôn Phu Nào Nào Ngờ Chị Gái Là Lão Tổ Tu Tiên Xuyên Thư! | Review Phim Ngắn (Full Trọn Bộ 3:13:57)",
