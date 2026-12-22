@@ -1,5 +1,84 @@
 [
   {
+    "id": "series-long-15721670_38008709",
+    "slug": "phan-40-tro-tan-cuu-chau-tap-01-143-lu-quan-review-full-tron-bo-2-05-0-8709",
+    "title": "Phần 40 | Tro Tàn Cửu Châu (Tập 01 - 143) | Lữ Quán Review (Full Trọn Bộ 2:05:00)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Phần 40 | Tro Tàn Cửu Châu (Tập 01 - 143)\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản hiện tại đã tổng hợp 4 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 5 phút, âm thanh thuyết minh rõ ràng do kênh Lữ Quán Review thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1572167038008709",
+    "coverImage": "/api/thumbnail/1572167038008709",
+    "channelName": "Lữ Quán Review",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-20915333_01502263",
+        "seriesId": "series-long-15721670_38008709",
+        "partNumber": 1,
+        "title": "Phần 16 | Tro Tàn Cửu Châu: Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn tóm tắt | Mễ Lạc Review (Full Trọn Bộ 2:07:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2091533301502263",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2091533301502263&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:07:12",
+        "thumbnail": "/api/thumbnail/2091533301502263",
+        "viewsCount": 28022,
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "ep-long-11131514_67805792",
+        "seriesId": "series-long-15721670_38008709",
+        "partNumber": 2,
+        "title": "Phần 26 | Tro Tàn Cửu Châu (Tập 01 - 167) (Tập 01 - 167) Theo dõi kênh để đón xem trọn bộ phim hay mỗi ngày! | Lữ Quán Review (Full Trọn Bộ 2:00:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1113151467805792",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1113151467805792&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:00:11",
+        "thumbnail": "/api/thumbnail/1113151467805792",
+        "viewsCount": 55111,
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "ep-long-15721670_38008709",
+        "seriesId": "series-long-15721670_38008709",
+        "partNumber": 3,
+        "title": "Phần 40 | Tro Tàn Cửu Châu (Tập 01 - 143) | Lữ Quán Review (Full Trọn Bộ 2:05:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1572167038008709",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1572167038008709&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:00",
+        "thumbnail": "/api/thumbnail/1572167038008709",
+        "viewsCount": 38841,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-23981610_14291693",
+        "seriesId": "series-long-15721670_38008709",
+        "partNumber": 4,
+        "title": "Phần 41 | Tro Tàn Cửu Châu (Tập 01 - 133) | Lữ Quán Review (Full Trọn Bộ 2:00:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2398161014291693",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2398161014291693&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:00:10",
+        "thumbnail": "/api/thumbnail/2398161014291693",
+        "viewsCount": 22141,
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
     "id": "series-long-18428932_40009216",
     "slug": "full-phan-2-vo-linh-chung-dao-ai-noi-khong-co-linh-can-thi-khong-the-t-9216",
     "title": "Full Phần 2 | Vô Linh Chứng Đạo - Ai Nói Không Có Linh Căn Thì Không Thể Tu Tiên? | Em Mây Tu Tiên (Full Trọn Bộ 2:25:48)",
@@ -40309,7 +40388,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
     "updatedAt": "2026-12-22",
     "episodes": [
@@ -40342,9 +40421,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-23981610_14291693",
+        "id": "ep-long-15721670_38008709",
         "seriesId": "series-long-23981610_14291693",
         "partNumber": 3,
+        "title": "Phần 40 | Tro Tàn Cửu Châu (Tập 01 - 143) | Lữ Quán Review (Full Trọn Bộ 2:05:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1572167038008709",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1572167038008709&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:00",
+        "thumbnail": "/api/thumbnail/1572167038008709",
+        "viewsCount": 38841,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-23981610_14291693",
+        "seriesId": "series-long-23981610_14291693",
+        "partNumber": 4,
         "title": "Phần 41 | Tro Tàn Cửu Châu (Tập 01 - 133) | Lữ Quán Review (Full Trọn Bộ 2:00:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=2398161014291693",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2398161014291693&show_text=0&autoplay=0",
@@ -89586,7 +89679,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
     "updatedAt": "2026-12-22",
     "episodes": [
@@ -89619,9 +89712,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-23981610_14291693",
+        "id": "ep-long-15721670_38008709",
         "seriesId": "series-long-11131514_67805792",
         "partNumber": 3,
+        "title": "Phần 40 | Tro Tàn Cửu Châu (Tập 01 - 143) | Lữ Quán Review (Full Trọn Bộ 2:05:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1572167038008709",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1572167038008709&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:00",
+        "thumbnail": "/api/thumbnail/1572167038008709",
+        "viewsCount": 38841,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-23981610_14291693",
+        "seriesId": "series-long-11131514_67805792",
+        "partNumber": 4,
         "title": "Phần 41 | Tro Tàn Cửu Châu (Tập 01 - 133) | Lữ Quán Review (Full Trọn Bộ 2:00:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=2398161014291693",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2398161014291693&show_text=0&autoplay=0",
@@ -133516,7 +133623,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
     "updatedAt": "2026-12-22",
     "episodes": [
@@ -133549,9 +133656,23 @@
         "publishedAt": "2026-12-04"
       },
       {
-        "id": "ep-long-23981610_14291693",
+        "id": "ep-long-15721670_38008709",
         "seriesId": "series-long-20915333_01502263",
         "partNumber": 3,
+        "title": "Phần 40 | Tro Tàn Cửu Châu (Tập 01 - 143) | Lữ Quán Review (Full Trọn Bộ 2:05:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1572167038008709",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1572167038008709&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:00",
+        "thumbnail": "/api/thumbnail/1572167038008709",
+        "viewsCount": 38841,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-23981610_14291693",
+        "seriesId": "series-long-20915333_01502263",
+        "partNumber": 4,
         "title": "Phần 41 | Tro Tàn Cửu Châu (Tập 01 - 133) | Lữ Quán Review (Full Trọn Bộ 2:00:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=2398161014291693",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2398161014291693&show_text=0&autoplay=0",
