@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17873084_25654700",
+    "slug": "mua-21-thai-huyen-thai-chau-truyen-tran-truong-an-nguoi-da-van-nam-kho-4700",
+    "title": "Mùa 21 | Thái Huyền Thai Châu Truyện Trần Trường An, người đã vạn năm không thể tu luyện, bị sư phụ đuổi khỏi sư môn. (Full Trọn Bộ 2:16:02)",
+    "description": "Trong \"Mùa 21 | Thái Huyền Thai Châu Truyện Trần Trường An, người đã vạn năm không thể tu luyện, bị sư phụ đuổi khỏi sư môn.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản hiện tại đã tổng hợp 17 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 16 phút, âm thanh thuyết minh rõ ràng do kênh Mến Mèo Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1787308425654700",
+    "coverImage": "/api/thumbnail/1787308425654700",
+    "channelName": "Mến Mèo Review",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-17873084_25654700",
+        "seriesId": "series-long-17873084_25654700",
+        "partNumber": 1,
+        "title": "Mùa 21 | Thái Huyền Thai Châu Truyện Trần Trường An, người đã vạn năm không thể tu luyện, bị sư phụ đuổi khỏi sư môn. (Full Trọn Bộ 2:16:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1787308425654700",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1787308425654700&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:02",
+        "thumbnail": "/api/thumbnail/1787308425654700",
+        "viewsCount": 55139,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-17897361_96054136",
     "slug": "full-gia-mat-tri-de-choc-tuc-ke-thu-nao-ngo-anh-tu-nhan-la-chong-ngay--4136",
     "title": "[Full] Giả Mất Trí Để Chọc Tức Kẻ Thù, Nào Ngờ Anh Tự Nhận Là Chồng Ngày Nào Cũng Cưng Chiều Chiếm Hữu! (Full Trọn Bộ 2:15:00)",
@@ -73649,7 +73686,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -94043,7 +94080,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -102366,7 +102403,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -112624,7 +112661,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -120853,7 +120890,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -130184,7 +130221,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -132534,7 +132571,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -141277,7 +141314,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -163744,7 +163781,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -166245,7 +166282,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -175916,7 +175953,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -181733,7 +181770,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -193568,7 +193605,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -215529,7 +215566,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -237673,7 +237710,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
@@ -269651,7 +269688,7 @@
     ],
     "totalEpisodes": 16,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11265157_86459170",
