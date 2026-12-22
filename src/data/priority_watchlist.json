@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:16.465Z",
+    "lastCheckedAt": "2026-12-22T13:55:09.003Z",
     "lastEpisodeAddedAt": "2026-12-22T08:49:23.460Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:20.212Z",
+    "lastCheckedAt": "2026-12-22T13:55:12.774Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:23.254Z",
+    "lastCheckedAt": "2026-12-22T13:55:16.016Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:25.785Z",
+    "lastCheckedAt": "2026-12-22T13:55:18.480Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   },
   {
@@ -136,7 +136,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:28.513Z",
+    "lastCheckedAt": "2026-12-22T13:55:21.614Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -164,7 +164,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:31.727Z",
+    "lastCheckedAt": "2026-12-22T13:55:24.791Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
@@ -192,7 +192,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:35.185Z",
+    "lastCheckedAt": "2026-12-22T13:55:28.211Z",
     "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
   },
   {
@@ -218,7 +218,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:06:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:38.126Z",
+    "lastCheckedAt": "2026-12-22T13:55:30.987Z",
     "lastEpisodeAddedAt": "2026-12-22T13:43:37.951Z"
   },
   {
@@ -246,7 +246,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:14:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:47:40.332Z",
+    "lastCheckedAt": "2026-12-22T13:55:33.505Z",
     "lastEpisodeAddedAt": "2026-12-20T16:14:00.000Z"
   },
   {
@@ -269,7 +269,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:03:14.129Z",
-    "lastCheckedAt": "2026-12-22T13:47:43.062Z",
+    "lastCheckedAt": "2026-12-22T13:55:35.941Z",
     "lastEpisodeAddedAt": "2026-12-22T13:03:14.130Z"
   },
   {
@@ -293,7 +293,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:40:56.930Z",
-    "lastCheckedAt": "2026-12-22T13:47:45.256Z",
+    "lastCheckedAt": "2026-12-22T13:55:37.998Z",
     "lastEpisodeAddedAt": "2026-12-22T13:40:56.931Z"
   },
   {
@@ -316,7 +316,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:45:13.152Z",
-    "lastCheckedAt": "2026-12-22T13:47:46.501Z",
+    "lastCheckedAt": "2026-12-22T13:55:39.598Z",
     "lastEpisodeAddedAt": "2026-12-22T13:45:13.153Z"
   },
   {
@@ -340,7 +340,26 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:53:05.140Z",
-    "lastCheckedAt": "2026-12-22T13:53:05.141Z",
+    "lastCheckedAt": "2026-12-22T13:55:40.877Z",
     "lastEpisodeAddedAt": "2026-12-22T13:53:05.141Z"
+  },
+  {
+    "slug": "sau-khi-toi-chet-tro-thanh-anh-trang-sang-cua-phan-dien-ta-tram-chu-tang-niem-full-6-phan",
+    "seriesId": "series-yt-anh-trang-sang-phan-dien-2026",
+    "displayName": "Ánh Trăng Sáng Của Phản Diện (Tạ Trầm Chu × Tang Niệm)",
+    "currentMaxEpisode": 6,
+    "markerKind": "part",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "(ánh\\s*trăng\\s*sáng\\s*của\\s*phản\\s*diện|bạch\\s*nguyệt\\s*quang\\s*của\\s*phản\\s*diện|tạ\\s*trầm\\s*chu.*tang\\s*niệm)",
+    "preferredChannels": [
+      "Nhân Sinh Như Mộng"
+    ],
+    "queryTemplates": [
+      "Nghe Nói Sau Khi Tôi Chết Đã Trở Thành Bạch Nguyệt Quang Của Phản Diện {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-22T14:05:42.412Z",
+    "lastCheckedAt": "2026-12-22T14:05:42.413Z",
+    "lastEpisodeAddedAt": "2026-12-22T14:05:42.413Z"
   }
 ]

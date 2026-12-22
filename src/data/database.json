@@ -1,5 +1,128 @@
 [
   {
+    "id": "series-yt-anh-trang-sang-phan-dien-2026",
+    "slug": "sau-khi-toi-chet-tro-thanh-anh-trang-sang-cua-phan-dien-ta-tram-chu-tang-niem-full-6-phan",
+    "title": "Sau Khi Tôi Chết Tôi Trở Thành Ánh Trăng Sáng Của Phản Diện (Đã Full 6 Phần) | Tạ Trầm Chu × Tang Niệm (Trọn Bộ 23h55p)",
+    "description": "Tang Niệm xuyên vào giới tu tiên, bị hệ thống ép đóng vai ác nữ sỉ nhục nam phụ Tạ Trầm Chu rồi chết thảm. Ba trăm năm sau nàng sống lại nhận nhiệm vụ cứu rỗi kẻ phản diện sắp hủy diệt tam giới, nào ngờ Tạ Trầm Chu vì cái chết của nàng mà sớm nhập ma đạo, lật tung Minh giới tìm nàng suốt ba thế kỷ và khắc sâu nàng thành ánh trăng sáng duy nhất.",
+    "thumbnail": "/api/thumbnail/yt_VuV3k7bqeZM",
+    "channelName": "Nhân Sinh Như Mộng",
+    "channelUrl": "https://www.youtube.com/channel/UCNNq_v-bXrPF9tzMa7jBqhw",
+    "categories": [
+      "Tu Tiên 3D",
+      "Xuyên Không - Cổ Đại",
+      "Ngôn Tình - Tổng Tài"
+    ],
+    "genres": [
+      "Tu Tiên",
+      "Xuyên Sách",
+      "Bạch Nguyệt Quang",
+      "Cứu Rỗi Phản Diện"
+    ],
+    "totalEpisodes": 7,
+    "totalViews": 780000,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-yt-VuV3k7bqeZM",
+        "seriesId": "series-yt-anh-trang-sang-phan-dien-2026",
+        "partNumber": 1,
+        "title": "Phần 1: Xuyên Sách Giới Tu Tiên, Cái Chết Của Tang Niệm & Hắc Hóa Của Tạ Trầm Chu (Full 2:44:01)",
+        "originalUrl": "https://www.youtube.com/watch?v=VuV3k7bqeZM",
+        "embedUrl": "https://www.youtube.com/embed/VuV3k7bqeZM?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:44:01",
+        "thumbnail": "/api/thumbnail/yt_VuV3k7bqeZM",
+        "viewsCount": 215000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-PgC9gClAYXM",
+        "seriesId": "series-yt-anh-trang-sang-phan-dien-2026",
+        "partNumber": 2,
+        "title": "Phần 2: Sống Lại Sau Ba Trăm Năm & Tái Ngộ Đại Phản Diện Tạ Trầm Chu (Full 3:56:37)",
+        "originalUrl": "https://www.youtube.com/watch?v=PgC9gClAYXM",
+        "embedUrl": "https://www.youtube.com/embed/PgC9gClAYXM?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:56:37",
+        "thumbnail": "/api/thumbnail/yt_PgC9gClAYXM",
+        "viewsCount": 148000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-ir2m-jngnLE",
+        "seriesId": "series-yt-anh-trang-sang-phan-dien-2026",
+        "partNumber": 3,
+        "title": "Phần 3: Cứu Rỗi Ma Tâm & Hóa Giải Hiểu Lầm Ba Thế Kỷ (Full 3:56:43)",
+        "originalUrl": "https://www.youtube.com/watch?v=ir2m-jngnLE",
+        "embedUrl": "https://www.youtube.com/embed/ir2m-jngnLE?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:56:43",
+        "thumbnail": "/api/thumbnail/yt_ir2m-jngnLE",
+        "viewsCount": 126000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-uSWDcfChNTI",
+        "seriesId": "series-yt-anh-trang-sang-phan-dien-2026",
+        "partNumber": 4,
+        "title": "Phần 4: Sóng Gió Tam Giới & Bí Mật Ánh Trăng Sáng Bị Phơi Bày (Full 3:59:41)",
+        "originalUrl": "https://www.youtube.com/watch?v=uSWDcfChNTI",
+        "embedUrl": "https://www.youtube.com/embed/uSWDcfChNTI?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:59:41",
+        "thumbnail": "/api/thumbnail/yt_uSWDcfChNTI",
+        "viewsCount": 112000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-eX7NQN31E5Y",
+        "seriesId": "series-yt-anh-trang-sang-phan-dien-2026",
+        "partNumber": 5,
+        "title": "Phần 5: Đại Chiến Tiên Ma & Chấp Niệm Giữ Lấy Tang Niệm (Full 4:02:21)",
+        "originalUrl": "https://www.youtube.com/watch?v=eX7NQN31E5Y",
+        "embedUrl": "https://www.youtube.com/embed/eX7NQN31E5Y?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "4:02:21",
+        "thumbnail": "/api/thumbnail/yt_eX7NQN31E5Y",
+        "viewsCount": 109000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-bXNYzhxwnxA",
+        "seriesId": "series-yt-anh-trang-sang-phan-dien-2026",
+        "partNumber": 6,
+        "title": "Phần 6 (END): Đại Kết Cục Viên Mãn Của Tạ Trầm Chu × Tang Niệm (Full 5:15:28)",
+        "originalUrl": "https://www.youtube.com/watch?v=bXNYzhxwnxA",
+        "embedUrl": "https://www.youtube.com/embed/bXNYzhxwnxA?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "5:15:28",
+        "thumbnail": "/api/thumbnail/yt_bXNYzhxwnxA",
+        "viewsCount": 164000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-iJrxmXQRKig",
+        "seriesId": "series-yt-anh-trang-sang-phan-dien-2026",
+        "partNumber": 7,
+        "title": "Bản Tóm Tắt Gộp (Full 4:11:21): Nghe Nói Sau Khi Tôi Chết Đã Trở Thành Bạch Nguyệt Quang Của Phản Diện",
+        "originalUrl": "https://www.youtube.com/watch?v=iJrxmXQRKig",
+        "embedUrl": "https://www.youtube.com/embed/iJrxmXQRKig?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "4:11:21",
+        "thumbnail": "/api/thumbnail/yt_iJrxmXQRKig",
+        "viewsCount": 95000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-19031576_34195046",
     "slug": "tron-bo-vua-xuyen-khong-da-thanh-tan-nuong-ga-nham-nang-vo-tu-hong-dra-5046",
     "title": "Trọn bộ Vừa Xuyên Không Đã Thành Tân Nương Gả Nhầm, Nàng Vô Tư Hóng Drama Bằng Dị Năng, Khiến Thái Tử Yêu Đến (Full Trọn Bộ 32:16)",
