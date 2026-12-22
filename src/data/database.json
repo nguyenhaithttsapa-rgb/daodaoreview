@@ -1,5 +1,116 @@
 [
   {
+    "id": "series-long-10386923_12618571",
+    "slug": "mua-11-nhat-mong-thanh-huyen-doan-sung-tieu-su-muoi-nhat-kiem-huy-thie-8571",
+    "title": "Mùa 11 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 2:07:16)",
+    "description": "\"Mùa 11 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 8 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 7 phút, âm thanh thuyết minh rõ ràng do kênh Review phim hay nhất thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1038692312618571",
+    "coverImage": "/api/thumbnail/1038692312618571",
+    "channelName": "Review phim hay nhất",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-10386923_12618571",
+        "seriesId": "series-long-10386923_12618571",
+        "partNumber": 1,
+        "title": "Mùa 11 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 2:07:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1038692312618571",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1038692312618571&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:07:16",
+        "thumbnail": "/api/thumbnail/1038692312618571",
+        "viewsCount": 2200,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-10846522_61085671",
+    "slug": "mua-4-nhat-mong-thanh-huyen-tieu-su-muoi-doan-sung-nhat-kiem-pha-cuu-t-5671",
+    "title": "Mùa 4 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai (Full Trọn Bộ 3:22:15)",
+    "description": "Bộ phim \"Mùa 4 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 9 phần/tập liền mạch với tổng thời lượng khoảng 3 giờ 22 phút, âm thanh thuyết minh rõ ràng do kênh Review phim hay nhất thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1084652261085671",
+    "coverImage": "/api/thumbnail/1084652261085671",
+    "channelName": "Review phim hay nhất",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-10846522_61085671",
+        "seriesId": "series-long-10846522_61085671",
+        "partNumber": 1,
+        "title": "Mùa 4 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên Tôi là Diệp Linh Lang, một mai (Full Trọn Bộ 3:22:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1084652261085671",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1084652261085671&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:22:15",
+        "thumbnail": "/api/thumbnail/1084652261085671",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14698223_48074290",
+    "slug": "review-phim-hay-tron-bo-moi-nhat-2026-noi-co-nhung-chuyen-tinh-full-tr-4290",
+    "title": "REVIEW PHIM HAY TRỌN BỘ MỚI NHẤT 2026 | Nơi Có Những Chuyện Tình (Full Trọn Bộ 2:37:17)",
+    "description": "Trong \"HAY TRỌN BỘ MỚI NHẤT 2026\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 37 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Review phim hay nhất thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1469822348074290",
+    "coverImage": "/api/thumbnail/1469822348074290",
+    "channelName": "Review phim hay nhất",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-14698223_48074290",
+        "seriesId": "series-long-14698223_48074290",
+        "partNumber": 1,
+        "title": "REVIEW PHIM HAY TRỌN BỘ MỚI NHẤT 2026 | Nơi Có Những Chuyện Tình (Full Trọn Bộ 2:37:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1469822348074290",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1469822348074290&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:37:17",
+        "thumbnail": "/api/thumbnail/1469822348074290",
+        "viewsCount": 53549,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-11102606_64940354",
     "slug": "phan-6-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-0354",
     "title": "Phần 6 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 4:38:57)",
@@ -74038,7 +74149,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -133826,7 +133937,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -147313,7 +147424,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -207902,7 +208013,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -220612,7 +220723,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -244276,7 +244387,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
@@ -247976,7 +248087,7 @@
     ],
     "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-28711624_07180292_1",
