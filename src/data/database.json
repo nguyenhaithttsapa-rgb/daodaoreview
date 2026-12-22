@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17772183_16743155",
+    "slug": "bi-coi-la-phe-vat-han-kich-hoat-he-thong-vo-dao-va-bat-dau-con-duong-t-3155",
+    "title": "Bị Coi Là Phế Vật, Hắn Kích Hoạt Hệ Thống Võ Đạo Và Bắt Đầu Con Đường Thành Thần | Review Phim | Gà Review (Full Trọn Bộ 2:06:20)",
+    "description": "\"Bị Coi Là Phế Vật, Hắn Kích Hoạt Hệ Thống Võ Đạo Và Bắt Đầu Con Đường Thành Thần | Review Phim\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 6 phút, âm thanh thuyết minh rõ ràng do kênh BaBi Vietsub thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1777218316743155",
+    "coverImage": "/api/thumbnail/1777218316743155",
+    "channelName": "BaBi Vietsub",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-17772183_16743155",
+        "seriesId": "series-long-17772183_16743155",
+        "partNumber": 1,
+        "title": "Bị Coi Là Phế Vật, Hắn Kích Hoạt Hệ Thống Võ Đạo Và Bắt Đầu Con Đường Thành Thần | Review Phim | Gà Review (Full Trọn Bộ 2:06:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1777218316743155",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1777218316743155&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:20",
+        "thumbnail": "/api/thumbnail/1777218316743155",
+        "viewsCount": 61000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-91359930_8410370",
     "slug": "tap-1-he-thong-ve-si-vo-dich-khai-cuc-ho-tong-nu-de-mo-man-cho-sieu-ph-0370",
     "title": "TẬP 1: HỆ THỐNG VỆ SĨ VÔ ĐỊCH - KHAI CỤC HỘ TỐNG NỮ ĐẾ Mở màn cho siêu phẩm 6 phần tại Trạm Phim Chuyển Kiếp! (Full Trọn Bộ 2:11:15)",
@@ -88234,7 +88271,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-16700699_27838812",
