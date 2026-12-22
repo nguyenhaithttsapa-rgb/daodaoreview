@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-23784580_22902372",
+    "slug": "dai-lao-phan-sai-tieu-su-muoi-nha-ta-sieu-nghiem-tuc-phan-4-4-long-tie-2372",
+    "title": "Đại Lão Phản Sai: Tiểu Sư Muội Nhà Ta Siêu Nghiêm Túc — Phần 4/4 (Lồng Tiếng Việt Full HD) 【Nhất đến Bát (Full Trọn Bộ 2:39:01)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Đại Lão Phản Sai: Tiểu Sư Muội Nhà Ta Siêu Nghiêm Túc — Phần 4/4 (Lồng Tiếng Việt Full HD) 【Nhất đến Bát\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 39 phút, âm thanh thuyết minh rõ ràng do kênh Mèo Mê Mẩn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2378458022902372",
+    "coverImage": "/api/thumbnail/2378458022902372",
+    "channelName": "Mèo Mê Mẩn",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-25739425_00103644",
+        "seriesId": "series-long-23784580_22902372",
+        "partNumber": 1,
+        "title": "Đại Lão Phản Sai: Tiểu Sư Muội Nhà Ta Siêu Nghiêm Túc — Phần 1B/4 (Lồng Tiếng Việt Full HD) Xác chết vùng dậy (Full Trọn Bộ 3:40:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2573942500103644",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2573942500103644&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:40:14",
+        "thumbnail": "/api/thumbnail/2573942500103644",
+        "viewsCount": 23181,
+        "publishedAt": "2026-12-21"
+      },
+      {
+        "id": "ep-long-23784580_22902372",
+        "seriesId": "series-long-23784580_22902372",
+        "partNumber": 2,
+        "title": "Đại Lão Phản Sai: Tiểu Sư Muội Nhà Ta Siêu Nghiêm Túc — Phần 4/4 (Lồng Tiếng Việt Full HD) 【Nhất đến Bát (Full Trọn Bộ 2:39:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2378458022902372",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2378458022902372&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:39:01",
+        "thumbnail": "/api/thumbnail/2378458022902372",
+        "viewsCount": 32652,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-37578407_34353694",
     "slug": "dau-la-dai-luc-kiem-dao-tran-tam-tap-full-vietsub-thuyet-minh-hoat-hin-3694",
     "title": "Đấu La Đại Lục: Kiếm Đạo Trần Tâm Tập Full Vietsub + Thuyết Minh | Hoạt Hình 3D | Gió HH3D (Full Trọn Bộ 1:24:55)",
@@ -14110,9 +14161,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-25739425_00103644",
@@ -14127,6 +14178,20 @@
         "thumbnail": "/api/thumbnail/2573942500103644",
         "viewsCount": 23181,
         "publishedAt": "2026-12-21"
+      },
+      {
+        "id": "ep-long-23784580_22902372",
+        "seriesId": "series-long-25739425_00103644",
+        "partNumber": 2,
+        "title": "Đại Lão Phản Sai: Tiểu Sư Muội Nhà Ta Siêu Nghiêm Túc — Phần 4/4 (Lồng Tiếng Việt Full HD) 【Nhất đến Bát (Full Trọn Bộ 2:39:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2378458022902372",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2378458022902372&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:39:01",
+        "thumbnail": "/api/thumbnail/2378458022902372",
+        "viewsCount": 32652,
+        "publishedAt": "2026-12-22"
       }
     ]
   },
