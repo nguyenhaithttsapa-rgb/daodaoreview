@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14829402_16837154",
+    "slug": "phan-2-tieu-phuc-tinh-thoi-hoang-nien-xuyen-qua-hai-the-gioi-nuoi-ca-l-7154",
+    "title": "[PHẦN 2] TIỂU PHÚC TINH THỜI HOANG NIÊN – XUYÊN QUA HAI THẾ GIỚI NUÔI CẢ LÀNG | MÙA 1–3 Giữa những năm tháng (Full Trọn Bộ 2:30:40)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[PHẦN 2] TIỂU PHÚC TINH THỜI HOANG NIÊN – XUYÊN QUA HAI THẾ GIỚI NUÔI CẢ LÀNG\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1482940216837154",
+    "coverImage": "/api/thumbnail/1482940216837154",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-14829402_16837154",
+        "seriesId": "series-long-14829402_16837154",
+        "partNumber": 1,
+        "title": "[PHẦN 2] TIỂU PHÚC TINH THỜI HOANG NIÊN – XUYÊN QUA HAI THẾ GIỚI NUÔI CẢ LÀNG | MÙA 1–3 Giữa những năm tháng (Full Trọn Bộ 2:30:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1482940216837154",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1482940216837154&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:30:40",
+        "thumbnail": "/api/thumbnail/1482940216837154",
+        "viewsCount": 32338,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-97647005_8731173",
     "slug": "sieu-hai-sieu-bua-xuyen-khong-thanh-thanh-tu-ma-dao-ke-nao-nghich-ta-t-1173",
     "title": "Siêu Hài Siêu Bựa - Xuyên Không Thành Thánh Tử Ma Đạo, Kẻ Nào Nghịch Ta, Ta Bạo Tung Kẻ Đó. (Full Trọn Bộ 3:10:36)",
