@@ -1,5 +1,37 @@
 [
   {
+    "id": "series-2am-2291587188458076",
+    "slug": "phim-hay-xuyen-vao-tieu-thuyet-nu-sat-thu-tro-thanh-vo-tong-tai-va-dung-mo-qua-dao-lon-nha-hao-mon-review-tom-tat-do-thi-full-thuyet-minh-8076",
+    "title": "Phim hay - Xuyên Vào Tiểu Thuyết, Nữ Sát Thủ Trở Thành Vợ Tổng Tài Và Dùng Mỏ Quạ Đảo Lộn Nhà Hào Môn - Review Tóm Tắt - Đô Thị - Full Thuyết Minh",
+    "description": "Bộ phim \"5 GIỜ - Xuyên Vào Tiểu Thuyết, Nữ Sát Thủ Trở Thành Vợ Tổng Tài Và Dùng Mỏ Quạ Đảo Lộn Nhà Hào Môn\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân.\n\nNhịp truyện dồn dập, cài cắm nhiều tình tiết vả mặt sảng khoái xen lẫn khoảnh khắc chữa lành cảm xúc, khiến người xem khó lòng rời mắt qua từng chặng diễn biến. Phiên bản trọn bộ có thời lượng khoảng hơn 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Đại Đạo Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2291587188458076",
+    "channelName": "Đại Đạo Review",
+    "categories": [
+      "Đô Thị",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-2am-2291587188458076",
+        "seriesId": "series-2am-2291587188458076",
+        "partNumber": 1,
+        "title": "Phim hay - Xuyên Vào Tiểu Thuyết, Nữ Sát Thủ Trở Thành Vợ Tổng Tài Và Dùng Mỏ Quạ Đảo Lộn Nhà Hào Môn - Review Tóm Tắt - Đô Thị - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=2291587188458076",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2291587188458076&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/2291587188458076",
+        "viewsCount": 41150,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-18517208_42383552",
     "slug": "tap-41-60-phan-3-4-be-5-tuoi-cam-guong-co-xuyen-khong-tiep-te-luong-th-3552",
     "title": "TẬP 41 - 60 (PHẦN 3/4): BÉ 5 TUỔI CẦM GƯƠNG CỔ XUYÊN KHÔNG: TIẾP TẾ LƯƠNG THỰC ĐỔI VẬN CẢ TRIỀU | FULL HD (Full Trọn Bộ 31:01)",
@@ -75227,7 +75259,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-26787561_32572580",
