@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-25488409_18918680",
+    "slug": "full-tron-bo-7-tieng-mua-3-4-5-ket-cam-mac-phong-hoa-trong-sinh-ta-da--8680",
+    "title": "《Full Trọn Bộ 7 Tiếng - Mùa 3 & 4 & 5 Kết》Cẩm Mặc Phong Hoa: Trọng Sinh, Ta Đá Văng Thái Tử Hột Xoàn Săn Phim (Full Trọn Bộ 7:09:56)",
+    "description": "Trong thế giới hoạt hình 3D, Cẩm Mặc Phong Hoa là nhân vật chính trong bộ phim \"Full Trọn Bộ 7 Tiếng - Mùa 3 & 4 & 5 Kết\". Anh là một cậu bé tài năng và yêu thích phiêu lưu. Trong mùa thứ ba, bốn và năm của bộ phim, Cẩm Mặc Phong Hoa cùng với bạn bè của mình sẽ phải đối mặt với những thử thách và nguy hiểm mới. Cậu đã nhận được một bản đồ bí mật dẫn đến một hòn đảo bí ẩn, nơi có một nguồn năng lượng mạnh mẽ được che giấu. Bộ phim mang lại cho người xem một trải nghiệm đầy cảm xúc và thú vị. Với thời lượng 7 giờ 9 phút, người xem sẽ được theo dõi hành trình phiêu lưu của Cẩm Mặc Phong Hoa và bạn bè của mình một cách chi tiết và sâu sắc. Bộ phim kết thúc một cách đầy đủ và thỏa mãn, mang lại cho người xem một cảm giác hài lòng và thỏa mãn.",
+    "thumbnail": "/api/thumbnail/2548840918918680",
+    "coverImage": "/api/thumbnail/2548840918918680",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-25488409_18918680",
+        "seriesId": "series-long-25488409_18918680",
+        "partNumber": 1,
+        "title": "《Full Trọn Bộ 7 Tiếng - Mùa 3 & 4 & 5 Kết》Cẩm Mặc Phong Hoa: Trọng Sinh, Ta Đá Văng Thái Tử Hột Xoàn Săn Phim (Full Trọn Bộ 7:09:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2548840918918680",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2548840918918680&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:09:56",
+        "thumbnail": "/api/thumbnail/2548840918918680",
+        "viewsCount": 138000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-15886668_12955858",
+    "slug": "full-tron-bo-lac-vao-quy-tong-bat-ngo-thanh-cuc-cung-mua-2-hot-xoan-sa-5858",
+    "title": "《Full Trọn Bộ》Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng – Mùa 2 | Hột Xoàn Săn Phim (Full Trọn Bộ 2:01:47)",
+    "description": "Trong mùa thứ hai của mùa phim \"Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng\", chúng ta tiếp tục được theo dõi cuộc phiêu lưu của nhân vật chính khi họ cố gắng tìm kiếm sự ổn định trong một thế giới đầy rẫy những bí ẩn và nguy hiểm. Mỗi mùa đều mang lại những câu chuyện mới và những bất ngờ không thể đoán trước, khiến người xem phải luôn tập trung để không bỏ lỡ bất cứ điều gì. Mùa thứ hai này mang lại một nhịp độ cao trào nhanh chóng, với những cảnh đấu tranh giữa nhân vật chính và những thế lực tối thượng. Người xem sẽ phải trải qua những cảm xúc mạnh mẽ, từ sợ hãi đến hứng khởi, khi theo dõi cuộc phiêu lưu đầy thách thức này. Dù bạn đã xem mùa đầu tiên hay mới biết đến series này, mùa thứ hai của \"Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng\" sẽ mang lại cho bạn một trải nghiệm xem phim đáng nhớ.",
+    "thumbnail": "/api/thumbnail/1588666812955858",
+    "coverImage": "/api/thumbnail/1588666812955858",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-15886668_12955858",
+        "seriesId": "series-long-15886668_12955858",
+        "partNumber": 1,
+        "title": "《Full Trọn Bộ》Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng – Mùa 2 | Hột Xoàn Săn Phim (Full Trọn Bộ 2:01:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1588666812955858",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1588666812955858&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:47",
+        "thumbnail": "/api/thumbnail/1588666812955858",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-23519125_98987025",
     "slug": "thuc-tinh-thap-dien-diem-la-tay-cam-o-giay-do-hieu-lenh-bach-quy-ta-vo-7025",
     "title": "Thức tỉnh thập điện diêm la: tay cầm ô giấy đỏ hiệu lệnh bách quỷ, ta vô địch càn quét thiên hạ - full phần (Full Trọn Bộ 14:13:56)",
