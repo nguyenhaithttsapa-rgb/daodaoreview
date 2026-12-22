@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16341229_44937205",
+    "slug": "mua-31-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-fu-7205",
+    "title": "Mùa 31 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:12:11)",
+    "description": "Bộ phim \"Mùa 31 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên?\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 12 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mễ Lạc Review (Vô Linh Chứng Đạo Series) thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1634122944937205",
+    "coverImage": "/api/thumbnail/1634122944937205",
+    "channelName": "Mễ Lạc Review (Vô Linh Chứng Đạo Series)",
+    "genres": [
+      "Hoạt Hình Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-16341229_44937205",
+        "seriesId": "series-long-16341229_44937205",
+        "partNumber": 1,
+        "title": "Mùa 31 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:12:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1634122944937205",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1634122944937205&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:12:11",
+        "thumbnail": "/api/thumbnail/1634122944937205",
+        "viewsCount": 54919,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-45009599_33490797",
     "slug": "tron-bo-phan-13-doc-si-dai-can-thien-co-de-tam-duong-muu-mot-nguoi-mot-0797",
     "title": "[TRỌN BỘ PHẦN 13] ĐỘC SĨ ĐẠI CÀN, THIÊN CỔ ĐỆ TAM DƯƠNG MƯU ️ Một người một ô, ném lựu đạn nổ tung cổng nhà (Full Trọn Bộ 5:32:32)",
