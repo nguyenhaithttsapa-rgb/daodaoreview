@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14814375_73521604",
+    "slug": "xuyen-khong-dai-tuy-tu-binh-luc-tro-thanh-pho-ma-am-tham-thau-tom-thie-1604",
+    "title": "Xuyên Không Đại Tùy, Từ Binh Lục Trở Thành Phò Mã, Âm Thầm Thâu Tóm Thiên Hạ. (Full Trọn Bộ 7:39:14)",
+    "description": "Trong \"Xuyên Không Đại Tùy, Từ Binh Lục Trở Thành Phò Mã, Âm Thầm Thâu Tóm Thiên Hạ.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 39 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1481437573521604",
+    "coverImage": "/api/thumbnail/1481437573521604",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-14814375_73521604",
+        "seriesId": "series-long-14814375_73521604",
+        "partNumber": 1,
+        "title": "Xuyên Không Đại Tùy, Từ Binh Lục Trở Thành Phò Mã, Âm Thầm Thâu Tóm Thiên Hạ. (Full Trọn Bộ 7:39:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1481437573521604",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1481437573521604&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:39:14",
+        "thumbnail": "/api/thumbnail/1481437573521604",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-15616043_89123128",
     "slug": "2h29-full-dai-ket-cuc-huyen-huyen-su-ton-cua-ta-la-de-nhat-nu-ma-dau-d-3128",
     "title": "[2H29 • FULL ĐẠI KẾT CỤC] Huyền Huyễn: Sư Tôn Của Ta Là Đệ Nhất Nữ Ma Đầu Đông Châu (Phần 7) — \"Màn Nghịch (Full Trọn Bộ 2:28:47)",
