@@ -1,5 +1,227 @@
 [
   {
+    "id": "series-long-10051314_08995801",
+    "slug": "full-trong-sinh-thanh-thien-kim-hoc-kem-co-thi-do-thu-khoa-roi-gay-dun-5801",
+    "title": "Full: Trọng Sinh Thành Thiên Kim Học Kém, Cô Thi Đỗ Thủ Khoa Rồi Gây Dựng Tập Đoàn Trị Giá Hơn 500 Tỷ | Mẹ (Full Trọn Bộ 2:29:14)",
+    "description": "Trong \"Trọng Sinh Thành Thiên Kim Học Kém, Cô Thi Đỗ Thủ Khoa Rồi Gây Dựng Tập Đoàn Trị Giá Hơn 500 Tỷ\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 29 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mẹ Bỉm Mê Phim 3 thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1005131408995801",
+    "coverImage": "/api/thumbnail/1005131408995801",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-10051314_08995801",
+        "seriesId": "series-long-10051314_08995801",
+        "partNumber": 1,
+        "title": "Full: Trọng Sinh Thành Thiên Kim Học Kém, Cô Thi Đỗ Thủ Khoa Rồi Gây Dựng Tập Đoàn Trị Giá Hơn 500 Tỷ | Mẹ (Full Trọn Bộ 2:29:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1005131408995801",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1005131408995801&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:29:14",
+        "thumbnail": "/api/thumbnail/1005131408995801",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-32969206_33836281",
+    "slug": "full-cho-co-gai-bo-bot-o-nho-vai-hom-anh-chang-ngo-den-ngay-co-khoi-ch-6281",
+    "title": "Full: Cho Cô Gái Bó Bột Ở Nhờ Vài Hôm, Anh Chẳng Ngờ Đến Ngày Cô Khỏi Chân Lại Là Lúc Mình Sợ Mất Cô! (Full Trọn Bộ 2:02:13)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Cho Cô Gái Bó Bột Ở Nhờ Vài Hôm, Anh Chẳng Ngờ Đến Ngày Cô Khỏi Chân Lại Là Lúc Mình Sợ Mất Cô!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 2 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mẹ Bỉm Mê Phim 3 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3296920633836281",
+    "coverImage": "/api/thumbnail/3296920633836281",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-32969206_33836281",
+        "seriesId": "series-long-32969206_33836281",
+        "partNumber": 1,
+        "title": "Full: Cho Cô Gái Bó Bột Ở Nhờ Vài Hôm, Anh Chẳng Ngờ Đến Ngày Cô Khỏi Chân Lại Là Lúc Mình Sợ Mất Cô! (Full Trọn Bộ 2:02:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3296920633836281",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3296920633836281&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:02:13",
+        "thumbnail": "/api/thumbnail/3296920633836281",
+        "viewsCount": 50635,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-15143878_77554019",
+    "slug": "full-toi-gach-ten-minh-khoi-moi-canh-tinh-cam-sang-hom-sau-chu-tong-da-4019",
+    "title": "Full: Tôi Gạch Tên Mình Khỏi Mọi Cảnh Tình Cảm, Sáng Hôm Sau Chu Tổng Đã Viết Tên Tôi Vào Tấm Thiệp Cưới! (Full Trọn Bộ 3:01:06)",
+    "description": "Trong \"Tôi Gạch Tên Mình Khỏi Mọi Cảnh Tình Cảm, Sáng Hôm Sau Chu Tổng Đã Viết Tên Tôi Vào Tấm Thiệp Cưới!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 1 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mẹ Bỉm Mê Phim 3 thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1514387877554019",
+    "coverImage": "/api/thumbnail/1514387877554019",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-15143878_77554019",
+        "seriesId": "series-long-15143878_77554019",
+        "partNumber": 1,
+        "title": "Full: Tôi Gạch Tên Mình Khỏi Mọi Cảnh Tình Cảm, Sáng Hôm Sau Chu Tổng Đã Viết Tên Tôi Vào Tấm Thiệp Cưới! (Full Trọn Bộ 3:01:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1514387877554019",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1514387877554019&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:01:06",
+        "thumbnail": "/api/thumbnail/1514387877554019",
+        "viewsCount": 24345,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-15008224_56452896",
+    "slug": "full-8-nam-truoc-co-the-khong-bao-gio-gap-lai-anh-8-nam-sau-co-phai-cu-2896",
+    "title": "Full: 8 Năm Trước Cô Thề Không Bao Giờ Gặp Lại Anh, 8 Năm Sau Cô Phải Cúi Đầu Xin Anh Rót Vốn Cứu Lâm Thị! (Full Trọn Bộ 2:31:35)",
+    "description": "Trong \"8 Năm Trước Cô Thề Không Bao Giờ Gặp Lại Anh, 8 Năm Sau Cô Phải Cúi Đầu Xin Anh Rót Vốn Cứu Lâm Thị!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 31 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mẹ Bỉm Mê Phim 3 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1500822456452896",
+    "coverImage": "/api/thumbnail/1500822456452896",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-15008224_56452896",
+        "seriesId": "series-long-15008224_56452896",
+        "partNumber": 1,
+        "title": "Full: 8 Năm Trước Cô Thề Không Bao Giờ Gặp Lại Anh, 8 Năm Sau Cô Phải Cúi Đầu Xin Anh Rót Vốn Cứu Lâm Thị! (Full Trọn Bộ 2:31:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1500822456452896",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1500822456452896&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:31:35",
+        "thumbnail": "/api/thumbnail/1500822456452896",
+        "viewsCount": 35086,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-20065649_50526117",
+    "slug": "full-thieu-chu-tram-ty-xuong-nui-cuoi-vo-bi-vo-bat-di-lam-bao-ve-me-bi-6117",
+    "title": "Full - Thiếu Chủ Trăm Tỷ Xuống Núi Cưới Vợ, Bị Vợ Bắt Đi Làm Bảo Vệ | Mẹ Bỉm Mê Phim 3 (Full Trọn Bộ 2:21:47)",
+    "description": "\"Thiếu Chủ Trăm Tỷ Xuống Núi Cưới Vợ, Bị Vợ Bắt Đi Làm Bảo Vệ\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 21 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mẹ Bỉm Mê Phim 3 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2006564950526117",
+    "coverImage": "/api/thumbnail/2006564950526117",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-20065649_50526117",
+        "seriesId": "series-long-20065649_50526117",
+        "partNumber": 1,
+        "title": "Full - Thiếu Chủ Trăm Tỷ Xuống Núi Cưới Vợ, Bị Vợ Bắt Đi Làm Bảo Vệ | Mẹ Bỉm Mê Phim 3 (Full Trọn Bộ 2:21:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2006564950526117",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2006564950526117&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:21:47",
+        "thumbnail": "/api/thumbnail/2006564950526117",
+        "viewsCount": 44828,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-18503046_09548281",
+    "slug": "full-ban-than-mao-danh-co-de-don-vao-biet-thu-nao-ngo-le-tong-lai-pha--8281",
+    "title": "Full: Bạn Thân Mạo Danh Cô Để Dọn Vào Biệt Thự,Nào Ngờ Lệ Tổng Lại Phá Lệ Chọn Chính Cô Làm Thư Ký Riêng P2 (Full Trọn Bộ 2:25:22)",
+    "description": "Bộ phim \"Bạn Thân Mạo Danh Cô Để Dọn Vào Biệt Thự,Nào Ngờ Lệ Tổng Lại Phá Lệ Chọn Chính Cô Làm Thư Ký Riêng P2\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 25 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mẹ Bỉm Mê Phim 3 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1850304609548281",
+    "coverImage": "/api/thumbnail/1850304609548281",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-18503046_09548281",
+        "seriesId": "series-long-18503046_09548281",
+        "partNumber": 1,
+        "title": "Full: Bạn Thân Mạo Danh Cô Để Dọn Vào Biệt Thự,Nào Ngờ Lệ Tổng Lại Phá Lệ Chọn Chính Cô Làm Thư Ký Riêng P2 (Full Trọn Bộ 2:25:22)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1850304609548281",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1850304609548281&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:25:22",
+        "thumbnail": "/api/thumbnail/1850304609548281",
+        "viewsCount": 22609,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-yt_DOex4S1iASA",
     "slug": "full-hen-uoc-thanh-xuan-yeu-nhau-tu-cai-nhin-dau-tien-meo-me-phim-full-iasa",
     "title": "Full: Hẹn Ước Thanh Xuân Yêu Nhau Từ Cái Nhìn Đầu Tiên | Meo Mê Phim (Full Trọn Bộ 2:15:48)",
@@ -6808,7 +7030,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-17059694_57674944",
