@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:17.892Z",
+    "lastCheckedAt": "2026-12-22T13:08:10.411Z",
     "lastEpisodeAddedAt": "2026-12-22T08:49:23.460Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:21.065Z",
+    "lastCheckedAt": "2026-12-22T13:08:13.998Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:23.893Z",
+    "lastCheckedAt": "2026-12-22T13:08:17.215Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:26.172Z",
+    "lastCheckedAt": "2026-12-22T13:08:19.905Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   },
   {
@@ -136,7 +136,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:28.629Z",
+    "lastCheckedAt": "2026-12-22T13:08:22.375Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -164,7 +164,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:31.350Z",
+    "lastCheckedAt": "2026-12-22T13:08:25.364Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
@@ -192,7 +192,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:33.883Z",
+    "lastCheckedAt": "2026-12-22T13:08:28.851Z",
     "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
   },
   {
@@ -218,7 +218,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:06:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:36.075Z",
+    "lastCheckedAt": "2026-12-22T13:08:31.176Z",
     "lastEpisodeAddedAt": "2026-12-20T16:06:00.000Z"
   },
   {
@@ -246,7 +246,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:14:00.000Z",
-    "lastCheckedAt": "2026-12-22T09:05:38.110Z",
+    "lastCheckedAt": "2026-12-22T13:08:33.915Z",
     "lastEpisodeAddedAt": "2026-12-20T16:14:00.000Z"
   },
   {
@@ -269,7 +269,31 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:03:14.129Z",
-    "lastCheckedAt": "2026-12-22T13:03:14.130Z",
+    "lastCheckedAt": "2026-12-22T13:08:36.416Z",
     "lastEpisodeAddedAt": "2026-12-22T13:03:14.130Z"
+  },
+  {
+    "slug": "tra-hoa-nhan-ngau-thieu-chu-mieu-cuong-vua-tranh-vua-cuop-a-cuu-so-hoa-full-tron-bo",
+    "seriesId": "series-yt-tra-hoa-nhan-ngau-2026",
+    "displayName": "Trà Hoa Nhân Ngẫu: Thiếu Chủ Miêu Cương (A Cửu × Sở Hoà)",
+    "currentMaxEpisode": 8,
+    "markerKind": "part",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "(trà\\s*hoa\\s*(nhân\\s*ngẫu|ký\\s*ngộ).*thiếu\\s*chủ\\s*miêu\\s*cương|a\\s*cửu.*sở\\s*h[oò][aà])",
+    "preferredChannels": [
+      "MyHope",
+      "Hà Nhân TV2",
+      "SPMTea",
+      "Nhi Nhi Yêu Phim",
+      "Nữ Cường Kể Chuyện"
+    ],
+    "queryTemplates": [
+      "Trà Hoa Nhân Ngẫu Thiếu Chủ Miêu Cương Phần {ep}",
+      "Hoa Trà Ký Ngộ Thiếu Chủ Miêu Cương Phần {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-22T13:40:56.930Z",
+    "lastCheckedAt": "2026-12-22T13:40:56.931Z",
+    "lastEpisodeAddedAt": "2026-12-22T13:40:56.931Z"
   }
 ]
