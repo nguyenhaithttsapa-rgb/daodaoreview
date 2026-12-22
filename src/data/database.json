@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29530459_82997349_0",
+    "slug": "xem-tiep-tai-nghe-ai-thong-minh-ho-tro-dich-da-ngon-ngu-mua-7-vo-dich--3490",
+    "title": "Xem Tiếp => Tai nghe AI thông minh, hỗ trợ dịch đa ngôn ngữ Mùa 7 | Vô Địch Tiêu Sư, Khai Cục Hộ Tống Diệt Thế Đế Nữ! (Full Trọn Bộ 1:22:09)",
+    "description": "Trong thời loạn thế yêu ma hoành hành, một nữ tiều phu tên Linh gặp một người đàn ông bí ẩn có khả năng xuyên không. Anh ta là một hộ tống tử thần có nhiệm vụ bảo vệ một nữ đế quốc có khả năng điều khiển thời gian. Linh bị cuốn vào thế giới này và trở thành một phần quan trọng của cuộc chiến giữa các thế lực yêu ma và người. Khi người đàn ông bí ẩn trở thành người yêu của Linh, cuộc chiến giữa họ và các thế lực yêu ma trở nên khốc liệt hơn. Linh phải đối mặt với những thử thách mới và phải quyết định đứng về phía ai. Bộ phim này mang lại một trải nghiệm xem hấp dẫn với nhịp độ cao trào và cảm xúc sâu sắc.",
+    "thumbnail": "/api/thumbnail/29530459829973490",
+    "coverImage": "/api/thumbnail/29530459829973490",
+    "channelName": "Cung Nữ Vô Địch Review Phim #219.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-29530459_82997349_0",
+        "seriesId": "series-long-29530459_82997349_0",
+        "partNumber": 1,
+        "title": "Xem Tiếp => Tai nghe AI thông minh, hỗ trợ dịch đa ngôn ngữ Mùa 7 | Vô Địch Tiêu Sư, Khai Cục Hộ Tống Diệt Thế Đế Nữ! (Full Trọn Bộ 1:22:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29530459829973490",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29530459829973490&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:09",
+        "thumbnail": "/api/thumbnail/29530459829973490",
+        "viewsCount": 53124,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-25488409_18918680",
     "slug": "full-tron-bo-7-tieng-mua-3-4-5-ket-cam-mac-phong-hoa-trong-sinh-ta-da--8680",
     "title": "《Full Trọn Bộ 7 Tiếng - Mùa 3 & 4 & 5 Kết》Cẩm Mặc Phong Hoa: Trọng Sinh, Ta Đá Văng Thái Tử Hột Xoàn Săn Phim (Full Trọn Bộ 7:09:56)",
@@ -15362,7 +15399,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-29084749_58789439_8",
