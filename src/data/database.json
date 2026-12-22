@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16630713_55551208",
+    "slug": "phan-10-phieu-mieu-tong-vo-han-hop-thanh-dai-de-kiem-hiep-3d-full-tron-1208",
+    "title": "Phần 10 | Phiêu Miểu Tông - Vô Hạn Hợp Thành Đại Đế | Kiếm Hiệp 3D (Full Trọn Bộ 2:50:54)",
+    "description": "Trong \"Phần 10 | Phiêu Miểu Tông - Vô Hạn Hợp Thành Đại Đế\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 50 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hóng Phim thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1663071355551208",
+    "coverImage": "/api/thumbnail/1663071355551208",
+    "channelName": "Hóng Phim",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-16630713_55551208",
+        "seriesId": "series-long-16630713_55551208",
+        "partNumber": 1,
+        "title": "Phần 10 | Phiêu Miểu Tông - Vô Hạn Hợp Thành Đại Đế | Kiếm Hiệp 3D (Full Trọn Bộ 2:50:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1663071355551208",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1663071355551208&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:50:54",
+        "thumbnail": "/api/thumbnail/1663071355551208",
+        "viewsCount": 40827,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-11506818_74420450",
     "slug": "xuyen-khong-thanh-cuu-hoang-tu-ta-chi-muon-an-nhan-hoang-huynh-lai-ep--0450",
     "title": "Xuyên Không Thành Cửu Hoàng Tử - Ta Chỉ Muốn An Nhàn, Hoàng Huynh Lại Ép Ta Phải Tạo Phản. (Full Trọn Bộ 9:46:33)",
