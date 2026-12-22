@@ -1,5 +1,174 @@
 [
   {
+    "id": "series-ai-ly-huong-nam-1978",
+    "slug": "bac-si-thien-tai-xuyen-khong-ve-nam-1978-ly-huong-nam-mua-1-tron-bo",
+    "title": "Bác Sĩ Thiên Tài Xuyên Không Về Năm 1978 (Mùa 1 AI + Trọn Bộ Cốt Truyện) | Vừa Đồng Ý Ly Hôn Đã Khiến Cô Vợ Lạnh Lùng Lâm Sở Kiều Bất An (Full 2:44:38)",
+    "description": "Một bác sĩ cấp cứu hiện đại với hơn 20 năm kinh nghiệm bất ngờ xuyên không về năm 1978, trở thành Lý Hướng Nam – bác sĩ chân đất ở nông thôn bị người vợ thanh niên trí thức Lâm Sở Kiều đề nghị ly hôn ngay trước kỳ thi đại học đầu tiên. Không còn lụy tình như nguyên chủ, Lý Hướng Nam dứt khoát ký đơn, làm bài thi đại học khiến giám thị chấn động rồi mang theo y thuật vượt thời đại tiến vào Kinh Đô lập nghiệp, khiến người vợ cũ lạnh lùng bắt đầu bất an và hối hận.",
+    "thumbnail": "/api/thumbnail/1523709293207479",
+    "channelName": "Nương Nương Ăn Dưa-3",
+    "channelUrl": "https://www.facebook.com/profile.php?id=61596444665227&sk=videos",
+    "categories": [
+      "Xuyên Không - Cổ Đại",
+      "Ngôn Tình - Tổng Tài",
+      "Báo Thù - Trùng Sinh"
+    ],
+    "genres": [
+      "Xuyên Không",
+      "Niên Đại 1978",
+      "Y Thuật",
+      "Đô Thị"
+    ],
+    "totalEpisodes": 5,
+    "totalViews": 671000,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-fb-1523709293207479",
+        "seriesId": "series-ai-ly-huong-nam-1978",
+        "partNumber": 1,
+        "title": "Tập 1 (Bản Gốc AI Live-Action Mùa 1): Bác Sĩ Thiên Tài Xuyên Không Về Năm 1978 - Lý Hướng Nam Ký Đơn Ly Hôn & Thi Đại Học (Full 2:44:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1523709293207479",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1523709293207479&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:44:38",
+        "thumbnail": "/api/thumbnail/1523709293207479",
+        "viewsCount": 671000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-fjYBZeBHGBo",
+        "seriesId": "series-ai-ly-huong-nam-1978",
+        "partNumber": 2,
+        "title": "Tập 2 (Server YouTube Tóm Tắt): Xuyên Không Về Năm 1978 - Dùng Y Thuật Thần Kỳ Khiến Cả Thành Phố Kinh Ngạc (Full 2:16:46)",
+        "originalUrl": "https://www.youtube.com/watch?v=fjYBZeBHGBo",
+        "embedUrl": "https://www.youtube.com/embed/fjYBZeBHGBo?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:16:46",
+        "thumbnail": "/api/thumbnail/yt_fjYBZeBHGBo",
+        "viewsCount": 85000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-R3NZUWLq-h8",
+        "seriesId": "series-ai-ly-huong-nam-1978",
+        "partNumber": 3,
+        "title": "Tập 3 (Bản Mở Rộng Cốt Truyện Gốc Phần 1/3): Vừa Bị Lâm Sở Kiều Đòi Ly Hôn, Lý Hướng Nam Thi Đại Học 1978 Như Đi Chơi (Full 7:13:14)",
+        "originalUrl": "https://www.youtube.com/watch?v=R3NZUWLq-h8",
+        "embedUrl": "https://www.youtube.com/embed/R3NZUWLq-h8?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "7:13:14",
+        "thumbnail": "/api/thumbnail/yt_R3NZUWLq-h8",
+        "viewsCount": 112000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-we9H3CVxRjg",
+        "seriesId": "series-ai-ly-huong-nam-1978",
+        "partNumber": 4,
+        "title": "Tập 4 (Bản Mở Rộng Cốt Truyện Gốc Phần 2/3): Bác Sĩ Cấp Cứu Chấn Động Bệnh Viện Xưởng Cơ Khí, Vợ Cũ Bắt Đầu Hối Hận (Full 7:13:16)",
+        "originalUrl": "https://www.youtube.com/watch?v=we9H3CVxRjg",
+        "embedUrl": "https://www.youtube.com/embed/we9H3CVxRjg?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "7:13:16",
+        "thumbnail": "/api/thumbnail/yt_we9H3CVxRjg",
+        "viewsCount": 94000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-QM8FWjWRQHo",
+        "seriesId": "series-ai-ly-huong-nam-1978",
+        "partNumber": 5,
+        "title": "Tập 5 (Bản Mở Rộng Cốt Truyện Gốc Phần 3/3 END): Đỉnh Cao Đại Danh Y Kinh Đô Thời Hoàng Kim (Full 7:13:13)",
+        "originalUrl": "https://www.youtube.com/watch?v=QM8FWjWRQHo",
+        "embedUrl": "https://www.youtube.com/embed/QM8FWjWRQHo?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "7:13:13",
+        "thumbnail": "/api/thumbnail/yt_QM8FWjWRQHo",
+        "viewsCount": 88000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-12043008_08605249",
+    "slug": "full-tron-bo-review-phim-tieu-tong-thi-ra-la-anh-full-tron-bo-3-46-14-5249",
+    "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH. (Full Trọn Bộ 3:46:14)",
+    "description": "Trong \"Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 46 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thiện Review 2 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1204300808605249",
+    "coverImage": "/api/thumbnail/1204300808605249",
+    "channelName": "Thiện Review 2",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-12043008_08605249",
+        "seriesId": "series-long-12043008_08605249",
+        "partNumber": 1,
+        "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH. (Full Trọn Bộ 3:46:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1204300808605249",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1204300808605249&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:46:14",
+        "thumbnail": "/api/thumbnail/1204300808605249",
+        "viewsCount": 1500,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-30199084_91698989",
+    "slug": "phan-4-tuong-la-khoa-hoc-thuc-dung-ai-ngo-nu-phap-su-lai-tru-ta-bat-qu-8989",
+    "title": "Phần 4| Tưởng là khoa học thực dụng, ai ngờ nữ pháp sư lại trừ tà bắt quỷ “Lựa chọn của em chính là quyết (Full Trọn Bộ 2:49:04)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Phần 4| Tưởng là khoa học thực dụng, ai ngờ nữ pháp sư lại trừ tà bắt quỷ “Lựa chọn của em chính là quyết\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 49 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thiện Review 2 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3019908491698989",
+    "coverImage": "/api/thumbnail/3019908491698989",
+    "channelName": "Thiện Review 2",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-30199084_91698989",
+        "seriesId": "series-long-30199084_91698989",
+        "partNumber": 1,
+        "title": "Phần 4| Tưởng là khoa học thực dụng, ai ngờ nữ pháp sư lại trừ tà bắt quỷ “Lựa chọn của em chính là quyết (Full Trọn Bộ 2:49:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3019908491698989",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3019908491698989&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:49:04",
+        "thumbnail": "/api/thumbnail/3019908491698989",
+        "viewsCount": 47659,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-10190396_04142610",
     "slug": "tron-bo-16-thua-ke-mot-tiem-tap-hoa-cu-ky-nu-chinh-bat-ngo-ket-noi-duo-2610",
     "title": "Trọn bộ: [16+] Thừa kế một tiệm tạp hóa cũ kỹ, nữ chính bất ngờ kết nối được với hai thế giới song song. (Full Trọn Bộ 2:01:52)",

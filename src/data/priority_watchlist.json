@@ -3,7 +3,7 @@
     "slug": "ac-y-xinh-dep-ac-y-dep-de-tron-bo-tap-1-15-thuyet-minh",
     "seriesId": "series-yt-ac-y-xinh-dep-2026",
     "displayName": "Ác Ý Xinh Đẹp (Ác Ý Đẹp Đẽ - 漂亮的恶意)",
-    "currentMaxEpisode": 15,
+    "currentMaxEpisode": 17,
     "minDurationSec": 420,
     "mustMatchPattern": "(ác\\s*ý\\s*(xinh\\s*đẹp|đẹp\\s*đẽ)|漂亮的恶意|cô\\s*du\\s*học\\s*sinh\\s*không\\s*tầm\\s*thường)",
     "preferredChannels": [
@@ -24,8 +24,8 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:10:36.088Z",
-    "lastEpisodeAddedAt": "2026-12-20T13:01:00.000Z"
+    "lastCheckedAt": "2026-12-22T09:05:17.892Z",
+    "lastEpisodeAddedAt": "2026-12-22T08:49:23.460Z"
   },
   {
     "slug": "hoan-doi-co-the-nu-sinh-nhat-nhat-ky-hoan-doi-than-xac-tap-1-8",
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:10:38.770Z",
+    "lastCheckedAt": "2026-12-22T09:05:21.065Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:10:41.132Z",
+    "lastCheckedAt": "2026-12-22T09:05:23.893Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:10:43.042Z",
+    "lastCheckedAt": "2026-12-22T09:05:26.172Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   },
   {
@@ -136,7 +136,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:10:44.898Z",
+    "lastCheckedAt": "2026-12-22T09:05:28.629Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -164,7 +164,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:10:47.360Z",
+    "lastCheckedAt": "2026-12-22T09:05:31.350Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
@@ -192,7 +192,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:10:50.201Z",
+    "lastCheckedAt": "2026-12-22T09:05:33.883Z",
     "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
   },
   {
@@ -218,7 +218,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:06:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:10:51.917Z",
+    "lastCheckedAt": "2026-12-22T09:05:36.075Z",
     "lastEpisodeAddedAt": "2026-12-20T16:06:00.000Z"
   },
   {
@@ -246,7 +246,30 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:14:00.000Z",
-    "lastCheckedAt": "2026-12-20T16:14:00.000Z",
+    "lastCheckedAt": "2026-12-22T09:05:38.110Z",
     "lastEpisodeAddedAt": "2026-12-20T16:14:00.000Z"
+  },
+  {
+    "slug": "bac-si-thien-tai-xuyen-khong-ve-nam-1978-ly-huong-nam-mua-1-tron-bo",
+    "seriesId": "series-ai-ly-huong-nam-1978",
+    "displayName": "Bác Sĩ Thiên Tài Xuyên Không Về Năm 1978 (Lý Hướng Nam - 重生78)",
+    "currentMaxEpisode": 1,
+    "markerKind": "part",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "(bác\\s*sĩ\\s*thiên\\s*tài\\s*xuyên\\s*không\\s*về\\s*năm\\s*1978.*ly\\s*hôn|lý\\s*hướng\\s*nam.*(1978|lâm\\s*sở\\s*kiều)|重生78.*李向南)",
+    "preferredChannels": [
+      "Nương Nương Ăn Dưa-3",
+      "Nana Mê Phim Review",
+      "Vạn Giới Vietsub"
+    ],
+    "queryTemplates": [
+      "Mùa {ep} Bác Sĩ Thiên Tài Xuyên Không Về Năm 1978 Vừa Đồng Ý Ly Hôn",
+      "Bác Sĩ Thiên Tài Xuyên Không Về Năm 1978 Phần {ep} Lý Hướng Nam",
+      "Lý Hướng Nam Lâm Sở Kiều 1978 Phần {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-22T13:03:14.129Z",
+    "lastCheckedAt": "2026-12-22T13:03:14.130Z",
+    "lastEpisodeAddedAt": "2026-12-22T13:03:14.130Z"
   }
 ]
