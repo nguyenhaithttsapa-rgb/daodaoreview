@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15394590_71422950",
+    "slug": "45h-20h-dau-tieu-su-muoi-duoc-ca-kiem-tong-cung-chieu-p1-p7-thuyet-min-2950",
+    "title": "45H (20H đầu): Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều | P1-P7 Thuyết Minh | Mộc Trà Review (Full Trọn Bộ 20:00:56)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"45H (20H đầu): Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều | P1-P7 Thuyết Minh\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 20 giờ trọn vẹn, âm thanh thuyết minh rõ ràng do kênh Tũn Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1539459071422950",
+    "coverImage": "/api/thumbnail/1539459071422950",
+    "channelName": "Tũn Review",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-15394590_71422950",
+        "seriesId": "series-long-15394590_71422950",
+        "partNumber": 1,
+        "title": "45H (20H đầu): Tiểu Sư Muội Được Cả Kiếm Tông Cưng Chiều | P1-P7 Thuyết Minh | Mộc Trà Review (Full Trọn Bộ 20:00:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1539459071422950",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1539459071422950&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "20:00:56",
+        "thumbnail": "/api/thumbnail/1539459071422950",
+        "viewsCount": 46000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-11596924_16987836",
     "slug": "phan-9-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-7836",
     "title": "Phần 9 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật | Thế Giới Donghua 3D (Full Trọn Bộ 2:16:27)",
@@ -56113,7 +56150,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11533389_57682077",
@@ -68729,7 +68766,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-11533389_57682077",
