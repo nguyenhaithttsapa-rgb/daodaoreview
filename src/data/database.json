@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11923929_59955080",
+    "slug": "vo-cu-cua-bui-tien-sinh-khong-de-theo-hua-tri-y-x-bui-hanh-noi-dung-sa-5080",
+    "title": "《VỢ CŨ CỦA BÙI TIÊN SINH KHÔNG DỄ THEO 》 _ Hứa Tri Ý x Bùi Hành _ Nội dung: Sau nhiều năm chung sống trong (Full Trọn Bộ 3:02:13)",
+    "description": "Trong \"《VỢ CŨ CỦA BÙI TIÊN SINH KHÔNG DỄ THEO 》 _ Hứa Tri Ý x Bùi Hành _ Nội dung: Sau nhiều năm chung sống trong\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 2 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Fuong mê AI 1 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1192392959955080",
+    "coverImage": "/api/thumbnail/1192392959955080",
+    "channelName": "Fuong mê AI 1",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-11923929_59955080",
+        "seriesId": "series-long-11923929_59955080",
+        "partNumber": 1,
+        "title": "《VỢ CŨ CỦA BÙI TIÊN SINH KHÔNG DỄ THEO 》 _ Hứa Tri Ý x Bùi Hành _ Nội dung: Sau nhiều năm chung sống trong (Full Trọn Bộ 3:02:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1192392959955080",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1192392959955080&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:02:13",
+        "thumbnail": "/api/thumbnail/1192392959955080",
+        "viewsCount": 20712,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-15420444_57784061",
     "slug": "full-bi-doi-tuong-xem-mat-hong-hach-che-bai-co-chon-dai-trai-la-ban-be-4061",
     "title": "[FULL] Bị đối tượng xem mắt hống hách chê bai Cô chọn đại trai lạ bàn bên kết hôn, nào ngờ anh lại là Tổng (Full Trọn Bộ 2:15:31)",
