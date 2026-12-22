@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17373508_11363279",
+    "slug": "mua-5-6-tieu-su-muoi-duoc-ca-tong-mon-cung-chieu-mot-kiem-diet-thien-d-3279",
+    "title": "【Mùa 5+6】| Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa. Cre: Hột xoàn săn phim | Đại Tiểu Thư (Full Trọn Bộ 5:40:21)",
+    "description": "Bộ phim \"【Mùa 5+6】| Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa. Cre: Hột xoàn săn phim\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 40 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh LCK Phim Hay thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1737350811363279",
+    "coverImage": "/api/thumbnail/1737350811363279",
+    "channelName": "LCK Phim Hay",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-17373508_11363279",
+        "seriesId": "series-long-17373508_11363279",
+        "partNumber": 1,
+        "title": "【Mùa 5+6】| Tiểu Sư Muội Được Cả Tông Môn Cưng Chiều, Một Kiếm Diệt Thiên Địa. Cre: Hột xoàn săn phim | Đại Tiểu Thư (Full Trọn Bộ 5:40:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1737350811363279",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1737350811363279&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:40:21",
+        "thumbnail": "/api/thumbnail/1737350811363279",
+        "viewsCount": 19689,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-17019212_48380344",
     "slug": "tien-nghich-tap-150-172-thuyet-minh-moi-nhat-full-4k-tien-nghich-hoat--0344",
     "title": "Tiên Nghịch Tập 150 - 172 Thuyết Minh Mới Nhất Full 4K | Tiên Nghịch - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 4:07:53)",
