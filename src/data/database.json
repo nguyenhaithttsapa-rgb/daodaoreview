@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10588875_49870224",
+    "slug": "phieu-mieu-tong-he-thong-hop-thanh-dai-de-full-tron-bo-2-58-47-0224",
+    "title": "Phiêu Miểu Tông – Hệ Thống Hợp Thành Đại Đế! (Full Trọn Bộ 2:58:47)",
+    "description": "Trong thế giới huyền huyễn, nơi mà sức mạnh của mỗi người được đo lường bằng cấp độ của họ trong hệ thống, một tông môn bí ẩn đã bắt đầu xuất hiện. Đại Đế, một người mạnh mẽ và tài năng, đã quyết định hợp thành với tông môn này, hy vọng rằng sẽ có thể đạt được sức mạnh vô hạn và trở thành người mạnh nhất trong thiên hạ. Tuy nhiên, sự hợp thành này không được mọi người ủng hộ và Đại Đế đã trở thành mục tiêu của nhiều người muốn tiêu diệt ông. Khi Đại Đế tiếp tục trên con đường của mình, ông phải đối mặt với nhiều thử thách và khó khăn. Nhưng với sức mạnh và trí tuệ của mình, ông đã vượt qua tất cả và trở thành người mạnh nhất trong thiên hạ. Với nhịp độ cao trào và cảm xúc mãnh liệt, Phiêu Miểu Tông – Hệ Thống Hợp Thành Đại Đế! mang lại cho người xem một trải nghiệm xem phim tuyệt vời.",
+    "thumbnail": "/api/thumbnail/1058887549870224",
+    "coverImage": "/api/thumbnail/1058887549870224",
+    "channelName": "Phim Hot 24h",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-10588875_49870224",
+        "seriesId": "series-long-10588875_49870224",
+        "partNumber": 1,
+        "title": "Phiêu Miểu Tông – Hệ Thống Hợp Thành Đại Đế! (Full Trọn Bộ 2:58:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1058887549870224",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1058887549870224&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:58:47",
+        "thumbnail": "/api/thumbnail/1058887549870224",
+        "viewsCount": 37674,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-46763073_95980029",
     "slug": "ngay-luc-nay-cac-chuyen-gia-he-thong-bvdk-tam-anh-ha-noi-cap-nhat-cac--0029",
     "title": "Ngay lúc này, các chuyên gia Hệ thống BVĐK Tâm Anh Hà Nội cập nhật các công nghệ nhãn khoa hiện đại đang được (Full Trọn Bộ 1:00:45)",
