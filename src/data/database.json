@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13479988_34126843",
+    "slug": "full-sau-tai-nan-co-gia-mat-tri-nao-ngo-ke-thu-tu-nhan-la-chong-ep-son-6843",
+    "title": "[Full] Sau Tai Nạn Cô Giả Mất Trí, Nào Ngờ Kẻ Thù Tự Nhận Là Chồng Ép Sống Chung Rồi Yêu Cả Đời! (Full Trọn Bộ 2:25:30)",
+    "description": "\"[Full] Sau Tai Nạn Cô Giả Mất Trí, Nào Ngờ Kẻ Thù Tự Nhận Là Chồng Ép Sống Chung Rồi Yêu Cả Đời!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 25 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chị Đại Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1347998834126843",
+    "coverImage": "/api/thumbnail/1347998834126843",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-13479988_34126843",
+        "seriesId": "series-long-13479988_34126843",
+        "partNumber": 1,
+        "title": "[Full] Sau Tai Nạn Cô Giả Mất Trí, Nào Ngờ Kẻ Thù Tự Nhận Là Chồng Ép Sống Chung Rồi Yêu Cả Đời! (Full Trọn Bộ 2:25:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1347998834126843",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1347998834126843&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:25:30",
+        "thumbnail": "/api/thumbnail/1347998834126843",
+        "viewsCount": 21487,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-12108361_58174458",
     "slug": "ong-chu-keo-kiet-nhan-he-thong-sinh-ton-nam-doi-cu-moi-nguoi-khac-an-l-4458",
     "title": "Ông Chủ Keo Kiệt Nhận Hệ Thống Sinh Tồn Năm Đói, Cứ Mời Người Khác Ăn Là Nhận Tiền Triệu | Movie Xàm (Full Trọn Bộ 2:12:08)",
