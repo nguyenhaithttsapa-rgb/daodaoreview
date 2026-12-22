@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19382254_10500070",
+    "slug": "dai-lao-tu-tien-deu-la-nguoi-giay-cua-toi-phim-nay-rat-de-chiu-full-tr-0070",
+    "title": "Đại Lão Tu Tiên Đều Là Người Giấy Của Tôi Phim này rất dễ chịu. (Full Trọn Bộ 5:03:53)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Đại Lão Tu Tiên Đều Là Người Giấy Của Tôi Phim này rất dễ chịu.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 3 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chuột Xem Phim Suốt thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1938225410500070",
+    "coverImage": "/api/thumbnail/1938225410500070",
+    "channelName": "Chuột Xem Phim Suốt",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-19382254_10500070",
+        "seriesId": "series-long-19382254_10500070",
+        "partNumber": 1,
+        "title": "Đại Lão Tu Tiên Đều Là Người Giấy Của Tôi Phim này rất dễ chịu. (Full Trọn Bộ 5:03:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1938225410500070",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1938225410500070&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:03:53",
+        "thumbnail": "/api/thumbnail/1938225410500070",
+        "viewsCount": 48744,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-26128027_22465248",
     "slug": "full-hieu-lam-ai-nu-ty-phu-la-tieu-tam-tieu-thu-giau-than-phan-tung-do-5248",
     "title": "[Full] Hiểu Lầm Ái Nữ Tỷ Phú Là Tiểu Tam, Tiểu Thư Giấu Thân Phận Tung Đòn Phản Công Cực Gắt Khiến Cả Hào Môn (Full Trọn Bộ 58:46)",
