@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15654462_81562504",
+    "slug": "update-mua-5-nhat-mong-thanh-huyen-tieu-su-muoi-duoc-ca-tong-mon-sung--2504",
+    "title": "【 UPDATE • MÙA 5 】 NHẤT MỘNG THANH HUYỀN: TIỂU SƯ MUỘI ĐƯỢC CẢ TÔNG MÔN SỦNG ÁI – MỘT KIẾM HỦY THIÊN DIỆT ĐỊA (Full Trọn Bộ 6:19:59)",
+    "description": "Bộ phim \"【 UPDATE • MÙA 5 】 NHẤT MỘNG THANH HUYỀN: TIỂU SƯ MUỘI ĐƯỢC CẢ TÔNG MÔN SỦNG ÁI – MỘT KIẾM HỦY THIÊN DIỆT ĐỊA\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản hiện tại đã tổng hợp 8 phần/tập liền mạch với tổng thời lượng khoảng 6 giờ 19 phút, âm thanh thuyết minh rõ ràng do kênh Review Phim Trung thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1565446281562504",
+    "coverImage": "/api/thumbnail/1565446281562504",
+    "channelName": "Review Phim Trung",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-15654462_81562504",
+        "seriesId": "series-long-15654462_81562504",
+        "partNumber": 1,
+        "title": "【 UPDATE • MÙA 5 】 NHẤT MỘNG THANH HUYỀN: TIỂU SƯ MUỘI ĐƯỢC CẢ TÔNG MÔN SỦNG ÁI – MỘT KIẾM HỦY THIÊN DIỆT ĐỊA (Full Trọn Bộ 6:19:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1565446281562504",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1565446281562504&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:19:59",
+        "thumbnail": "/api/thumbnail/1565446281562504",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-20340912_67545622",
     "slug": "phan-5-xuyen-khong-thoi-loan-dai-chien-khan-vang-va-quan-hung-tranh-ba-5622",
     "title": "Phần 5 | Xuyên Không Thời Loạn, Đại Chiến Khăn Vàng Và Quần Hùng Tranh Bá | Hà Nhân Xuyên Không Mọi người nếu (Full Trọn Bộ 43:18)",
