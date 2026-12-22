@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-97647005_8731173",
+    "slug": "sieu-hai-sieu-bua-xuyen-khong-thanh-thanh-tu-ma-dao-ke-nao-nghich-ta-t-1173",
+    "title": "Siêu Hài Siêu Bựa - Xuyên Không Thành Thánh Tử Ma Đạo, Kẻ Nào Nghịch Ta, Ta Bạo Tung Kẻ Đó. (Full Trọn Bộ 3:10:36)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Siêu Hài Siêu Bựa - Xuyên Không Thành Thánh Tử Ma Đạo, Kẻ Nào Nghịch Ta, Ta Bạo Tung Kẻ Đó.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 10 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/976470058731173",
+    "coverImage": "/api/thumbnail/976470058731173",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-97647005_8731173",
+        "seriesId": "series-long-97647005_8731173",
+        "partNumber": 1,
+        "title": "Siêu Hài Siêu Bựa - Xuyên Không Thành Thánh Tử Ma Đạo, Kẻ Nào Nghịch Ta, Ta Bạo Tung Kẻ Đó. (Full Trọn Bộ 3:10:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=976470058731173",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D976470058731173&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:10:36",
+        "thumbnail": "/api/thumbnail/976470058731173",
+        "viewsCount": 55836,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-15631969_28952997",
     "slug": "hai-anh-em-ket-noi-canh-cong-sieu-thi-hien-dai-mang-san-vat-nui-rung-d-2997",
     "title": "Hai anh em kết nối cánh cổng siêu thị hiện đại Mang sản vật núi rừng đổi đồ làm giàu | Review Phim Ngắn (Full Trọn Bộ 2:05:27)",
