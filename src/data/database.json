@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13999653_75625104",
+    "slug": "mua-15-tro-tan-cuu-chau-ta-xuyen-khong-ve-co-dai-dung-kien-thuc-hien-d-5104",
+    "title": "Mùa 15 | Tro Tàn Cửu Châu Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn Tóm tắt: Tiêu (Full Trọn Bộ 2:16:40)",
+    "description": "Bộ phim \"Mùa 15 | Tro Tàn Cửu Châu Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn Tóm tắt: Tiêu\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản hiện tại đã tổng hợp 4 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 16 phút, âm thanh thuyết minh rõ ràng do kênh Lạc Vào Cổ Đại Mang Bếp Về Cổ Đại Review Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1399965375625104",
+    "coverImage": "/api/thumbnail/1399965375625104",
+    "channelName": "Lạc Vào Cổ Đại Mang Bếp Về Cổ Đại Review Phim #138.5",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-13999653_75625104",
+        "seriesId": "series-long-13999653_75625104",
+        "partNumber": 1,
+        "title": "Mùa 15 | Tro Tàn Cửu Châu Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn Tóm tắt: Tiêu (Full Trọn Bộ 2:16:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1399965375625104",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1399965375625104&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:16:40",
+        "thumbnail": "/api/thumbnail/1399965375625104",
+        "viewsCount": 36300,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-29711647_40178501_6",
     "slug": "tu-mot-thieu-nien-mang-tap-linh-can-ha-binh-sinh-tung-buoc-nghich-thie-5016",
     "title": "Từ một thiếu niên mang tạp linh căn, Hạ Bình Sinh từng bước nghịch thiên cải mệnh nhờ bảo vật Tụ Bảo Tiên Bồn. (Full Trọn Bộ 1:58:42)",
@@ -40200,7 +40237,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-20915333_01502263",
@@ -89477,7 +89514,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-20915333_01502263",
@@ -133407,7 +133444,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-20915333_01502263",
