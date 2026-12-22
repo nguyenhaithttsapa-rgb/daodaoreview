@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16369148_14387629",
+    "slug": "mua-10-nhat-mong-thanh-huyen-doan-sung-tieu-su-muoi-nhat-kiem-huy-thie-7629",
+    "title": "Mùa 10 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 2:45:06)",
+    "description": "Trong \"Mùa 10 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản hiện tại đã tổng hợp 8 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 45 phút, âm thanh thuyết minh rõ ràng do kênh Nữ Cường Đoàn Sủng Full Mùa thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1636914814387629",
+    "coverImage": "/api/thumbnail/1636914814387629",
+    "channelName": "Nữ Cường Đoàn Sủng Full Mùa #160.2",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-16369148_14387629",
+        "seriesId": "series-long-16369148_14387629",
+        "partNumber": 1,
+        "title": "Mùa 10 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 2:45:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1636914814387629",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1636914814387629&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:45:06",
+        "thumbnail": "/api/thumbnail/1636914814387629",
+        "viewsCount": 5400,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-15214469_66537771",
     "slug": "tron-bo-16-xuyen-khong-den-dai-tan-vuong-trieu-ta-thuc-tinh-he-thong-c-7771",
     "title": "Trọn bộ: [16+] Xuyên Không Đến Đại Tần Vương Triều Ta Thức Tỉnh Hệ Thống Công Đức Thăng Cấp Kỹ Năng Vô ... (Full Trọn Bộ 6:48:34)",
