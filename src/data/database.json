@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-yt_DOex4S1iASA",
+    "slug": "full-hen-uoc-thanh-xuan-yeu-nhau-tu-cai-nhin-dau-tien-meo-me-phim-full-iasa",
+    "title": "Full: Hẹn Ước Thanh Xuân Yêu Nhau Từ Cái Nhìn Đầu Tiên | Meo Mê Phim (Full Trọn Bộ 2:15:48)",
+    "description": "Trong \"Hẹn Ước Thanh Xuân Yêu Nhau Từ Cái Nhìn Đầu Tiên\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 15 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Meo Mê Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/yt_DOex4S1iASA",
+    "coverImage": "/api/thumbnail/yt_DOex4S1iASA",
+    "channelName": "Meo Mê Phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-yt_DOex4S1iASA",
+        "seriesId": "series-long-yt_DOex4S1iASA",
+        "partNumber": 1,
+        "title": "Full: Hẹn Ước Thanh Xuân Yêu Nhau Từ Cái Nhìn Đầu Tiên | Meo Mê Phim (Full Trọn Bộ 2:15:48)",
+        "originalUrl": "https://www.youtube.com/watch?v=DOex4S1iASA",
+        "embedUrl": "https://www.youtube.com/embed/DOex4S1iASA?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:15:48",
+        "thumbnail": "/api/thumbnail/yt_DOex4S1iASA",
+        "viewsCount": 42055,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-94541229_8566658",
     "slug": "ngu-linh-so-thu-p1-xiu-review-phim-hanquoc-full-tron-bo-2-24-43-6658",
     "title": "Ngự Linh Sở Thú p1 | Xíu Review Phim Hànquốc (Full Trọn Bộ 2:24:43)",
