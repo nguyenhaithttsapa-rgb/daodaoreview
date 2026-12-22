@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12379035_95229437",
+    "slug": "tron-bo-xem-ngay-phim-hoat-hinh-trung-quoc-xuyen-khong-thanh-cuu-hoang-9437",
+    "title": "Trọn bộ: Xem ngay phim hoạt hình Trung Quốc: Xuyên Không Thành Cửu Hoàng Tử (Phần 1-4) | Rosabella (Full Trọn Bộ 11:10:12)",
+    "description": "Trong \"Xem ngay phim hoạt hình Trung Quốc: Xuyên Không Thành Cửu Hoàng Tử (Phần 1-4)\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 11 giờ 10 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phản Xuyên Khuấy Đảo Triều Đình Xem Cười Xỉu thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1237903595229437",
+    "coverImage": "/api/thumbnail/1237903595229437",
+    "channelName": "Phản Xuyên Khuấy Đảo Triều Đình Xem Cười Xỉu #130.2",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-12379035_95229437",
+        "seriesId": "series-long-12379035_95229437",
+        "partNumber": 1,
+        "title": "Trọn bộ: Xem ngay phim hoạt hình Trung Quốc: Xuyên Không Thành Cửu Hoàng Tử (Phần 1-4) | Rosabella (Full Trọn Bộ 11:10:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1237903595229437",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1237903595229437&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:10:12",
+        "thumbnail": "/api/thumbnail/1237903595229437",
+        "viewsCount": 22692,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-11138374_91065560",
     "slug": "xem-tiep-tai-phan-7-van-gioi-su-ton-ta-chi-muon-song-nhan-ha-he-thong--5560",
     "title": "Xem Tiếp tại Phần 7 | VẠN GIỚI SƯ TÔN | Ta Chỉ Muốn Sống Nhàn Hạ, Hệ Thống Thu Đồ Hoàn Trả Vạn Lần Đành Phải Mạnh. (Full Trọn Bộ 1:53:17)",
@@ -86188,7 +86225,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-18130366_20036407",
