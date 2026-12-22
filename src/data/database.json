@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-42727811_63012642",
+    "slug": "phan-9-xuyen-khong-thanh-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu--2642",
+    "title": "Phần 9 |Xuyên Không Thành Phế Vật Tạp Dịch Ngũ Linh Căn,Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan ️ Combo 2 (Full Trọn Bộ 3:02:20)",
+    "description": "Bộ phim \"Phần 9 |Xuyên Không Thành Phế Vật Tạp Dịch Ngũ Linh Căn,Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan ️ Combo 2\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 2 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Cuồng Phim Ai thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/4272781163012642",
+    "coverImage": "/api/thumbnail/4272781163012642",
+    "channelName": "Cuồng Phim Ai",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-42727811_63012642",
+        "seriesId": "series-long-42727811_63012642",
+        "partNumber": 1,
+        "title": "Phần 9 |Xuyên Không Thành Phế Vật Tạp Dịch Ngũ Linh Căn,Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan ️ Combo 2 (Full Trọn Bộ 3:02:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4272781163012642",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4272781163012642&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:02:20",
+        "thumbnail": "/api/thumbnail/4272781163012642",
+        "viewsCount": 39135,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-23784580_22902372",
     "slug": "dai-lao-phan-sai-tieu-su-muoi-nha-ta-sieu-nghiem-tuc-phan-4-4-long-tie-2372",
     "title": "Đại Lão Phản Sai: Tiểu Sư Muội Nhà Ta Siêu Nghiêm Túc — Phần 4/4 (Lồng Tiếng Việt Full HD) 【Nhất đến Bát (Full Trọn Bộ 2:39:01)",
@@ -159330,7 +159367,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-22",
     "episodes": [
       {
         "id": "ep-long-16577656_12758185",
