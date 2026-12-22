@@ -24,7 +24,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:09.003Z",
+    "lastCheckedAt": "2026-12-22T14:08:07.292Z",
     "lastEpisodeAddedAt": "2026-12-22T08:49:23.460Z"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:12.774Z",
+    "lastCheckedAt": "2026-12-22T14:08:11.199Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:16.016Z",
+    "lastCheckedAt": "2026-12-22T14:08:14.510Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -109,7 +109,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:18.480Z",
+    "lastCheckedAt": "2026-12-22T14:08:17.181Z",
     "lastEpisodeAddedAt": "2026-12-20T14:25:00.000Z"
   },
   {
@@ -136,7 +136,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:21.614Z",
+    "lastCheckedAt": "2026-12-22T14:08:20.142Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -164,7 +164,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:24.791Z",
+    "lastCheckedAt": "2026-12-22T14:08:23.265Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
@@ -192,7 +192,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:28.211Z",
+    "lastCheckedAt": "2026-12-22T14:08:26.361Z",
     "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
   },
   {
@@ -218,7 +218,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:06:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:30.987Z",
+    "lastCheckedAt": "2026-12-22T14:08:28.608Z",
     "lastEpisodeAddedAt": "2026-12-22T13:43:37.951Z"
   },
   {
@@ -246,7 +246,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:14:00.000Z",
-    "lastCheckedAt": "2026-12-22T13:55:33.505Z",
+    "lastCheckedAt": "2026-12-22T14:08:30.778Z",
     "lastEpisodeAddedAt": "2026-12-20T16:14:00.000Z"
   },
   {
@@ -269,7 +269,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:03:14.129Z",
-    "lastCheckedAt": "2026-12-22T13:55:35.941Z",
+    "lastCheckedAt": "2026-12-22T14:08:33.047Z",
     "lastEpisodeAddedAt": "2026-12-22T13:03:14.130Z"
   },
   {
@@ -293,7 +293,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:40:56.930Z",
-    "lastCheckedAt": "2026-12-22T13:55:37.998Z",
+    "lastCheckedAt": "2026-12-22T14:08:34.839Z",
     "lastEpisodeAddedAt": "2026-12-22T13:40:56.931Z"
   },
   {
@@ -316,7 +316,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:45:13.152Z",
-    "lastCheckedAt": "2026-12-22T13:55:39.598Z",
+    "lastCheckedAt": "2026-12-22T14:08:35.927Z",
     "lastEpisodeAddedAt": "2026-12-22T13:45:13.153Z"
   },
   {
@@ -340,7 +340,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:53:05.140Z",
-    "lastCheckedAt": "2026-12-22T13:55:40.877Z",
+    "lastCheckedAt": "2026-12-22T14:08:37.315Z",
     "lastEpisodeAddedAt": "2026-12-22T13:53:05.141Z"
   },
   {
@@ -359,7 +359,33 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T14:05:42.412Z",
-    "lastCheckedAt": "2026-12-22T14:05:42.413Z",
+    "lastCheckedAt": "2026-12-22T14:08:38.803Z",
     "lastEpisodeAddedAt": "2026-12-22T14:05:42.413Z"
+  },
+  {
+    "slug": "khon-nghi-trac-phi-nghich-tap-to-tinh-dao-quan-trach-than-full-bo",
+    "seriesId": "series-yt-khon-nghi-2026",
+    "displayName": "Khôn Nghi (Tô Tĩnh Dao × Quân Trạch Thần)",
+    "currentMaxEpisode": 3,
+    "markerKind": "part",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "(khôn\\s*nghi.*(trắc\\s*phi|phượng\\s*hướng|xuyên|thái\\s*tử|tô\\s*tĩnh\\s*dao|quân\\s*trạch\\s*thần)|tô\\s*tĩnh\\s*dao.*quân\\s*trạch\\s*thần)",
+    "preferredChannels": [
+      "MyHope",
+      "Means Review",
+      "Mịch Ảnh Vietsub",
+      "XingXingTV2",
+      "Cá Mê Truyện",
+      "MỘNG HOA CÁC"
+    ],
+    "queryTemplates": [
+      "Khôn Nghi Phần {ep}",
+      "Khôn Nghi Mùa {ep}",
+      "Khôn Nghi Trắc Phi Nghịch Tập Phần {ep}"
+    ],
+    "active": true,
+    "addedAt": "2026-12-22T14:15:35.465Z",
+    "lastCheckedAt": "2026-12-22T14:15:35.467Z",
+    "lastEpisodeAddedAt": "2026-12-22T14:15:35.467Z"
   }
 ]

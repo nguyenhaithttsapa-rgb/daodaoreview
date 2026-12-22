@@ -1,5 +1,128 @@
 [
   {
+    "id": "series-yt-khon-nghi-2026",
+    "slug": "khon-nghi-trac-phi-nghich-tap-to-tinh-dao-quan-trach-than-full-bo",
+    "title": "Khôn Nghi: Trắc Phi Nghịch Tập (Phần 1–3 Đang Cập Nhật) | Tô Tĩnh Dao × Quân Trạch Thần (Full 11h04p)",
+    "description": "Tô Tĩnh Dao – thiên kim Thượng thư lệnh – bất ngờ xuyên sách vào thân phận Trắc phi Đông Cung mang kết cục u uất bên cạnh Thái tử Quân Trạch Thần, người vốn một lòng giữ lời hứa với nữ tử biên ải Lăng Duyệt. Nắm rõ kịch bản định sẵn, Tô Tĩnh Dao quyết định không đi vào vết xe đổ, dùng mưu trí lanh lợi để tự bảo vệ mình giữa sóng gió thâm cung và từng bước khiến Thái tử lạnh lùng phải rung động.",
+    "thumbnail": "/api/thumbnail/yt__CTVNi0mBaM",
+    "channelName": "MyHope × Means Review",
+    "channelUrl": "https://www.youtube.com/watch?v=_CTVNi0mBaM",
+    "categories": [
+      "Cung Đấu - Gia Đấu",
+      "Xuyên Không - Cổ Đại",
+      "Ngôn Tình - Tổng Tài"
+    ],
+    "genres": [
+      "Xuyên Sách",
+      "Cung Đấu",
+      "Đông Cung",
+      "Trắc Phi Nghịch Tập"
+    ],
+    "totalEpisodes": 7,
+    "totalViews": 620000,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-yt-_CTVNi0mBaM",
+        "seriesId": "series-yt-khon-nghi-2026",
+        "partNumber": 1,
+        "title": "Phần 1: Khôn Nghi - Tô Tĩnh Dao Xuyên Sách Vào Đông Cung & Khởi Đầu Bên Thái Tử Quân Trạch Thần (Full 4:34:06)",
+        "originalUrl": "https://www.youtube.com/watch?v=_CTVNi0mBaM",
+        "embedUrl": "https://www.youtube.com/embed/_CTVNi0mBaM?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "4:34:06",
+        "thumbnail": "/api/thumbnail/yt__CTVNi0mBaM",
+        "viewsCount": 218000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-FRGV7445UHM",
+        "seriesId": "series-yt-khon-nghi-2026",
+        "partNumber": 2,
+        "title": "Phần 3 (Bản Đầy Đủ 6h30p): Khôn Nghi - Phượng Hướng Thiên Hạ & Cục Diện Hậu Cung (Full 6:30:52)",
+        "originalUrl": "https://www.youtube.com/watch?v=FRGV7445UHM",
+        "embedUrl": "https://www.youtube.com/embed/FRGV7445UHM?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "6:30:52",
+        "thumbnail": "/api/thumbnail/yt_FRGV7445UHM",
+        "viewsCount": 194000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-gHFdPybfmHU",
+        "seriesId": "series-yt-khon-nghi-2026",
+        "partNumber": 3,
+        "title": "Phần 3 (Server 2 MyHope Tập 1–260): Khôn Nghi Trắc Phi Nghịch Tập (Full 6:30:03)",
+        "originalUrl": "https://www.youtube.com/watch?v=gHFdPybfmHU",
+        "embedUrl": "https://www.youtube.com/embed/gHFdPybfmHU?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "6:30:03",
+        "thumbnail": "/api/thumbnail/yt_gHFdPybfmHU",
+        "viewsCount": 152000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-3pSQbUE-hng",
+        "seriesId": "series-yt-khon-nghi-2026",
+        "partNumber": 4,
+        "title": "Phần 1 (Server 2 Cá Mê Truyện): Bị Ban Hôn Với Thái Tử, Ta Dùng Mưu Trí Sống Sót Từng Ngày (Full 3:39:21)",
+        "originalUrl": "https://www.youtube.com/watch?v=3pSQbUE-hng",
+        "embedUrl": "https://www.youtube.com/embed/3pSQbUE-hng?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:39:21",
+        "thumbnail": "/api/thumbnail/yt_3pSQbUE-hng",
+        "viewsCount": 74000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-tWeDKl5MxQ0",
+        "seriesId": "series-yt-khon-nghi-2026",
+        "partNumber": 5,
+        "title": "Phần 1 (Server 3 Thần Gió Review): Mùa 1 Khôn Nghi Trọn Bộ (Full 2:55:29)",
+        "originalUrl": "https://www.youtube.com/watch?v=tWeDKl5MxQ0",
+        "embedUrl": "https://www.youtube.com/embed/tWeDKl5MxQ0?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:55:29",
+        "thumbnail": "/api/thumbnail/yt_tWeDKl5MxQ0",
+        "viewsCount": 68000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-uF2uOK8DsrM",
+        "seriesId": "series-yt-khon-nghi-2026",
+        "partNumber": 6,
+        "title": "Phần 3 (Server 3 Mịch Ảnh Vietsub): Full Phần 3 Khôn Nghi (Full 5:47:06)",
+        "originalUrl": "https://www.youtube.com/watch?v=uF2uOK8DsrM",
+        "embedUrl": "https://www.youtube.com/embed/uF2uOK8DsrM?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "5:47:06",
+        "thumbnail": "/api/thumbnail/yt_uF2uOK8DsrM",
+        "viewsCount": 61000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-VgItMqxvdzs",
+        "seriesId": "series-yt-khon-nghi-2026",
+        "partNumber": 7,
+        "title": "Phần 3 (Server 4 XingXingTV2): Khôn Nghi Phượng Hướng Thiên Hạ Full Mùa 3 (Full 5:12:30)",
+        "originalUrl": "https://www.youtube.com/watch?v=VgItMqxvdzs",
+        "embedUrl": "https://www.youtube.com/embed/VgItMqxvdzs?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "5:12:30",
+        "thumbnail": "/api/thumbnail/yt_VgItMqxvdzs",
+        "viewsCount": 55000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-11906846_67056930",
     "slug": "full-ruoc-tra-xanh-ve-nha-hanh-ha-vo-hien-ten-dan-ong-boi-tinh-nhan-ca-6930",
     "title": "[Full] Rước Trà Xanh Về Nhà Hành Hạ Vợ Hiền, Tên Đàn Ông Bội Tình Nhận Cái Kết Cay Đắng Phá Sản Trắng Tay! (Full Trọn Bộ 1:27:47)",
