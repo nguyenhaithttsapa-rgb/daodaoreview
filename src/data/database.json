@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15127102_77590769",
+    "slug": "2-gio-tuong-ban-cung-ban-la-hoc-kem-co-nao-ngo-cau-ay-lai-la-thu-khoa--0769",
+    "title": "2 GIỜ - Tưởng Bạn Cùng Bàn Là Học Kém, Cô Nào Ngờ Cậu Ấy Lại Là Thủ Khoa Cả Chuyên Ngành! | Phim ngôn tình lãng mạn (Full Trọn Bộ 2:26:53)",
+    "description": "\"2 GIỜ - Tưởng Bạn Cùng Bàn Là Học Kém, Cô Nào Ngờ Cậu Ấy Lại Là Thủ Khoa Cả Chuyên Ngành!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 26 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim ngôn tình lãng mạn thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1512710277590769",
+    "coverImage": "/api/thumbnail/1512710277590769",
+    "channelName": "Phim ngôn tình lãng mạn",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-15127102_77590769",
+        "seriesId": "series-long-15127102_77590769",
+        "partNumber": 1,
+        "title": "2 GIỜ - Tưởng Bạn Cùng Bàn Là Học Kém, Cô Nào Ngờ Cậu Ấy Lại Là Thủ Khoa Cả Chuyên Ngành! | Phim ngôn tình lãng mạn (Full Trọn Bộ 2:26:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1512710277590769",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1512710277590769&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:26:53",
+        "thumbnail": "/api/thumbnail/1512710277590769",
+        "viewsCount": 55955,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-ai-ly-huong-nam-1978",
     "slug": "bac-si-thien-tai-xuyen-khong-ve-nam-1978-ly-huong-nam-mua-1-tron-bo",
     "title": "Bác Sĩ Thiên Tài Xuyên Không Về Năm 1978 (Mùa 1 AI + Trọn Bộ Cốt Truyện) | Vừa Đồng Ý Ly Hôn Đã Khiến Cô Vợ Lạnh Lùng Lâm Sở Kiều Bất An (Full 2:44:38)",
