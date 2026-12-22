@@ -1,5 +1,179 @@
 [
   {
+    "id": "series-yt-tuc-tuyet-quy-ly-2026",
+    "slug": "tuc-tuyet-quy-ly-to-khe-uoc-troi-buoc-ke-toc-trang-so-bat-ly-van-chieu-full-6-phan",
+    "title": "Túc Tuyết Quy Ly: Tờ Khế Ước Trói Buộc Kẻ Tóc Trắng (Đã Full 6 Phần) | Sở Bất Ly × Vân Chiêu (Full Trọn Bộ 8:20:01)",
+    "description": "Vân Chiêu xuyên không vào thế giới tu tiên, ôm mộng \"sát phu chứng đạo\" để trở về nhà và nhắm trúng Sở Bất Ly – chàng đạo lữ bề ngoài dịu dàng nhưng thực chất là thiếu niên tóc trắng mắt đỏ, sát thần Túc Ly từng từ bỏ cửa Phật đọa thành ác thần vì nàng. Nhờ pháp khí Thiên Lý Nhất Tuyến Khiên trói buộc, cả hai bước vào hành trình tương ái tương sát, bóc tách bí mật luân hồi từ Phần 1 đến Đại Kết Cục Phần 6 (END).",
+    "thumbnail": "/api/thumbnail/yt_eE8xuPq3Duw",
+    "channelName": "Nữ Cường Kể Chuyện × Baby Reviews",
+    "channelUrl": "https://www.youtube.com/watch?v=eE8xuPq3Duw",
+    "categories": [
+      "Tu Tiên 3D",
+      "Xuyên Không - Cổ Đại",
+      "Ngôn Tình - Tổng Tài"
+    ],
+    "genres": [
+      "Tu Tiên",
+      "Xuyên Không",
+      "Huyền Huyễn",
+      "Tương Ái Tương Sát"
+    ],
+    "totalEpisodes": 8,
+    "totalViews": 615000,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-yt-eE8xuPq3Duw",
+        "seriesId": "series-yt-tuc-tuyet-quy-ly-2026",
+        "partNumber": 1,
+        "title": "Phần 1: Xuyên Không Tu Tiên, Vân Chiêu & Tờ Khế Ước Trói Buộc Kẻ Tóc Trắng (Full 1:27:10)",
+        "originalUrl": "https://www.youtube.com/watch?v=eE8xuPq3Duw",
+        "embedUrl": "https://www.youtube.com/embed/eE8xuPq3Duw?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:27:10",
+        "thumbnail": "/api/thumbnail/yt_eE8xuPq3Duw",
+        "viewsCount": 168000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-P5MheMRJsJ0",
+        "seriesId": "series-yt-tuc-tuyet-quy-ly-2026",
+        "partNumber": 2,
+        "title": "Phần 2: Tương Ái Tương Sát & Thân Phận Thật Của Sở Bất Ly (Full 1:12:27)",
+        "originalUrl": "https://www.youtube.com/watch?v=P5MheMRJsJ0",
+        "embedUrl": "https://www.youtube.com/embed/P5MheMRJsJ0?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:12:27",
+        "thumbnail": "/api/thumbnail/yt_P5MheMRJsJ0",
+        "viewsCount": 124000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-siA4G0Qe-rQ",
+        "seriesId": "series-yt-tuc-tuyet-quy-ly-2026",
+        "partNumber": 3,
+        "title": "Phần 3: Sau Những Biến Cố Tu Tiên, Phá Giải Bí Mật Kiếp Trước (Full 1:49:11)",
+        "originalUrl": "https://www.youtube.com/watch?v=siA4G0Qe-rQ",
+        "embedUrl": "https://www.youtube.com/embed/siA4G0Qe-rQ?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:49:11",
+        "thumbnail": "/api/thumbnail/yt_siA4G0Qe-rQ",
+        "viewsCount": 98000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-VYaAUa9CJrg",
+        "seriesId": "series-yt-tuc-tuyet-quy-ly-2026",
+        "partNumber": 4,
+        "title": "Phần 6 (Đại Kết Cục END): Trọn Vẹn Khế Ước Đến Bạc Đầu (Full 3:51:13)",
+        "originalUrl": "https://www.youtube.com/watch?v=VYaAUa9CJrg",
+        "embedUrl": "https://www.youtube.com/embed/VYaAUa9CJrg?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:51:13",
+        "thumbnail": "/api/thumbnail/yt_VYaAUa9CJrg",
+        "viewsCount": 145000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-uEpWJmuFUuI",
+        "seriesId": "series-yt-tuc-tuyet-quy-ly-2026",
+        "partNumber": 5,
+        "title": "Bản Gộp Phần 1 + 2 (Marathon 5h44p): Một Tờ Khế Ước Trói Duyên Cùng Sát Thần Tóc Trắng",
+        "originalUrl": "https://www.youtube.com/watch?v=uEpWJmuFUuI",
+        "embedUrl": "https://www.youtube.com/embed/uEpWJmuFUuI?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "5:44:24",
+        "thumbnail": "/api/thumbnail/yt_uEpWJmuFUuI",
+        "viewsCount": 82000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-skl4SfLEvhE",
+        "seriesId": "series-yt-tuc-tuyet-quy-ly-2026",
+        "partNumber": 6,
+        "title": "Bản Gộp Phần 1 + 2 (Server Dự Phòng Baby Reviews - Full 2:56:57)",
+        "originalUrl": "https://www.youtube.com/watch?v=skl4SfLEvhE",
+        "embedUrl": "https://www.youtube.com/embed/skl4SfLEvhE?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:56:57",
+        "thumbnail": "/api/thumbnail/yt_skl4SfLEvhE",
+        "viewsCount": 54000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-pUXhKeWlFAE",
+        "seriesId": "series-yt-tuc-tuyet-quy-ly-2026",
+        "partNumber": 7,
+        "title": "Phần 3 (Server Dự Phòng Nữ Cường Kể Chuyện - Full 1:39:15)",
+        "originalUrl": "https://www.youtube.com/watch?v=pUXhKeWlFAE",
+        "embedUrl": "https://www.youtube.com/embed/pUXhKeWlFAE?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:39:15",
+        "thumbnail": "/api/thumbnail/yt_pUXhKeWlFAE",
+        "viewsCount": 41000,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-yt-_lv8lFqyO_0",
+        "seriesId": "series-yt-tuc-tuyet-quy-ly-2026",
+        "partNumber": 8,
+        "title": "Phần 6 Đại Kết Cục END (Server Dự Phòng Baby Reviews - Full 3:14:37)",
+        "originalUrl": "https://www.youtube.com/watch?v=_lv8lFqyO_0",
+        "embedUrl": "https://www.youtube.com/embed/_lv8lFqyO_0?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:14:37",
+        "thumbnail": "/api/thumbnail/yt__lv8lFqyO_0",
+        "viewsCount": 62000,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-31116735_59179026",
+    "slug": "full-bo-bi-truc-ma-bo-roi-toi-bong-nghe-duoc-tieng-long-cua-nam-than-f-9026",
+    "title": "Full Bộ || Bị Trúc Mã Bỏ Rơi, Tôi Bỗng Nghe Được Tiếng Lòng Của Nam Thần. (Full Trọn Bộ 56:01)",
+    "description": "\"Bộ || Bị Trúc Mã Bỏ Rơi, Tôi Bỗng Nghe Được Tiếng Lòng Của Nam Thần.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 56 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reel by Hani Mê Phim AI thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3111673559179026",
+    "coverImage": "/api/thumbnail/3111673559179026",
+    "channelName": "Reel by Hani Mê Phim AI",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-22",
+    "episodes": [
+      {
+        "id": "ep-long-31116735_59179026",
+        "seriesId": "series-long-31116735_59179026",
+        "partNumber": 1,
+        "title": "Full Bộ || Bị Trúc Mã Bỏ Rơi, Tôi Bỗng Nghe Được Tiếng Lòng Của Nam Thần. (Full Trọn Bộ 56:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3111673559179026",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3111673559179026&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "56:01",
+        "thumbnail": "/api/thumbnail/3111673559179026",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-yt-mao-nhan-phu-nhan-doc-chu-2026",
     "slug": "mao-nhan-phu-nhan-doc-chu-cam-duong-yen-vo-cuu-full-2-phan",
     "title": "Mạo Nhận Phu Nhân Đốc Chủ (Đã Full 2 Phần) | Cam Đường × Yến Vô Cửu - Cung Nữ Mù & Đốc Chủ Quyền Khuynh Triều Dã (Full Trọn Bộ 2:43:18)",
@@ -137544,80 +137718,6 @@
     ]
   },
   {
-    "id": "series-long-19889211_42064709",
-    "slug": "ngay-thu-15-30-09-11-2026-hanh-trinh-chuyen-hoa-cua-hong-an-chu-de-tu--4709",
-    "title": "Ngày Thứ 15/30 09/11/2026 Hành Trình Chuyển Hóa Của Hồng Ân Chủ Đề: Từ Biết Đến Làm – Rèn Sự Nhất Quán Giữa | Hồng Ân (Full Trọn Bộ 1:31:23)",
-    "description": "\"NGÀY THỨ 15/30 09/11/2026 HÀNH TRÌNH CHUYỂN HÓA CỦA HỒNG ÂN CHỦ ĐỀ: TỪ BIẾT ĐẾN LÀM – RÈN SỰ NHẤT QUÁN GIỮA LỜI NÓI, CAM KẾT VÀ HÀNH ĐỘNG Con xin kính chào Cha Vũ Trụ, kính chào Angel Camly và các bé yêu thương! Hôm nay, Hồng Ân tiếp tục hành trình Review tâm với một bài học rất thiết thực: Biết một điều đúng là chưa đủ. Điều quan trọng là mình có đưa điều đó vào cuộc sống hay không. Một lời hứa có thể nói ra rất nhanh. Nhưng để giữ lời, mình cần sự chủ động, kiên trì và trách nhiệm. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 31 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Vũ Trụ 3D Hoàn Mỹ Review Chi Tiết thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1988921142064709",
-    "coverImage": "/api/thumbnail/1988921142064709",
-    "channelName": "Vũ Trụ 3D Hoàn Mỹ Review Chi Tiết #156",
-    "genres": [
-      "Donghua 3D Tu Tiên & Huyền Huyễn",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-27",
-    "episodes": [
-      {
-        "id": "ep-long-19889211_42064709",
-        "seriesId": "series-long-19889211_42064709",
-        "partNumber": 1,
-        "title": "Ngày Thứ 15/30 09/11/2026 Hành Trình Chuyển Hóa Của Hồng Ân Chủ Đề: Từ Biết Đến Làm – Rèn Sự Nhất Quán Giữa | Hồng Ân (Full Trọn Bộ 1:31:23)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1988921142064709",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1988921142064709&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "16:9",
-        "duration": "1:31:23",
-        "thumbnail": "/api/thumbnail/1988921142064709",
-        "viewsCount": 41986,
-        "publishedAt": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "series-long-44852321_21730075",
-    "slug": "phan-2-tap-dich-dao-mo-tu-tien-he-thong-dao-linh-thach-than-cap-tiep-t-0075",
-    "title": "Phần 2 – Tạp Dịch Đào Mỏ Tu Tiên: Hệ Thống Đào Linh Thạch Thần Cấp Tiếp Tục Thăng Cấp! | Reexon (Full Trọn Bộ 1:59:51)",
-    "description": "Bộ phim \"PHẦN 2 – TẠP DỊCH ĐÀO MỎ TU TIÊN: HỆ THỐNG ĐÀO LINH THẠCH THẦN CẤP TIẾP TỤC THĂNG CẤP! ️ Từ một tạp dịch thấp kém, hắn từng bước nghịch thiên cải mệnh nhờ hệ thống thần cấp! Khi tài nguyên ngày càng dồi dào, tu vi không ngừng đột phá, những bí mật kinh thiên động địa của giới tu tiên cũng dần hé lộ. Kẻ thù kéo đến, cơ duyên xuất hiện, liệu hắn có thể tiếp tục đào linh thạch, đoạt bảo vật và bước lên đỉnh cao tiên giới? Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 59 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reexon thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/4485232121730075",
-    "coverImage": "/api/thumbnail/4485232121730075",
-    "channelName": "Reexon",
-    "genres": [
-      "Trọng Sinh",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-26",
-    "episodes": [
-      {
-        "id": "ep-long-44852321_21730075",
-        "seriesId": "series-long-44852321_21730075",
-        "partNumber": 1,
-        "title": "Phần 2 – Tạp Dịch Đào Mỏ Tu Tiên: Hệ Thống Đào Linh Thạch Thần Cấp Tiếp Tục Thăng Cấp! | Reexon (Full Trọn Bộ 1:59:51)",
-        "originalUrl": "https://www.facebook.com/watch/?v=4485232121730075",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4485232121730075&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "16:9",
-        "duration": "1:59:51",
-        "thumbnail": "/api/thumbnail/4485232121730075",
-        "viewsCount": 45224,
-        "publishedAt": "2026-11-26"
-      }
-    ]
-  },
-  {
     "id": "series-long-19222991_15374786",
     "slug": "drama-3d-vietsub-full-tap-1-16-xuyen-khong-thieu-gia-an-choi-xem-tron--4786",
     "title": "Drama 3D vietsub full tập 1-16, xuyên không, thiếu gia ăn chơi, xem trọn bộ mới đã. | MovieVerse (Full Trọn Bộ 1:08:38)",
@@ -137650,43 +137750,6 @@
         "duration": "1:08:38",
         "thumbnail": "/api/thumbnail/1922299115374786",
         "viewsCount": 33333,
-        "publishedAt": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "series-long-13610497_28689070",
-    "slug": "phan-2-bi-che-phe-vat-doan-menh-cau-be-thuc-tinh-bao-dinh-cuong-hoa-ng-9070",
-    "title": "Phần 2 | Bị Chê Phế Vật Đoản Mệnh, Cậu Bé Thức Tỉnh Bảo Đỉnh Cường Hóa Nghịch Thiên Cải Mệnh! | BaBi Vietsub (Full Trọn Bộ 3:33:14)",
-    "description": "\"Phần 2 | Bị Chê Phế Vật Đoản Mệnh, Cậu Bé Thức Tỉnh Bảo Đỉnh Cường Hóa Nghịch Thiên Cải Mệnh! Hãy đăng ký kênh và theo dõi để không bỏ lỡ các tập phim mới nhất. Sự ủng hộ của bạn chính là động lực để mình tiếp tục chia sẻ thêm nhiều câu chuyện đặc sắc hơn. Nội dung phim hoàn toàn hư cấu và chỉ mang tính chất giải trí. Các nhân vật, tình tiết và sự kiện trong phim không đại diện cho thực tế. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 33 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh BaBi Vietsub thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1361049728689070",
-    "coverImage": "/api/thumbnail/1361049728689070",
-    "channelName": "BaBi Vietsub",
-    "genres": [
-      "Đô Thị Thần Hào & Hệ Thống",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-26",
-    "episodes": [
-      {
-        "id": "ep-long-13610497_28689070",
-        "seriesId": "series-long-13610497_28689070",
-        "partNumber": 1,
-        "title": "Phần 2 | Bị Chê Phế Vật Đoản Mệnh, Cậu Bé Thức Tỉnh Bảo Đỉnh Cường Hóa Nghịch Thiên Cải Mệnh! | BaBi Vietsub (Full Trọn Bộ 3:33:14)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1361049728689070",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1361049728689070&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "16:9",
-        "duration": "3:33:14",
-        "thumbnail": "/api/thumbnail/1361049728689070",
-        "viewsCount": 1400,
         "publishedAt": "2026-11-26"
       }
     ]
@@ -138434,43 +138497,6 @@
     ]
   },
   {
-    "id": "series-long-11460982_68404632",
-    "slug": "tham-tong-be-rong-nho-nha-anh-lai-ra-quang-truong-ban-hang-roi-d-1-d-d-4632",
-    "title": "《 푻푹푶̣푵 푩푶̣̂ 》Thẩm Tổng, Bé Rồng Nhỏ Nhà Anh Lại Ra Quảng Trường Bán Hàng Rồi! | Đinh Nhật (Full Trọn Bộ 6:43:17)",
-    "description": "Bộ phim \"《 푻푹푶̣푵 푩푶̣̂ 》Thẩm Tổng, Bé Rồng Nhỏ Nhà Anh Lại Ra Quảng Trường Bán Hàng Rồi! ️ 푪풂̉풎 풐̛풏 풎풐̣풊 풏품풖̛풐̛̀풊 đ풂̃ 풍풖풐̂풏 풕풉풆풐 풅풐̃풊 풗풂̀ 풖̉풏품 풉풐̣̂ 풔풐́풑! 푵풆̂́풖 풕풊풆̣̂풏, 풏풉풐̛̀ 풎풐̣풊 풏품풖̛풐̛̀풊 품풊풖́풑 풎풊̀풏풉 1 풍풂̂̀풏 풃풂̂́풎 풗풂̀풐 풍풊풏풌 푺.풉.풐.풑.풆.풆 풏풂̀풚, đ풆̂̉ 풎풊̀풏풉 풄풐́ 풕풉풆̂풎 풄풐̂́풄 풕풓풂̀ 풔풖̛̃풂 풍풂̂́풚 đ풐̣̂풏품 풍풖̛̣풄 풍풆̂풏 풕풉풆̂풎 풏풉풊풆̂̀풖 풑풉풊풎 풉풂풚 풉풐̛풏 풏풖̛̃풂 풏풉풂 ️ (푀푛 푡h푎푚 푘h푎̉표 푛푒̂́푢 푐표́ 푛h푢 푐푎̂̀푢 푡h푖̀ 푚.푢.푎 h.푎̀.푛.푔 푢̉푛푔 h표̣̂ 푚푖̀푛h, 푘h표̂푛푔 푡h푖̀ 푐h푖̉ 푐푎̂̀푛 1 푐푙푖푐푘 푙푎̀ đ푢̛표̛̣푐 푎̣) 푳풐풗풆 풂풍풍 ️ Follow page để xem thêm phim mới!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 6 giờ 43 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Rồng Lục thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1146098268404632",
-    "coverImage": "/api/thumbnail/1146098268404632",
-    "channelName": "Rồng Lục",
-    "genres": [
-      "Tu Chân Huyền Huyễn 3D",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-26",
-    "episodes": [
-      {
-        "id": "ep-long-11460982_68404632",
-        "seriesId": "series-long-11460982_68404632",
-        "partNumber": 1,
-        "title": "《 푻푹푶̣푵 푩푶̣̂ 》Thẩm Tổng, Bé Rồng Nhỏ Nhà Anh Lại Ra Quảng Trường Bán Hàng Rồi! | Đinh Nhật (Full Trọn Bộ 6:43:17)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1146098268404632",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1146098268404632&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "9:16",
-        "duration": "6:43:17",
-        "thumbnail": "/api/thumbnail/1146098268404632",
-        "viewsCount": 49909,
-        "publishedAt": "2026-11-26"
-      }
-    ]
-  },
-  {
     "id": "series-long-25646869_84044360",
     "slug": "tap-1-phim-hay-tron-bo-dich-nu-pha-cuc-phim-thuyet-minh-moi-nhat-phim--4360",
     "title": "Tập 1 : Phim hay trọn bộ Đích nữ phá cục, phim thuyết minh mới nhất, phim AI | Phim ngắn tổng tài (Full Trọn Bộ 31:47)",
@@ -138948,43 +138974,6 @@
     ]
   },
   {
-    "id": "series-long-11539511_24247951",
-    "slug": "thuong-hieu-nghe-thuat-tu-sa-dai-cat-duong-dajiyang-trung-quoc-nghi-hu-7951",
-    "title": "Thương hiệu nghệ thuật Tử Sa Đại Cát Dương (DaJiYang) – Trung Quốc Nghi Hưng, thành lập năm 1988. | Dương Thị Tử Sa Nghi Hưng Trung Quốc (Full Trọn Bộ 3:22:26)",
-    "description": "Trong \"Thương hiệu nghệ thuật Tử Sa Đại Cát Dương (DaJiYang) – Trung Quốc Nghi Hưng, thành lập năm 1988. Đại Cát Dương là thương hiệu nghệ thuật Tử Sa có nguồn gốc từ Nghi Hưng, Trung Quốc, được vợ chồng ông Từ Thuận Vĩ và bà Trang Cần Anh đồng sáng lập vào năm 1988. Tên thương hiệu được lấy từ con giáp \"Dương\" (con dê/con cừu) của hai vợ chồng người sáng lập, mang ý nghĩa cát tường, may mắn. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 22 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Dương Thị Tử Sa Nghi Hưng Trung Quốc thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1153951124247951",
-    "coverImage": "/api/thumbnail/1153951124247951",
-    "channelName": "Dương Thị Tử Sa Nghi Hưng Trung Quốc",
-    "genres": [
-      "Nữ Cường & Trọng Sinh Báo Thù",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-26",
-    "episodes": [
-      {
-        "id": "ep-long-11539511_24247951",
-        "seriesId": "series-long-11539511_24247951",
-        "partNumber": 1,
-        "title": "Thương hiệu nghệ thuật Tử Sa Đại Cát Dương (DaJiYang) – Trung Quốc Nghi Hưng, thành lập năm 1988. | Dương Thị Tử Sa Nghi Hưng Trung Quốc (Full Trọn Bộ 3:22:26)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1153951124247951",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1153951124247951&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "9:16",
-        "duration": "3:22:26",
-        "thumbnail": "/api/thumbnail/1153951124247951",
-        "viewsCount": 1700,
-        "publishedAt": "2026-11-26"
-      }
-    ]
-  },
-  {
     "id": "series-long-18311188_74861555",
     "slug": "vietsub-full-bo-vi-khach-den-tu-bau-troi-khi-co-may-hoan-hao-biet-roi--1555",
     "title": "[VIETSUB | FULL BỘ] Vị Khách Đến Từ Bầu Trời! | Căn Phòng Chiếu-Trạm Dừng Phim (Full Trọn Bộ 1:00:00)",
@@ -139054,43 +139043,6 @@
         "duration": "1:04:47",
         "thumbnail": "/api/thumbnail/1394303112588195",
         "viewsCount": 37001,
-        "publishedAt": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "series-long-16879710_10006410",
-    "slug": "tron-bo-xem-tai-day-tu-tap-dich-phe-vat-tro-thanh-luyen-dan-su-old-hig-6410",
-    "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Từ Tạp Dịch Phế Vật Trở Thành Luyện Đan Sư | Old Highway Melodies (Full Trọn Bộ 4:20:08)",
-    "description": "Bộ phim \"[TRỌN BỘ] XEM TẠI ĐÂY: Từ Tạp Dịch Phế Vật Trở Thành Luyện Đan Sư\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 20 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Old Highway Melodies thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
-    "thumbnail": "/api/thumbnail/1687971010006410",
-    "coverImage": "/api/thumbnail/1687971010006410",
-    "channelName": "Old Highway Melodies",
-    "genres": [
-      "Đoản Kịch & Phim Ngắn Triệu View",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-26",
-    "episodes": [
-      {
-        "id": "ep-long-16879710_10006410",
-        "seriesId": "series-long-16879710_10006410",
-        "partNumber": 1,
-        "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Từ Tạp Dịch Phế Vật Trở Thành Luyện Đan Sư | Old Highway Melodies (Full Trọn Bộ 4:20:08)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1687971010006410",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1687971010006410&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "16:9",
-        "duration": "4:20:08",
-        "thumbnail": "/api/thumbnail/1687971010006410",
-        "viewsCount": 53561,
         "publishedAt": "2026-11-26"
       }
     ]
@@ -139387,43 +139339,6 @@
         "duration": "3:02:50",
         "thumbnail": "/api/thumbnail/2939344969767016",
         "viewsCount": 47016,
-        "publishedAt": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "series-long-46013161_33479637",
-    "slug": "full-tron-bo-review-phim-tieu-tong-thi-ra-la-anh-thien-kim-nhi-tieu-th-9637",
-    "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH. | Trà Đá Đường (Full Trọn Bộ 3:57:01)",
-    "description": "Trong \"Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH._Thiên Kim Nhị Tiểu Thư Gặp T.ai. N.ạ.n Và M.ất Đi...tập 2\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 57 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Động Phim Phim Hài Hước Official thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
-    "thumbnail": "/api/thumbnail/4601316133479637",
-    "coverImage": "/api/thumbnail/4601316133479637",
-    "channelName": "Động Phim Phim Hài Hước Official",
-    "genres": [
-      "Xuyên Không & Hài Hước Đổi Đời",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-26",
-    "episodes": [
-      {
-        "id": "ep-long-46013161_33479637",
-        "seriesId": "series-long-46013161_33479637",
-        "partNumber": 1,
-        "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH. | Trà Đá Đường (Full Trọn Bộ 3:57:01)",
-        "originalUrl": "https://www.facebook.com/watch/?v=4601316133479637",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4601316133479637&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "9:16",
-        "duration": "3:57:01",
-        "thumbnail": "/api/thumbnail/4601316133479637",
-        "viewsCount": 29029,
         "publishedAt": "2026-11-26"
       }
     ]
