@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23963889_91199550",
+    "slug": "tan-the-dai-duong-ta-xuyen-qua-xuyen-lai-xuyen-toi-xuyen-lui-giua-hai--9550",
+    "title": "Tận Thế Đại DƯơng : Ta Xuyên Qua Xuyên Lại Xuyên TỚi Xuyên Lui Giữa Hai Thế GIới | Chuột Xem Phim Suốt (Full Trọn Bộ 3:24:10)",
+    "description": "\"Tận Thế Đại DƯơng : Ta Xuyên Qua Xuyên Lại Xuyên TỚi Xuyên Lui Giữa Hai Thế GIới\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chuột Xem Phim Suốt thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2396388991199550",
+    "coverImage": "/api/thumbnail/2396388991199550",
+    "channelName": "Chuột Xem Phim Suốt",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-23963889_91199550",
+        "seriesId": "series-long-23963889_91199550",
+        "partNumber": 1,
+        "title": "Tận Thế Đại DƯơng : Ta Xuyên Qua Xuyên Lại Xuyên TỚi Xuyên Lui Giữa Hai Thế GIới | Chuột Xem Phim Suốt (Full Trọn Bộ 3:24:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2396388991199550",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2396388991199550&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:24:10",
+        "thumbnail": "/api/thumbnail/2396388991199550",
+        "viewsCount": 30328,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-16246339_59370929",
     "slug": "full-vo-tinh-choc-phai-tong-tai-quyen-the-bac-nhat-bac-kinh-co-lai-mot-0929",
     "title": "[FULL] Vô tình chọc phải Tổng tài quyền thế bậc nhất Bắc Kinh Cô lại một bước trở thành ngoại lệ độc tôn được (Full Trọn Bộ 2:26:36)",
