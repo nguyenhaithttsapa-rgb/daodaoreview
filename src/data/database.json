@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11808103_47977608",
+    "slug": "bi-khinh-thuong-vi-qua-gay-toi-lat-nguoc-cuoc-doi-the-gioi-phim-hay-fu-7608",
+    "title": "Bị Khinh Thường Vì Quá Gầy, Tôi Lật Ngược Cuộc Đời | Thế giới phim hay (Full Trọn Bộ 2:09:16)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Bị Khinh Thường Vì Quá Gầy, Tôi Lật Ngược Cuộc Đời\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 9 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thế giới phim hay thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1180810347977608",
+    "coverImage": "/api/thumbnail/1180810347977608",
+    "channelName": "Thế giới phim hay",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-11808103_47977608",
+        "seriesId": "series-long-11808103_47977608",
+        "partNumber": 1,
+        "title": "Bị Khinh Thường Vì Quá Gầy, Tôi Lật Ngược Cuộc Đời | Thế giới phim hay (Full Trọn Bộ 2:09:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1180810347977608",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1180810347977608&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:09:16",
+        "thumbnail": "/api/thumbnail/1180810347977608",
+        "viewsCount": 3100,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-11479991_98007136",
     "slug": "nhat-duoc-be-than-bien-di-bien-la-trung-tap-3-mieu-than-bien-o-lang-ch-7136",
     "title": "Nhặt Được Bé Thần Biển, Đi Biển Là Trúng – Tập 3 Miếu thần biển ở làng chài bị đập phá, tượng thần hóa thành (Full Trọn Bộ 51:23)",
