@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23661758_84171320",
+    "slug": "full-hon-nhan-sap-dat-hoa-duyen-troi-dinh-thien-kim-gia-buoc-chan-vao--1320",
+    "title": "FULL Hôn nhân sắp đặt hóa duyên trời định Thiên kim giả bước chân vào nhà giàu, đốn gục hoàn toàn trái tim (Full Trọn Bộ 1:53:37)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Hôn nhân sắp đặt hóa duyên trời định Thiên kim giả bước chân vào nhà giàu, đốn gục hoàn toàn trái tim\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 53 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim Ngôn Tình thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2366175884171320",
+    "coverImage": "/api/thumbnail/2366175884171320",
+    "channelName": "Phim Ngôn Tình",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-23661758_84171320",
+        "seriesId": "series-long-23661758_84171320",
+        "partNumber": 1,
+        "title": "FULL Hôn nhân sắp đặt hóa duyên trời định Thiên kim giả bước chân vào nhà giàu, đốn gục hoàn toàn trái tim (Full Trọn Bộ 1:53:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2366175884171320",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2366175884171320&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:53:37",
+        "thumbnail": "/api/thumbnail/2366175884171320",
+        "viewsCount": 42972,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-23963889_91199550",
     "slug": "tan-the-dai-duong-ta-xuyen-qua-xuyen-lai-xuyen-toi-xuyen-lui-giua-hai--9550",
     "title": "Tận Thế Đại DƯơng : Ta Xuyên Qua Xuyên Lại Xuyên TỚi Xuyên Lui Giữa Hai Thế GIới | Chuột Xem Phim Suốt (Full Trọn Bộ 3:24:10)",
