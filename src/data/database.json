@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-11085959_72201744",
+    "slug": "mat-the-vinh-da-tap-14-tap-14-mat-the-vinh-da-dem-cuoi-mua-mua-da-toi--1744",
+    "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
+    "description": "Bộ phim hoạt hình 3D \"Mạt Thế Vĩnh Dạ\" đang đến giai đoạn cuối cùng của mùa mưa. Tại Bình Thành, một biến cố quan trọng đã xảy ra, đánh dấu sự hoàn tất của Huyết Tế Đại Trận. Kẻ sắp trở thành Quỷ Vương đã ôm Sơn Hài Thai và thực hiện một hành động đầy ngạc nhiên, đột phá thành một thực thể mạnh mẽ hơn bao giờ hết. Điều này đã tạo ra một cuộc đấu tranh giữa các nhân vật và đặt ra câu hỏi về tương lai của Bình Thành. Đêm cuối mùa mưa đã tới và người xem đang chờ đợi sự kết thúc của câu chuyện. Với nhịp độ cao trào và các cảnh hình ảnh ấn tượng, bộ phim hoạt hình này chắc chắn sẽ không làm người xem thất vọng. Với thời lượng 1 giờ 12 phút, người xem sẽ được trải nghiệm một hành trình đầy cảm xúc và khám phá các bí mật còn chưa được tiết lộ. Hãy xem bản dài trọn bộ để biết thêm thông tin về kết thúc của \"Mạt Thế Vĩnh Dạ\".",
+    "thumbnail": "/api/thumbnail/1108595972201744",
+    "coverImage": "/api/thumbnail/1108595972201744",
+    "channelName": "Thái",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-18298943_14893625",
+        "seriesId": "series-long-11085959_72201744",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:00",
+        "thumbnail": "/api/thumbnail/1829894314893625",
+        "viewsCount": 33295,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-11085959_72201744",
+        "seriesId": "series-long-11085959_72201744",
+        "partNumber": 2,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:12:21",
+        "thumbnail": "/api/thumbnail/1108595972201744",
+        "viewsCount": 47154,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-14910938_82081711",
     "slug": "4-7-trieu-luot-xem-76k-cam-xuc-review-phim-dao-si-than-thong-tron-bo-c-1711",
     "title": "4,7 triệu lượt xem · 76K cảm xúc | REVIEW PHIM : ĐẠO SĨ THẦN THÔNG.TRỌN BỘ Chỉ vì nhặt đồng xu chàng trai đã (Full Trọn Bộ 1:23:17)",
@@ -2998,7 +3049,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
     "updatedAt": "2026-12-23",
     "episodes": [
@@ -3014,6 +3065,20 @@
         "duration": "1:09:00",
         "thumbnail": "/api/thumbnail/1829894314893625",
         "viewsCount": 33295,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-11085959_72201744",
+        "seriesId": "series-long-18298943_14893625",
+        "partNumber": 2,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:12:21",
+        "thumbnail": "/api/thumbnail/1108595972201744",
+        "viewsCount": 47154,
         "publishedAt": "2026-12-23"
       }
     ]
