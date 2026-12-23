@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-26584373_64606247",
+    "slug": "phan-ma-hong-flower-knows-truyen-co-tich-giua-mua-he-bo-suu-tap-bot-me-6247",
+    "title": "Phấn Má Hồng Flower Knows Truyện Cổ Tích Giữa Mùa Hè Bộ Sưu Tập Bột mềm Mịn Lì Blush 5g Mùa 1: Vừa Xuyên (Full Trọn Bộ 3:14:18)",
+    "description": "\"Mùa 1: Vừa Xuyên\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 14 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tủn Mũm Mĩm Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2658437364606247",
+    "coverImage": "/api/thumbnail/2658437364606247",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-26584373_64606247",
+        "seriesId": "series-long-26584373_64606247",
+        "partNumber": 1,
+        "title": "Phấn Má Hồng Flower Knows Truyện Cổ Tích Giữa Mùa Hè Bộ Sưu Tập Bột mềm Mịn Lì Blush 5g Mùa 1: Vừa Xuyên (Full Trọn Bộ 3:14:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2658437364606247",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2658437364606247&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:14:18",
+        "thumbnail": "/api/thumbnail/2658437364606247",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-26733092_59854027",
     "slug": "chang-du-hoc-sinh-trung-quoc-vua-den-han-quoc-da-khien-tieu-thu-tai-ph-4027",
     "title": "Chàng Du Học Sinh Trung Quốc Vừa Đến Hàn Quốc Đã Khiến Tiểu Thư Tài Phiệt Lạnh Lùng Phải Lòng | Múi Giờ Review (Full Trọn Bộ 1:14:09)",
