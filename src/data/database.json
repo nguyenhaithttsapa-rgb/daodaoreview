@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11768700_61401803",
+    "slug": "cac-anh-chi-tay-do-oi-full-tron-bo-41-42-1803",
+    "title": "CÁC ANH CHỊ TÂY ĐÔ ƠI! (Full Trọn Bộ 41:42)",
+    "description": "Trong \"CÁC ANH CHỊ TÂY ĐÔ ƠI!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 41 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Vikki Bank - PGD Ninh Kiều thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1176870061401803",
+    "coverImage": "/api/thumbnail/1176870061401803",
+    "channelName": "Vikki Bank - PGD Ninh Kiều",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-11768700_61401803",
+        "seriesId": "series-long-11768700_61401803",
+        "partNumber": 1,
+        "title": "CÁC ANH CHỊ TÂY ĐÔ ƠI! (Full Trọn Bộ 41:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1176870061401803",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1176870061401803&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "41:42",
+        "thumbnail": "/api/thumbnail/1176870061401803",
+        "viewsCount": 38181,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-16836473_96600182",
     "slug": "mac-ca-tien-taxi-bi-khinh-khong-xung-hoc-dai-hoc-nao-ngo-anh-mo-he-tho-0182",
     "title": "Mặc cả tiền taxi bị khinh không xứng học đại học, nào ngờ anh mở hệ thống lái Bugatti đến trường ️ | Những (Full Trọn Bộ 2:12:17)",
