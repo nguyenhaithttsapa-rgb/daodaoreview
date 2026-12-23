@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11727895_52382755",
+    "slug": "thien-dia-la-ban-co-van-vat-la-quan-co-full-tron-bo-2-08-27-2755",
+    "title": "THIÊN ĐỊA LÀ BÀN CỜ, VẠN VẬT LÀ QUÂN CỜ. (Full Trọn Bộ 2:08:27)",
+    "description": "Bộ phim \"THIÊN ĐỊA LÀ BÀN CỜ, VẠN VẬT LÀ QUÂN CỜ.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 8 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Biển Phim AI thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1172789552382755",
+    "coverImage": "/api/thumbnail/1172789552382755",
+    "channelName": "Biển Phim AI",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-11727895_52382755",
+        "seriesId": "series-long-11727895_52382755",
+        "partNumber": 1,
+        "title": "THIÊN ĐỊA LÀ BÀN CỜ, VẠN VẬT LÀ QUÂN CỜ. (Full Trọn Bộ 2:08:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1172789552382755",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1172789552382755&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:08:27",
+        "thumbnail": "/api/thumbnail/1172789552382755",
+        "viewsCount": 32195,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-15207570_23450700",
     "slug": "cha-me-ruot-ep-co-di-dong-bac-thay-con-trai-nao-ngo-co-mang-theo-khong-0700",
     "title": "Cha Mẹ Ruột Ép Cô Đi Đông Bắc Thay Con Trai, Nào Ngờ Cô Mang Theo Không Gian Tự Đổi Vận | Review Phim Ngắn (Full Trọn Bộ 2:11:06)",
@@ -55356,7 +55393,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-23",
     "episodes": [
       {
         "id": "ep-long-18466114_86352575",
@@ -161436,7 +161473,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-23",
     "episodes": [
       {
         "id": "ep-long-11682729_78977129",
