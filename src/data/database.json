@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27805308_42388796",
+    "slug": "tran-thu-bia-da-muoi-nam-bi-truc-xuat-khoi-tong-mon-ta-tro-thanh-kiem--8796",
+    "title": "Trấn Thủ Bia Đá Mười Năm, Bị Trục Xuất Khỏi Tông Môn, Ta Trở Thành Kiếm Đạo Chí Tôn. (Full Trọn Bộ 13:35:02)",
+    "description": "Bộ phim \"Trấn Thủ Bia Đá Mười Năm, Bị Trục Xuất Khỏi Tông Môn, Ta Trở Thành Kiếm Đạo Chí Tôn.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 13 giờ 35 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2780530842388796",
+    "coverImage": "/api/thumbnail/2780530842388796",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-27805308_42388796",
+        "seriesId": "series-long-27805308_42388796",
+        "partNumber": 1,
+        "title": "Trấn Thủ Bia Đá Mười Năm, Bị Trục Xuất Khỏi Tông Môn, Ta Trở Thành Kiếm Đạo Chí Tôn. (Full Trọn Bộ 13:35:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2780530842388796",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2780530842388796&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "13:35:02",
+        "thumbnail": "/api/thumbnail/2780530842388796",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-11845410_47280447",
     "slug": "che-khuyet-diem-cover-up-pro-concealer-che-quang-tham-mat-che-vet-tham-0447",
     "title": "Che Khuyết Điểm Cover Up Pro Concealer Che quầng thâm mắt Che vết thâm mụn 15g Mùa 2: Vừa Xuyên Không Thành (Full Trọn Bộ 3:20:01)",
