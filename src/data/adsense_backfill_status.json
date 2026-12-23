@@ -1,0 +1,182 @@
+{
+  "totalCatalog": 5349,
+  "coveredCount": 1209,
+  "coveragePct": 22.6,
+  "targetPct": 45,
+  "targetCount": 2408,
+  "remainingToTarget": 1199,
+  "dailyDate": "2026-12-22",
+  "dailyWrittenCount": 0,
+  "dailyCap": 135,
+  "quotaPausedToday": true,
+  "tierBreakdown": {
+    "tier1Remaining": 786,
+    "tier2Remaining": 1896,
+    "tier3Remaining": 669,
+    "tier4Remaining": 789
+  },
+  "recentGenerated": [
+    {
+      "slug": "su-huynh-a-su-huynh-tap-43-chuong-211-215-chuan-audio-nghe-truyen-chua-9195",
+      "title": "Sư Huynh À Sư Huynh Tập 43 : Chương 211 - 215 | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 1:16:22)",
+      "tier": 1,
+      "wordCount": 1224,
+      "archetypeId": "do-thi-tam-ly",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Sư Huynh À Sư Huynh Tập 43: Đâu là ranh giới giữa tình bạn và tình yêu?",
+      "generatedAt": "2026-12-20T13:07:00.617Z"
+    },
+    {
+      "slug": "mua-1-mua-3-giac-tinh-thap-dien-diem-la-ta-chinh-la-hong-tan-quy-tien--3902",
+      "title": "Mùa 1 - Mùa 3 | Giác Tỉnh Thập Điện Diêm La, Ta Chính Là Hồng Tán Quỷ Tiên Dị năng giả Giang Diêm thức tỉnh (Full Trọn Bộ 11:01:27)",
+      "tier": 1,
+      "wordCount": 581,
+      "archetypeId": "marathon-bien-nien-su",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phân tích sâu sắc về hành trình giác tỉnh của Giang Diêm trong thế giới ảo",
+      "generatedAt": "2026-12-20T13:06:34.392Z"
+    },
+    {
+      "slug": "xem-tiep-tai-p5-tap-1-ma-chu-u-minh-gioi-nho-he-thong-phan-dien-vo-dic-9694",
+      "title": "Xem Tiếp tại P5 - Tập 1 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 1:16:27)",
+      "tier": 1,
+      "wordCount": 1256,
+      "archetypeId": "xuyen-khong-the-gioi",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "\"MA CHỦ U MINH GIỚI\" - Một cuộc hành trình đầy thử thách và nguy hiểm",
+      "generatedAt": "2026-12-20T13:06:10.528Z"
+    },
+    {
+      "slug": "xem-tiep-tai-p10-tap-3-ma-chu-u-minh-gioi-nho-he-thong-phan-dien-vo-di-9664",
+      "title": "Xem Tiếp tại P10 - Tập 3 | MA CHỦ U MINH GIỚI | Nhờ Hệ Thống Phản Diện Vô Địch Chu Khung Ta Trở Thành Giáo Chủ Vạn Giới. (Full Trọn Bộ 2:08:20)",
+      "tier": 1,
+      "wordCount": 687,
+      "archetypeId": "co-trang-quyen-muu",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phân tích chuyên sâu về MA CHỦ U MINH GIỚI - Tập 3: Hành trình của giáo chủ vạn giới",
+      "generatedAt": "2026-12-20T13:06:01.556Z"
+    },
+    {
+      "slug": "phan-15-thai-huyen-thai-chau-truyen-soc-cham-full-tron-bo-2-22-10-7341",
+      "title": "Phần 15 Thái Huyền Thai Châu Truyện | Sóc Chàm (Full Trọn Bộ 2:22:10)",
+      "tier": 1,
+      "wordCount": 622,
+      "archetypeId": "trong-sinh-phan-kich",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phân tích chuyên sâu Thái Huyền Thai Châu Truyện Phần 15: Cuộc phiêu lưu huyền bí",
+      "generatedAt": "2026-12-20T13:05:40.331Z"
+    },
+    {
+      "slug": "phan-11-bi-day-ra-bien-ai-vo-toi-than-khai-hoang-nuoi-duong-chien-than-6170",
+      "title": "Phần 11 | Bị Đày Ra Biên Ải, Vợ Tội Thần Khai Hoang Nuôi Dưỡng Chiến Thần (Full 119 Tập) Đại Tĩnh hạn hán (Full Trọn Bộ 1:10:42)",
+      "tier": 1,
+      "wordCount": 1179,
+      "archetypeId": "do-thi-tam-ly",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Bức tranh xung đột cảm xúc và rào cản thân phận nơi đô thị: Phân tích chiều sâu tâm lý và nghệ thuật của Phần 11",
+      "generatedAt": "2026-12-20T13:04:20.975Z"
+    },
+    {
+      "slug": "ten-phim-do-thi-tu-tien-xuong-nui-lay-vo-ta-y-vo-song-toan-nhan-duoc-t-4652",
+      "title": "Tên phim: Đô Thị Tu Tiên, Xuống Núi Lấy Vợ, Ta Y Võ Song Toàn Nhận Được Truyền Thừa Thượng Cổ Full bộ: Đầm (Full Trọn Bộ 7:59:43)",
+      "tier": 1,
+      "wordCount": 657,
+      "archetypeId": "do-thi-tam-ly",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Đô Thị Tu Tiên: Hành Trình Tự Khám Phá và Trưởng Thành Của Cô Gái Trẻ",
+      "generatedAt": "2026-12-19T03:04:19.878Z"
+    },
+    {
+      "slug": "phan-7-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-8727",
+      "title": "Phần 7 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:53:25)",
+      "tier": 1,
+      "wordCount": 1109,
+      "archetypeId": "tu-tien-canh-gioi",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Phế Vật Tạp Dịch Ngũ Hành Linh Căn: Tìm kiếm Tự Tình Trong Thần Thụ Luyện",
+      "generatedAt": "2026-12-19T03:03:44.483Z"
+    },
+    {
+      "slug": "phan-6-xuyen-thanh-tap-dich-dau-bep-ta-tro-thanh-de-nhat-vo-phu-full-t-3664",
+      "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. (Full Trọn Bộ 2:04:43)",
+      "tier": 1,
+      "wordCount": 686,
+      "archetypeId": "tu-tien-canh-gioi",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phân tích sâu sắc về Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu",
+      "generatedAt": "2026-12-19T03:03:36.946Z"
+    },
+    {
+      "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-8011",
+      "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+      "tier": 1,
+      "wordCount": 604,
+      "archetypeId": "tu-tien-canh-gioi",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Khám Phá Thế Giới Huyền Bí Của Phế Vật Tạp Dịch Ngũ Linh Căn Phần 4",
+      "generatedAt": "2026-12-19T03:03:14.018Z"
+    },
+    {
+      "slug": "phan-8-u-minh-van-gioi-ma-chu-he-thong-dai-phan-dien-full-tron-bo-2-19-5769",
+      "title": "PHẦN 8 | U Minh Vạn Giới Ma Chủ – Hệ Thống Đại Phản Diện! (Full Trọn Bộ 2:19:40)",
+      "tier": 1,
+      "wordCount": 730,
+      "archetypeId": "xuyen-khong-the-gioi",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phân tích sâu sắc về U Minh Vạn Giới Ma Chủ: Hành trình trở thành hệ thống đại phản diện",
+      "generatedAt": "2026-12-19T03:02:53.436Z"
+    },
+    {
+      "slug": "mua-9-nhat-mong-thanh-huyen-doan-sung-tieu-su-muoi-nhat-kiem-huy-thien-6649",
+      "title": "Mùa 9 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 3:04:10)",
+      "tier": 1,
+      "wordCount": 1397,
+      "archetypeId": "mat-the-sinh-ton",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Mùa 9: Một Trải Nghiệm Hấp Dẫn và Dị Năng Giả Tưởng",
+      "generatedAt": "2026-12-19T03:02:15.880Z"
+    },
+    {
+      "slug": "vu-dong-can-khon-phan-4-tap-7-9-thuyet-minh-full-4k-vu-dong-can-khon-f-2313",
+      "title": "Vũ Động Càn Khôn Phần 4 Tập 7 - 9 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 1:03:07)",
+      "tier": 1,
+      "wordCount": 885,
+      "archetypeId": "xuyen-khong-the-gioi",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Vũ Động Càn Khôn Phần 4 Tập 7 - 9: Một Cuộc Phiêu Lưu Huyền Bí",
+      "generatedAt": "2026-12-19T03:00:47.110Z"
+    },
+    {
+      "slug": "ten-phim-trung-sinh-nam-91-kiep-nay-toi-chi-muon-kiem-tien-giang-minh--8813",
+      "title": "Tên Phim: Trùng Sinh Năm 91, Kiếp Này Tôi Chỉ Muốn Kiếm Tiền Giang Minh × Thập niên 90 – Sống lại một đời (Full Trọn Bộ 1:30:02)",
+      "tier": 1,
+      "wordCount": 1151,
+      "archetypeId": "trong-sinh-phan-kich",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Trùng Sinh Năm 91: Một Hành Trình Khám Phá Của Giang Minh",
+      "generatedAt": "2026-12-19T03:00:22.103Z"
+    },
+    {
+      "slug": "tap-46-vu-dong-can-khon-audio-chuong-451-460-truyen-tien-hiep-thuyet-m-1063",
+      "title": "[Tập 46] Vũ Động Càn Khôn Audio | Chương 451 - 460 |Truyện Tiên Hiệp |Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để (Full Trọn Bộ 1:40:31)",
+      "tier": 1,
+      "wordCount": 1302,
+      "archetypeId": "trong-sinh-phan-kich",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Kẻ thù biết trước: Lật Cờ Chiến Thuật trong Vũ Động Càn Khôn Audio",
+      "generatedAt": "2026-12-19T03:00:12.545Z"
+    },
+    {
+      "slug": "phan-15-co-be-4-tuoi-la-bua-may-man-duoc-hoang-tu-nhan-nuoi-va-cung-ch-7674",
+      "title": "Phần 15: Cô Bé 4 Tuổi Là Bùa May Mắn, Được Hoàng Tử Nhận Nuôi Và Cưng Chiều Hết Mực! (Full Trọn Bộ 2:17:42)",
+      "tier": 1,
+      "wordCount": 1318,
+      "archetypeId": "tu-tien-canh-gioi",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Sao May Mắn: Một Cô Bé 4 Tuổi Mở Rộng Tâm Thần Hoàng Tử Bình Dương",
+      "generatedAt": "2026-12-19T03:00:02.952Z"
+    }
+  ],
+  "updatedAt": "2026-12-22T15:59:20.112Z",
+  "state": "ai_quota_paused"
+}
