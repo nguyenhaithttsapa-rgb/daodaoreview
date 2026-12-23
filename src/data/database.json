@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-yt_phj71IVUIbQ",
+    "slug": "vua-xuyen-den-15-nam-sau-da-co-3-con-thien-tai-co-chua-kip-mung-da-bie-uibq",
+    "title": "Vừa xuyên đến 15 năm sau đã có 3 con thiên tài, cô chưa kịp mừng đã biết chồng là oan gia kiếp trước ️ | List (Full Trọn Bộ 2:07:26)",
+    "description": "Bộ phim \"Vừa xuyên đến 15 năm sau đã có 3 con thiên tài, cô chưa kịp mừng đã biết chồng là oan gia kiếp trước ️\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 7 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh List phim hay nhất năm thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/yt_phj71IVUIbQ",
+    "coverImage": "/api/thumbnail/yt_phj71IVUIbQ",
+    "channelName": "List phim hay nhất năm",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-yt_phj71IVUIbQ",
+        "seriesId": "series-long-yt_phj71IVUIbQ",
+        "partNumber": 1,
+        "title": "Vừa xuyên đến 15 năm sau đã có 3 con thiên tài, cô chưa kịp mừng đã biết chồng là oan gia kiếp trước ️ | List (Full Trọn Bộ 2:07:26)",
+        "originalUrl": "https://www.youtube.com/watch?v=phj71IVUIbQ",
+        "embedUrl": "https://www.youtube.com/embed/phj71IVUIbQ?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:07:26",
+        "thumbnail": "/api/thumbnail/yt_phj71IVUIbQ",
+        "viewsCount": 35474,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-31853128_81800046",
     "slug": "full-vo-chong-cung-xuyen-ve-thap-nien-70-mang-theo-kho-vat-tu-vo-han-t-0046",
     "title": "[FULL] Vợ chồng cùng xuyên về thập niên 70 mang theo kho vật tư vô hạn Tránh xa màn gả bán vô lý, thong thả (Full Trọn Bộ 2:08:35)",
