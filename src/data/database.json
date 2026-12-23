@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16836473_96600182",
+    "slug": "mac-ca-tien-taxi-bi-khinh-khong-xung-hoc-dai-hoc-nao-ngo-anh-mo-he-tho-0182",
+    "title": "Mặc cả tiền taxi bị khinh không xứng học đại học, nào ngờ anh mở hệ thống lái Bugatti đến trường ️ | Những (Full Trọn Bộ 2:12:17)",
+    "description": "Trong \"Mặc cả tiền taxi bị khinh không xứng học đại học, nào ngờ anh mở hệ thống lái Bugatti đến trường ️\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 12 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reel by Những chiếc page mê phim thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1683647396600182",
+    "coverImage": "/api/thumbnail/1683647396600182",
+    "channelName": "Reel by Những chiếc page mê phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-16836473_96600182",
+        "seriesId": "series-long-16836473_96600182",
+        "partNumber": 1,
+        "title": "Mặc cả tiền taxi bị khinh không xứng học đại học, nào ngờ anh mở hệ thống lái Bugatti đến trường ️ | Những (Full Trọn Bộ 2:12:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1683647396600182",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1683647396600182&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:12:17",
+        "thumbnail": "/api/thumbnail/1683647396600182",
+        "viewsCount": 54001,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
     "slug": "cam-tu-quan-thuyet-minh-phim-khang-nhat-full-tron-bo",
     "title": "Cấm Tử Quân (Tập 01–08 Thuyết Minh) - Siêu Phẩm Phim Kháng Nhật Hành Động",
