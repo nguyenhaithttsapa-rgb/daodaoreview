@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14207852_86799074",
+    "slug": "tron-bo-phan-13-de-nhat-hoan-kho-kinh-su-binh-dinh-dien-nam-xong-hua-n-9074",
+    "title": "[TRỌN BỘ PHẦN 13] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Bình định Điền Nam xong, Hứa Nhàn cùng Tô Vân Chương xuất tuần (Full Trọn Bộ 4:25:45)",
+    "description": "Sau khi hoàn thành công việc tại Điền Nam, Hứa Nhàn cùng Tô Vân Chương quyết định bắt đầu một cuộc hành trình mới. Họ xuất phát từ nơi này đến nơi khác, với mục tiêu chính là chỉnh đốn quan lại và khai thác tài nguyên để mở rộng các đường giao thông. Tuy nhiên, cuộc hành trình của họ lại không được dễ dàng khi họ vừa đến Vĩnh Châu thì một vụ cường thịnh bất ngờ xảy ra. Cuộc hành trình đầy gian nan của Hứa Nhàn và Tô Vân Chương mang lại cho người xem một trải nghiệm hấp dẫn và đầy thách thức. Với thời lượng 4 giờ 25 phút, bộ phim này sẽ giúp người xem cảm thấy như đang theo chân họ trên con đường đầy khó khăn và thử thách.",
+    "thumbnail": "/api/thumbnail/1420785286799074",
+    "coverImage": "/api/thumbnail/1420785286799074",
+    "channelName": "Mê phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-14207852_86799074",
+        "seriesId": "series-long-14207852_86799074",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHẦN 13] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Bình định Điền Nam xong, Hứa Nhàn cùng Tô Vân Chương xuất tuần (Full Trọn Bộ 4:25:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1420785286799074",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1420785286799074&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:25:45",
+        "thumbnail": "/api/thumbnail/1420785286799074",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-yt_IvvtHkq8Fxg",
     "slug": "thu-50-te-bi-to-phat-6-000-toi-dong-bai-ca-khu-khoc-vi-het-cho-do-full-8fxg",
     "title": "Thu 50 tệ bị tố phạt 6.000, tôi đóng bãi, cả khu khóc vì hết chỗ đỗ Full trọn bộ ️ | Phim ngôn tình mới nhất (Full Trọn Bộ 56:08)",
