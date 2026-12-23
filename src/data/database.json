@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-46644676_60538453",
+    "slug": "full-dem-khuya-tren-cau-co-tang-nguoi-la-bo-hoa-huong-duong-heo-ai-ngo-8453",
+    "title": "[FULL] Đêm khuya trên cầu, cô tặng người lạ bó hoa hướng dương héo Ai ngờ hôm sau anh mua hết cả vườn hoa để bù đắp! (Full Trọn Bộ 5:17:39)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[FULL] Đêm khuya trên cầu, cô tặng người lạ bó hoa hướng dương héo Ai ngờ hôm sau anh mua hết cả vườn hoa để bù đắp!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 17 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chị Đại Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/4664467660538453",
+    "coverImage": "/api/thumbnail/4664467660538453",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-46644676_60538453",
+        "seriesId": "series-long-46644676_60538453",
+        "partNumber": 1,
+        "title": "[FULL] Đêm khuya trên cầu, cô tặng người lạ bó hoa hướng dương héo Ai ngờ hôm sau anh mua hết cả vườn hoa để bù đắp! (Full Trọn Bộ 5:17:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4664467660538453",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4664467660538453&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:17:39",
+        "thumbnail": "/api/thumbnail/4664467660538453",
+        "viewsCount": 57178,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-18507750_36232088",
     "slug": "tron-bo-phim-moi-pham-nhan-trong-sinh-mot-doi-ta-mot-kiem-tram-yeu-tra-2088",
     "title": "Trọn bộ: Phim mới: Phàm Nhân Trọng Sinh Một Đời Ta Một Kiếm Trảm Yêu Trảm Thần Quan Cứu Vớt Chúng Sinh | Melanie (Full Trọn Bộ 9:28:04)",
