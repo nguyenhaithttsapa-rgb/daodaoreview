@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-31853128_81800046",
+    "slug": "full-vo-chong-cung-xuyen-ve-thap-nien-70-mang-theo-kho-vat-tu-vo-han-t-0046",
+    "title": "[FULL] Vợ chồng cùng xuyên về thập niên 70 mang theo kho vật tư vô hạn Tránh xa màn gả bán vô lý, thong thả (Full Trọn Bộ 2:08:35)",
+    "description": "Trong \"[FULL] Vợ chồng cùng xuyên về thập niên 70 mang theo kho vật tư vô hạn Tránh xa màn gả bán vô lý, thong thả\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 8 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Đại Miêu Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3185312881800046",
+    "coverImage": "/api/thumbnail/3185312881800046",
+    "channelName": "Đại Miêu Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-31853128_81800046",
+        "seriesId": "series-long-31853128_81800046",
+        "partNumber": 1,
+        "title": "[FULL] Vợ chồng cùng xuyên về thập niên 70 mang theo kho vật tư vô hạn Tránh xa màn gả bán vô lý, thong thả (Full Trọn Bộ 2:08:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3185312881800046",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3185312881800046&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:08:35",
+        "thumbnail": "/api/thumbnail/3185312881800046",
+        "viewsCount": 20655,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-15131306_00750248",
     "slug": "full-bach-nguyet-quang-ve-nuoc-tong-tai-bong-lanh-nhat-voi-vo-den-khi--0248",
     "title": "[FULL] Bạch nguyệt quang về nước, Tổng tài bỗng lạnh nhạt với vợ Đến khi cô dứt khoát đưa đơn ly hôn, anh mới (Full Trọn Bộ 1:06:40)",
