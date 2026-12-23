@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20797754_69392968",
+    "slug": "phim-moi-2026-mat-the-trong-sinh-nang-cam-dao-ho-son-ha-sieu-pham-hanh-2968",
+    "title": "[PHIM MỚI 2026] MẠT THẾ TRỌNG SINH: NÀNG CẦM ĐAO HỘ SƠN HÀ | SIÊU PHẨM HÀNH ĐỘNG SINH TỒN KHÔNG THỂ BỎ LỠ! (Full Trọn Bộ 3:15:41)",
+    "description": "Trong thế giới của những kiếm sĩ mạnh mẽ, có một người đàn ông đã trở thành một biểu tượng của sự mạnh mẽ và quyền lực. Đó là Đao Sơ Sơn Hà, người đã được đào tạo từ nhỏ để trở thành một kiếm sĩ giỏi nhất. Tuy nhiên, sau một cuộc chiến tranh tàn khốc, Sơn Hà đã bị đánh bại và buộc phải ẩn dật trong một thế giới riêng biệt. Bối cảnh của phim được đặt trong một thời kỳ chiến tranh và xung đột, nơi mà quyền lực và sức mạnh là những yếu tố quyết định sự tồn tại. Khi một cuộc chiến tranh mới nổ ra, Sơn Hà được triệu hồi để trở lại và chứng minh sự mạnh mẽ của mình. Với sự hỗ trợ của một nhóm người bạn cũ, Sơn Hà bắt đầu cuộc hành trình của mình để trở lại và giành lại sự quyền lực đã mất. Phim mang đến một trải nghiệm xem đầy hấp dẫn, với những cảnh chiến đấu và hành động mãn nhãn.",
+    "thumbnail": "/api/thumbnail/2079775469392968",
+    "coverImage": "/api/thumbnail/2079775469392968",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-20797754_69392968",
+        "seriesId": "series-long-20797754_69392968",
+        "partNumber": 1,
+        "title": "[PHIM MỚI 2026] MẠT THẾ TRỌNG SINH: NÀNG CẦM ĐAO HỘ SƠN HÀ | SIÊU PHẨM HÀNH ĐỘNG SINH TỒN KHÔNG THỂ BỎ LỠ! (Full Trọn Bộ 3:15:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2079775469392968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2079775469392968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:15:41",
+        "thumbnail": "/api/thumbnail/2079775469392968",
+        "viewsCount": 24192,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-11934931_50034707",
     "slug": "phan-5-vua-bi-ban-gai-da-toi-quay-sang-cuoi-luon-dai-tieu-thu-the-gioi-4707",
     "title": "Phần 5: Vừa Bị Bạn Gái Đá, Tôi Quay Sang Cưới Luôn Đại Tiểu Thư! | Thế giới phim hay (Full Trọn Bộ 2:20:47)",
