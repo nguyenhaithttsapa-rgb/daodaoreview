@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15140905_80629430",
+    "slug": "11-gio-35-tu-ke-hoc-kem-thanh-hoc-ba-diep-lam-giup-co-ban-cung-ban-tu--9430",
+    "title": "11 GIỜ 35 - Từ Kẻ Học Kém Thành Học Bá, Diệp Lâm Giúp Cô Bạn Cùng Bàn Tự Tin Vượt Qua Mọi Thử Thách | Phim (Full Trọn Bộ 11:35:43)",
+    "description": "Bộ phim \"11 GIỜ 35 - Từ Kẻ Học Kém Thành Học Bá, Diệp Lâm Giúp Cô Bạn Cùng Bàn Tự Tin Vượt Qua Mọi Thử Thách\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 11 giờ 35 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim ngôn tình lãng mạn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1514090580629430",
+    "coverImage": "/api/thumbnail/1514090580629430",
+    "channelName": "Phim ngôn tình lãng mạn",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-15140905_80629430",
+        "seriesId": "series-long-15140905_80629430",
+        "partNumber": 1,
+        "title": "11 GIỜ 35 - Từ Kẻ Học Kém Thành Học Bá, Diệp Lâm Giúp Cô Bạn Cùng Bàn Tự Tin Vượt Qua Mọi Thử Thách | Phim (Full Trọn Bộ 11:35:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1514090580629430",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1514090580629430&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "11:35:43",
+        "thumbnail": "/api/thumbnail/1514090580629430",
+        "viewsCount": 36690,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-11727895_52382755",
     "slug": "thien-dia-la-ban-co-van-vat-la-quan-co-full-tron-bo-2-08-27-2755",
     "title": "THIÊN ĐỊA LÀ BÀN CỜ, VẠN VẬT LÀ QUÂN CỜ. (Full Trọn Bộ 2:08:27)",
