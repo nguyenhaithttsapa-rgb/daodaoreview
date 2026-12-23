@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-30616185_90861908",
+    "slug": "toan-thuc-te-phong-toa-de-hoc-ki-i-cac-so-ngoc-huyen-lb-math-full-tron-1908",
+    "title": "[TOÁN THỰC TẾ] PHONG TỎA ĐỀ HỌC KÌ I CÁC SỞ | Ngoc Huyen LB Math (Full Trọn Bộ 1:26:43)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[TOÁN THỰC TẾ] PHONG TỎA ĐỀ HỌC KÌ I CÁC SỞ\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 26 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Ngoc Huyen LB Math thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3061618590861908",
+    "coverImage": "/api/thumbnail/3061618590861908",
+    "channelName": "Ngoc Huyen LB Math",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-30616185_90861908",
+        "seriesId": "series-long-30616185_90861908",
+        "partNumber": 1,
+        "title": "[TOÁN THỰC TẾ] PHONG TỎA ĐỀ HỌC KÌ I CÁC SỞ | Ngoc Huyen LB Math (Full Trọn Bộ 1:26:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3061618590861908",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3061618590861908&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:26:43",
+        "thumbnail": "/api/thumbnail/3061618590861908",
+        "viewsCount": 34000,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-18298943_14893625",
     "slug": "mat-the-vinh-da-tap-12-tap-12-mat-the-vinh-da-mo-dau-tap-la-mot-con-so-3625",
     "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
