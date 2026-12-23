@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21389103_43414725",
+    "slug": "ten-phim-the-gioi-cao-vo-nhan-vat-chinh-nay-can-than-qua-muc-phan-1-ta-4725",
+    "title": "Tên Phim: Thế Giới Cao Võ, Nhân Vật Chính Này Cẩn Thận Quá Mức (Phần 1 - Tập 1 đến 128) Lâm Viễn × Chùa Chân (Full Trọn Bộ 2:11:07)",
+    "description": "Trong thế giới cao võ, mọi người phải luôn cẩn thận và tính toán mọi hành động của mình. Lâm Viễn, một nhân vật chính trong câu chuyện, đã được chuyển tới thế giới này từ một nơi khác. Anh ta phải học cách sống và chiến đấu trong thế giới này, nơi mà mỗi bước đi đều có thể quyết định sinh hoặc tử. Lâm Viễn đã gặp gỡ Chùa Chân Như, một người bạn và đồng minh trong cuộc phiêu lưu của mình. Tuy nhiên, không ai biết được lý do thực sự của việc chuyển tới thế giới này và mục đích của Lâm Viễn. Câu chuyện trở nên thú vị và đầy tính bất ngờ khi Lâm Viễn và Chùa Chân Như phải đối mặt với nhiều thử thách và nguy hiểm. Họ phải chiến đấu để bảo vệ bản thân và tìm hiểu về bản chất của thế giới cao võ. Bộ phim mang đến một trải nghiệm đầy hấp dẫn và đầy bất ngờ, với các cảnh chiến đấu và tình huống căng thẳng.",
+    "thumbnail": "/api/thumbnail/2138910343414725",
+    "coverImage": "/api/thumbnail/2138910343414725",
+    "channelName": "Huyền Huyễn 3D Thần Tọa Siêu Hot #205.5",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-21389103_43414725",
+        "seriesId": "series-long-21389103_43414725",
+        "partNumber": 1,
+        "title": "Tên Phim: Thế Giới Cao Võ, Nhân Vật Chính Này Cẩn Thận Quá Mức (Phần 1 - Tập 1 đến 128) Lâm Viễn × Chùa Chân (Full Trọn Bộ 2:11:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2138910343414725",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2138910343414725&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:11:07",
+        "thumbnail": "/api/thumbnail/2138910343414725",
+        "viewsCount": 23300,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-14207852_86799074",
     "slug": "tron-bo-phan-13-de-nhat-hoan-kho-kinh-su-binh-dinh-dien-nam-xong-hua-n-9074",
     "title": "[TRỌN BỘ PHẦN 13] ĐỆ NHẤT HOÀN KHỐ KINH SƯ Bình định Điền Nam xong, Hứa Nhàn cùng Tô Vân Chương xuất tuần (Full Trọn Bộ 4:25:45)",
