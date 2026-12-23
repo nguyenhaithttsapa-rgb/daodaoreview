@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12165439_90321049",
+    "slug": "full-tron-bo-an-long-vo-song-phim-top-trending-phim-top-trending-full--1049",
+    "title": "[Full trọn bộ]Ẩn Long Vô Song - Phim top trending | Phim Top Trending (Full Trọn Bộ 2:26:51)",
+    "description": "\"[Full trọn bộ]Ẩn Long Vô Song - Phim top trending\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 26 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim Top Trending thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1216543990321049",
+    "coverImage": "/api/thumbnail/1216543990321049",
+    "channelName": "Phim Top Trending",
+    "genres": [
+      "Xuyên Không",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-12165439_90321049",
+        "seriesId": "series-long-12165439_90321049",
+        "partNumber": 1,
+        "title": "[Full trọn bộ]Ẩn Long Vô Song - Phim top trending | Phim Top Trending (Full Trọn Bộ 2:26:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1216543990321049",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1216543990321049&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:26:51",
+        "thumbnail": "/api/thumbnail/1216543990321049",
+        "viewsCount": 53678,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-12019099_11163893",
     "slug": "4-1-trieu-luot-xem-50k-cam-xuc-review-phim-tron-bo-full-phim-lao-phu-n-3893",
     "title": "4,1 triệu lượt xem · 50K cảm xúc | Review phim trọn bộ (full phim) - Lão phu nhân cười không ngậm được mồm (Full Trọn Bộ 1:34:32)",
