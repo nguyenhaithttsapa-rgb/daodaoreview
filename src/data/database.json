@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12019099_11163893",
+    "slug": "4-1-trieu-luot-xem-50k-cam-xuc-review-phim-tron-bo-full-phim-lao-phu-n-3893",
+    "title": "4,1 triệu lượt xem · 50K cảm xúc | Review phim trọn bộ (full phim) - Lão phu nhân cười không ngậm được mồm (Full Trọn Bộ 1:34:32)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"4,1 triệu lượt xem · 50K cảm xúc | Review phim trọn bộ (full phim) - Lão phu nhân cười không ngậm được mồm\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Nhịp truyện dồn dập, cài cắm nhiều tình tiết vả mặt sảng khoái xen lẫn khoảnh khắc chữa lành cảm xúc, khiến người xem khó lòng rời mắt qua từng chặng diễn biến. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 34 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Vita Media Review Phim Hay thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1201909911163893",
+    "coverImage": "/api/thumbnail/1201909911163893",
+    "channelName": "Vita Media Review Phim Hay",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-12019099_11163893",
+        "seriesId": "series-long-12019099_11163893",
+        "partNumber": 1,
+        "title": "4,1 triệu lượt xem · 50K cảm xúc | Review phim trọn bộ (full phim) - Lão phu nhân cười không ngậm được mồm (Full Trọn Bộ 1:34:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1201909911163893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1201909911163893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:34:32",
+        "thumbnail": "/api/thumbnail/1201909911163893",
+        "viewsCount": 51053,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-15037838_17276281",
     "slug": "review-phim-chim-se-hoa-phuong-hoang-tron-bo-co-be-len-gia-toc-luyen-v-6281",
     "title": "REVIEW PHIM : CHIM SẺ HÓA PHƯỢNG HOÀNG.TRỌN BỘ Cô bé lén gia tộc luyện võ thành tài nào ngờ được cả gia phả (Full Trọn Bộ 1:45:35)",
