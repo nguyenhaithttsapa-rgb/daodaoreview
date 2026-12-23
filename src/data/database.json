@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12126623_44432446",
+    "slug": "nu-phu-xuyen-sach-goi-khong-gian-mai-khong-thua-va-cu-quay-xe-chan-don-2446",
+    "title": "Nữ phụ xuyên sách Gọi không gian mãi không thưa và cú \"quay xe\" chấn động | Review Phim Ngắn (Full Trọn Bộ 2:14:06)",
+    "description": "Trong \"Nữ phụ xuyên sách Gọi không gian mãi không thưa và cú \"quay xe\" chấn động\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 14 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reel by Review Phim Ngắn thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1212662344432446",
+    "coverImage": "/api/thumbnail/1212662344432446",
+    "channelName": "Reel by Review Phim Ngắn",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-12126623_44432446",
+        "seriesId": "series-long-12126623_44432446",
+        "partNumber": 1,
+        "title": "Nữ phụ xuyên sách Gọi không gian mãi không thưa và cú \"quay xe\" chấn động | Review Phim Ngắn (Full Trọn Bộ 2:14:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1212662344432446",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1212662344432446&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:14:06",
+        "thumbnail": "/api/thumbnail/1212662344432446",
+        "viewsCount": 46443,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-11693955_32459548",
     "slug": "tron-bo-bom-tan-hoat-hinh-trung-quoc-xuyen-khong-den-the-gioi-di-thu-t-9548",
     "title": "Trọn bộ: Bom tấn hoạt hình Trung Quốc: Xuyên Không Đến Thế Giới Dị Thú Thức Tỉnh Hệ Thống Vạn Pháp Nung... | Azaria (Full Trọn Bộ 9:58:02)",
