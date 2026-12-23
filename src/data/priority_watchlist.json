@@ -1,5 +1,21 @@
 [
   {
+    "slug": "cam-tu-quan-thuyet-minh-phim-khang-nhat-full-tron-bo",
+    "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+    "displayName": "Cấm Tử Quân (Thuyết Minh)",
+    "currentMaxEpisode": 8,
+    "markerKind": "episode",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "CẤM TỬ QUÂN",
+    "preferredChannels": [
+      "Phim Mới Hay Thuyết Minh"
+    ],
+    "queryTemplates": [
+      "CẤM TỬ QUÂN Tập {n} Phim Mới Hay Thuyết Minh"
+    ],
+    "active": true
+  },
+  {
     "slug": "hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan-youku",
     "seriesId": "series-hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan",
     "displayName": "Hoa Thanh Ca (Thuyết Minh)",
@@ -13,7 +29,8 @@
     "queryTemplates": [
       "Hoa Thanh Ca THUYẾT MINH EP{n} YOUKU"
     ],
-    "active": true
+    "active": true,
+    "lastCheckedAt": "2026-12-23T06:03:29.848Z"
   },
   {
     "slug": "ac-y-xinh-dep-ac-y-dep-de-tron-bo-tap-1-15-thuyet-minh",
@@ -40,7 +57,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:04.213Z",
+    "lastCheckedAt": "2026-12-23T06:03:30.664Z",
     "lastEpisodeAddedAt": "2026-12-22T08:49:23.460Z"
   },
   {
@@ -68,7 +85,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:07.620Z",
+    "lastCheckedAt": "2026-12-23T06:03:33.617Z",
     "lastEpisodeAddedAt": "2026-12-20T13:39:00.000Z"
   },
   {
@@ -97,7 +114,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:10.204Z",
+    "lastCheckedAt": "2026-12-23T06:03:36.328Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -125,7 +142,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:12.253Z",
+    "lastCheckedAt": "2026-12-23T06:03:38.409Z",
     "lastEpisodeAddedAt": "2026-12-23T05:44:15.995Z"
   },
   {
@@ -152,7 +169,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:18.268Z",
+    "lastCheckedAt": "2026-12-23T06:03:40.552Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -180,7 +197,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:20.814Z",
+    "lastCheckedAt": "2026-12-23T06:03:43.100Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
@@ -208,7 +225,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:24.244Z",
+    "lastCheckedAt": "2026-12-23T06:03:45.995Z",
     "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
   },
   {
@@ -234,7 +251,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:06:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:26.314Z",
+    "lastCheckedAt": "2026-12-23T06:03:48.209Z",
     "lastEpisodeAddedAt": "2026-12-22T13:43:37.951Z"
   },
   {
@@ -262,7 +279,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:14:00.000Z",
-    "lastCheckedAt": "2026-12-23T05:44:28.215Z",
+    "lastCheckedAt": "2026-12-23T06:03:50.118Z",
     "lastEpisodeAddedAt": "2026-12-20T16:14:00.000Z"
   },
   {
@@ -285,7 +302,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:03:14.129Z",
-    "lastCheckedAt": "2026-12-23T05:44:30.065Z",
+    "lastCheckedAt": "2026-12-23T06:03:52.198Z",
     "lastEpisodeAddedAt": "2026-12-22T13:03:14.130Z"
   },
   {
@@ -309,7 +326,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:40:56.930Z",
-    "lastCheckedAt": "2026-12-23T05:44:31.780Z",
+    "lastCheckedAt": "2026-12-23T06:03:53.899Z",
     "lastEpisodeAddedAt": "2026-12-22T13:40:56.931Z"
   },
   {
@@ -332,7 +349,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:45:13.152Z",
-    "lastCheckedAt": "2026-12-23T05:44:32.692Z",
+    "lastCheckedAt": "2026-12-23T06:03:55.031Z",
     "lastEpisodeAddedAt": "2026-12-22T13:45:13.153Z"
   },
   {
@@ -356,7 +373,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:53:05.140Z",
-    "lastCheckedAt": "2026-12-23T05:44:34.033Z",
+    "lastCheckedAt": "2026-12-23T06:03:56.143Z",
     "lastEpisodeAddedAt": "2026-12-22T13:53:05.141Z"
   },
   {
@@ -375,7 +392,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T14:05:42.412Z",
-    "lastCheckedAt": "2026-12-23T05:44:35.016Z",
+    "lastCheckedAt": "2026-12-23T06:03:57.079Z",
     "lastEpisodeAddedAt": "2026-12-23T05:44:40.403Z"
   },
   {
@@ -401,7 +418,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T14:15:35.465Z",
-    "lastCheckedAt": "2026-12-23T05:44:41.060Z",
+    "lastCheckedAt": "2026-12-23T06:03:57.630Z",
     "lastEpisodeAddedAt": "2026-12-22T14:15:35.467Z"
   },
   {
@@ -424,7 +441,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T15:54:53.228Z",
-    "lastCheckedAt": "2026-12-23T05:44:42.573Z",
+    "lastCheckedAt": "2026-12-23T06:03:59.375Z",
     "lastEpisodeAddedAt": "2026-12-22T15:54:53.230Z"
   }
 ]

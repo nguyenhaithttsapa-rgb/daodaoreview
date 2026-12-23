@@ -1,5 +1,142 @@
 [
   {
+    "id": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+    "slug": "cam-tu-quan-thuyet-minh-phim-khang-nhat-full-tron-bo",
+    "title": "Cấm Tử Quân (Tập 01–08 Thuyết Minh) - Siêu Phẩm Phim Kháng Nhật Hành Động",
+    "description": "Cấm Tử Quân bản Thuyết Minh tiếng Việt chất lượng cao. Bộ phim chiến tranh kháng Nhật kịch tính kể về những người lính cảm tử mang nhiệm vụ đặc biệt xông pha nơi chiến tuyến khốc liệt, đối đầu trực diện với các chiến dịch càn quét tàn bạo để bảo vệ quê hương và đồng đội.",
+    "thumbnail": "/api/thumbnail/yt_iBp6Q6sW6M0",
+    "channelName": "Phim Mới Hay Thuyết Minh",
+    "channelUrl": "https://www.youtube.com/channel/UCKiDgBXmQcD7zITcPR_oS8w",
+    "categories": [
+      "Hành Động",
+      "Chiến Tranh",
+      "Phim Dài Full"
+    ],
+    "genres": [
+      "Hành Động",
+      "Chiến Tranh",
+      "Lịch Sử",
+      "Phim Dài Full"
+    ],
+    "totalEpisodes": 8,
+    "totalViews": 245000,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-yt-iBp6Q6sW6M0",
+        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+        "partNumber": 1,
+        "title": "Cấm Tử Quân - Tập 01 (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=iBp6Q6sW6M0",
+        "embedUrl": "https://www.youtube.com/embed/iBp6Q6sW6M0?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:14:37",
+        "thumbnail": "/api/thumbnail/yt_iBp6Q6sW6M0",
+        "viewsCount": 28300,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-yt-LOcqIy1Hydw",
+        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+        "partNumber": 2,
+        "title": "Cấm Tử Quân - Tập 02 (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=LOcqIy1Hydw",
+        "embedUrl": "https://www.youtube.com/embed/LOcqIy1Hydw?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:33:41",
+        "thumbnail": "/api/thumbnail/yt_LOcqIy1Hydw",
+        "viewsCount": 27200,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-yt-hYpkKtgi9SE",
+        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+        "partNumber": 3,
+        "title": "Cấm Tử Quân - Tập 03 (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=hYpkKtgi9SE",
+        "embedUrl": "https://www.youtube.com/embed/hYpkKtgi9SE?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:33:41",
+        "thumbnail": "/api/thumbnail/yt_hYpkKtgi9SE",
+        "viewsCount": 26100,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-yt-zKvXxyuwA4Q",
+        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+        "partNumber": 4,
+        "title": "Cấm Tử Quân - Tập 04 (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=zKvXxyuwA4Q",
+        "embedUrl": "https://www.youtube.com/embed/zKvXxyuwA4Q?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:33:41",
+        "thumbnail": "/api/thumbnail/yt_zKvXxyuwA4Q",
+        "viewsCount": 25000,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-yt-xH7T7ZIzfkE",
+        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+        "partNumber": 5,
+        "title": "Cấm Tử Quân - Tập 05 (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=xH7T7ZIzfkE",
+        "embedUrl": "https://www.youtube.com/embed/xH7T7ZIzfkE?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:33:41",
+        "thumbnail": "/api/thumbnail/yt_xH7T7ZIzfkE",
+        "viewsCount": 23900,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-yt-j63ll-3M7K4",
+        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+        "partNumber": 6,
+        "title": "Cấm Tử Quân - Tập 06 (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=j63ll-3M7K4",
+        "embedUrl": "https://www.youtube.com/embed/j63ll-3M7K4?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:33:41",
+        "thumbnail": "/api/thumbnail/yt_j63ll-3M7K4",
+        "viewsCount": 22800,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-yt-8cyy3NJpdo8",
+        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+        "partNumber": 7,
+        "title": "Cấm Tử Quân - Tập 07 (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=8cyy3NJpdo8",
+        "embedUrl": "https://www.youtube.com/embed/8cyy3NJpdo8?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:33:40",
+        "thumbnail": "/api/thumbnail/yt_8cyy3NJpdo8",
+        "viewsCount": 21700,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-yt-Blt5OWi2i_8",
+        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
+        "partNumber": 8,
+        "title": "Cấm Tử Quân - Tập 08 (Thuyết Minh)",
+        "originalUrl": "https://www.youtube.com/watch?v=Blt5OWi2i_8",
+        "embedUrl": "https://www.youtube.com/embed/Blt5OWi2i_8?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:33:41",
+        "thumbnail": "/api/thumbnail/yt_Blt5OWi2i_8",
+        "viewsCount": 20600,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan",
     "slug": "hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan-youku",
     "title": "Hoa Thanh Ca (Thuyết Minh Tập 01–18) - Tống Y Nhân × Tôn Tổ Quân",
@@ -123601,43 +123738,6 @@
     ]
   },
   {
-    "id": "series-long-14805601_77358464",
-    "slug": "tom-tat-ban-dai-be-5-tuoi-tim-5-nguoi-cau-ai-cung-la-trum-ba-gau-revie-8464",
-    "title": "[Tóm tắt bản dài] Bé 5 Tuổi Tìm 5 Người Cậu Ai Cũng Là Trùm | Ba Gấu Review Ba Gấu tóm nhanh nè: Bé Đoàn | Hoạt Ảnh Review (Full Trọn Bộ 2:34:21)",
-    "description": "\"[Tóm tắt bản dài] Bé 5 Tuổi Tìm 5 Người Cậu Ai Cũng Là Trùm | Ba Gấu Review Ba Gấu tóm nhanh nè: Bé Đoàn Đoàn 5 tuổi đi tìm 5 ông cậu, ông nào cũng là trùm tu tiên. Bạn đoán cậu nào mạnh nhất? comment thử coi!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 34 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Ẩn Thân Vả Mặt Hào Môn Phim Dài thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1480560177358464",
-    "coverImage": "/api/thumbnail/1480560177358464",
-    "channelName": "Ẩn Thân Vả Mặt Hào Môn Phim Dài #286.5",
-    "genres": [
-      "Đô Thị Thần Hào & Hệ Thống",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-12-01",
-    "episodes": [
-      {
-        "id": "ep-long-14805601_77358464",
-        "seriesId": "series-long-14805601_77358464",
-        "partNumber": 1,
-        "title": "[Tóm tắt bản dài] Bé 5 Tuổi Tìm 5 Người Cậu Ai Cũng Là Trùm | Ba Gấu Review Ba Gấu tóm nhanh nè: Bé Đoàn | Hoạt Ảnh Review (Full Trọn Bộ 2:34:21)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1480560177358464",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1480560177358464&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "16:9",
-        "duration": "2:34:21",
-        "thumbnail": "/api/thumbnail/1480560177358464",
-        "viewsCount": 33140,
-        "publishedAt": "2026-12-01"
-      }
-    ]
-  },
-  {
     "id": "series-long-17504819_36729510",
     "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-9510",
     "title": "Xuyên Không Thành Sở Vương, Ta | Võ Bích Quỳnh (Full Trọn Bộ 2:03:12)",
@@ -123745,80 +123845,6 @@
         "thumbnail": "/api/thumbnail/1129256712074690",
         "viewsCount": 2000,
         "publishedAt": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "series-long-17204716_76257211",
-    "slug": "full-tron-bo-review-phim-tieu-tong-thi-ra-la-anh-thien-kim-nhi-tieu-th-7211",
-    "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH. | Gió Qua Thềm (Full Trọn Bộ 4:02:28)",
-    "description": "\"Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH._Thiên Kim Nhị Tiểu Thư Gặp T.ai. N.ạ.n Và M.ất Đi...tập 2\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 2 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiểu Thú Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1720471676257211",
-    "coverImage": "/api/thumbnail/1720471676257211",
-    "channelName": "Tiểu Thú Review",
-    "genres": [
-      "Đô Thị Thần Hào & Hệ Thống",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-30",
-    "episodes": [
-      {
-        "id": "ep-long-17204716_76257211",
-        "seriesId": "series-long-17204716_76257211",
-        "partNumber": 1,
-        "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH. | Gió Qua Thềm (Full Trọn Bộ 4:02:28)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1720471676257211",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1720471676257211&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "9:16",
-        "duration": "4:02:28",
-        "thumbnail": "/api/thumbnail/1720471676257211",
-        "viewsCount": 19240,
-        "publishedAt": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "series-long-11588073_53563809",
-    "slug": "phan-8-xuyen-khong-thanh-linh-quen-tung-buoc-chiem-cuu-chau-thong-nhat-3809",
-    "title": "Phần 8_xuyên Không Thành Lính Quèn Từng Bước Chiếm Cửu Châu, Thống Nhất Thiên Hạ! | Góc Nhỏ Điện Ảnh (Full Trọn Bộ 1:14:13)",
-    "description": "\"PHẦN 8_XUYÊN KHÔNG THÀNH LÍNH QUÈN TỪNG BƯỚC CHIẾM CỬU CHÂU, THỐNG NHẤT THIÊN HẠ! @người theo dõi Tiêu Trần bất ngờ xuyên không đến thời loạn thế, trở thành một tên lính quèn thấp cổ bé họng. Không quyền thế, không địa vị, trong tay chẳng có gì ngoài ý chí và trí tuệ. Từ một binh sĩ vô danh, Tiêu Trần từng bước lập công, xây dựng thế lực, chiêu binh mãi mã, chinh chiến sa trường. Đối mặt với vô số kẻ thù và những cuộc tranh đoạt quyền lực, anh từng bước đánh chiếm Cửu Châu, mở rộng lãnh thổ và cuối cùng hướng đến mục tiêu thống nhất thiên hạ! Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 14 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Khế Ước Tranh Quyền Kịch Tính thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1158807353563809",
-    "coverImage": "/api/thumbnail/1158807353563809",
-    "channelName": "Khế Ước Tranh Quyền Kịch Tính #110",
-    "genres": [
-      "Tổng Tài Bá Đạo & Hào Môn",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-30",
-    "episodes": [
-      {
-        "id": "ep-long-11588073_53563809",
-        "seriesId": "series-long-11588073_53563809",
-        "partNumber": 1,
-        "title": "Phần 8_xuyên Không Thành Lính Quèn Từng Bước Chiếm Cửu Châu, Thống Nhất Thiên Hạ! | Góc Nhỏ Điện Ảnh (Full Trọn Bộ 1:14:13)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1158807353563809",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1158807353563809&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "9:16",
-        "duration": "1:14:13",
-        "thumbnail": "/api/thumbnail/1158807353563809",
-        "viewsCount": 48258,
-        "publishedAt": "2026-11-30"
       }
     ]
   },
@@ -123966,43 +123992,6 @@
         "duration": "31:35",
         "thumbnail": "/api/thumbnail/955675034257965",
         "viewsCount": 27740,
-        "publishedAt": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "series-long-37322762_53593416",
-    "slug": "full-tron-bo-review-phim-tieu-tong-thi-ra-la-anh-thien-kim-nhi-tieu-th-3416",
-    "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH. | Bắp TV (Full Trọn Bộ 3:05:58)",
-    "description": "Bộ phim \"Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH._Thiên Kim Nhị Tiểu Thư Gặp T.ai. N.ạ.n Và M.ất Đi...tập 2\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 5 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Bắp TV thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
-    "thumbnail": "/api/thumbnail/3732276253593416",
-    "coverImage": "/api/thumbnail/3732276253593416",
-    "channelName": "Bắp TV",
-    "genres": [
-      "Xuyên Không & Hài Hước Đổi Đời",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-30",
-    "episodes": [
-      {
-        "id": "ep-long-37322762_53593416",
-        "seriesId": "series-long-37322762_53593416",
-        "partNumber": 1,
-        "title": "Full Trọn Bộ - Review Phim_ TIÊU TỔNG, THÌ RA LÀ ANH. | Bắp TV (Full Trọn Bộ 3:05:58)",
-        "originalUrl": "https://www.facebook.com/watch/?v=3732276253593416",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3732276253593416&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "9:16",
-        "duration": "3:05:58",
-        "thumbnail": "/api/thumbnail/3732276253593416",
-        "viewsCount": 48874,
         "publishedAt": "2026-11-30"
       }
     ]
@@ -125966,43 +125955,6 @@
         "duration": "1:59:12",
         "thumbnail": "/api/thumbnail/1000052225763835",
         "viewsCount": 35637,
-        "publishedAt": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "series-long-15738485_71127637",
-    "slug": "mot-cau-chuyen-ve-cuoc-song-vo-lo-giua-nong-thon-toi-to-mo-cam-giac-ma-7637",
-    "title": "Một câu chuyện về cuộc sống vô lo giữa nông thôn. | Diane Ramsey (Full Trọn Bộ 38:03)",
-    "description": "\"Một câu chuyện về cuộc sống vô lo giữa nông thôn. Tôi tò mò cảm giác mà phim tạo nên từ không gian quê nhà. Tựa phim mở kỳ vọng về một mạch kể nhẹ nhàng để tự khám phá. Mời bạn xem phần tiếp theo tại đường dẫn đầu caption. FULL PHIM (Tập 1 – Tập cuối) | Tám Lạng Nửa Cân, Cuộc Sống Của Những Chú Chó Nông Thôn Vô Lo Vô Nghĩ\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 38 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Y Tiên Truyền Thừa Phim Dài Full thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/1573848571127637",
-    "coverImage": "/api/thumbnail/1573848571127637",
-    "channelName": "Y Tiên Truyền Thừa Phim Dài Full #153",
-    "genres": [
-      "Thần Y Đô Thị & Cứu Thế",
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "categories": [
-      "Phim Dài Full",
-      "Review Tóm Tắt"
-    ],
-    "totalEpisodes": 1,
-    "featured": true,
-    "updatedAt": "2026-11-30",
-    "episodes": [
-      {
-        "id": "ep-long-15738485_71127637",
-        "seriesId": "series-long-15738485_71127637",
-        "partNumber": 1,
-        "title": "Một câu chuyện về cuộc sống vô lo giữa nông thôn. | Diane Ramsey (Full Trọn Bộ 38:03)",
-        "originalUrl": "https://www.facebook.com/watch/?v=1573848571127637",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1573848571127637&show_text=0&autoplay=0",
-        "platform": "facebook",
-        "aspectRatio": "16:9",
-        "duration": "38:03",
-        "thumbnail": "/api/thumbnail/1573848571127637",
-        "viewsCount": 37391,
         "publishedAt": "2026-11-30"
       }
     ]
