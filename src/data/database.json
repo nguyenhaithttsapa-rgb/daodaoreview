@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19418337_93502829",
+    "slug": "mua-dong-han-han-co-be-nam-tuoi-giu-lua-ca-nha-phan-1-tap-1-100-117-ta-2829",
+    "title": "Mùa Đông Hạn Hán, Cô Bé Năm Tuổi Giữ Lửa Cả Nhà — Phần 1 (Tập 1–100/117 tập) (Lồng Tiếng Việt Full HD) Mùa (Full Trọn Bộ 1:26:15)",
+    "description": "Trong \"Mùa Đông Hạn Hán, Cô Bé Năm Tuổi Giữ Lửa Cả Nhà — Phần 1 (Tập 1–100/117 tập) (Lồng Tiếng Việt Full HD) Mùa\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 26 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh MÙA 1–3 Giữa những năm tháng thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1941833793502829",
+    "coverImage": "/api/thumbnail/1941833793502829",
+    "channelName": "MÙA 1–3 Giữa những năm tháng",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-19418337_93502829",
+        "seriesId": "series-long-19418337_93502829",
+        "partNumber": 1,
+        "title": "Mùa Đông Hạn Hán, Cô Bé Năm Tuổi Giữ Lửa Cả Nhà — Phần 1 (Tập 1–100/117 tập) (Lồng Tiếng Việt Full HD) Mùa (Full Trọn Bộ 1:26:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1941833793502829",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1941833793502829&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:26:15",
+        "thumbnail": "/api/thumbnail/1941833793502829",
+        "viewsCount": 34810,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-30616185_90861908",
     "slug": "toan-thuc-te-phong-toa-de-hoc-ki-i-cac-so-ngoc-huyen-lb-math-full-tron-1908",
     "title": "[TOÁN THỰC TẾ] PHONG TỎA ĐỀ HỌC KÌ I CÁC SỞ | Ngoc Huyen LB Math (Full Trọn Bộ 1:26:43)",
