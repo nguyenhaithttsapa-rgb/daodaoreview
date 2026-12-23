@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-17233420_06015899",
+    "slug": "tron-bo-phan-1-nhat-niem-thau-thien-co-bo-nay-rat-dai-nhe-co-4p-tong-k-5899",
+    "title": "▶️ Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé) | Dorothy (Full Trọn Bộ 1:40:03)",
+    "description": "Bộ phim \"▶️ Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé)\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ 40 phút, âm thanh thuyết minh rõ ràng do kênh Quá Phê vì Tân Thiên Long 3D thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1723342006015899",
+    "coverImage": "/api/thumbnail/1723342006015899",
+    "channelName": "Quá Phê vì Tân Thiên Long 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-17233420_06015899",
+        "seriesId": "series-long-17233420_06015899",
+        "partNumber": 1,
+        "title": "▶️ Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé) | Dorothy (Full Trọn Bộ 1:40:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1723342006015899",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1723342006015899&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:40:03",
+        "thumbnail": "/api/thumbnail/1723342006015899",
+        "viewsCount": 34518,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-24840737_28793761",
+        "seriesId": "series-long-17233420_06015899",
+        "partNumber": 2,
+        "title": "▶️ Trọn bộ: Phần 10: Cầm Súng Xuyên Không Về Triều Tống | Helga (Full Trọn Bộ 2:43:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2484073728793761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2484073728793761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:43:43",
+        "thumbnail": "/api/thumbnail/2484073728793761",
+        "viewsCount": 45370,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-19418337_93502829",
     "slug": "mua-dong-han-han-co-be-nam-tuoi-giu-lua-ca-nha-phan-1-tap-1-100-117-ta-2829",
     "title": "Mùa Đông Hạn Hán, Cô Bé Năm Tuổi Giữ Lửa Cả Nhà — Phần 1 (Tập 1–100/117 tập) (Lồng Tiếng Việt Full HD) Mùa (Full Trọn Bộ 1:26:15)",
@@ -238,14 +289,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
     "updatedAt": "2026-12-23",
     "episodes": [
       {
-        "id": "ep-long-24840737_28793761",
+        "id": "ep-long-17233420_06015899",
         "seriesId": "series-long-24840737_28793761",
         "partNumber": 1,
+        "title": "▶️ Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé) | Dorothy (Full Trọn Bộ 1:40:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1723342006015899",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1723342006015899&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:40:03",
+        "thumbnail": "/api/thumbnail/1723342006015899",
+        "viewsCount": 34518,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-24840737_28793761",
+        "seriesId": "series-long-24840737_28793761",
+        "partNumber": 2,
         "title": "▶️ Trọn bộ: Phần 10: Cầm Súng Xuyên Không Về Triều Tống | Helga (Full Trọn Bộ 2:43:43)",
         "originalUrl": "https://www.facebook.com/watch/?v=2484073728793761",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2484073728793761&show_text=0&autoplay=0",
