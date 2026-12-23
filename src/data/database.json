@@ -74,143 +74,6 @@
     ]
   },
   {
-    "id": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-    "slug": "cam-tu-quan-thuyet-minh-phim-khang-nhat-full-tron-bo",
-    "title": "Cấm Tử Quân (Tập 01–08 Thuyết Minh) - Siêu Phẩm Phim Kháng Nhật Hành Động",
-    "description": "Cấm Tử Quân bản Thuyết Minh tiếng Việt chất lượng cao. Bộ phim chiến tranh kháng Nhật kịch tính kể về những người lính cảm tử mang nhiệm vụ đặc biệt xông pha nơi chiến tuyến khốc liệt, đối đầu trực diện với các chiến dịch càn quét tàn bạo để bảo vệ quê hương và đồng đội.",
-    "thumbnail": "/api/thumbnail/yt_iBp6Q6sW6M0",
-    "channelName": "Phim Mới Hay Thuyết Minh",
-    "channelUrl": "https://www.youtube.com/channel/UCKiDgBXmQcD7zITcPR_oS8w",
-    "categories": [
-      "Hành Động",
-      "Chiến Tranh",
-      "Phim Dài Full"
-    ],
-    "genres": [
-      "Hành Động",
-      "Chiến Tranh",
-      "Lịch Sử",
-      "Phim Dài Full"
-    ],
-    "totalEpisodes": 8,
-    "totalViews": 245000,
-    "updatedAt": "2026-12-23",
-    "episodes": [
-      {
-        "id": "ep-yt-iBp6Q6sW6M0",
-        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-        "partNumber": 1,
-        "title": "Cấm Tử Quân - Tập 01 (Thuyết Minh)",
-        "originalUrl": "https://www.youtube.com/watch?v=iBp6Q6sW6M0",
-        "embedUrl": "https://www.youtube.com/embed/iBp6Q6sW6M0?rel=0&iv_load_policy=3&modestbranding=1",
-        "platform": "youtube",
-        "aspectRatio": "16:9",
-        "duration": "3:14:37",
-        "thumbnail": "/api/thumbnail/yt_iBp6Q6sW6M0",
-        "viewsCount": 28300,
-        "publishedAt": "2026-12-23"
-      },
-      {
-        "id": "ep-yt-LOcqIy1Hydw",
-        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-        "partNumber": 2,
-        "title": "Cấm Tử Quân - Tập 02 (Thuyết Minh)",
-        "originalUrl": "https://www.youtube.com/watch?v=LOcqIy1Hydw",
-        "embedUrl": "https://www.youtube.com/embed/LOcqIy1Hydw?rel=0&iv_load_policy=3&modestbranding=1",
-        "platform": "youtube",
-        "aspectRatio": "16:9",
-        "duration": "2:33:41",
-        "thumbnail": "/api/thumbnail/yt_LOcqIy1Hydw",
-        "viewsCount": 27200,
-        "publishedAt": "2026-12-23"
-      },
-      {
-        "id": "ep-yt-hYpkKtgi9SE",
-        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-        "partNumber": 3,
-        "title": "Cấm Tử Quân - Tập 03 (Thuyết Minh)",
-        "originalUrl": "https://www.youtube.com/watch?v=hYpkKtgi9SE",
-        "embedUrl": "https://www.youtube.com/embed/hYpkKtgi9SE?rel=0&iv_load_policy=3&modestbranding=1",
-        "platform": "youtube",
-        "aspectRatio": "16:9",
-        "duration": "2:33:41",
-        "thumbnail": "/api/thumbnail/yt_hYpkKtgi9SE",
-        "viewsCount": 26100,
-        "publishedAt": "2026-12-23"
-      },
-      {
-        "id": "ep-yt-zKvXxyuwA4Q",
-        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-        "partNumber": 4,
-        "title": "Cấm Tử Quân - Tập 04 (Thuyết Minh)",
-        "originalUrl": "https://www.youtube.com/watch?v=zKvXxyuwA4Q",
-        "embedUrl": "https://www.youtube.com/embed/zKvXxyuwA4Q?rel=0&iv_load_policy=3&modestbranding=1",
-        "platform": "youtube",
-        "aspectRatio": "16:9",
-        "duration": "2:33:41",
-        "thumbnail": "/api/thumbnail/yt_zKvXxyuwA4Q",
-        "viewsCount": 25000,
-        "publishedAt": "2026-12-23"
-      },
-      {
-        "id": "ep-yt-xH7T7ZIzfkE",
-        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-        "partNumber": 5,
-        "title": "Cấm Tử Quân - Tập 05 (Thuyết Minh)",
-        "originalUrl": "https://www.youtube.com/watch?v=xH7T7ZIzfkE",
-        "embedUrl": "https://www.youtube.com/embed/xH7T7ZIzfkE?rel=0&iv_load_policy=3&modestbranding=1",
-        "platform": "youtube",
-        "aspectRatio": "16:9",
-        "duration": "2:33:41",
-        "thumbnail": "/api/thumbnail/yt_xH7T7ZIzfkE",
-        "viewsCount": 23900,
-        "publishedAt": "2026-12-23"
-      },
-      {
-        "id": "ep-yt-j63ll-3M7K4",
-        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-        "partNumber": 6,
-        "title": "Cấm Tử Quân - Tập 06 (Thuyết Minh)",
-        "originalUrl": "https://www.youtube.com/watch?v=j63ll-3M7K4",
-        "embedUrl": "https://www.youtube.com/embed/j63ll-3M7K4?rel=0&iv_load_policy=3&modestbranding=1",
-        "platform": "youtube",
-        "aspectRatio": "16:9",
-        "duration": "2:33:41",
-        "thumbnail": "/api/thumbnail/yt_j63ll-3M7K4",
-        "viewsCount": 22800,
-        "publishedAt": "2026-12-23"
-      },
-      {
-        "id": "ep-yt-8cyy3NJpdo8",
-        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-        "partNumber": 7,
-        "title": "Cấm Tử Quân - Tập 07 (Thuyết Minh)",
-        "originalUrl": "https://www.youtube.com/watch?v=8cyy3NJpdo8",
-        "embedUrl": "https://www.youtube.com/embed/8cyy3NJpdo8?rel=0&iv_load_policy=3&modestbranding=1",
-        "platform": "youtube",
-        "aspectRatio": "16:9",
-        "duration": "2:33:40",
-        "thumbnail": "/api/thumbnail/yt_8cyy3NJpdo8",
-        "viewsCount": 21700,
-        "publishedAt": "2026-12-23"
-      },
-      {
-        "id": "ep-yt-Blt5OWi2i_8",
-        "seriesId": "series-cam-tu-quan-thuyet-minh-phim-khang-nhat",
-        "partNumber": 8,
-        "title": "Cấm Tử Quân - Tập 08 (Thuyết Minh)",
-        "originalUrl": "https://www.youtube.com/watch?v=Blt5OWi2i_8",
-        "embedUrl": "https://www.youtube.com/embed/Blt5OWi2i_8?rel=0&iv_load_policy=3&modestbranding=1",
-        "platform": "youtube",
-        "aspectRatio": "16:9",
-        "duration": "2:33:41",
-        "thumbnail": "/api/thumbnail/yt_Blt5OWi2i_8",
-        "viewsCount": 20600,
-        "publishedAt": "2026-12-23"
-      }
-    ]
-  },
-  {
     "id": "series-hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan",
     "slug": "hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan-youku",
     "title": "Hoa Thanh Ca (Thuyết Minh Tập 01–18) - Tống Y Nhân × Tôn Tổ Quân",
@@ -274834,7 +274697,7 @@
     "slug": "537k-luot-xem-7k-cam-xuc-tien-nghich-tap-1-20-thuyet-minh-full-4k-phim-1792",
     "title": "Tiên Nghịch Tập 1 - 20 Thuyết Minh Full 4K | Phim HH3D Trọn Bộ",
     "description": "\"Tiên Nghịch Tập 1 - 20 Thuyết Minh Full 4K\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 28 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiên Nghịch 3D Thuyết Minh thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
-    "thumbnail": "/api/thumbnail/854487397691792",
+    "thumbnail": "/api/thumbnail/yt__205Ukvk2NA",
     "coverImage": "/api/thumbnail/854487397691792",
     "channelName": "Tiên Nghịch 3D Thuyết Minh",
     "genres": [
@@ -274848,21 +274711,21 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-23",
     "episodes": [
       {
-        "id": "ep-long-85448739_7691792",
+        "id": "ep-yt-_205Ukvk2NA",
         "seriesId": "series-long-85448739_7691792",
         "partNumber": 1,
-        "title": "Tiên Nghịch Tập 1 - 20 Thuyết Minh Full 4K | Phim HH3D Trọn Bộ",
-        "originalUrl": "https://www.facebook.com/watch/?v=854487397691792",
-        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D854487397691792&show_text=0&autoplay=0",
-        "platform": "facebook",
+        "title": "Tiên Nghịch - Tập 1-24 Full HD (HH3D Trọn Bộ)",
+        "originalUrl": "https://www.youtube.com/watch?v=_205Ukvk2NA",
+        "embedUrl": "https://www.youtube.com/embed/_205Ukvk2NA?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
         "aspectRatio": "16:9",
-        "duration": "5:28:43",
-        "thumbnail": "/api/thumbnail/854487397691792",
+        "duration": "6:38:47",
+        "thumbnail": "/api/thumbnail/yt__205Ukvk2NA",
         "viewsCount": 37557,
-        "publishedAt": "2026-10-09"
+        "publishedAt": "2026-12-23"
       }
     ]
   },
