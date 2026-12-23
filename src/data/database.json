@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-22538263_58905895",
+    "slug": "tron-bo-phan-1-tu-ke-vo-danh-co-moi-cai-bat-hoa-than-thanh-bac-dai-nan-5895",
+    "title": "▶️ Trọn bộ: PHẦN 1: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng ( phần 2,3 đã có trong nhóm ) (Full Trọn Bộ 2:05:44)",
+    "description": "Trong \"▶️ Trọn bộ: PHẦN 1: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng ( phần 2,3 đã có trong nhóm )\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 5 phút, âm thanh thuyết minh rõ ràng do kênh Tu Tiên 3D Võ Thần Tập Cuối thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2253826358905895",
+    "coverImage": "/api/thumbnail/2253826358905895",
+    "channelName": "Tu Tiên 3D Võ Thần Tập Cuối #229.5",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-22538263_58905895",
+        "seriesId": "series-long-22538263_58905895",
+        "partNumber": 1,
+        "title": "▶️ Trọn bộ: PHẦN 1: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng ( phần 2,3 đã có trong nhóm ) (Full Trọn Bộ 2:05:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2253826358905895",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2253826358905895&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:05:44",
+        "thumbnail": "/api/thumbnail/2253826358905895",
+        "viewsCount": 29890,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-17233420_06015899",
+        "seriesId": "series-long-22538263_58905895",
+        "partNumber": 2,
+        "title": "▶️ Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé) | Dorothy (Full Trọn Bộ 1:40:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1723342006015899",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1723342006015899&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:40:03",
+        "thumbnail": "/api/thumbnail/1723342006015899",
+        "viewsCount": 34518,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-24840737_28793761",
+        "seriesId": "series-long-22538263_58905895",
+        "partNumber": 3,
+        "title": "▶️ Trọn bộ: Phần 10: Cầm Súng Xuyên Không Về Triều Tống | Helga (Full Trọn Bộ 2:43:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2484073728793761",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2484073728793761&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:43:43",
+        "thumbnail": "/api/thumbnail/2484073728793761",
+        "viewsCount": 45370,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-46027965_93312877",
     "slug": "hoa-than-thanh-ong-trum-gioi-do-co-nho-so-huu-than-nhan-sau-khi-cham-v-2877",
     "title": "《 푻푹푶̣푵 푩푶̣̂ 》Hóa thân thành ông trùm giới đồ cổ nhờ sở hữu Thần Nhãn sau khi chạm vào rồng thần bí ẩn. (Full Trọn Bộ 1:57:45)",
@@ -4347,14 +4412,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
     "updatedAt": "2026-12-23",
     "episodes": [
       {
-        "id": "ep-long-17233420_06015899",
+        "id": "ep-long-22538263_58905895",
         "seriesId": "series-long-17233420_06015899",
         "partNumber": 1,
+        "title": "▶️ Trọn bộ: PHẦN 1: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng ( phần 2,3 đã có trong nhóm ) (Full Trọn Bộ 2:05:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2253826358905895",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2253826358905895&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:05:44",
+        "thumbnail": "/api/thumbnail/2253826358905895",
+        "viewsCount": 29890,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-17233420_06015899",
+        "seriesId": "series-long-17233420_06015899",
+        "partNumber": 2,
         "title": "▶️ Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé) | Dorothy (Full Trọn Bộ 1:40:03)",
         "originalUrl": "https://www.facebook.com/watch/?v=1723342006015899",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1723342006015899&show_text=0&autoplay=0",
@@ -4368,7 +4447,7 @@
       {
         "id": "ep-long-24840737_28793761",
         "seriesId": "series-long-17233420_06015899",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "▶️ Trọn bộ: Phần 10: Cầm Súng Xuyên Không Về Triều Tống | Helga (Full Trọn Bộ 2:43:43)",
         "originalUrl": "https://www.facebook.com/watch/?v=2484073728793761",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2484073728793761&show_text=0&autoplay=0",
@@ -4634,14 +4713,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
     "updatedAt": "2026-12-23",
     "episodes": [
       {
-        "id": "ep-long-17233420_06015899",
+        "id": "ep-long-22538263_58905895",
         "seriesId": "series-long-24840737_28793761",
         "partNumber": 1,
+        "title": "▶️ Trọn bộ: PHẦN 1: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng ( phần 2,3 đã có trong nhóm ) (Full Trọn Bộ 2:05:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2253826358905895",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2253826358905895&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:05:44",
+        "thumbnail": "/api/thumbnail/2253826358905895",
+        "viewsCount": 29890,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-17233420_06015899",
+        "seriesId": "series-long-24840737_28793761",
+        "partNumber": 2,
         "title": "▶️ Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé) | Dorothy (Full Trọn Bộ 1:40:03)",
         "originalUrl": "https://www.facebook.com/watch/?v=1723342006015899",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1723342006015899&show_text=0&autoplay=0",
@@ -4655,7 +4748,7 @@
       {
         "id": "ep-long-24840737_28793761",
         "seriesId": "series-long-24840737_28793761",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "▶️ Trọn bộ: Phần 10: Cầm Súng Xuyên Không Về Triều Tống | Helga (Full Trọn Bộ 2:43:43)",
         "originalUrl": "https://www.facebook.com/watch/?v=2484073728793761",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2484073728793761&show_text=0&autoplay=0",
@@ -39095,7 +39188,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
     "episodes": [
       {
         "id": "ep-long-23522030_98654652",
@@ -43055,7 +43148,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
     "episodes": [
       {
         "id": "ep-long-17627534_18603710",
