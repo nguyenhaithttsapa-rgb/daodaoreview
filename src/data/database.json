@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-84075294_1794080",
+    "slug": "full-tron-bo-chan-tien-ha-pham-neu-thay-video-huu-ich-ban-nho-bam-vao--4080",
+    "title": "[Full trọn bộ] CHÂN TIÊN HẠ PHÀM Nếu thấy video hữu ích, bạn nhớ bấm vào link bên dưới để ủng hộ mình nha! (Full Trọn Bộ 1:40:14)",
+    "description": "Bộ phim \"Chân Tiên Hạ Phàm\" là một tác phẩm xuyên không và hài hước đổi đời, được chia sẻ trên kênh Xe Cẩu & Phụ Tùng VN. Cốt truyện xoay quanh nhân vật chính, người đã trải qua một cuộc sống bình thường nhưng đột ngột được chuyển đến một thế giới khác, nơi mà anh ta phải đối mặt với một loạt những thử thách và thách thức mới. Biến cố mở đầu cho bộ phim là việc nhân vật chính bất ngờ được chuyển đến thế giới khác, khiến anh ta cảm thấy bối rối và khó khăn trong việc thích nghi với môi trường mới. Nhịp độ cao trào của bộ phim đến từ việc nhân vật chính phải đối mặt với những thử thách và thách thức mới, khiến anh ta phải sử dụng mọi khả năng và kỹ năng của mình để tồn tại. Bộ phim mang lại cho người xem một cảm giác hài hước và thú vị, đồng thời cũng tạo ra một trải nghiệm xem hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/840752941794080",
+    "coverImage": "/api/thumbnail/840752941794080",
+    "channelName": "Xe Cẩu & Phụ Tùng VN",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-84075294_1794080",
+        "seriesId": "series-long-84075294_1794080",
+        "partNumber": 1,
+        "title": "[Full trọn bộ] CHÂN TIÊN HẠ PHÀM Nếu thấy video hữu ích, bạn nhớ bấm vào link bên dưới để ủng hộ mình nha! (Full Trọn Bộ 1:40:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=840752941794080",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D840752941794080&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:40:14",
+        "thumbnail": "/api/thumbnail/840752941794080",
+        "viewsCount": 19430,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-21389103_43414725",
     "slug": "ten-phim-the-gioi-cao-vo-nhan-vat-chinh-nay-can-than-qua-muc-phan-1-ta-4725",
     "title": "Tên Phim: Thế Giới Cao Võ, Nhân Vật Chính Này Cẩn Thận Quá Mức (Phần 1 - Tập 1 đến 128) Lâm Viễn × Chùa Chân (Full Trọn Bộ 2:11:07)",
