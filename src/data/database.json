@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18507750_36232088",
+    "slug": "tron-bo-phim-moi-pham-nhan-trong-sinh-mot-doi-ta-mot-kiem-tram-yeu-tra-2088",
+    "title": "Trọn bộ: Phim mới: Phàm Nhân Trọng Sinh Một Đời Ta Một Kiếm Trảm Yêu Trảm Thần Quan Cứu Vớt Chúng Sinh | Melanie (Full Trọn Bộ 9:28:04)",
+    "description": "Bộ phim \"Phim mới: Phàm Nhân Trọng Sinh Một Đời Ta Một Kiếm Trảm Yêu Trảm Thần Quan Cứu Vớt Chúng Sinh\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 9 giờ 28 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim 3D trọn bộ thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1850775036232088",
+    "coverImage": "/api/thumbnail/1850775036232088",
+    "channelName": "Phim 3D trọn bộ",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-23",
+    "episodes": [
+      {
+        "id": "ep-long-18507750_36232088",
+        "seriesId": "series-long-18507750_36232088",
+        "partNumber": 1,
+        "title": "Trọn bộ: Phim mới: Phàm Nhân Trọng Sinh Một Đời Ta Một Kiếm Trảm Yêu Trảm Thần Quan Cứu Vớt Chúng Sinh | Melanie (Full Trọn Bộ 9:28:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1850775036232088",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1850775036232088&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:28:04",
+        "thumbnail": "/api/thumbnail/1850775036232088",
+        "viewsCount": 55471,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-11768700_61401803",
     "slug": "cac-anh-chi-tay-do-oi-full-tron-bo-41-42-1803",
     "title": "CÁC ANH CHỊ TÂY ĐÔ ƠI! (Full Trọn Bộ 41:42)",
@@ -135864,7 +135901,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
     "episodes": [
       {
         "id": "ep-long-15982229_78520252",
