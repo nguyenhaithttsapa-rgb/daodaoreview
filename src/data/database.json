@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29739953_52568539_7",
+    "slug": "1980-len-nui-san-ban-nuoi-vo-con-tro-ve-thoi-dai-nam-1980-giua-nui-run-5397",
+    "title": "1980: LÊN NÚI SĂN BẮN – NUÔI VỢ CON Trở về thời đại năm 1980, giữa núi rừng tuyết phủ lạnh giá, anh quyết tâm (Full Trọn Bộ 5:17:05)",
+    "description": "Trong \"1980: LÊN NÚI SĂN BẮN – NUÔI VỢ CON Trở về thời đại năm 1980, giữa núi rừng tuyết phủ lạnh giá, anh quyết tâm\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 17 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/29739953525685397",
+    "coverImage": "/api/thumbnail/29739953525685397",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-29739953_52568539_7",
+        "seriesId": "series-long-29739953_52568539_7",
+        "partNumber": 1,
+        "title": "1980: LÊN NÚI SĂN BẮN – NUÔI VỢ CON Trở về thời đại năm 1980, giữa núi rừng tuyết phủ lạnh giá, anh quyết tâm (Full Trọn Bộ 5:17:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29739953525685397",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29739953525685397&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:17:05",
+        "thumbnail": "/api/thumbnail/29739953525685397",
+        "viewsCount": 34014,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-11883052_77022283",
     "slug": "son-bong-3ce-glazy-lip-tron-bo-lo-choc-phai-trai-tim-chang-full-tron-b-2283",
     "title": "Son Bóng 3CE Glazy Lip Trọn bộ: Lỡ Chọc Phải Trái Tim Chàng! (Full Trọn Bộ 2:17:33)",
