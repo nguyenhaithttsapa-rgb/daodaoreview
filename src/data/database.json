@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18917525_78646144",
+    "slug": "tron-bo-bo-phim-hoat-hinh-xuyen-khong-vao-than-xac-dua-tre-di-gioi-thu-6144",
+    "title": "Trọn bộ: Bộ phim hoạt hình Xuyên Không Vào Thân Xác Đứa Trẻ Dị Giới Thức Tỉnh Hệ Thống Từ Điền Ta Thăng Cấp V (Full Trọn Bộ 5:13:17)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Bộ phim hoạt hình Xuyên Không Vào Thân Xác Đứa Trẻ Dị Giới Thức Tỉnh Hệ Thống Từ Điền Ta Thăng Cấp V\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 13 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Xuyên Không Hệ Thống Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1891752578646144",
+    "coverImage": "/api/thumbnail/1891752578646144",
+    "channelName": "Xuyên Không Hệ Thống Review #197",
+    "genres": [
+      "Xuyên Không",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-18917525_78646144",
+        "seriesId": "series-long-18917525_78646144",
+        "partNumber": 1,
+        "title": "Trọn bộ: Bộ phim hoạt hình Xuyên Không Vào Thân Xác Đứa Trẻ Dị Giới Thức Tỉnh Hệ Thống Từ Điền Ta Thăng Cấp V (Full Trọn Bộ 5:13:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1891752578646144",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1891752578646144&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:13:17",
+        "thumbnail": "/api/thumbnail/1891752578646144",
+        "viewsCount": 21828,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-17402115_97774688",
     "slug": "xuyen-ve-thoi-bao-cap-chi-muon-duoc-bo-nuoi-co-lai-cuoi-anh-chong-hoc--4688",
     "title": "Xuyên Về Thời Bao Cấp Chỉ Muốn Được Bố Nuôi, Cô Lại Cuới Anh Chồng Học Bá Chịu Ở Rể | Review Phim Ngắn (Full Trọn Bộ 1:56:46)",
@@ -6671,7 +6708,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-24",
     "episodes": [
       {
         "id": "ep-long-15214469_66537771",
@@ -49790,7 +49827,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "episodes": [
       {
         "id": "ep-long-13341941_48857005",
