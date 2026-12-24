@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12331803_42727044",
+    "slug": "co-ay-that-su-khien-nguoi-ta-rung-dong-luc-can-ngu-x-nam-cung-duu-mn-c-7044",
+    "title": "《CÔ ẤY THẬT SỰ KHIẾN NGƯỜI TA RUNG ĐỘNG》 _ Lục Cẩn Ngư x Nam Cung Dữu _ Mn cho mình xin 1 click với ạ. (Full Trọn Bộ 1:59:41)",
+    "description": "Bộ phim \"《CÔ ẤY THẬT SỰ KHIẾN NGƯỜI TA RUNG ĐỘNG》 _ Lục Cẩn Ngư x Nam Cung Dữu _ Mn cho mình xin 1 click với ạ.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 59 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Fuong mê AI 1 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1233180342727044",
+    "coverImage": "/api/thumbnail/1233180342727044",
+    "channelName": "Fuong mê AI 1",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-12331803_42727044",
+        "seriesId": "series-long-12331803_42727044",
+        "partNumber": 1,
+        "title": "《CÔ ẤY THẬT SỰ KHIẾN NGƯỜI TA RUNG ĐỘNG》 _ Lục Cẩn Ngư x Nam Cung Dữu _ Mn cho mình xin 1 click với ạ. (Full Trọn Bộ 1:59:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1233180342727044",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1233180342727044&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:59:41",
+        "thumbnail": "/api/thumbnail/1233180342727044",
+        "viewsCount": 22934,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-24267597_98144210",
     "slug": "thien-de-do-luc-de-tu-phe-vat-nghich-thien-tu-thanh-chi-ton-canh-full--4210",
     "title": "Thiên Đế Đồ Lục - Đệ Tử Phế Vật Nghịch Thiên Tu Thành Chí Tôn Cảnh. (Full Trọn Bộ 18:13:57)",
