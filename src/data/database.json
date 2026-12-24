@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18516592_39400893",
+    "slug": "full-quyet-dinh-buong-bo-moi-tinh-don-phuong-vo-vong-nao-ngo-ngay-co-r-0893",
+    "title": "[FULL] Quyết định buông bỏ mối tình đơn phương vô vọng Nào ngờ ngày cô rời đi, sếp lớn lại cuống cuồng theo (Full Trọn Bộ 2:09:58)",
+    "description": "Trong \"[FULL] Quyết định buông bỏ mối tình đơn phương vô vọng Nào ngờ ngày cô rời đi, sếp lớn lại cuống cuồng theo\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 9 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chị Đại Review thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1851659239400893",
+    "coverImage": "/api/thumbnail/1851659239400893",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-18516592_39400893",
+        "seriesId": "series-long-18516592_39400893",
+        "partNumber": 1,
+        "title": "[FULL] Quyết định buông bỏ mối tình đơn phương vô vọng Nào ngờ ngày cô rời đi, sếp lớn lại cuống cuồng theo (Full Trọn Bộ 2:09:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1851659239400893",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1851659239400893&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:09:58",
+        "thumbnail": "/api/thumbnail/1851659239400893",
+        "viewsCount": 33789,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-16471227_32796380",
     "slug": "camera-series-chuyen-nam-cuoi-tap-1-lua-nhiet-huyet-khong-hoi-tiec-ful-6380",
     "title": "CAMERA || SERIES CHUYỆN NĂM CUỐI || TẬP 1: LỬA NHIỆT HUYẾT, KHÔNG HỐI TIẾC! (Full Trọn Bộ 30:03)",
