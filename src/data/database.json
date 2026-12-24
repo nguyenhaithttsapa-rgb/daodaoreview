@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11742860_74964238",
+    "slug": "18-phu-ba-xuyen-khong-thap-nien-70-hai-chai-ruou-doi-110-luong-vang-kh-4238",
+    "title": "[18+] 퐌퐮̀퐚 ퟏ+ퟐ | Phú Bà Xuyên Không Thập Niên 70, Hai Chai Rượu Đổi 110 Lượng Vàng, Khiến Cha Ruột Mẹ Kế Trắng Tay! (Full Trọn Bộ 4:18:53)",
+    "description": "\"퐌퐮̀퐚 ퟏ+ퟐ | Phú Bà Xuyên Không Thập Niên 70, Hai Chai Rượu Đổi 110 Lượng Vàng, Khiến Cha Ruột Mẹ Kế Trắng Tay!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 18 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Nương Nương Ăn Dưa-3 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1174286074964238",
+    "coverImage": "/api/thumbnail/1174286074964238",
+    "channelName": "Nương Nương Ăn Dưa-3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-11742860_74964238",
+        "seriesId": "series-long-11742860_74964238",
+        "partNumber": 1,
+        "title": "[18+] 퐌퐮̀퐚 ퟏ+ퟐ | Phú Bà Xuyên Không Thập Niên 70, Hai Chai Rượu Đổi 110 Lượng Vàng, Khiến Cha Ruột Mẹ Kế Trắng Tay! (Full Trọn Bộ 4:18:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1174286074964238",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1174286074964238&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:18:53",
+        "thumbnail": "/api/thumbnail/1174286074964238",
+        "viewsCount": 2500,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-17065758_10803009",
     "slug": "xuyen-lai-dung-khoanh-khac-bi-hai-co-gai-tung-cu-lat-keo-khien-ke-toan-3009",
     "title": "Xuyên lại đúng khoảnh khắc bị hại, cô gái tung cú lật kèo khiến kẻ toan tính phải nhận kết đắng | Review Phim Ngắn (Full Trọn Bộ 1:40:22)",
