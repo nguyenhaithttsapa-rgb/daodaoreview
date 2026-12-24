@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24531879_15215009",
+    "slug": "tron-bo-thap-nien-80-mot-buc-thu-tinh-cung-em-don-xuan-full-tron-bo-2--5009",
+    "title": "(TRỌN BỘ) - Thập Niên 80: Một Bức Thư Tình, Cùng Em Đón Xuân. (Full Trọn Bộ 2:40:17)",
+    "description": "\"(TRỌN BỘ) - Thập Niên 80: Một Bức Thư Tình, Cùng Em Đón Xuân.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 40 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chang Hiện Đại thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2453187915215009",
+    "coverImage": "/api/thumbnail/2453187915215009",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-24531879_15215009",
+        "seriesId": "series-long-24531879_15215009",
+        "partNumber": 1,
+        "title": "(TRỌN BỘ) - Thập Niên 80: Một Bức Thư Tình, Cùng Em Đón Xuân. (Full Trọn Bộ 2:40:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2453187915215009",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2453187915215009&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:40:17",
+        "thumbnail": "/api/thumbnail/2453187915215009",
+        "viewsCount": 5400,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-17489174_36623738",
     "slug": "full-xuyen-ve-nam-1977-co-gai-bi-be-nham-tha-song-ngheo-con-hon-dinh-l-3738",
     "title": "[FULL] Xuyên về năm 1977, cô gái bị bế nhầm thà sống nghèo còn hơn dính líu đến rắc rối của nhà giám đốc (Full Trọn Bộ 3:42:33)",
