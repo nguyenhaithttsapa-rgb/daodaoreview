@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23968722_94411848",
+    "slug": "ten-phim-the-gioi-cao-vo-nhan-vat-chinh-nay-can-than-qua-muc-phan-2-ta-1848",
+    "title": "Tên Phim: Thế Giới Cao Võ, Nhân Vật Chính Này Cẩn Thận Quá Mức (Phần 2 - Tập 129 đến 257) Lâm Viễn × Chùa (Full Trọn Bộ 2:11:53)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Tên Phim: Thế Giới Cao Võ, Nhân Vật Chính Này Cẩn Thận Quá Mức (Phần 2 - Tập 129 đến 257) Lâm Viễn × Chùa\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 11 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thế Giới Donghua Thần Tọa Thuyết Minh Hay thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2396872294411848",
+    "coverImage": "/api/thumbnail/2396872294411848",
+    "channelName": "Thế Giới Donghua Thần Tọa Thuyết Minh Hay #140.4",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-23968722_94411848",
+        "seriesId": "series-long-23968722_94411848",
+        "partNumber": 1,
+        "title": "Tên Phim: Thế Giới Cao Võ, Nhân Vật Chính Này Cẩn Thận Quá Mức (Phần 2 - Tập 129 đến 257) Lâm Viễn × Chùa (Full Trọn Bộ 2:11:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2396872294411848",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2396872294411848&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:11:53",
+        "thumbnail": "/api/thumbnail/2396872294411848",
+        "viewsCount": 32558,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-13158887_24068700",
     "slug": "dau-xa-giup-tang-mat-do-lam-day-toc-kerastase-densite-fondant-200ml-mu-8700",
     "title": "Dầu xả giúp tăng mật độ & làm dày tóc - Kérastase Densité Fondant 200ml Mùa 3: Vừa Xuyên Không Thành Con Dâu (Full Trọn Bộ 3:11:29)",
