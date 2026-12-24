@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11396676_35556818",
+    "slug": "ao-khoac-len-nu-tan-the-quy-di-bi-dong-doi-vut-bo-anh-thuc-tinh-he-tho-6818",
+    "title": "Áo khoác len nữ TẬN THẾ QUỶ DỊ: BỊ ĐỒNG ĐỘI VỨT BỎ, ANH THỨC TỈNH HỆ THỐNG SỐ 000 VÔ ĐỊCH! (Full Trọn Bộ 2:15:39)",
+    "description": "Trong một thế giới đã bị hủy diệt, Lục Minh là một trong số ít người còn sống sót. Cô đã dành cả cuộc đời để giúp đỡ người khác và xây dựng một hệ thống an toàn. Tuy nhiên, ngày thứ 31 của tận thế, Lục Minh bị chính những người mình từng giúp đỡ bắt cóc và đưa vào một hệ thống số 000 vô định. Cô bị giam giữ trong một căn phòng lạnh lẽo và cô không biết mình đang ở đâu. Sau đó, Lục Minh đã bị đưa vào một nhóm người khác, mỗi người đều có mục đích riêng. Họ đều được đưa vào hệ thống số 000 vô định và phải vật lộn để tìm cách thoát ra. Lục Minh đã phải sử dụng tất cả kiến thức và kỹ năng của mình để giúp nhóm mình vượt qua những thử thách khó khăn và tìm cách thoát ra khỏi hệ thống số 000 vô định. Câu chuyện của Lục Minh và nhóm người của cô sẽ dẫn đến một kết thúc bất ngờ và đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/1139667635556818",
+    "coverImage": "/api/thumbnail/1139667635556818",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-11396676_35556818",
+        "seriesId": "series-long-11396676_35556818",
+        "partNumber": 1,
+        "title": "Áo khoác len nữ TẬN THẾ QUỶ DỊ: BỊ ĐỒNG ĐỘI VỨT BỎ, ANH THỨC TỈNH HỆ THỐNG SỐ 000 VÔ ĐỊCH! (Full Trọn Bộ 2:15:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1139667635556818",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1139667635556818&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:15:39",
+        "thumbnail": "/api/thumbnail/1139667635556818",
+        "viewsCount": 21245,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-11867006_83747849",
     "slug": "mo-khoa-he-thong-so-menh-giua-thoi-bao-cap-co-gai-thon-que-dat-tay-ca--7849",
     "title": "Mở khóa Hệ thống số mệnh giữa thời bao cấp Cô gái thôn quê dắt tay cả nhà vượt qua cảnh tem phiếu thiếu thốn (Full Trọn Bộ 3:03:15)",
