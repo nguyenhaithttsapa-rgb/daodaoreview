@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12422914_35033222",
+    "slug": "xuyen-khong-ve-thap-nien-60-nang-vua-cuoi-quan-nhan-da-duoc-me-chong-t-3222",
+    "title": "[ퟏퟖ+] 퐌퐮̀퐚 ퟓ | Xuyên Không Về Thập Niên 60, Nàng Vừa Cưới Quân Nhân Đã Được Mẹ Chồng Trọng Sinh Cưng Như Trứng! (Full Trọn Bộ 2:19:13)",
+    "description": "\"[ퟏퟖ+] 퐌퐮̀퐚 ퟓ | Xuyên Không Về Thập Niên 60, Nàng Vừa Cưới Quân Nhân Đã Được Mẹ Chồng Trọng Sinh Cưng Như Trứng!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 19 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Nương Nương Ăn Dưa-3 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1242291435033222",
+    "coverImage": "/api/thumbnail/1242291435033222",
+    "channelName": "Nương Nương Ăn Dưa-3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-12422914_35033222",
+        "seriesId": "series-long-12422914_35033222",
+        "partNumber": 1,
+        "title": "[ퟏퟖ+] 퐌퐮̀퐚 ퟓ | Xuyên Không Về Thập Niên 60, Nàng Vừa Cưới Quân Nhân Đã Được Mẹ Chồng Trọng Sinh Cưng Như Trứng! (Full Trọn Bộ 2:19:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1242291435033222",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1242291435033222&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:13",
+        "thumbnail": "/api/thumbnail/1242291435033222",
+        "viewsCount": 2700,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-17301275_15400395",
     "slug": "tang-thi-vuong-100-tuoi-xuyen-khong-thu-phuc-phuong-hoang-va-than-thu--0395",
     "title": "Tang Thi Vương 100 Tuổi Xuyên Không, Thu Phục Phượng Hoàng Và Thần Thú. (Full Trọn Bộ 8:39:09)",
