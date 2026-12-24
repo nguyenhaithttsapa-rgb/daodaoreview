@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10593263_40544446",
+    "slug": "co-gai-mang-ngoc-boi-ve-que-nho-linh-khi-ma-trong-bi-ngo-khien-ca-lang-4446",
+    "title": "Cô Gái Mang Ngọc Bội Về Quê, Nhờ Linh Khí Mà Trồng Bí Ngô Khiến Cả Làng Kinh Ngạc | Review Phim Ngắn (Full Trọn Bộ 2:16:46)",
+    "description": "\"Cô Gái Mang Ngọc Bội Về Quê, Nhờ Linh Khí Mà Trồng Bí Ngô Khiến Cả Làng Kinh Ngạc\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 16 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reel by Review Phim Ngắn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1059326340544446",
+    "coverImage": "/api/thumbnail/1059326340544446",
+    "channelName": "Reel by Review Phim Ngắn",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-24",
+    "episodes": [
+      {
+        "id": "ep-long-10593263_40544446",
+        "seriesId": "series-long-10593263_40544446",
+        "partNumber": 1,
+        "title": "Cô Gái Mang Ngọc Bội Về Quê, Nhờ Linh Khí Mà Trồng Bí Ngô Khiến Cả Làng Kinh Ngạc | Review Phim Ngắn (Full Trọn Bộ 2:16:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1059326340544446",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1059326340544446&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:46",
+        "thumbnail": "/api/thumbnail/1059326340544446",
+        "viewsCount": 51803,
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "series-long-24531879_15215009",
     "slug": "tron-bo-thap-nien-80-mot-buc-thu-tinh-cung-em-don-xuan-full-tron-bo-2--5009",
     "title": "(TRỌN BỘ) - Thập Niên 80: Một Bức Thư Tình, Cùng Em Đón Xuân. (Full Trọn Bộ 2:40:17)",
