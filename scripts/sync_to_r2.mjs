@@ -435,11 +435,16 @@ function buildVideoSitemapXml(seriesList) {
 }
 
   // 3. Build sitemap-slugs.json, prebuilt data/sitemap.xml, pre-sliced data/catalog-pages/page-N.json & video-sitemap.xml
-  const sitemapList = prioritizedSeries
-    .filter((s) => s && s.slug)
+  // Loại bỏ hoàn toàn mọi slug đang nằm trong slug_redirects.json để đảm bảo 100% URL trong sitemap trả HTTP 200 (tránh lỗi GSC "Trang có lệnh chuyển hướng")
+  const indexablePrioritizedSeries = prioritizedSeries.filter((s) => s && s.slug && !slugRedirectMap[s.slug]);
+  const skippedRedirectCount = prioritizedSeries.length - indexablePrioritizedSeries.length;
+  if (skippedRedirectCount > 0) {
+    console.log(`🧹 Excluded ${skippedRedirectCount} redirected slugs from sitemap.xml & video-sitemap.xml (0 redirects in sitemap).`);
+  }
+  const sitemapList = indexablePrioritizedSeries
     .map((s) => ({ slug: s.slug, updatedAt: s.updatedAt }));
   const sitemapStr = JSON.stringify(sitemapList);
-  const videoSitemapStr = buildVideoSitemapXml(prioritizedSeries);
+  const videoSitemapStr = buildVideoSitemapXml(indexablePrioritizedSeries);
   const redirectsStr = JSON.stringify(slugRedirectMap);
 
   function buildMainSitemapXml() {
@@ -463,7 +468,7 @@ function buildVideoSitemapXml(seriesList) {
     ];
 
     for (const sl of prioritySlugs) {
-      if (!sl || emitted.has(sl) || !seriesBySlugMap.has(sl)) continue;
+      if (!sl || emitted.has(sl) || !seriesBySlugMap.has(sl) || slugRedirectMap[sl]) continue;
       emitted.add(sl);
       xml.push(
         `<url><loc>${escapeXml(`${baseUrl}/watch/${sl}`)}</loc><lastmod>${nowDateStr}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`
@@ -492,7 +497,7 @@ function buildVideoSitemapXml(seriesList) {
 
     const enriched = [];
     const standard = [];
-    for (const s of prioritizedSeries) {
+    for (const s of indexablePrioritizedSeries) {
       if (!s?.slug || emitted.has(s.slug)) continue;
       emitted.add(s.slug);
       const art = seoArticlesMap[s.slug];
@@ -542,7 +547,7 @@ function buildVideoSitemapXml(seriesList) {
   const catalogWithArt = [];
   const catalogWithoutArt = [];
   for (const rec of edgeSearchIndex.records || []) {
-    if (!rec?.slug) continue;
+    if (!rec?.slug || slugRedirectMap[rec.slug]) continue;
     const art = seoArticlesMap[rec.slug];
     const liteItem = {
       id: rec.id,

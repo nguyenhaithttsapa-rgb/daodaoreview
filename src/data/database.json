@@ -1,5 +1,37 @@
 [
   {
+    "id": "series-2am-1196345923081631",
+    "slug": "mua-1-thien-kim-that-lac-tro-ve-bi-gia-dinh-khinh-thuong-vua-lo-thuc-luc-khien-tat-ca-chan-dong-review-tom-tat-phim-ngan-full-thuyet-minh-1631",
+    "title": "Mùa 1 -- Thiên Kim Thất Lạc Trở Về Bị Gia Đình Khinh Thường, Vừa Lộ Thực Lực Khiến Tất Cả Chấn Động - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+    "description": "Thiên Kim Thất Lạc Trở Về là một câu chuyện hoạt hình 3D đầy màu sắc và thú vị. Câu chuyện xoay quanh Thiên Kim, một cô gái có khả năng đặc biệt và được gia đình yêu quý. Tuy nhiên, khi cô trở về sau một thời gian vắng bóng, gia đình của cô lại khinh thường và không hiểu được những gì cô đã trải qua. Thiên Kim cảm thấy đau khổ và bị tổn thương khi thấy gia đình mình không quan tâm đến cô.\n\nKhi Thiên Kim quyết định tiết lộ thực lực của mình, mọi thứ bắt đầu trở nên bất ngờ và đầy bất ngờ. Câu chuyện nhanh chóng trở nên thú vị và hấp dẫn, với những tình huống hài hước và đầy bất ngờ. Người xem sẽ được trải nghiệm một câu chuyện đầy màu sắc và thú vị, với những nhân vật độc đáo và một kết thúc bất ngờ.",
+    "thumbnail": "/api/thumbnail/1196345923081631",
+    "channelName": "Đại Đạo Review",
+    "categories": [
+      "Phim Ngắn",
+      "Hoạt Hình 3D",
+      "Reels"
+    ],
+    "totalEpisodes": 1,
+    "featured": false,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-2am-1196345923081631",
+        "seriesId": "series-2am-1196345923081631",
+        "partNumber": 1,
+        "title": "Mùa 1 -- Thiên Kim Thất Lạc Trở Về Bị Gia Đình Khinh Thường, Vừa Lộ Thực Lực Khiến Tất Cả Chấn Động - Review Tóm Tắt - Phim Ngắn - Full Thuyết Minh",
+        "originalUrl": "https://www.facebook.com/watch/?v=1196345923081631",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1196345923081631&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1196345923081631",
+        "viewsCount": 27651,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-24076815_23419123",
     "slug": "full-xuyen-sach-thanh-nu-phu-phao-hoi-co-chon-ga-cho-chang-quan-nhan-n-9123",
     "title": "FULL] Xuyên sách thành nữ phụ pháo hôi Cô chọn gả cho chàng quân nhân ngồi xe lăn, mở không gian linh tuyền (Full Trọn Bộ 2:15:46)",
