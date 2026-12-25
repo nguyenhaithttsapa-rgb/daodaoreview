@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17566999_52269307",
+    "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-9307",
+    "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+    "description": "\"Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản hiện tại đã tổng hợp 5 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 20 phút, âm thanh thuyết minh rõ ràng do kênh Chúa Tể Review AI thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1756699952269307",
+    "coverImage": "/api/thumbnail/1756699952269307",
+    "channelName": "Chúa Tể Review AI",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-17566999_52269307",
+        "seriesId": "series-long-17566999_52269307",
+        "partNumber": 1,
+        "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1756699952269307",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1756699952269307&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:20:36",
+        "thumbnail": "/api/thumbnail/1756699952269307",
+        "viewsCount": 2000,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-18209069_25631777",
     "slug": "tron-bo-ten-phim-the-gioi-vo-gia-thuc-tinh-he-thong-san-ban-van-vat-ta-1777",
     "title": "Trọn bộ: Tên phim: Thế Giới Võ Giả Thức Tỉnh Hệ Thống Săn Bắn Vạn Vật Ta Thăng Cấp Vô Hạn (Phần 1-4) | Abraham (Full Trọn Bộ 9:12:19)",
@@ -93635,7 +93672,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -99584,7 +99621,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -136619,7 +136656,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
@@ -167177,7 +167214,7 @@
     ],
     "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-11357045_35971046",
