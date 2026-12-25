@@ -1,5 +1,115 @@
 [
   {
+    "id": "series-tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu",
+    "slug": "tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu-cuoi-rong-trang-full-tron-bo",
+    "title": "Tu Tiên Hai Vạn Năm Đạt Cấp Max Trở Về Hiện Đại: Lão Tổ Cưỡi Rồng Trắng Càn Quét Hào Môn (Full Phần 1–5.2)",
+    "description": "Sau hai vạn năm tu tiên đạt cảnh giới Lăng Tiêu Đại Đế, Lăng Tiêu từ bỏ phi thăng, xé rách hư không quay về Lam Tinh — nơi thời gian mới trôi qua 20 năm. Thu phục lại thần long linh sủng Ứng Thời (nay là gia tộc tài phiệt số một toàn cầu), cô bảo vệ mẹ Triệu Tú Lan, chị gái Lăng Vi và cháu gái Tiểu Vũ, cưỡi bạch long đập tan mọi âm mưu hào môn và dẫn cả gia đình bước lên con đường tu tiên.",
+    "thumbnail": "/api/thumbnail/yt_8_GmCipIdgw",
+    "channelName": "Thế giới quanh ta",
+    "channelUrl": "https://www.youtube.com/channel/UCDTxNa-lw6TqUixAhisRAfA",
+    "categories": [
+      "Tu Tiên",
+      "Đô Thị",
+      "Phim Dài Full"
+    ],
+    "genres": [
+      "Tu Tiên",
+      "Đô Thị",
+      "Nữ Cường",
+      "Xuyên Không",
+      "Phim Dài Full"
+    ],
+    "totalEpisodes": 6,
+    "totalViews": 520000,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-yt-8_GmCipIdgw",
+        "seriesId": "series-tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu",
+        "partNumber": 1,
+        "title": "Phần 1 | Tu Tiên Hai Vạn Năm Đạt Cấp Max Trở Về Hiện Đại, Lão Tổ Cưỡi Rồng Trắng Cho Cả Nhà Quật Khởi",
+        "originalUrl": "https://www.youtube.com/watch?v=8_GmCipIdgw",
+        "embedUrl": "https://www.youtube.com/embed/8_GmCipIdgw?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:18:03",
+        "thumbnail": "/api/thumbnail/yt_8_GmCipIdgw",
+        "viewsCount": 102000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt-hkrjJ-ugP8k",
+        "seriesId": "series-tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu",
+        "partNumber": 2,
+        "title": "Phần 2 | Tu Tiên Hai Vạn Năm Đạt Cấp Max Trở Về Hiện Đại, Lão Tổ Cưỡi Rồng Trắng Cho Cả Nhà Quật Khởi",
+        "originalUrl": "https://www.youtube.com/watch?v=hkrjJ-ugP8k",
+        "embedUrl": "https://www.youtube.com/embed/hkrjJ-ugP8k?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:22:09",
+        "thumbnail": "/api/thumbnail/yt_hkrjJ-ugP8k",
+        "viewsCount": 91000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt-yxGo5AyTpgc",
+        "seriesId": "series-tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu",
+        "partNumber": 3,
+        "title": "Phần 3 | Tu Tiên Hai Vạn Năm Đạt Cấp Max Trở Về Hiện Đại, Lão Tổ Cưỡi Rồng Trắng Càn Quét Hào Môn",
+        "originalUrl": "https://www.youtube.com/watch?v=yxGo5AyTpgc",
+        "embedUrl": "https://www.youtube.com/embed/yxGo5AyTpgc?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:36:03",
+        "thumbnail": "/api/thumbnail/yt_yxGo5AyTpgc",
+        "viewsCount": 80000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt-Kzv0wtVERxU",
+        "seriesId": "series-tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu",
+        "partNumber": 4,
+        "title": "Phần 4 | Tu Tiên Hai Vạn Năm Đạt Cấp Max Trở Về Hiện Đại, Lão Tổ Cưỡi Rồng Trắng Cho Cả Nhà Quật Khởi",
+        "originalUrl": "https://www.youtube.com/watch?v=Kzv0wtVERxU",
+        "embedUrl": "https://www.youtube.com/embed/Kzv0wtVERxU?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "3:27:03",
+        "thumbnail": "/api/thumbnail/yt_Kzv0wtVERxU",
+        "viewsCount": 69000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt-_12EkQUzrE8",
+        "seriesId": "series-tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu",
+        "partNumber": 5,
+        "title": "Phần 5.1 | Tu Tiên Hai Vạn Năm Đạt Cấp Max Trở Về Hiện Đại, Lão Tổ Cưỡi Rồng Trắng Cho Cả Nhà Quật Khởi",
+        "originalUrl": "https://www.youtube.com/watch?v=_12EkQUzrE8",
+        "embedUrl": "https://www.youtube.com/embed/_12EkQUzrE8?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "6:32:38",
+        "thumbnail": "/api/thumbnail/yt__12EkQUzrE8",
+        "viewsCount": 58000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt-8PjT78Dacis",
+        "seriesId": "series-tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu",
+        "partNumber": 6,
+        "title": "Phần 5.2 | Tu Tiên Hai Vạn Năm Đạt Cấp Max Trở Về Hiện Đại, Lão Tổ Cưỡi Rồng Trắng Cho Cả Nhà Quật Khởi",
+        "originalUrl": "https://www.youtube.com/watch?v=8PjT78Dacis",
+        "embedUrl": "https://www.youtube.com/embed/8PjT78Dacis?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:51:43",
+        "thumbnail": "/api/thumbnail/yt_8PjT78Dacis",
+        "viewsCount": 47000,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-17226195_92899544",
     "slug": "full-xuyen-sach-lam-me-ke-thoi-bao-cap-co-dung-khong-gian-nhan-doi-bot-9544",
     "title": "[FULL] Xuyên sách làm mẹ kế thời bao cấp Cô dùng không gian nhân đôi bột mì, một tay nuôi 2 con sống sung túc (Full Trọn Bộ 1:50:09)",

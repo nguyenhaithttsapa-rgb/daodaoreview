@@ -1,19 +1,19 @@
 {
-  "totalCatalog": 5621,
-  "coveredCount": 1554,
-  "coveragePct": 27.65,
+  "totalCatalog": 5681,
+  "coveredCount": 1622,
+  "coveragePct": 28.55,
   "targetPct": 45,
-  "targetCount": 2530,
-  "remainingToTarget": 976,
+  "targetCount": 2557,
+  "remainingToTarget": 935,
   "dailyDate": "2026-12-25",
   "dailyWrittenCount": 6,
   "dailyCap": 135,
   "quotaPausedToday": true,
   "tierBreakdown": {
-    "tier1Remaining": 779,
-    "tier2Remaining": 1859,
-    "tier3Remaining": 644,
-    "tier4Remaining": 785
+    "tier1Remaining": 781,
+    "tier2Remaining": 1855,
+    "tier3Remaining": 641,
+    "tier4Remaining": 782
   },
   "recentGenerated": [
     {
@@ -217,6 +217,6 @@
       "generatedAt": "2026-12-19T03:00:22.103Z"
     }
   ],
-  "updatedAt": "2026-12-25T09:04:31.849Z",
+  "updatedAt": "2026-12-25T12:49:02.406Z",
   "state": "ai_quota_paused"
 }
