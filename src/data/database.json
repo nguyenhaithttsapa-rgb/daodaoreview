@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17305245_95129013",
+    "slug": "cuong-gia-den-tu-bv-tam-than-bi-coi-la-benh-nhan-tam-than-nang-thuc-ti-9013",
+    "title": "Cường Giả Đến Từ BV Tâm Thần - Bị Coi Là Bệnh Nhân Tâm Thần, Nàng Thức Tỉnh Hệ Thống, Dẫn Cả Bệnh Viện Tu Tiên. (Full Trọn Bộ 17:19:31)",
+    "description": "Bộ phim Cường Giả Đến Từ BV Tâm Thần kể về một người phụ nữ bí ẩn đến bệnh viện tâm thần và bị coi là bệnh nhân tâm thần. Tuy nhiên, người phụ nữ này lại có một khả năng đặc biệt, đó là khả năng thức tỉnh hệ thống. Cô bắt đầu khám phá bệnh viện và dần dần phát hiện ra những bí mật và sự thật mà trước đây cô chưa từng biết đến. Khi người phụ nữ này bắt đầu dẫn dắt bệnh viện, cô đã gây ra một cuộc cách mạng trong hệ thống quản lý bệnh viện. Cô đã giúp đỡ hàng trăm bệnh nhân và nhân viên bệnh viện, đồng thời cũng giải quyết được nhiều vấn đề khó khăn. Bộ phim này mang lại cho người xem một cảm giác bất ngờ và thú vị, khi họ không thể đoán trước được những gì sẽ xảy ra tiếp theo.",
+    "thumbnail": "/api/thumbnail/1730524595129013",
+    "coverImage": "/api/thumbnail/1730524595129013",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-17305245_95129013",
+        "seriesId": "series-long-17305245_95129013",
+        "partNumber": 1,
+        "title": "Cường Giả Đến Từ BV Tâm Thần - Bị Coi Là Bệnh Nhân Tâm Thần, Nàng Thức Tỉnh Hệ Thống, Dẫn Cả Bệnh Viện Tu Tiên. (Full Trọn Bộ 17:19:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1730524595129013",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1730524595129013&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "17:19:31",
+        "thumbnail": "/api/thumbnail/1730524595129013",
+        "viewsCount": 9500,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-11848179_47479669",
     "slug": "vua-xuyen-ve-thap-nien-90-co-vach-tran-ban-than-gia-tao-roi-cuoi-anh-b-9669",
     "title": "Vừa Xuyên Về Thập Niên 90, Cô Vạch Trần Bạn Thân Giả Tạo Rồi Cuới Anh Bạn Trai Giàu Có | Review Phim Ngắn (Full Trọn Bộ 2:01:45)",
