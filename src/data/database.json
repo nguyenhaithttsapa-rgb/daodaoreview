@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-20596351_08055923",
+    "slug": "ban-full-phan-5-pas-3-thien-co-de-tam-duong-muu-tran-ngoc-thuy-vy-full-5923",
+    "title": "Bản full: Phần 5: (pas: 3): Thiên cổ đệ tam dương mưu | Tran Ngoc Thuy Vy (Full Trọn Bộ 3:12:05)",
+    "description": "Trong \"Bản full: Phần 5: (pas: 3): Thiên cổ đệ tam dương mưu\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 3 giờ 12 phút, âm thanh thuyết minh rõ ràng do kênh Tran Ngoc Thuy Vy thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2059635108055923",
+    "coverImage": "/api/thumbnail/2059635108055923",
+    "channelName": "Tran Ngoc Thuy Vy",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-29470812_72331097",
+        "seriesId": "series-long-20596351_08055923",
+        "partNumber": 1,
+        "title": "Bản full: Phần 2: Tiểu sư muội đáng yêu | Rowan (Full Trọn Bộ 2:08:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2947081272331097",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2947081272331097&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:08:11",
+        "thumbnail": "/api/thumbnail/2947081272331097",
+        "viewsCount": 24651,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-20596351_08055923",
+        "seriesId": "series-long-20596351_08055923",
+        "partNumber": 2,
+        "title": "Bản full: Phần 5: (pas: 3): Thiên cổ đệ tam dương mưu | Tran Ngoc Thuy Vy (Full Trọn Bộ 3:12:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2059635108055923",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2059635108055923&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:12:05",
+        "thumbnail": "/api/thumbnail/2059635108055923",
+        "viewsCount": 19060,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-20596351_08055923",
+        "partNumber": 3,
+        "title": "Bản full: Phần 17 - Tụ Bảo Bồn | Edgar (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/1885625589298539",
+        "viewsCount": 30982,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-16728403_61305643",
     "slug": "full-co-gia-lao-to-than-phan-lao-to-khien-ca-gioi-sung-so-than-phan-la-5643",
     "title": "Full - Cố Gia Lão Tổ — Thân Phận Lão Tổ Khiến Cả Giới Sững Sờ Thân phận lão tổ nhà họ Cố là điểm nhấn của câu (Full Trọn Bộ 40:22)",
@@ -6911,7 +6976,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
     "updatedAt": "2026-12-25",
     "episodes": [
@@ -6930,9 +6995,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-18856255_89298539",
+        "id": "ep-long-20596351_08055923",
         "seriesId": "series-long-29470812_72331097",
         "partNumber": 2,
+        "title": "Bản full: Phần 5: (pas: 3): Thiên cổ đệ tam dương mưu | Tran Ngoc Thuy Vy (Full Trọn Bộ 3:12:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2059635108055923",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2059635108055923&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:12:05",
+        "thumbnail": "/api/thumbnail/2059635108055923",
+        "viewsCount": 19060,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-29470812_72331097",
+        "partNumber": 3,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn | Edgar (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
@@ -19971,7 +20050,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
     "updatedAt": "2026-12-25",
     "episodes": [
@@ -19990,9 +20069,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-18856255_89298539",
+        "id": "ep-long-20596351_08055923",
         "seriesId": "series-long-18856255_89298539",
         "partNumber": 2,
+        "title": "Bản full: Phần 5: (pas: 3): Thiên cổ đệ tam dương mưu | Tran Ngoc Thuy Vy (Full Trọn Bộ 3:12:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2059635108055923",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2059635108055923&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:12:05",
+        "thumbnail": "/api/thumbnail/2059635108055923",
+        "viewsCount": 19060,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-18856255_89298539",
+        "partNumber": 3,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn | Edgar (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
