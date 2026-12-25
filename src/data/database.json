@@ -17810,9 +17810,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-16630713_55551208",
@@ -17827,6 +17827,20 @@
         "thumbnail": "/api/thumbnail/1663071355551208",
         "viewsCount": 40827,
         "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-yt_JN-3RUOVXzQ",
+        "seriesId": "series-long-16630713_55551208",
+        "partNumber": 2,
+        "title": "Phần 10 | Phiêu Miểu Tông - Vô Hạn Hợp Thành Đại Đế | Ông tổ review (Full Trọn Bộ 2:50:55)",
+        "originalUrl": "https://www.youtube.com/watch?v=JN-3RUOVXzQ",
+        "embedUrl": "https://www.youtube.com/embed/JN-3RUOVXzQ?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:50:55",
+        "thumbnail": "/api/thumbnail/yt_JN-3RUOVXzQ",
+        "viewsCount": 38702,
+        "publishedAt": "2026-12-25"
       }
     ]
   },
