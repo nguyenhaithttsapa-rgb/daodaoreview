@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11690654_59314138",
+    "slug": "sieu-pham-mua-6-phan-2-thien-dao-sup-do-pham-nhan-van-dao-thieu-nien-p-4138",
+    "title": "[SIÊU PHẨM] MÙA 6 -PHẦN 2 | THIÊN ĐẠO SỤP ĐỔ - PHÀM NHÂN VẤN ĐẠO Thiếu niên phàm trần Dư Tiện tình cờ bước (Full Trọn Bộ 3:10:43)",
+    "description": "Bộ phim \"[SIÊU PHẨM] MÙA 6 -PHẦN 2 | THIÊN ĐẠO SỤP ĐỔ - PHÀM NHÂN VẤN ĐẠO Thiếu niên phàm trần Dư Tiện tình cờ bước\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 10 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thiên Đạo 3D Tiên Nghịch Marathon thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1169065459314138",
+    "coverImage": "/api/thumbnail/1169065459314138",
+    "channelName": "Thiên Đạo 3D Tiên Nghịch Marathon #132",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-11690654_59314138",
+        "seriesId": "series-long-11690654_59314138",
+        "partNumber": 1,
+        "title": "[SIÊU PHẨM] MÙA 6 -PHẦN 2 | THIÊN ĐẠO SỤP ĐỔ - PHÀM NHÂN VẤN ĐẠO Thiếu niên phàm trần Dư Tiện tình cờ bước (Full Trọn Bộ 3:10:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1169065459314138",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169065459314138&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:10:43",
+        "thumbnail": "/api/thumbnail/1169065459314138",
+        "viewsCount": 28786,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-16697757_84843164",
     "slug": "phan-3-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-3164",
     "title": "Phần 3 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. (Full Trọn Bộ 2:19:57)",
