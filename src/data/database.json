@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16775078_10518046",
+    "slug": "full-7h58p-nguoi-khac-tu-tien-dua-vao-thien-phu-ta-lai-dua-vao-cai-mie-8046",
+    "title": "FULL 7H58P | Người Khác Tu Tiên Dựa Vào Thiên Phú, Ta Lại Dựa Vào Cái Miệng! | Tuyệt Tác Donghua (Full Trọn Bộ 7:58:51)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"7H58P | Người Khác Tu Tiên Dựa Vào Thiên Phú, Ta Lại Dựa Vào Cái Miệng!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 58 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tuyệt Tác Donghua thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1677507810518046",
+    "coverImage": "/api/thumbnail/1677507810518046",
+    "channelName": "Tuyệt Tác Donghua",
+    "genres": [
+      "Donghua 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-16775078_10518046",
+        "seriesId": "series-long-16775078_10518046",
+        "partNumber": 1,
+        "title": "FULL 7H58P | Người Khác Tu Tiên Dựa Vào Thiên Phú, Ta Lại Dựa Vào Cái Miệng! | Tuyệt Tác Donghua (Full Trọn Bộ 7:58:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1677507810518046",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1677507810518046&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:58:51",
+        "thumbnail": "/api/thumbnail/1677507810518046",
+        "viewsCount": 43453,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-11691117_55900213",
     "slug": "mat-the-vinh-da-tap-16-tap-16-mat-the-vinh-da-tin-dan-tong-bi-do-thanh-0213",
     "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
