@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11790744_51539425",
+    "slug": "gia-ngo-lam-nguoi-vo-hinh-trong-nha-suot-bao-nam-dung-cai-kich-hoat-he-9425",
+    "title": "Giả ngơ làm người vô hình trong nhà suốt bao năm, đùng cái kích hoạt hệ thống, quay xe nối lại với người yêu (Full Trọn Bộ 4:34:44)",
+    "description": "Trong \"Giả ngơ làm người vô hình trong nhà suốt bao năm, đùng cái kích hoạt hệ thống, quay xe nối lại với người yêu\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 34 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thiều Gia Phim thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1179074451539425",
+    "coverImage": "/api/thumbnail/1179074451539425",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-11790744_51539425",
+        "seriesId": "series-long-11790744_51539425",
+        "partNumber": 1,
+        "title": "Giả ngơ làm người vô hình trong nhà suốt bao năm, đùng cái kích hoạt hệ thống, quay xe nối lại với người yêu (Full Trọn Bộ 4:34:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1179074451539425",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1179074451539425&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "4:34:44",
+        "thumbnail": "/api/thumbnail/1179074451539425",
+        "viewsCount": 35403,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-11290013_03499006",
     "slug": "full-p1-p2-mang-co-thuat-tham-son-cung-coc-sang-tan-dat-nhat-truyen-nh-9006",
     "title": "[FULL P1-P2] Mang cổ thuật thâm sơn cùng cốc sang tận đất Nhật Truyền nhân Miêu Cương một tay phá hủy quỷ (Full Trọn Bộ 1:32:23)",
