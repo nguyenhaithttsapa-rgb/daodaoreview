@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11933333_06422401",
+    "slug": "phan-2-thanh-nien-so-huu-ban-tay-thanh-tay-van-vat-cham-vao-dong-nat-l-2401",
+    "title": "Phần 2| Thanh niên sở hữu bàn tay \"thanh tẩy vạn vật\", chạm vào đồng nát lập tức hóa siêu xe! (Full Trọn Bộ 3:19:32)",
+    "description": "\"Phần 2| Thanh niên sở hữu bàn tay \"thanh tẩy vạn vật\", chạm vào đồng nát lập tức hóa siêu xe!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 19 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Daniel thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1193333306422401",
+    "coverImage": "/api/thumbnail/1193333306422401",
+    "channelName": "Daniel",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-11933333_06422401",
+        "seriesId": "series-long-11933333_06422401",
+        "partNumber": 1,
+        "title": "Phần 2| Thanh niên sở hữu bàn tay \"thanh tẩy vạn vật\", chạm vào đồng nát lập tức hóa siêu xe! (Full Trọn Bộ 3:19:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1193333306422401",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1193333306422401&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:19:32",
+        "thumbnail": "/api/thumbnail/1193333306422401",
+        "viewsCount": 53089,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-22795443_29258048",
     "slug": "nuoc-mia-tac-tuoi-xuyen-khong-ga-thay-cho-tuong-quan-mang-theo-sieu-th-8048",
     "title": "Nước mía tắc tươi XUYÊN KHÔNG GẢ THAY CHO TƯỚNG QUÂN, MANG THEO SIÊU THỊ 300M2 CỨU CẢ GIA TỘC KHỎI HỌA DIỆT MÔN! (Full Trọn Bộ 3:07:24)",
@@ -108102,7 +108139,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-28276002_47872964_1",
