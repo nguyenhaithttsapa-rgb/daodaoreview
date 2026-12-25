@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19553955_79144870",
+    "slug": "set-ao-dai-cach-tan-xuyen-sach-thanh-me-doc-ac-cua-ba-dai-phan-dien-na-4870",
+    "title": "Set Áo Dài Cách Tân XUYÊN SÁCH THÀNH MẸ ĐỘC ÁC CỦA BA ĐẠI PHẢN DIỆN, NÀNG QUYẾT TÂM THAY ĐỔI SỐ PHẬN! (Full Trọn Bộ 4:21:01)",
+    "description": "Bộ phim \"Set Áo Dài Cách Tân XUYÊN SÁCH THÀNH MẸ ĐỘC ÁC CỦA BA ĐẠI PHẢN DIỆN, NÀNG QUYẾT TÂM THAY ĐỔI SỐ PHẬN!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Âm mưu đan xen duyên phận tạo nên chiều sâu kịch tính, mang đến những cao trào vừa gay cấn vừa giàu cảm xúc. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 21 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh BBTV Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1955395579144870",
+    "coverImage": "/api/thumbnail/1955395579144870",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-19553955_79144870",
+        "seriesId": "series-long-19553955_79144870",
+        "partNumber": 1,
+        "title": "Set Áo Dài Cách Tân XUYÊN SÁCH THÀNH MẸ ĐỘC ÁC CỦA BA ĐẠI PHẢN DIỆN, NÀNG QUYẾT TÂM THAY ĐỔI SỐ PHẬN! (Full Trọn Bộ 4:21:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1955395579144870",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1955395579144870&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:21:01",
+        "thumbnail": "/api/thumbnail/1955395579144870",
+        "viewsCount": 52859,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-17480503_80175447",
     "slug": "dt-vietsub-review-phim-on-reels-full-tron-bo-1-28-52-5447",
     "title": "ĐT Vietsub - Review Phim on Reels (Full Trọn Bộ 1:28:52)",
