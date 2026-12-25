@@ -1,5 +1,98 @@
 [
   {
+    "id": "series-long-11486931_34448478",
+    "slug": "vu-dong-can-khon-phan-5-tap-10-12-thuyet-minh-full-4k-vu-dong-can-khon-8478",
+    "title": "Vũ Động Càn Khôn Phần 5 Tập 10 - 12 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 51:46)",
+    "description": "Trong \"Vũ Động Càn Khôn Phần 5 Tập 10 - 12 Thuyết Minh Full 4K\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 5 phần/tập liền mạch với tổng thời lượng khoảng 51 phút, âm thanh thuyết minh rõ ràng do kênh Vũ Trụ Hoạt Hình 3D TQ thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1148693134448478",
+    "coverImage": "/api/thumbnail/1148693134448478",
+    "channelName": "Vũ Trụ Hoạt Hình 3D TQ",
+    "genres": [
+      "Võ Hiệp Huyền Ảo",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-96249815_2469931",
+        "seriesId": "series-long-11486931_34448478",
+        "partNumber": 1,
+        "title": "Vũ Động Càn Khôn Phần 5 - Tập 1 đến Tập 2 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 44:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=962498152469931",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D962498152469931&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "44:35",
+        "thumbnail": "/api/thumbnail/962498152469931",
+        "viewsCount": 8300,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-18066611_46823145",
+        "seriesId": "series-long-11486931_34448478",
+        "partNumber": 2,
+        "title": "Vũ Động Càn Khôn Phần 5 - Tập 4 đến Tập 12 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 2:50:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1806661146823145",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1806661146823145&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:50:32",
+        "thumbnail": "/api/thumbnail/1806661146823145",
+        "viewsCount": 20000,
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "ep-long-yt_M-3lr-KhIyU",
+        "seriesId": "series-long-11486931_34448478",
+        "partNumber": 3,
+        "title": "Vũ Động Càn Khôn Phần 5 Tập 7 - 9 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 20:34:14)",
+        "originalUrl": "https://www.youtube.com/watch?v=M-3lr-KhIyU",
+        "embedUrl": "https://www.youtube.com/embed/M-3lr-KhIyU?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "20:34:14",
+        "thumbnail": "/api/thumbnail/yt_M-3lr-KhIyU",
+        "viewsCount": 45485,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-yt_dz70PqN9U3o",
+        "seriesId": "series-long-11486931_34448478",
+        "partNumber": 4,
+        "title": "Vũ Động Càn Khôn Phần 5 Tập 7 - 9 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 1:19:08)",
+        "originalUrl": "https://www.youtube.com/watch?v=dz70PqN9U3o",
+        "embedUrl": "https://www.youtube.com/embed/dz70PqN9U3o?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "1:19:08",
+        "thumbnail": "/api/thumbnail/yt_dz70PqN9U3o",
+        "viewsCount": 1300,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-11486931_34448478",
+        "seriesId": "series-long-11486931_34448478",
+        "partNumber": 5,
+        "title": "Vũ Động Càn Khôn Phần 5 Tập 10 - 12 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 51:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1148693134448478",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1148693134448478&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "51:46",
+        "thumbnail": "/api/thumbnail/1148693134448478",
+        "viewsCount": 6900,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-21168583_98973648",
     "slug": "phan-8-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-3648",
     "title": "Phần 8 | Phế Vật Tạp Dịch Ngũ Hành Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 3:20:10)",
@@ -11603,7 +11696,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-18226053_78814569",
@@ -61090,9 +61183,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-96249815_2469931",
@@ -61149,6 +61242,20 @@
         "thumbnail": "/api/thumbnail/yt_dz70PqN9U3o",
         "viewsCount": 1300,
         "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-11486931_34448478",
+        "seriesId": "series-long-18066611_46823145",
+        "partNumber": 5,
+        "title": "Vũ Động Càn Khôn Phần 5 Tập 10 - 12 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 51:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1148693134448478",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1148693134448478&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "51:46",
+        "thumbnail": "/api/thumbnail/1148693134448478",
+        "viewsCount": 6900,
+        "publishedAt": "2026-12-25"
       }
     ]
   },
@@ -61169,9 +61276,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-96249815_2469931",
@@ -61228,6 +61335,20 @@
         "thumbnail": "/api/thumbnail/yt_dz70PqN9U3o",
         "viewsCount": 1300,
         "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-11486931_34448478",
+        "seriesId": "series-long-96249815_2469931",
+        "partNumber": 5,
+        "title": "Vũ Động Càn Khôn Phần 5 Tập 10 - 12 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 51:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1148693134448478",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1148693134448478&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "51:46",
+        "thumbnail": "/api/thumbnail/1148693134448478",
+        "viewsCount": 6900,
+        "publishedAt": "2026-12-25"
       }
     ]
   },
