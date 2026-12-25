@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20061728_20060316",
+    "slug": "he-thong-van-gioi-moi-giay-tang-van-nam-tu-vi-ta-xay-dung-tong-mon-toi-0316",
+    "title": "Hệ Thống Vạn Giới : Mỗi giây tăng vạn năm tu vi , ta xây dựng tông môn tối cường chứ thiên | Phần 4 | Hồng (Full Trọn Bộ 2:37:12)",
+    "description": "\"Hệ Thống Vạn Giới : Mỗi giây tăng vạn năm tu vi , ta xây dựng tông môn tối cường chứ thiên | Phần 4\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 37 phút, âm thanh thuyết minh rõ ràng do kênh Xem Phim Cùng Phở Bò thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2006172820060316",
+    "coverImage": "/api/thumbnail/2006172820060316",
+    "channelName": "Xem Phim Cùng Phở Bò",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-20061728_20060316",
+        "seriesId": "series-long-20061728_20060316",
+        "partNumber": 1,
+        "title": "Hệ Thống Vạn Giới : Mỗi giây tăng vạn năm tu vi , ta xây dựng tông môn tối cường chứ thiên | Phần 4 | Hồng (Full Trọn Bộ 2:37:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2006172820060316",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2006172820060316&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:37:12",
+        "thumbnail": "/api/thumbnail/2006172820060316",
+        "viewsCount": 80000,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-29538532_36247954_6",
     "slug": "full-tron-bo-gan-11-tieng-tinh-huong-do-khoc-do-cuoi-dang-ngu-ngon-thi-9546",
     "title": "[FULL TRỌN BỘ GẦN 11 TIẾNG ] Tình huống dở khóc dở cười: Đang ngủ ngon thì nhận video call của bà nội, thông (Full Trọn Bộ 10:44:10)",
@@ -77528,7 +77565,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-28760568_66028777_9",
