@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-14625977_79252104",
+    "slug": "phim-moi-2026-danh-cap-hoang-quyen-tap-24-phim-co-trang-pha-an-trung-q-2104",
+    "title": "Phim Mới 2026 ĐÁNH CẮP HOÀNG QUYỀN - Tập 24 Phim Cổ Trang Phá Án Trung Quốc Mới Hay Nhất 2026 Bảng vẽ tự xoá (Full Trọn Bộ 1:24:13)",
+    "description": "\"Phim Mới 2026 ĐÁNH CẮP HOÀNG QUYỀN - Tập 24 Phim Cổ Trang Phá Án Trung Quốc Mới Hay Nhất 2026 Bảng vẽ tự xoá\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Đối mặt với cạm bẫy quyền mưu và sự đố kỵ chốn hoàng thành, nhân vật chính dùng mưu lược sắc bén cùng khí phách kiên định để lật tẩy kẻ gian, bảo vệ người thân cận và khẳng định vị thế vững chắc. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ 24 phút, âm thanh thuyết minh rõ ràng do kênh Danh Sách Phim Cổ Trang thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1462597779252104",
+    "coverImage": "/api/thumbnail/1462597779252104",
+    "channelName": "Danh Sách Phim Cổ Trang",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-20811893_52502151",
+        "seriesId": "series-long-14625977_79252104",
+        "partNumber": 1,
+        "title": "Phim Mới 2026 ĐÁNH CẮP HOÀNG QUYỀN - Tập 12 Phim Cổ Trang Phá Án Trung Quốc Mới Hay Nhất 2026 Áo polo chữ nổi (Full Trọn Bộ 1:24:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2081189352502151",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2081189352502151&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:24:06",
+        "thumbnail": "/api/thumbnail/2081189352502151",
+        "viewsCount": 47930,
+        "publishedAt": "2026-12-15"
+      },
+      {
+        "id": "ep-long-14625977_79252104",
+        "seriesId": "series-long-14625977_79252104",
+        "partNumber": 2,
+        "title": "Phim Mới 2026 ĐÁNH CẮP HOÀNG QUYỀN - Tập 24 Phim Cổ Trang Phá Án Trung Quốc Mới Hay Nhất 2026 Bảng vẽ tự xoá (Full Trọn Bộ 1:24:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1462597779252104",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1462597779252104&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:24:13",
+        "thumbnail": "/api/thumbnail/1462597779252104",
+        "viewsCount": 51272,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-10103229_88808680",
     "slug": "tron-bo-ton-ngo-khong-moi-la-yeu-ma-manh-nhat-tam-gioi-phat-chet-thien-8680",
     "title": "[TRỌN BỘ] TÔN NGỘ KHÔNG MỚI LÀ YÊU MA MẠNH NHẤT TAM GIỚI – PHẬT CHẾT, THIÊN ĐÌNH SỤP ĐỔ | Quỳnh Sub | Kiếm Hiệp 3D (Full Trọn Bộ 2:07:04)",
@@ -59278,9 +59329,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-20811893_52502151",
@@ -59295,6 +59346,20 @@
         "thumbnail": "/api/thumbnail/2081189352502151",
         "viewsCount": 47930,
         "publishedAt": "2026-12-15"
+      },
+      {
+        "id": "ep-long-14625977_79252104",
+        "seriesId": "series-long-20811893_52502151",
+        "partNumber": 2,
+        "title": "Phim Mới 2026 ĐÁNH CẮP HOÀNG QUYỀN - Tập 24 Phim Cổ Trang Phá Án Trung Quốc Mới Hay Nhất 2026 Bảng vẽ tự xoá (Full Trọn Bộ 1:24:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1462597779252104",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1462597779252104&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:24:13",
+        "thumbnail": "/api/thumbnail/1462597779252104",
+        "viewsCount": 51272,
+        "publishedAt": "2026-12-25"
       }
     ]
   },
