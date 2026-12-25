@@ -504,8 +504,8 @@
   "mang-danh-thieu-gia-phe-vat-nhung-thuc-chat-la-ke-tham-sau-nhat-tron-b-8870": "mang-danh-thieu-gia-phe-vat-nhung-thuc-chat-la-ke-tham-sau-nhat-tron-b-2163",
   "full-tron-bo-ceo-moi-cham-tay-co-gai-ma-doi-cuoi-ngay-va-cai-ket-dang--6532": "full-tron-bo-ceo-moi-cham-tay-co-gai-ma-doi-cuoi-ngay-va-cai-ket-cuoi--2208",
   "full-tron-bo-ceo-moi-cham-tay-co-gai-ma-doi-cuoi-ngay-va-cai-ket-tong--2469": "full-tron-bo-ceo-moi-cham-tay-co-gai-ma-doi-cuoi-ngay-va-cai-ket-cuoi--2208",
-  "full-tron-bo-tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-het-nuoc--3616": "full-tron-bo-tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-het-nuoc--0034",
-  "full-tron-bo-tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-het-nuoc--6674": "full-tron-bo-tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-het-nuoc--0034",
+  "full-tron-bo-tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-het-nuoc--3616": "/bo-phim/tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai",
+  "full-tron-bo-tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-het-nuoc--6674": "/bo-phim/tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai",
   "tap-cuoi-phim-hay-tron-bo-tu-lang-thanh-nguyet-phim-thuyet-minh-moi-nh-0455": "tap-cuoi-phim-hay-tron-bo-tu-lang-thanh-nguyet-phim-thuyet-minh-moi-nh-4864",
   "tap-cuoi-phim-hay-tron-bo-tu-lang-thanh-nguyet-phim-thuyet-minh-moi-nh-3618": "tap-cuoi-phim-hay-tron-bo-tu-lang-thanh-nguyet-phim-thuyet-minh-moi-nh-4864",
   "tap-cuoi-phim-hay-tron-bo-tu-lang-thanh-nguyet-phim-thuyet-minh-moi-nh-8874": "tap-cuoi-phim-hay-tron-bo-tu-lang-thanh-nguyet-phim-thuyet-minh-moi-nh-4864",
@@ -1206,7 +1206,7 @@
   "tron-bo-co-tieu-thu-vui-ve-dap-xe-den-dam-cuoi-vo-tinh-va-phai-thieu-g-0156": "/the-loai/ngon-tinh-tong-tai",
   "full-tron-bo-em-la-dinh-menh-doi-anh-qua-chuoi-ri-viu-full-tron-bo-1-3-3829": "/bo-phim",
   "full-tron-bo-co-vo-de-thuong-qua-chuoi-ri-viu-full-tron-bo-1-57-43-6065": "/the-loai/ngon-tinh-tong-tai",
-  "tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-dep-trai-full-tron-bo--8683": "full-tron-bo-tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-het-nuoc--0034",
+  "tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-dep-trai-full-tron-bo--8683": "/bo-phim/tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai",
   "nu-chu-tich-che-dau-than-phan-full-tron-bo-qua-chuoi-ri-viu-full-tron--9103": "/the-loai/ngon-tinh-tong-tai",
   "tieu-thu-xinh-dep-ket-hon-cung-tai-xe-dep-trai-va-cai-ket-full-tron-bo-8682": "/the-loai/ngon-tinh-tong-tai",
   "anh-bao-ve-xuyen-khong-di-khoi-phan-lon-cho-nu-de-di-choi-full-tron-bo-8022": "/the-loai/xuyen-khong-co-dai",
@@ -2697,5 +2697,8 @@
   "tang-thien-canh-van-co-de-nhat-phe-tai-phan-1-the-gian-cuoi-ta-la-phe--7940": "tang-thien-canh-van-co-de-nhat-phe-tai-mua-2-full-tron-bo-6-46-36-1019",
   "full-tron-bo-review-phim-tieu-tong-thi-ra-la-anh-thien-kim-nhi-tieu-th-1070": "/bo-phim",
   "full-end-mua-3-vinh-da-ma-de-luc-thanh-an-hoa-ly-dan-con-gai-quet-ngan-4992": "full-end-co-ban-cung-phong-khoa-cua-suot-800-ngay-bong-bien-mat-bi-mat-1224",
-  "xem-tiep-tai-pham-nhan-dang-tien-nhat-duoc-tien-bao-ho-lo-pham-nhan-nh-0606": "/bo-phim"
+  "xem-tiep-tai-pham-nhan-dang-tien-nhat-duoc-tien-bao-ho-lo-pham-nhan-nh-0606": "/bo-phim",
+  "he-original-90-day-fiance-is-back-and-we-are-covering-the-new-season-1-6092": "/bo-phim/he-original-90-day-fiance-is-back-and-we-are",
+  "full-tron-bo-review-phim-tieu-tong-thi-ra-la-anh-thien-kim-nhi-tieu-th-6914": "/bo-phim",
+  "full-tron-bo-tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai-het-nuoc--0034": "/bo-phim/tien-co-vua-xuong-nui-da-cuoi-duoc-anh-tong-tai"
 }

@@ -1,8 +1,8 @@
 {
-  "reverseOffset": 3145,
-  "totalScanned": 3145,
+  "reverseOffset": 3205,
+  "totalScanned": 3205,
   "totalPromotedBackups": 20,
-  "totalQuarantined": 321,
-  "lastRunAt": "2026-12-25T13:04:36.548Z",
+  "totalQuarantined": 324,
+  "lastRunAt": "2026-12-25T13:17:04.391Z",
   "totalHealedByYoutube": 4
 }
