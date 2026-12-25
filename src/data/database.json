@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23711688_83734047",
+    "slug": "bi-ca-gia-toc-khinh-thuong-vi-tuong-ke-vo-dung-thieu-gia-that-lo-than--4047",
+    "title": "Bị cả gia tộc khinh thường vì tưởng kẻ vô dụng, Thiếu gia thật lộ thân phận Đại Chiến Thần khiến kẻ ác quỳ rạp xin tha! (Full Trọn Bộ 1:29:36)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Bị cả gia tộc khinh thường vì tưởng kẻ vô dụng, Thiếu gia thật lộ thân phận Đại Chiến Thần khiến kẻ ác quỳ rạp xin tha!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 29 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chị Đại Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2371168883734047",
+    "coverImage": "/api/thumbnail/2371168883734047",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-23711688_83734047",
+        "seriesId": "series-long-23711688_83734047",
+        "partNumber": 1,
+        "title": "Bị cả gia tộc khinh thường vì tưởng kẻ vô dụng, Thiếu gia thật lộ thân phận Đại Chiến Thần khiến kẻ ác quỳ rạp xin tha! (Full Trọn Bộ 1:29:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2371168883734047",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2371168883734047&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:29:36",
+        "thumbnail": "/api/thumbnail/2371168883734047",
+        "viewsCount": 31119,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-10135846_78105295",
     "slug": "sieu-pham-nhat-kiem-khai-thien-full-tron-bo-19-30-40-5295",
     "title": "Siêu Phẩm - Nhất Kiếm Khai Thiên. (Full Trọn Bộ 19:30:40)",
