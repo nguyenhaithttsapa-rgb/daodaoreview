@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22618440_61408159",
+    "slug": "xem-tiep-full-phan-13-van-yeu-do-luc-khuong-nguyet-so-khuong-nguyet-so-8159",
+    "title": "▶️ Xem tiếp: FULL PHẦN 13 - VẠN YÊU ĐỒ LỤC - KHƯƠNG NGUYỆT SƠ Khương Nguyệt Sơ sau một lần tỉnh lại bất ngờ xu... (Full Trọn Bộ 4:47:25)",
+    "description": "Khương Nguyệt Sơ sau một lần tỉnh lại bất ngờ xuất hiện trong thế giới của Vạn Giới Hoa Ngữ, nơi cô gặp gỡ những người bạn mới và phải đối mặt với những thử thách không thể đoán trước. Cô bắt đầu khám phá thế giới này, gặp gỡ những nhân vật kỳ lạ và phải quyết định đâu là con đường đúng đắn cho mình. Trải qua những khoảnh khắc đầy cảm xúc và bất ngờ, Khương Nguyệt Sơ dần khám phá bản thân và thế giới xung quanh. Bộ phim này mang lại cho người xem một trải nghiệm đầy đủ và phong phú, với những cảnh hành động sôi động, những cảnh lãng mạn ngọt ngào và những cảnh hài hước đùa vui. Với thời lượng 4 giờ 47 phút, người xem sẽ được tận hưởng một hành trình đầy thú vị và cảm xúc.",
+    "thumbnail": "/api/thumbnail/2261844061408159",
+    "coverImage": "/api/thumbnail/2261844061408159",
+    "channelName": "Vạn Giới Hoa Ngữ",
+    "genres": [
+      "Hoạt Hình 3D Hot",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-22618440_61408159",
+        "seriesId": "series-long-22618440_61408159",
+        "partNumber": 1,
+        "title": "▶️ Xem tiếp: FULL PHẦN 13 - VẠN YÊU ĐỒ LỤC - KHƯƠNG NGUYỆT SƠ Khương Nguyệt Sơ sau một lần tỉnh lại bất ngờ xu... (Full Trọn Bộ 4:47:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2261844061408159",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2261844061408159&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:47:25",
+        "thumbnail": "/api/thumbnail/2261844061408159",
+        "viewsCount": 24148,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-15451477_84094180",
     "slug": "han-pham-tinh-day-sau-tron-sau-muoi-nam-ngu-sau-menh-luan-ton-hai-tuon-4180",
     "title": "Hàn Phàm tỉnh dậy sau trọn sáu mươi năm ngủ sâu, mệnh luân tổn hại tưởng không cứu nổi vậy mà Thiên Luân Bí (Full Trọn Bộ 2:03:25)",
@@ -58960,7 +58997,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-16369224_88475996",
@@ -107741,7 +107778,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-40459643_42696748_8",
@@ -127444,7 +127481,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-40459643_42696748_8",
