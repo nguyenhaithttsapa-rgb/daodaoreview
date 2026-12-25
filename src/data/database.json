@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15952642_95698421",
+    "slug": "full-bo-bom-tan-hoat-hinh-3d-the-gioi-chuyen-chuc-thuc-tinh-he-thong-t-8421",
+    "title": "Full bộ: Bom tấn hoạt hình 3D: Thế Giới Chuyển Chức - Thức Tỉnh Hệ Thống Tăng Phúc Kỹ Năng Vô Hạn (Phần... (Full Trọn Bộ 7:28:50)",
+    "description": "\"bộ: Bom tấn hoạt hình 3D: Thế Giới Chuyển Chức - Thức Tỉnh Hệ Thống Tăng Phúc Kỹ Năng Vô Hạn (Phần...\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 28 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hoạt Hình 3D VN thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1595264295698421",
+    "coverImage": "/api/thumbnail/1595264295698421",
+    "channelName": "Hoạt Hình 3D VN",
+    "genres": [
+      "3D Anime Tổng Hợp",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-15952642_95698421",
+        "seriesId": "series-long-15952642_95698421",
+        "partNumber": 1,
+        "title": "Full bộ: Bom tấn hoạt hình 3D: Thế Giới Chuyển Chức - Thức Tỉnh Hệ Thống Tăng Phúc Kỹ Năng Vô Hạn (Phần... (Full Trọn Bộ 7:28:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1595264295698421",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1595264295698421&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:28:50",
+        "thumbnail": "/api/thumbnail/1595264295698421",
+        "viewsCount": 40998,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-11577791_93546206",
     "slug": "xem-tiep-bom-tan-hoat-hinh-3d-the-gioi-chuyen-chuc-thuc-tinh-he-thong--6206",
     "title": "▶️ Xem tiếp: Bom tấn hoạt hình 3D: Thế Giới Chuyển Chức - Thức Tỉnh Hệ Thống Tăng Phúc Kỹ Năng Vô Hạn (Phần... (Full Trọn Bộ 7:28:50)",
@@ -53658,7 +53695,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-17627534_18603710",
