@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13829739_73846574",
+    "slug": "full-phu-tien-nhan-phu-dao-chi-to-mua-8-bo-vietsub-bo-vietsub-gioi-thi-6574",
+    "title": "Full | Phù Tiên Nhân: Phù Đạo Chi Tổ Mùa 8 | Bơ Vietsub Bơ Vietsub giới thiệu Phù Tiên Nhân: Phù Đạo Chi Tổ (Full Trọn Bộ 2:32:18)",
+    "description": "Bộ phim \"Phù Tiên Nhân: Phù Đạo Chi Tổ Mùa 8 | Bơ Vietsub Bơ Vietsub giới thiệu Phù Tiên Nhân: Phù Đạo Chi Tổ\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 32 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tu Tiên Giới thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1382973973846574",
+    "coverImage": "/api/thumbnail/1382973973846574",
+    "channelName": "Tu Tiên Giới",
+    "genres": [
+      "Donghua 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-13829739_73846574",
+        "seriesId": "series-long-13829739_73846574",
+        "partNumber": 1,
+        "title": "Full | Phù Tiên Nhân: Phù Đạo Chi Tổ Mùa 8 | Bơ Vietsub Bơ Vietsub giới thiệu Phù Tiên Nhân: Phù Đạo Chi Tổ (Full Trọn Bộ 2:32:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1382973973846574",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1382973973846574&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:32:18",
+        "thumbnail": "/api/thumbnail/1382973973846574",
+        "viewsCount": 27134,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-22830316_38968989",
     "slug": "sieu-pham-hoat-hinh-3d-tu-tien-ba-dao-khoi-dau-full-cap-kim-chung-trao-8989",
     "title": "SIÊU PHẨM HOẠT HÌNH 3D TU TIÊN - BÁ ĐẠO: \"KHỞI ĐẦU FULL CẤP: KIM CHUNG TRÁO\" (MÙA 1 - 3) Vừa xuyên không đã (Full Trọn Bộ 59:56)",
@@ -40252,7 +40289,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-46247442_87767538",
@@ -227861,7 +227898,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-36436948_42457200",
