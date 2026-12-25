@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18984780_04498583",
+    "slug": "tron-bo-phan-1-bao-nguoi-thay-tram-dien-kich-nguoi-lai-thanh-hoang-de--8583",
+    "title": "[TRỌN BỘ PHẦN 1] BẢO NGƯỜI THAY TRẪM DIỄN KỊCH, NGƯỜI LẠI THÀNH HOÀNG ĐẾ THẬT Hoàng đế Đại Viêm tu luyện gặp (Full Trọn Bộ 1:39:03)",
+    "description": "Trong \"[TRỌN BỘ PHẦN 1] BẢO NGƯỜI THAY TRẪM DIỄN KỊCH, NGƯỜI LẠI THÀNH HOÀNG ĐẾ THẬT Hoàng đế Đại Viêm tu luyện gặp\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Đối mặt với cạm bẫy quyền mưu và sự đố kỵ chốn hoàng thành, nhân vật chính dùng mưu lược sắc bén cùng khí phách kiên định để lật tẩy kẻ gian, bảo vệ người thân cận và khẳng định vị thế vững chắc. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 39 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Đoản Kịch Chọn Lọc Đổi Đời Full Bộ thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1898478004498583",
+    "coverImage": "/api/thumbnail/1898478004498583",
+    "channelName": "Đoản Kịch Chọn Lọc Đổi Đời Full Bộ #220.4",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-18984780_04498583",
+        "seriesId": "series-long-18984780_04498583",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHẦN 1] BẢO NGƯỜI THAY TRẪM DIỄN KỊCH, NGƯỜI LẠI THÀNH HOÀNG ĐẾ THẬT Hoàng đế Đại Viêm tu luyện gặp (Full Trọn Bộ 1:39:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1898478004498583",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1898478004498583&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:39:03",
+        "thumbnail": "/api/thumbnail/1898478004498583",
+        "viewsCount": 19000,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-16052281_28315246",
     "slug": "bo-kem-pdrn-ampoule-vegan-pdrn-complex-730-000ppm-chong-nhan-dan-hoi-r-5246",
     "title": "Bộ kem PDRN Ampoule +, Vegan PDRN Complex 730.000ppm (Chống nhăn, đàn hồi, rạng rỡ) Mùa 4: Vừa Xuyên Không (Full Trọn Bộ 2:46:18)",
