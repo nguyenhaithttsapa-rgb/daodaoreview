@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-98403581_4793275",
+    "slug": "gai-ngoan-xuyen-toi-thap-nien-70-nam-thop-ca-nha-phan-3-ai-chua-xem-p1-3275",
+    "title": "Gái Ngoan Xuyên Tới Thập Niên 70: Nắm Thóp Cả Nhà (Phần 3) Ai chưa xem P1+2 thì ghé qua đây nha: | Ô Long Cam Đào (Full Trọn Bộ 3:04:52)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Gái Ngoan Xuyên Tới Thập Niên 70: Nắm Thóp Cả Nhà (Phần 3) Ai chưa xem P1+2 thì ghé qua đây nha:\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 4 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Ô Long Cam Đào thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/984035814793275",
+    "coverImage": "/api/thumbnail/984035814793275",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-98403581_4793275",
+        "seriesId": "series-long-98403581_4793275",
+        "partNumber": 1,
+        "title": "Gái Ngoan Xuyên Tới Thập Niên 70: Nắm Thóp Cả Nhà (Phần 3) Ai chưa xem P1+2 thì ghé qua đây nha: | Ô Long Cam Đào (Full Trọn Bộ 3:04:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=984035814793275",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D984035814793275&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:04:52",
+        "thumbnail": "/api/thumbnail/984035814793275",
+        "viewsCount": 41208,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-22364724_70554372",
     "slug": "full-nhan-luong-lam-vo-co-tong-suot-6-nam-tich-gop-mua-duoc-can-nha-nh-4372",
     "title": "[FULL] Nhận lương làm vợ Cố tổng suốt 6 năm Tích góp mua được căn nhà nhỏ định nghỉ việc thì anh mặt dày đòi (Full Trọn Bộ 2:09:38)",
