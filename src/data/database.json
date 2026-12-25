@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12272645_89870414",
+    "slug": "nova-tan-tinh-phan-1-tap-2-ung-ho-minh-bang-cach-click-vao-shoppe-nha--0414",
+    "title": "NOVA: Tân Tinh Phần 1 - Tập 2 Ủng hộ mình bằng cách click vào shoppe nha : | Tiểu Hà Mễ (Full Trọn Bộ 1:56:58)",
+    "description": "Bộ phim NOVA: Tân Tinh Phần 1 - Tập 2 là phần tiếp theo của câu chuyện về cuộc sống của những người trẻ tuổi đang tìm kiếm sự tự do và hạnh phúc. Nhân vật chính của phim là một cô gái trẻ tên không được tiết lộ, đang cố gắng tìm kiếm ý nghĩa của cuộc sống trong một thế giới đầy bất ổn. Cô ấy gặp gỡ một người đàn ông bí ẩn, người có một bí mật lớn trong quá khứ. Sự xuất hiện của người đàn ông này đánh dấu sự bắt đầu của một cuộc phiêu lưu đầy rẫy nguy hiểm và bất ngờ. Phim NOVA: Tân Tinh Phần 1 - Tập 2 mang lại một nhịp độ cao trào, đầy bất ngờ và hấp dẫn. Cảnh quay đẹp mắt và âm nhạc thu hút đã giúp người xem bị thu hút hoàn toàn vào câu chuyện. Người xem sẽ được trải nghiệm một cuộc phiêu lưu đầy rẫy khó khăn và thử thách, đồng thời cũng sẽ được khám phá về bản thân và ý nghĩa của cuộc sống.",
+    "thumbnail": "/api/thumbnail/1227264589870414",
+    "coverImage": "/api/thumbnail/1227264589870414",
+    "channelName": "Tiểu Hà Mễ",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-12272645_89870414",
+        "seriesId": "series-long-12272645_89870414",
+        "partNumber": 1,
+        "title": "NOVA: Tân Tinh Phần 1 - Tập 2 Ủng hộ mình bằng cách click vào shoppe nha : | Tiểu Hà Mễ (Full Trọn Bộ 1:56:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1227264589870414",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1227264589870414&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:56:58",
+        "thumbnail": "/api/thumbnail/1227264589870414",
+        "viewsCount": 54387,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-12276283_32928232",
     "slug": "full-ke-hoach-chia-tay-that-bai-tham-hai-nang-tinh-chuon-em-sau-vai-th-8232",
     "title": "FULL Kế hoạch chia tay thất bại thảm hại Nàng tính chuồn êm sau vài tháng, ai dè Chu Tổng đã chờ sẵn với nhẫn (Full Trọn Bộ 2:19:51)",
