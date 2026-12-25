@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22299010_07738186",
+    "slug": "s1-dem-mua-cuu-giup-co-gai-lanh-lung-chang-trai-vo-tinh-giup-co-thoat--8186",
+    "title": "S1 - Đêm Mưa Cứu Giúp Cô Gái Lạnh Lùng, Chàng Trai Vô Tình Giúp Cô Thoát Khỏi Gia Đình Bất Hạnh | Phim ngôn (Full Trọn Bộ 2:24:10)",
+    "description": "Bộ phim \"S1 - Đêm Mưa Cứu Giúp Cô Gái Lạnh Lùng, Chàng Trai Vô Tình Giúp Cô Thoát Khỏi Gia Đình Bất Hạnh\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim ngôn tình lãng mạn thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2229901007738186",
+    "coverImage": "/api/thumbnail/2229901007738186",
+    "channelName": "Phim ngôn tình lãng mạn",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-22299010_07738186",
+        "seriesId": "series-long-22299010_07738186",
+        "partNumber": 1,
+        "title": "S1 - Đêm Mưa Cứu Giúp Cô Gái Lạnh Lùng, Chàng Trai Vô Tình Giúp Cô Thoát Khỏi Gia Đình Bất Hạnh | Phim ngôn (Full Trọn Bộ 2:24:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2229901007738186",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2229901007738186&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:24:10",
+        "thumbnail": "/api/thumbnail/2229901007738186",
+        "viewsCount": 52628,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-18713187_44183261",
     "slug": "full-bo-phan-1-xuyen-thanh-nu-phu-mat-the-lat-keo-bang-he-thong-giao-d-3261",
     "title": "Full bộ: PHẦN 1: Xuyên Thành Nữ Phụ Mạt Thế: Lật Kèo Bằng Hệ Thống Giao Dịch ( phần 2: đã lên full trong n... (Full Trọn Bộ 1:00:29)",
