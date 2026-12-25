@@ -1,5 +1,101 @@
 [
   {
+    "id": "series-trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me",
+    "slug": "trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me-full-tron-bo",
+    "title": "Trùng Sinh! Vịt Con Xấu Xí Lội Ngược Dòng Thành Vạn Người Mê (Full Phần 1–6) - Mễ Kha × Tống Tĩnh Y",
+    "description": "Mễ Kha từng là cô bạn thân pháo hôi bị nữ chính Tống Tĩnh Y lợi dụng làm nền. Một sớm thức tỉnh trùng sinh, cô liên kết với hệ thống nghịch tập: chỉ cần hoàn thành nhiệm vụ là có thể đổi lấy nhan sắc, khí chất và tài năng, từng bước thoát khỏi số phận bi thảm của kẻ lót đường để trở thành nữ thần vạn người mê.",
+    "thumbnail": "/api/thumbnail/yt_Hwj3D2RDlRM",
+    "channelName": "Góc Nhỏ Có Phim",
+    "channelUrl": "https://www.youtube.com/channel/UCdkyrt65wuDgnexRcO9jzGQ",
+    "categories": [
+      "Trùng Sinh",
+      "Hệ Thống",
+      "Phim Dài Full"
+    ],
+    "genres": [
+      "Trùng Sinh",
+      "Hệ Thống",
+      "Nữ Cường",
+      "Ngôn Tình",
+      "Phim Dài Full"
+    ],
+    "totalEpisodes": 5,
+    "totalViews": 485000,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-yt-PJHIk4JEMvA",
+        "seriesId": "series-trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me",
+        "partNumber": 1,
+        "title": "Mùa 1–2 (Gộp Full) | Trùng Sinh! Vịt Con Xấu Xí Lội Ngược Dòng Thành Vạn Người Mê",
+        "originalUrl": "https://www.youtube.com/watch?v=PJHIk4JEMvA",
+        "embedUrl": "https://www.youtube.com/embed/PJHIk4JEMvA?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "8:32:32",
+        "thumbnail": "/api/thumbnail/yt_PJHIk4JEMvA",
+        "viewsCount": 112000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt-YlGrWwcKo6c",
+        "seriesId": "series-trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me",
+        "partNumber": 2,
+        "title": "Phần 3 | Trùng Sinh! Vịt Con Xấu Xí Lội Ngược Dòng Thành Vạn Người Mê",
+        "originalUrl": "https://www.youtube.com/watch?v=YlGrWwcKo6c",
+        "embedUrl": "https://www.youtube.com/embed/YlGrWwcKo6c?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "5:42:05",
+        "thumbnail": "/api/thumbnail/yt_YlGrWwcKo6c",
+        "viewsCount": 98000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt--IrkE9Wfh_g",
+        "seriesId": "series-trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me",
+        "partNumber": 3,
+        "title": "Phần 4 | Trùng Sinh! Vịt Con Xấu Xí Lội Ngược Dòng Thành Vạn Người Mê",
+        "originalUrl": "https://www.youtube.com/watch?v=-IrkE9Wfh_g",
+        "embedUrl": "https://www.youtube.com/embed/-IrkE9Wfh_g?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "4:59:41",
+        "thumbnail": "/api/thumbnail/yt_-IrkE9Wfh_g",
+        "viewsCount": 84000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt-4g_nTM0hVLc",
+        "seriesId": "series-trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me",
+        "partNumber": 4,
+        "title": "Phần 5 | Trùng Sinh! Vịt Con Xấu Xí Lội Ngược Dòng Thành Vạn Người Mê",
+        "originalUrl": "https://www.youtube.com/watch?v=4g_nTM0hVLc",
+        "embedUrl": "https://www.youtube.com/embed/4g_nTM0hVLc?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "4:44:07",
+        "thumbnail": "/api/thumbnail/yt_4g_nTM0hVLc",
+        "viewsCount": 70000,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-yt-Hwj3D2RDlRM",
+        "seriesId": "series-trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me",
+        "partNumber": 5,
+        "title": "Phần 6 (Mới Nhất) | Trùng Sinh! Vịt Con Xấu Xí Lội Ngược Dòng Thành Vạn Người Mê",
+        "originalUrl": "https://www.youtube.com/watch?v=Hwj3D2RDlRM",
+        "embedUrl": "https://www.youtube.com/embed/Hwj3D2RDlRM?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:19:34",
+        "thumbnail": "/api/thumbnail/yt_Hwj3D2RDlRM",
+        "viewsCount": 56000,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-22607763_61989397",
     "slug": "tron-bo-phan-1-tu-tien-cuoi-xiu-phap-bao-cua-su-thuc-hoi-ky-quac-vua-t-9397",
     "title": "[TRỌN BỘ PHẦN 1] TU TIÊN CƯỜI XỈU: PHÁP BẢO CỦA SƯ THÚC HƠI KỲ QUẶC ️ Vừa trúng số 30 triệu đã xuyên không về (Full Trọn Bộ 1:34:40)",

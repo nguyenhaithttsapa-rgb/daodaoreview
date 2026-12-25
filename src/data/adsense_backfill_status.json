@@ -1,21 +1,81 @@
 {
-  "totalCatalog": 5449,
-  "coveredCount": 1345,
-  "coveragePct": 24.68,
+  "totalCatalog": 5621,
+  "coveredCount": 1554,
+  "coveragePct": 27.65,
   "targetPct": 45,
-  "targetCount": 2453,
-  "remainingToTarget": 1108,
-  "dailyDate": "2026-12-23",
-  "dailyWrittenCount": 0,
+  "targetCount": 2530,
+  "remainingToTarget": 976,
+  "dailyDate": "2026-12-25",
+  "dailyWrittenCount": 6,
   "dailyCap": 135,
   "quotaPausedToday": true,
   "tierBreakdown": {
-    "tier1Remaining": 790,
-    "tier2Remaining": 1875,
-    "tier3Remaining": 654,
+    "tier1Remaining": 779,
+    "tier2Remaining": 1859,
+    "tier3Remaining": 644,
     "tier4Remaining": 785
   },
   "recentGenerated": [
+    {
+      "slug": "phan-10-ha-nhan-ke-bi-luu-day-tu-dua-tre-yeu-duoi-ngoc-ngech-tro-thanh-2440",
+      "title": "Phần 10 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 37:40)",
+      "tier": 1,
+      "wordCount": 615,
+      "archetypeId": "co-trang-quyen-muu",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phân tích sâu sắc về hành trình tự cường của Hà Nhân trong thế giới đầy thách thức",
+      "generatedAt": "2026-12-25T03:50:45.259Z"
+    },
+    {
+      "slug": "phan-7-ha-nhan-ke-bi-luu-day-tu-dua-tre-yeu-duoi-ngoc-ngech-tro-thanh--6108",
+      "title": "Phần 7 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:02)",
+      "tier": 1,
+      "wordCount": 622,
+      "archetypeId": "co-trang-quyen-muu",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Khám Phá Hành Trình Vượt Qua Khó Khăn Của Hà Nhân Trong Phần 7",
+      "generatedAt": "2026-12-25T03:50:26.759Z"
+    },
+    {
+      "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-9446",
+      "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
+      "tier": 1,
+      "wordCount": 686,
+      "archetypeId": "tu-tien-canh-gioi",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phê Bình Chuyên Sâu: Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan.",
+      "generatedAt": "2026-12-25T03:50:06.085Z"
+    },
+    {
+      "slug": "mua-13-thieu-nien-khong-linh-can-nhat-duoc-tien-kiem-moi-nhat-kiem-deu-6695",
+      "title": "Mùa 13 | THIẾU NIÊN KHÔNG LINH CĂN NHẶT ĐƯỢC TIÊN KIẾM, MỖI NHÁT KIẾM ĐỀU TĂNG TU VI | LQT YI (Full Trọn Bộ 2:48:38)",
+      "tier": 1,
+      "wordCount": 622,
+      "archetypeId": "tu-tien-canh-gioi",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phân tích chuyên sâu về \"Thiếu Niên Không Linh Căn Nhặt Được Tiên Kiếm\" mùa 13",
+      "generatedAt": "2026-12-25T03:49:37.576Z"
+    },
+    {
+      "slug": "phan-4-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-7927",
+      "title": "Phần 4 | Linh Căn Ngũ Hành Tu Tiên, Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. (Full Trọn Bộ 2:17:47)",
+      "tier": 1,
+      "wordCount": 1179,
+      "archetypeId": "tu-tien-canh-gioi",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Linh Căn Ngũ Hành Tu Tiên: Phép Thuật Hắc Động Thôn Phệ Vạn Vật",
+      "generatedAt": "2026-12-25T03:49:17.323Z"
+    },
+    {
+      "slug": "phan-6-linh-can-ngu-hanh-tu-tien-ta-co-khong-gian-hac-dong-thon-phe-va-0923",
+      "title": "Phần 6 | Linh Căn Ngũ Hành Tu Tiên: Ta Có Không Gian Hắc Động Thôn Phệ Vạn Vật. (Full Trọn Bộ 2:15:48)",
+      "tier": 1,
+      "wordCount": 1151,
+      "archetypeId": "tu-tien-canh-gioi",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Khám phá thế giới huyền bí trong Linh Căn Ngũ Hành Tu Tiên: Phần 6",
+      "generatedAt": "2026-12-25T03:49:09.111Z"
+    },
     {
       "slug": "su-huynh-a-su-huynh-tap-43-chuong-211-215-chuan-audio-nghe-truyen-chua-9195",
       "title": "Sư Huynh À Sư Huynh Tập 43 : Chương 211 - 215 | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 1:16:22)",
@@ -155,28 +215,8 @@
       "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
       "headline": "Trùng Sinh Năm 91: Một Hành Trình Khám Phá Của Giang Minh",
       "generatedAt": "2026-12-19T03:00:22.103Z"
-    },
-    {
-      "slug": "tap-46-vu-dong-can-khon-audio-chuong-451-460-truyen-tien-hiep-thuyet-m-1063",
-      "title": "[Tập 46] Vũ Động Càn Khôn Audio | Chương 451 - 460 |Truyện Tiên Hiệp |Thuyết minh: 3 Giọng ĐĂNG KÝ kênh để (Full Trọn Bộ 1:40:31)",
-      "tier": 1,
-      "wordCount": 1302,
-      "archetypeId": "trong-sinh-phan-kich",
-      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
-      "headline": "Kẻ thù biết trước: Lật Cờ Chiến Thuật trong Vũ Động Càn Khôn Audio",
-      "generatedAt": "2026-12-19T03:00:12.545Z"
-    },
-    {
-      "slug": "phan-15-co-be-4-tuoi-la-bua-may-man-duoc-hoang-tu-nhan-nuoi-va-cung-ch-7674",
-      "title": "Phần 15: Cô Bé 4 Tuổi Là Bùa May Mắn, Được Hoàng Tử Nhận Nuôi Và Cưng Chiều Hết Mực! (Full Trọn Bộ 2:17:42)",
-      "tier": 1,
-      "wordCount": 1318,
-      "archetypeId": "tu-tien-canh-gioi",
-      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
-      "headline": "Sao May Mắn: Một Cô Bé 4 Tuổi Mở Rộng Tâm Thần Hoàng Tử Bình Dương",
-      "generatedAt": "2026-12-19T03:00:02.952Z"
     }
   ],
-  "updatedAt": "2026-12-23T06:36:54.101Z",
+  "updatedAt": "2026-12-25T09:04:31.849Z",
   "state": "ai_quota_paused"
 }
