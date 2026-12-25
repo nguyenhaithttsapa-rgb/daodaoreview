@@ -95,6 +95,28 @@ export function middleware(req: NextRequest) {
     Boolean(cf.botManagement?.verifiedBot) ||
     VERIFIED_GOOD_BOT_RE.test(ua);
 
+  // 0. Trả ngay 410 Gone cho các link clip ngắn cổ /watch/film-<số> đã xóa vĩnh viễn (trừ 5 bộ còn sống trong CSDL) để Googlebot ngừng quét lại ngay lập tức và giải phóng Crawl Budget
+  const legacyFilmMatch = url.pathname.match(/^\/watch\/(film-\d+)\/?$/i);
+  if (legacyFilmMatch) {
+    const ACTIVE_LEGACY_FILM_SLUGS = new Set([
+      'film-1568069311608466',
+      'film-1051368957321085',
+      'film-1784887255860765',
+      'film-1340191608218929',
+      'film-1702947444364988',
+    ]);
+    if (!ACTIVE_LEGACY_FILM_SLUGS.has(legacyFilmMatch[1].toLowerCase())) {
+      return new NextResponse('Gone', {
+        status: 410,
+        headers: {
+          'Content-Type': 'text/plain; charset=utf-8',
+          'Cache-Control': 'public, max-age=86400',
+          'X-Robots-Tag': 'noindex',
+        },
+      });
+    }
+  }
+
   // 1. Chặn ngay các scraper/headless bot rõ danh tính
   if (ua && !isVerifiedGoodBot && BLOCKED_SCRAPER_BOT_RE.test(ua)) {
     return new NextResponse('Forbidden', {
