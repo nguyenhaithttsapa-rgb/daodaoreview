@@ -1,5 +1,153 @@
 [
   {
+    "id": "series-long-29538532_36247954_6",
+    "slug": "full-tron-bo-gan-11-tieng-tinh-huong-do-khoc-do-cuoi-dang-ngu-ngon-thi-9546",
+    "title": "[FULL TRỌN BỘ GẦN 11 TIẾNG ] Tình huống dở khóc dở cười: Đang ngủ ngon thì nhận video call của bà nội, thông (Full Trọn Bộ 10:44:10)",
+    "description": "Trong \"[FULL TRỌN BỘ GẦN 11 TIẾNG ] Tình huống dở khóc dở cười: Đang ngủ ngon thì nhận video call của bà nội, thông\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 10 giờ 44 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hột Xoàn Săn Phim thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/29538532362479546",
+    "coverImage": "/api/thumbnail/29538532362479546",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-29538532_36247954_6",
+        "seriesId": "series-long-29538532_36247954_6",
+        "partNumber": 1,
+        "title": "[FULL TRỌN BỘ GẦN 11 TIẾNG ] Tình huống dở khóc dở cười: Đang ngủ ngon thì nhận video call của bà nội, thông (Full Trọn Bộ 10:44:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29538532362479546",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29538532362479546&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "10:44:10",
+        "thumbnail": "/api/thumbnail/29538532362479546",
+        "viewsCount": 64000,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "series-long-21188271_72133010",
+    "slug": "tron-bo-ten-phim-20-tieng-phan-1-6-nguyen-thuong-full-tron-bo-20-19-26-3010",
+    "title": "Trọn bộ: Tên phim: 20 Tiếng (Phần 1 - 6) | Nguyễn Thương (Full Trọn Bộ 20:19:26)",
+    "description": "Bộ phim \"Tên phim: 20 Tiếng (Phần 1 - 6)\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 20 giờ 19 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hột Xoàn Săn Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2118827172133010",
+    "coverImage": "/api/thumbnail/2118827172133010",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-21188271_72133010",
+        "seriesId": "series-long-21188271_72133010",
+        "partNumber": 1,
+        "title": "Trọn bộ: Tên phim: 20 Tiếng (Phần 1 - 6) | Nguyễn Thương (Full Trọn Bộ 20:19:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2118827172133010",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2118827172133010&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "20:19:26",
+        "thumbnail": "/api/thumbnail/2118827172133010",
+        "viewsCount": 47380,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "series-long-14875414_89536065",
+    "slug": "tron-bo-ten-phim-20-tieng-phan-1-6-pham-nhu-ngoc-full-tron-bo-20-19-26-6065",
+    "title": "Trọn bộ: Tên phim: 20 Tiếng (Phần 1 - 6) | Phạm Như Ngọc (Full Trọn Bộ 20:19:26)",
+    "description": "\"Tên phim: 20 Tiếng (Phần 1 - 6)\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 20 giờ 19 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hột Xoàn Săn Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1487541489536065",
+    "coverImage": "/api/thumbnail/1487541489536065",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-14875414_89536065",
+        "seriesId": "series-long-14875414_89536065",
+        "partNumber": 1,
+        "title": "Trọn bộ: Tên phim: 20 Tiếng (Phần 1 - 6) | Phạm Như Ngọc (Full Trọn Bộ 20:19:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1487541489536065",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1487541489536065&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "20:19:26",
+        "thumbnail": "/api/thumbnail/1487541489536065",
+        "viewsCount": 25079,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "series-long-10359613_16236743",
+    "slug": "tron-bo-ten-phim-20-tieng-phan-1-6-issac-full-tron-bo-20-19-26-6743",
+    "title": "Trọn bộ: Tên phim: 20 Tiếng (Phần 1 - 6) | Issac (Full Trọn Bộ 20:19:26)",
+    "description": "Trong \"Tên phim: 20 Tiếng (Phần 1 - 6)\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 20 giờ 19 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hột Xoàn Săn Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1035961316236743",
+    "coverImage": "/api/thumbnail/1035961316236743",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-10359613_16236743",
+        "seriesId": "series-long-10359613_16236743",
+        "partNumber": 1,
+        "title": "Trọn bộ: Tên phim: 20 Tiếng (Phần 1 - 6) | Issac (Full Trọn Bộ 20:19:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1035961316236743",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1035961316236743&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "20:19:26",
+        "thumbnail": "/api/thumbnail/1035961316236743",
+        "viewsCount": 46832,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-18141473_23025712",
     "slug": "ban-full-full-phan-6-co-thuong-sinh-nghich-giang-ho-dai-ha-song-ngam-c-5712",
     "title": "Bản full: FULL PHẦN 6 - CỐ THƯƠNG SINH - NGHỊCH GIANG HỒ Đại Hạ sóng ngầm cuộn trào khi Thái tử và Công chú... (Full Trọn Bộ 2:04:53)",
@@ -47083,7 +47231,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-23530227_92210275",
@@ -233456,7 +233604,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-44013696_23511297",
