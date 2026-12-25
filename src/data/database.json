@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11618234_46748265",
+    "slug": "phan-8-son-hai-tang-khu-tu-cau-be-mu-duoc-khai-mo-thien-nhan-den-dai-d-8265",
+    "title": "Phần 8 || Sơn Hải Tàng Khư - Từ Cậu Bé Mù Được Khai Mở Thiên Nhãn Đến Đại Đạo Tu Tên. (Full Trọn Bộ 2:03:16)",
+    "description": "Bộ phim \"Phần 8 || Sơn Hải Tàng Khư - Từ Cậu Bé Mù Được Khai Mở Thiên Nhãn Đến Đại Đạo Tu Tên.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 3 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Bánhbao Vietsub thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1161823446748265",
+    "coverImage": "/api/thumbnail/1161823446748265",
+    "channelName": "Bánhbao Vietsub",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-11618234_46748265",
+        "seriesId": "series-long-11618234_46748265",
+        "partNumber": 1,
+        "title": "Phần 8 || Sơn Hải Tàng Khư - Từ Cậu Bé Mù Được Khai Mở Thiên Nhãn Đến Đại Đạo Tu Tên. (Full Trọn Bộ 2:03:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1161823446748265",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1161823446748265&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:03:16",
+        "thumbnail": "/api/thumbnail/1161823446748265",
+        "viewsCount": 4200,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-18731123_80693171",
     "slug": "ban-full-full-phan-12-tu-bao-bon-sinh-tu-nghich-menh-ha-binh-sinh-tu-m-3171",
     "title": "Bản full: FULL PHẦN 12 - TỤ BẢO BỒN - SINH TỬ NGHỊCH MỆNH Hạ Bình Sinh từ một tạp dịch tạp linh căn dựa vào... (Full Trọn Bộ 5:37:03)",
