@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11479596_84724403",
+    "slug": "full-phan-3-xuyen-khong-ve-thap-nien-70-co-thi-do-thu-khoa-xuat-chung--4403",
+    "title": "[FULL] Phần 3 Xuyên không về thập niên 70, cô thi đỗ Thủ khoa xuất chúng, bật hệ thống vươn lên từ công nhân nhà máy! (Full Trọn Bộ 2:32:04)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[FULL] Phần 3 Xuyên không về thập niên 70, cô thi đỗ Thủ khoa xuất chúng, bật hệ thống vươn lên từ công nhân nhà máy!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 32 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Đại Miêu Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1147959684724403",
+    "coverImage": "/api/thumbnail/1147959684724403",
+    "channelName": "Đại Miêu Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-11479596_84724403",
+        "seriesId": "series-long-11479596_84724403",
+        "partNumber": 1,
+        "title": "[FULL] Phần 3 Xuyên không về thập niên 70, cô thi đỗ Thủ khoa xuất chúng, bật hệ thống vươn lên từ công nhân nhà máy! (Full Trọn Bộ 2:32:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1147959684724403",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1147959684724403&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:32:04",
+        "thumbnail": "/api/thumbnail/1147959684724403",
+        "viewsCount": 45452,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-10393939_31929662",
     "slug": "phan-10-tap-5-phim-hay-tron-bo-de-nhat-tong-mon-van-phap-tong-p-11-phi-9662",
     "title": "Phần 10 - Tập 5: Phim hay trọn bộ Đệ Nhất Tông Môn ( Vạn Pháp Tông P.11), phim thuyết minh mới nhất, phim AI (Full Trọn Bộ 30:00)",
