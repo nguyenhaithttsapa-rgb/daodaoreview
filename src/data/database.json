@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-22198778_08924603",
+    "slug": "mat-the-vinh-da-tap-17-tap-17-mat-the-vinh-da-huyet-tran-hien-te-ca-th-4603",
+    "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
+    "description": "Trong \"MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ 9 phút, âm thanh thuyết minh rõ ràng do kênh Thiếu Soái Bạc Tỷ Triệu Lượt Xem thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2219877808924603",
+    "coverImage": "/api/thumbnail/2219877808924603",
+    "channelName": "Thiếu Soái Bạc Tỷ Triệu Lượt Xem #271.2",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-18298943_14893625",
+        "seriesId": "series-long-22198778_08924603",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:00",
+        "thumbnail": "/api/thumbnail/1829894314893625",
+        "viewsCount": 33295,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-11085959_72201744",
+        "seriesId": "series-long-22198778_08924603",
+        "partNumber": 2,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:12:21",
+        "thumbnail": "/api/thumbnail/1108595972201744",
+        "viewsCount": 47154,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-22198778_08924603",
+        "seriesId": "series-long-22198778_08924603",
+        "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:58",
+        "thumbnail": "/api/thumbnail/2219877808924603",
+        "viewsCount": 55848,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-31948082_27517692",
     "slug": "tron-bo-phan-3-bao-nguoi-thay-tram-dien-kich-nguoi-lai-thanh-hoang-de--7692",
     "title": "[TRỌN BỘ PHẦN 3] BẢO NGƯỜI THAY TRẪM DIỄN KỊCH, NGƯỜI LẠI THÀNH HOÀNG ĐẾ THẬT Đối ngoại chống Oa Quốc, Bắc (Full Trọn Bộ 1:32:27)",
@@ -5361,9 +5426,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-18298943_14893625",
@@ -5392,6 +5457,20 @@
         "thumbnail": "/api/thumbnail/1108595972201744",
         "viewsCount": 47154,
         "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-22198778_08924603",
+        "seriesId": "series-long-11085959_72201744",
+        "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:58",
+        "thumbnail": "/api/thumbnail/2219877808924603",
+        "viewsCount": 55848,
+        "publishedAt": "2026-12-25"
       }
     ]
   },
@@ -8057,9 +8136,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-18298943_14893625",
@@ -8088,6 +8167,20 @@
         "thumbnail": "/api/thumbnail/1108595972201744",
         "viewsCount": 47154,
         "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-22198778_08924603",
+        "seriesId": "series-long-18298943_14893625",
+        "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:58",
+        "thumbnail": "/api/thumbnail/2219877808924603",
+        "viewsCount": 55848,
+        "publishedAt": "2026-12-25"
       }
     ]
   },
