@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10135846_78105295",
+    "slug": "sieu-pham-nhat-kiem-khai-thien-full-tron-bo-19-30-40-5295",
+    "title": "Siêu Phẩm - Nhất Kiếm Khai Thiên. (Full Trọn Bộ 19:30:40)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Siêu Phẩm - Nhất Kiếm Khai Thiên.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 19 giờ 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1013584678105295",
+    "coverImage": "/api/thumbnail/1013584678105295",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-10135846_78105295",
+        "seriesId": "series-long-10135846_78105295",
+        "partNumber": 1,
+        "title": "Siêu Phẩm - Nhất Kiếm Khai Thiên. (Full Trọn Bộ 19:30:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1013584678105295",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1013584678105295&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "19:30:40",
+        "thumbnail": "/api/thumbnail/1013584678105295",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-22726942_30312984",
     "slug": "full-p5-01-209-trong-sinh-voi-he-thong-hut-van-khi-khien-5-dai-lao-mat-2984",
     "title": "Full P5 01~209 Trọng Sinh Với Hệ Thống Hút Vận Khí, Khiến 5 Đại Lão Mất Kiểm Soát [TẶNG GỐI]- Thảm Ngải Cứu (Full Trọn Bộ 3:01:42)",
