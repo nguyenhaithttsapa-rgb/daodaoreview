@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-12334770_87839884",
+    "slug": "sieu-pham-2024-ngot-ngao-va-duy-nhat-tap-03-phim-ngon-tinh-tong-tai-cu-9884",
+    "title": "Siêu Phẩm 2024 - NGỌT NGÀO VÀ DUY NHẤT - Tập 03 - Phim Ngôn Tình Tổng Tài Cưng Chiều Vợ Hay Nhất ️ | Hầu (Full Trọn Bộ 33:53)",
+    "description": "Bộ phim \"Siêu Phẩm 2024 - NGỌT NGÀO VÀ DUY NHẤT - Tập 03 - Phim Ngôn Tình Tổng Tài Cưng Chiều Vợ Hay Nhất ️\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Nhịp truyện dồn dập, cài cắm nhiều tình tiết vả mặt sảng khoái xen lẫn khoảnh khắc chữa lành cảm xúc, khiến người xem khó lòng rời mắt qua từng chặng diễn biến. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 33 phút, âm thanh thuyết minh rõ ràng do kênh Movie store CK thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1233477087839884",
+    "coverImage": "/api/thumbnail/1233477087839884",
+    "channelName": "Movie store CK",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-14399898_26670308",
+        "seriesId": "series-long-12334770_87839884",
+        "partNumber": 1,
+        "title": "Siêu Phẩm 2024 - NGỌT NGÀO VÀ DUY NHẤT - Tập 01 - Phim Ngôn Tình Tổng Tài Cưng Chiều Vợ Hay Nhất ️ | Movie store CK (Full Trọn Bộ 33:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1439989826670308",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1439989826670308&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "33:39",
+        "thumbnail": "/api/thumbnail/1439989826670308",
+        "viewsCount": 45842,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-12334770_87839884",
+        "seriesId": "series-long-12334770_87839884",
+        "partNumber": 2,
+        "title": "Siêu Phẩm 2024 - NGỌT NGÀO VÀ DUY NHẤT - Tập 03 - Phim Ngôn Tình Tổng Tài Cưng Chiều Vợ Hay Nhất ️ | Hầu (Full Trọn Bộ 33:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1233477087839884",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1233477087839884&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "33:53",
+        "thumbnail": "/api/thumbnail/1233477087839884",
+        "viewsCount": 49105,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-24482442_39359597",
     "slug": "1-co-gai-vua-tro-ve-da-khien-ca-hao-mon-khiep-so-review-phim-ngan-full-9597",
     "title": "1.Cô gái vừa trở về đã khiến cả hào môn khiếp sợ | Review Phim Ngắn (Full Trọn Bộ 42:54)",
@@ -14537,9 +14588,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-25",
     "episodes": [
       {
         "id": "ep-long-14399898_26670308",
@@ -14554,6 +14605,20 @@
         "thumbnail": "/api/thumbnail/1439989826670308",
         "viewsCount": 45842,
         "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-12334770_87839884",
+        "seriesId": "series-long-14399898_26670308",
+        "partNumber": 2,
+        "title": "Siêu Phẩm 2024 - NGỌT NGÀO VÀ DUY NHẤT - Tập 03 - Phim Ngôn Tình Tổng Tài Cưng Chiều Vợ Hay Nhất ️ | Hầu (Full Trọn Bộ 33:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1233477087839884",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1233477087839884&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "33:53",
+        "thumbnail": "/api/thumbnail/1233477087839884",
+        "viewsCount": 49105,
+        "publishedAt": "2026-12-25"
       }
     ]
   },
