@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14903472_62520633",
+    "slug": "phan-6-phan-cuoi-anh-em-plastic-tren-bam-nguoi-gia-duoi-bao-tre-con-ng-0633",
+    "title": "Phần 6 (Phần cuối) | Anh Em Plastic Trên Bám Người Già Dưới Bào Trẻ Con Ngày Nào Cũng Bày Trò Tạ Đường Ninh (Full Trọn Bộ 2:33:54)",
+    "description": "Bộ phim \"Phần 6 (Phần cuối) | Anh Em Plastic Trên Bám Người Già Dưới Bào Trẻ Con Ngày Nào Cũng Bày Trò Tạ Đường Ninh\" là một câu chuyện đầy bất ngờ và thú vị. Cốt truyện xoay quanh nhân vật chính tỉnh giấc và phát hiện ra rằng cả gia đình mình chỉ là nhân vật trong một bộ phim. Điều này đã gây ra sự giật mình và bất ngờ cho nhân vật chính, và từ đó bắt đầu một cuộc hành trình tìm kiếm sự thật và ý nghĩa của cuộc sống. Phim có nhịp độ cao trào và mang lại nhiều cảm xúc cho người xem. Khi nhân vật chính cố gắng tìm kiếm sự thật về cuộc sống của mình, người xem cũng được đưa vào một thế giới đầy bất ngờ và thú vị. Với thời lượng 2 giờ 33 phút, bộ phim này đã mang lại một trải nghiệm xem đầy thú vị và hấp dẫn cho người xem.",
+    "thumbnail": "/api/thumbnail/1490347262520633",
+    "coverImage": "/api/thumbnail/1490347262520633",
+    "channelName": "Góc Nhỏ Có Phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-14903472_62520633",
+        "seriesId": "series-long-14903472_62520633",
+        "partNumber": 1,
+        "title": "Phần 6 (Phần cuối) | Anh Em Plastic Trên Bám Người Già Dưới Bào Trẻ Con Ngày Nào Cũng Bày Trò Tạ Đường Ninh (Full Trọn Bộ 2:33:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1490347262520633",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1490347262520633&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:33:54",
+        "thumbnail": "/api/thumbnail/1490347262520633",
+        "viewsCount": 27900,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-12272645_89870414",
     "slug": "nova-tan-tinh-phan-1-tap-2-ung-ho-minh-bang-cach-click-vao-shoppe-nha--0414",
     "title": "NOVA: Tân Tinh Phần 1 - Tập 2 Ủng hộ mình bằng cách click vào shoppe nha : | Tiểu Hà Mễ (Full Trọn Bộ 1:56:58)",
