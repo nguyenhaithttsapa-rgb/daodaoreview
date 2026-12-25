@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18481188_36508968",
+    "slug": "chong-doi-ly-hon-nha-chang-con-gi-an-den-chiec-vong-ngoc-cung-lo-lam-v-8968",
+    "title": "Chồng Đòi Ly Hôn, Nhà Chẳng Còn Gì Ăn, Đến Chiếc Vòng Ngọc Cũng Lỡ Làm Vỡ, Đang Tiếc Nuối Thì... | Chang Hiện Đại (Full Trọn Bộ 7:28:05)",
+    "description": "Bộ phim Chồng Đòi Ly Hôn, Nhà Chẳng Còn Gì Ăn, Đến Chiếc Vòng Ngọc Cũng Lỡ Làm Vỡ, Đang Tiếc Nuối Thì... là một tác phẩm điện ảnh đầy hấp dẫn và sâu sắc. Câu chuyện xoay quanh cuộc sống của một người phụ nữ đã trải qua nhiều biến cố trong cuộc hôn nhân. Vợ chồng đã sống chung trong sự bất đồng và xung đột, khiến cho cuộc sống trở nên khô khan và thiếu hạnh phúc. Một ngày nọ, người chồng bất ngờ đòi ly hôn, điều này đã khiến cho người vợ phải đối mặt với một số phận không chắc chắn. Bộ phim dẫn dắt người xem qua một hành trình đầy cảm xúc, từ sự bất ngờ đến sự tiếc nuối. Với thời lượng dài 7 giờ 28 phút, bộ phim mang lại một trải nghiệm xem đầy hấp dẫn và sâu sắc. Mỗi khoảnh khắc trong bộ phim đều được thể hiện một cách chân thực và xúc động, giúp người xem có thể dễ dàng hình dung ra những cảm xúc và suy nghĩ của nhân vật.",
+    "thumbnail": "/api/thumbnail/1848118836508968",
+    "coverImage": "/api/thumbnail/1848118836508968",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-18481188_36508968",
+        "seriesId": "series-long-18481188_36508968",
+        "partNumber": 1,
+        "title": "Chồng Đòi Ly Hôn, Nhà Chẳng Còn Gì Ăn, Đến Chiếc Vòng Ngọc Cũng Lỡ Làm Vỡ, Đang Tiếc Nuối Thì... | Chang Hiện Đại (Full Trọn Bộ 7:28:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1848118836508968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1848118836508968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:28:05",
+        "thumbnail": "/api/thumbnail/1848118836508968",
+        "viewsCount": 7100,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-99294419_3688462",
     "slug": "full-nuoc-di-kieu-hanh-cua-co-gai-nien-dai-bo-roi-ke-boi-bac-len-rung--8462",
     "title": "[FULL ] Nước đi kiêu hãnh của cô gái niên đại Bỏ rơi kẻ bội bạc, lên rừng hái nấm làm giàu và nên duyên cùng (Full Trọn Bộ 1:03:39)",
