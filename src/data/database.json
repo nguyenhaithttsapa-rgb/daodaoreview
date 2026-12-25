@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20571571_79023153",
+    "slug": "xuyen-khong-ve-tam-quoc-nho-he-thong-ta-tro-thanh-ba-chu-thien-ha-full-3153",
+    "title": "Xuyên Không Về Tam Quốc, Nhờ Hệ Thống Ta Trở Thành Bá Chủ Thiên Hạ. (Full Trọn Bộ 6:02:02)",
+    "description": "Bộ phim \"Xuyên Không Về Tam Quốc, Nhờ Hệ Thống Ta Trở Thành Bá Chủ Thiên Hạ.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản trọn bộ có thời lượng khoảng 6 giờ 2 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2057157179023153",
+    "coverImage": "/api/thumbnail/2057157179023153",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-20571571_79023153",
+        "seriesId": "series-long-20571571_79023153",
+        "partNumber": 1,
+        "title": "Xuyên Không Về Tam Quốc, Nhờ Hệ Thống Ta Trở Thành Bá Chủ Thiên Hạ. (Full Trọn Bộ 6:02:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2057157179023153",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2057157179023153&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:02:02",
+        "thumbnail": "/api/thumbnail/2057157179023153",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-23009902_67132815",
     "slug": "tron-bo-16-phim-ngan-meo-tam-the-hoa-nguoi-the-loai-tinh-cam-ky-ao-noi-2815",
     "title": "Trọn bộ: [16+] [Phim ngắn] Mèo Tam Thể Hóa Người - Thể loại: Tình cảm, Kỳ ảo Nội dung: Câu chuyện xoay qua... (Full Trọn Bộ 2:16:52)",
