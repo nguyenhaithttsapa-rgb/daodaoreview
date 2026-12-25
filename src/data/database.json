@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-42615463_70646529",
+    "slug": "xuyen-sach-thanh-nu-phu-chet-tham-co-giu-khong-gian-linh-tuyen-khien-n-6529",
+    "title": "Xuyên Sách Thành Nữ Phụ Chết Thảm, Cô Giữ Không Gian Linh Tuyền, Khiến Nữ Chính Mất Hết Cơ Duyên. (Full Trọn Bộ 16:37:02)",
+    "description": "\"Xuyên Sách Thành Nữ Phụ Chết Thảm, Cô Giữ Không Gian Linh Tuyền, Khiến Nữ Chính Mất Hết Cơ Duyên.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 16 giờ 37 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/4261546370646529",
+    "coverImage": "/api/thumbnail/4261546370646529",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-42615463_70646529",
+        "seriesId": "series-long-42615463_70646529",
+        "partNumber": 1,
+        "title": "Xuyên Sách Thành Nữ Phụ Chết Thảm, Cô Giữ Không Gian Linh Tuyền, Khiến Nữ Chính Mất Hết Cơ Duyên. (Full Trọn Bộ 16:37:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4261546370646529",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4261546370646529&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "16:37:02",
+        "thumbnail": "/api/thumbnail/4261546370646529",
+        "viewsCount": 43776,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-20596351_08055923",
     "slug": "ban-full-phan-5-pas-3-thien-co-de-tam-duong-muu-tran-ngoc-thuy-vy-full-5923",
     "title": "Bản full: Phần 5: (pas: 3): Thiên cổ đệ tam dương mưu | Tran Ngoc Thuy Vy (Full Trọn Bộ 3:12:05)",
