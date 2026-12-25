@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10393939_31929662",
+    "slug": "phan-10-tap-5-phim-hay-tron-bo-de-nhat-tong-mon-van-phap-tong-p-11-phi-9662",
+    "title": "Phần 10 - Tập 5: Phim hay trọn bộ Đệ Nhất Tông Môn ( Vạn Pháp Tông P.11), phim thuyết minh mới nhất, phim AI (Full Trọn Bộ 30:00)",
+    "description": "Trong \"Phần 10 - Tập 5: Phim hay trọn bộ Đệ Nhất Tông Môn ( Vạn Pháp Tông P.11)\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim Hay Trọn Bộ thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1039393931929662",
+    "coverImage": "/api/thumbnail/1039393931929662",
+    "channelName": "Phim Hay Trọn Bộ",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-10393939_31929662",
+        "seriesId": "series-long-10393939_31929662",
+        "partNumber": 1,
+        "title": "Phần 10 - Tập 5: Phim hay trọn bộ Đệ Nhất Tông Môn ( Vạn Pháp Tông P.11), phim thuyết minh mới nhất, phim AI (Full Trọn Bộ 30:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1039393931929662",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1039393931929662&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "30:00",
+        "thumbnail": "/api/thumbnail/1039393931929662",
+        "viewsCount": 3200,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-11367960_85948932",
     "slug": "phan-6-phe-vat-tap-dich-ngu-hanh-linh-can-ta-co-than-thu-luyen-phe-duo-8932",
     "title": "Phần-6-Phế-Vật-Tạp-Dịch-Ngũ-Hành-Linh-Căn-Ta-Có-Thần-Thụ-Luyện-Phế-Dược-Thành-Bả | Jin Woo (Full Trọn Bộ 4:38:57)",
