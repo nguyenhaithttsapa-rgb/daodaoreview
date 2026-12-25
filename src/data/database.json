@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-31533774_74993549",
+    "slug": "pham-nhan-tu-tien-tap-dich-ngoai-mon-mua-1-tap-1-500-follow-youtube-co-3549",
+    "title": "Phàm Nhân Tu Tiên: Tạp Dịch Ngoại Môn - Mùa 1 (Tập 1-500) Follow youtube: | Cổ Mộc Review (Full Trọn Bộ 8:44:24)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Phàm Nhân Tu Tiên: Tạp Dịch Ngoại Môn - Mùa 1 (Tập 1-500) Follow youtube:\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 8 giờ 44 phút, âm thanh thuyết minh rõ ràng do kênh Điều Nhỏ Bé thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/3153377474993549",
+    "coverImage": "/api/thumbnail/3153377474993549",
+    "channelName": "Điều Nhỏ Bé",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-31533774_74993549",
+        "seriesId": "series-long-31533774_74993549",
+        "partNumber": 1,
+        "title": "Phàm Nhân Tu Tiên: Tạp Dịch Ngoại Môn - Mùa 1 (Tập 1-500) Follow youtube: | Cổ Mộc Review (Full Trọn Bộ 8:44:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3153377474993549",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3153377474993549&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:44:24",
+        "thumbnail": "/api/thumbnail/3153377474993549",
+        "viewsCount": 4800,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-18746973_16825803",
+        "seriesId": "series-long-31533774_74993549",
+        "partNumber": 2,
+        "title": "Phàm Nhân Tu Tiên: Tạp Dịch Ngoại Môn - Mùa 5: Hai Đại Yêu Bị Giam Cầm Nghìn Năm Bị Ép Làm Thú Cưỡi Cho xin | Điều Nhỏ Bé (Full Trọn Bộ 2:21:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1874697316825803",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1874697316825803&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:21:38",
+        "thumbnail": "/api/thumbnail/1874697316825803",
+        "viewsCount": 56781,
+        "publishedAt": "2026-10-12"
+      }
+    ]
+  },
+  {
     "id": "series-long-16775078_10518046",
     "slug": "full-7h58p-nguoi-khac-tu-tien-dua-vao-thien-phu-ta-lai-dua-vao-cai-mie-8046",
     "title": "FULL 7H58P | Người Khác Tu Tiên Dựa Vào Thiên Phú, Ta Lại Dựa Vào Cái Miệng! | Tuyệt Tác Donghua (Full Trọn Bộ 7:58:51)",
@@ -280540,14 +280591,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-10-12",
+    "updatedAt": "2026-12-25",
     "episodes": [
+      {
+        "id": "ep-long-31533774_74993549",
+        "seriesId": "series-long-18746973_16825803",
+        "partNumber": 1,
+        "title": "Phàm Nhân Tu Tiên: Tạp Dịch Ngoại Môn - Mùa 1 (Tập 1-500) Follow youtube: | Cổ Mộc Review (Full Trọn Bộ 8:44:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3153377474993549",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3153377474993549&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:44:24",
+        "thumbnail": "/api/thumbnail/3153377474993549",
+        "viewsCount": 4800,
+        "publishedAt": "2026-12-25"
+      },
       {
         "id": "ep-long-18746973_16825803",
         "seriesId": "series-long-18746973_16825803",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Phàm Nhân Tu Tiên: Tạp Dịch Ngoại Môn - Mùa 5: Hai Đại Yêu Bị Giam Cầm Nghìn Năm Bị Ép Làm Thú Cưỡi Cho xin | Điều Nhỏ Bé (Full Trọn Bộ 2:21:38)",
         "originalUrl": "https://www.facebook.com/watch/?v=1874697316825803",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1874697316825803&show_text=0&autoplay=0",
