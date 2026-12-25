@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-99796207_3194055",
+    "slug": "tron-bo-12-tieng-ca-nha-tin-loi-don-ve-toi-nguoi-duy-nhat-doi-xem-bang-4055",
+    "title": "Trọn Bộ 12 tiếng: Cả Nhà Tin Lời Đồn Về Tôi, Người Duy Nhất Đòi Xem Bằng Chứng Lại Là Đối Thủ Tôi Ghét Nhất (Full Trọn Bộ 12:29:28)",
+    "description": "\"12 tiếng: Cả Nhà Tin Lời Đồn Về Tôi, Người Duy Nhất Đòi Xem Bằng Chứng Lại Là Đối Thủ Tôi Ghét Nhất\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 12 giờ 29 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mẹ Bỉm Mê Phim 3 thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/997962073194055",
+    "coverImage": "/api/thumbnail/997962073194055",
+    "channelName": "Mẹ Bỉm Mê Phim 3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-25",
+    "episodes": [
+      {
+        "id": "ep-long-99796207_3194055",
+        "seriesId": "series-long-99796207_3194055",
+        "partNumber": 1,
+        "title": "Trọn Bộ 12 tiếng: Cả Nhà Tin Lời Đồn Về Tôi, Người Duy Nhất Đòi Xem Bằng Chứng Lại Là Đối Thủ Tôi Ghét Nhất (Full Trọn Bộ 12:29:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=997962073194055",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D997962073194055&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "12:29:28",
+        "thumbnail": "/api/thumbnail/997962073194055",
+        "viewsCount": 29155,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-31533774_74993549",
     "slug": "pham-nhan-tu-tien-tap-dich-ngoai-mon-mua-1-tap-1-500-follow-youtube-co-3549",
     "title": "Phàm Nhân Tu Tiên: Tạp Dịch Ngoại Môn - Mùa 1 (Tập 1-500) Follow youtube: | Cổ Mộc Review (Full Trọn Bộ 8:44:24)",
