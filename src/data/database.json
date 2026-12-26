@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12663515_52622665",
+    "slug": "full-trong-sinh-tro-ve-nam-1988-nguoi-vo-hoi-han-quay-dau-danh-tron-ki-2665",
+    "title": "[FULL] Trọng sinh trở về năm 1988 Người vợ hối hận quay đầu, dành trọn kiếp này bù đắp cho chồng con, xây (Full Trọn Bộ 1:10:27)",
+    "description": "Trong năm 1988, một người đàn ông tên Trọng sinh trở về quê hương sau nhiều năm vắng mặt. Anh đã bỏ lại vợ và con cái, để theo đuổi giấc mơ của mình. Tuy nhiên, sự thật về cuộc sống hiện tại không như anh tưởng tượng. Vợ anh đã trở thành một người mẹ đơn thân, phải đối mặt với nhiều khó khăn và thách thức. Cô đã phải làm việc chăm chỉ để nuôi dưỡng con cái, nhưng vẫn không thể tránh khỏi cảm giác hối hận và thất vọng về quyết định của mình. Khi Trọng sinh trở về, anh đã gặp phải sự phản kháng từ vợ và con cái. Họ không thể hiểu được lý do tại sao anh lại bỏ lại họ và trở về. Tuy nhiên, Trọng sinh đã quyết định thay đổi và dành trọn kiếp này để bù đắp cho vợ và con cái. Anh đã bắt đầu xây dựng một mái ấm viên mãn, giúp vợ và con cái của mình trở nên hạnh phúc hơn.",
+    "thumbnail": "/api/thumbnail/1266351552622665",
+    "coverImage": "/api/thumbnail/1266351552622665",
+    "channelName": "Trùng Sinh Revieww",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-12663515_52622665",
+        "seriesId": "series-long-12663515_52622665",
+        "partNumber": 1,
+        "title": "[FULL] Trọng sinh trở về năm 1988 Người vợ hối hận quay đầu, dành trọn kiếp này bù đắp cho chồng con, xây (Full Trọn Bộ 1:10:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1266351552622665",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1266351552622665&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:10:27",
+        "thumbnail": "/api/thumbnail/1266351552622665",
+        "viewsCount": 56664,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-21729313_53318875",
     "slug": "full-kiep-truoc-bi-nha-chong-boi-bac-ham-hai-nang-trong-sinh-doat-lai--8875",
     "title": "[FULL] Kiếp trước bị nhà chồng bội bạc hãm hại Nàng trọng sinh đoạt lại toàn bộ gia sản, tự tay khởi nghiệp (Full Trọn Bộ 2:29:50)",
@@ -239392,7 +239429,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "episodes": [
       {
         "id": "ep-long-44013696_23511297",
