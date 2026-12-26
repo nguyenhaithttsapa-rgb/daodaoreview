@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22866145_51910762",
+    "slug": "phan-1-mot-niem-tuong-tu-ca-doi-kho-an-full-tron-bo-2-04-48-0762",
+    "title": "Phần 1: Một Niệm Tương Tư, Cả Đời Khó An! (Full Trọn Bộ 2:04:48)",
+    "description": "Trong \"Phần 1: Một Niệm Tương Tư, Cả Đời Khó An!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 4 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thỏ Phim 0H thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2286614551910762",
+    "coverImage": "/api/thumbnail/2286614551910762",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-22866145_51910762",
+        "seriesId": "series-long-22866145_51910762",
+        "partNumber": 1,
+        "title": "Phần 1: Một Niệm Tương Tư, Cả Đời Khó An! (Full Trọn Bộ 2:04:48)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2286614551910762",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286614551910762&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:04:48",
+        "thumbnail": "/api/thumbnail/2286614551910762",
+        "viewsCount": 363400,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-16441947_53653876",
     "slug": "full-phan-1-toi-giau-ca-nha-chuyen-yeu-qua-mang-nao-ngo-ban-trai-onlin-3876",
     "title": "FULL] Phần 1 Tôi giấu cả nhà chuyện yêu qua mạng, nào ngờ bạn trai online lại chính là nam thần trường học (Full Trọn Bộ 2:05:10)",
