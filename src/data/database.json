@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17403402_54395805",
+    "slug": "dem-mua-lieu-chet-cau-cuu-dai-gia-mau-lanh-cu-tuong-chi-la-keo-giao-di-5805",
+    "title": "Đêm mưa liều chết cầu cứu đại gia máu lạnh, cứ tưởng chỉ là kèo giao dịch, ai ngờ anh lại si mê đến mức ai (Full Trọn Bộ 2:56:56)",
+    "description": "Trong \"Đêm mưa liều chết cầu cứu đại gia máu lạnh, cứ tưởng chỉ là kèo giao dịch, ai ngờ anh lại si mê đến mức ai\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 56 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thiều Gia Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1740340254395805",
+    "coverImage": "/api/thumbnail/1740340254395805",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-17403402_54395805",
+        "seriesId": "series-long-17403402_54395805",
+        "partNumber": 1,
+        "title": "Đêm mưa liều chết cầu cứu đại gia máu lạnh, cứ tưởng chỉ là kèo giao dịch, ai ngờ anh lại si mê đến mức ai (Full Trọn Bộ 2:56:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1740340254395805",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1740340254395805&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:56:56",
+        "thumbnail": "/api/thumbnail/1740340254395805",
+        "viewsCount": 48529,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-22866145_51910762",
     "slug": "phan-1-mot-niem-tuong-tu-ca-doi-kho-an-full-tron-bo-2-04-48-0762",
     "title": "Phần 1: Một Niệm Tương Tư, Cả Đời Khó An! (Full Trọn Bộ 2:04:48)",
