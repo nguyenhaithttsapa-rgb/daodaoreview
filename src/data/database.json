@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24267398_38080105",
+    "slug": "full-bi-ham-hai-danh-trao-dua-be-ngay-trong-benh-vien-co-dut-khoat-ly--0105",
+    "title": "[FULL] Bị hãm hại đánh tráo đứa bé ngay trong bệnh viện Cô dứt khoát ly hôn gã chồng tồi, nào ngờ vị Tổng tài (Full Trọn Bộ 2:47:54)",
+    "description": "Cô được coi là người phụ nữ quyền lực và mạnh mẽ, nhưng cuộc sống của cô đã bị đảo lộn khi cô quyết định ly hôn chồng vì hành vi tồi tệ của anh ta. Tuy nhiên, cô không thể ngờ rằng vị Tổng tài quyền lực, người đã giúp cô vượt qua khó khăn, lại chính là cha ruột của đứa bé mà chồng cô đã đánh tráo. Cô cảm thấy bị lừa dối và bị hãm hại, và cuộc sống của cô trở nên phức tạp hơn bao giờ hết. Khi khám phá ra sự thật, cô phải đối mặt với sự thật khó chịu và cảm thấy đau đớn. Bộ phim này mang lại cho người xem một trải nghiệm đầy cảm xúc, với nhịp độ cao trào và tình tiết bất ngờ. Với thời lượng 2 giờ 47 phút, người xem sẽ được tham gia vào một cuộc phiêu lưu đầy thú vị và cảm xúc, khám phá sâu sắc về nhân vật và tình huống của cô.",
+    "thumbnail": "/api/thumbnail/2426739838080105",
+    "coverImage": "/api/thumbnail/2426739838080105",
+    "channelName": "Phim Ngôn Tình",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-24267398_38080105",
+        "seriesId": "series-long-24267398_38080105",
+        "partNumber": 1,
+        "title": "[FULL] Bị hãm hại đánh tráo đứa bé ngay trong bệnh viện Cô dứt khoát ly hôn gã chồng tồi, nào ngờ vị Tổng tài (Full Trọn Bộ 2:47:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2426739838080105",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2426739838080105&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:47:54",
+        "thumbnail": "/api/thumbnail/2426739838080105",
+        "viewsCount": 24239,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-21100378_12974928",
     "slug": "full-xuyen-sach-thanh-nu-phu-hong-nhan-bac-menh-co-thuc-tinh-doc-tam-t-4928",
     "title": "[FULL] Xuyên sách thành nữ phụ hồng nhan bạc mệnh Cô thức tỉnh độc tâm thuật, đọc vị toàn bộ âm mưu thâm độc (Full Trọn Bộ 2:17:32)",
