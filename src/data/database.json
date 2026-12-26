@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13276148_32881382",
+    "slug": "ke-que-nhat-rac-thuc-tinh-than-nhan-nhat-duoc-bao-vat-hang-ty-roi-nghi-1382",
+    "title": "《 푻푹푶̣푵 푩푶̣̂ 》Kẻ Què Nhặt Rác Thức Tỉnh Thần Nhãn, Nhặt Được Bảo Vật Hàng Tỷ Rồi Nghịch Tập Thành Ông Hoàng (Full Trọn Bộ 1:51:56)",
+    "description": "Bộ phim \"《 푻푹푶̣푵 푩푶̣̂ 》Kẻ Què Nhặt Rác Thức Tỉnh Thần Nhãn, Nhặt Được Bảo Vật Hàng Tỷ Rồi Nghịch Tập Thành Ông Hoàng\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Tiết tấu nhanh, liên tục mở khóa năng lực mới và những màn lội ngược dòng áp đảo giúp câu chuyện giữ sức nóng từ đầu đến phút cuối. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 51 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh SMC Metamax thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1327614832881382",
+    "coverImage": "/api/thumbnail/1327614832881382",
+    "channelName": "SMC Metamax",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-13276148_32881382",
+        "seriesId": "series-long-13276148_32881382",
+        "partNumber": 1,
+        "title": "《 푻푹푶̣푵 푩푶̣̂ 》Kẻ Què Nhặt Rác Thức Tỉnh Thần Nhãn, Nhặt Được Bảo Vật Hàng Tỷ Rồi Nghịch Tập Thành Ông Hoàng (Full Trọn Bộ 1:51:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1327614832881382",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1327614832881382&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:51:56",
+        "thumbnail": "/api/thumbnail/1327614832881382",
+        "viewsCount": 47848,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-16942129_05405765",
     "slug": "hoi-ket-man-nhan-tron-ven-tap-1-88-cua-thap-tam-dau-la-full-tron-bo-2--5765",
     "title": "Hồi kết mãn nhãn trọn vẹn Tập 1–88 của Thập Tam Đấu La! (Full Trọn Bộ 2:20:16)",
