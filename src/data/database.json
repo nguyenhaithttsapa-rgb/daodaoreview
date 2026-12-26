@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18513832_62631167",
+    "slug": "full-bo-16-xem-ngay-bo-phim-hoat-hinh-trung-quoc-cuc-cuon-bi-phan-boi--1167",
+    "title": "Full bộ: [16+] Xem ngay bộ phim hoạt hình Trung Quốc cực cuốn: Bị Phản Bội, Ta Thức Tỉnh Hệ Thống Vô Th... (Full Trọn Bộ 8:26:35)",
+    "description": "Trong thế giới tu tiên đầy kỳ lạ, nơi mà sức mạnh và quyền lực được quyết định bởi khả năng của mỗi cá nhân, một người phụ nữ trẻ tên là Ling đã phải đối mặt với một thực tế đáng sợ. Cô đã bị phản bội bởi người thân yêu nhất của mình, một người mà cô tin tưởng tuyệt đối. Sự phản bội này đã khiến Ling phải thức tỉnh hệ thống vô tình của mình, một hệ thống mà cô không thể kiểm soát được. Cô bắt đầu nhận ra rằng bản thân mình đã trở thành một phần của một thế giới ma thuật phức tạp và đầy nguy hiểm. Sau khi thức tỉnh, Ling đã phải đối mặt với một loạt thử thách và nguy hiểm để tìm hiểu về bản thân và thế giới xung quanh. Cô đã phải chiến đấu với các đối thủ mạnh mẽ và đối mặt với các bí mật đen tối về quá khứ của mình.",
+    "thumbnail": "/api/thumbnail/1851383262631167",
+    "coverImage": "/api/thumbnail/1851383262631167",
+    "channelName": "Phim hoạt hình Trung",
+    "genres": [
+      "Hoạt Hình 3D Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-18513832_62631167",
+        "seriesId": "series-long-18513832_62631167",
+        "partNumber": 1,
+        "title": "Full bộ: [16+] Xem ngay bộ phim hoạt hình Trung Quốc cực cuốn: Bị Phản Bội, Ta Thức Tỉnh Hệ Thống Vô Th... (Full Trọn Bộ 8:26:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1851383262631167",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1851383262631167&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:26:35",
+        "thumbnail": "/api/thumbnail/1851383262631167",
+        "viewsCount": 34886,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-11225076_97461298",
     "slug": "phan-1-full-review-full-tron-bo-phim-gia-nh-lai-v-o-ye-u-tran-phan-95--1298",
     "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Trần Phan 95 (Full Trọn Bộ 2:00:06)",
@@ -58068,7 +58105,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "episodes": [
       {
         "id": "ep-long-12492886_87428054",
