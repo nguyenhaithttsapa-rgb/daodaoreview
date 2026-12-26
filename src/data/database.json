@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27510588_02015149",
+    "slug": "tron-bo-phan-8-xuyen-sach-phan-dien-ta-cuop-mat-hong-nhan-thien-menh-b-5149",
+    "title": "[TRỌN BỘ PHẦN 8] XUYÊN SÁCH PHẢN DIỆN: TA CƯỚP MẤT HỒNG NHAN THIÊN MỆNH Bị biếm đến Dật Châu, Cố Mặc Nhiễm (Full Trọn Bộ 2:05:55)",
+    "description": "Cố Mặc Nhiễm, một người có tài năng phi thường, bị biếm đến Dật Châu. Ngay khi đặt chân đến nơi này, Cố Mặc Nhiễm đã nhanh chóng chứng minh tài năng của mình bằng cách dẫn đầu dân làng đào kênh tưới ruộng và giúp lão binh mở dịch vụ chuyển phát nhanh. Nhờ những sáng kiến của mình, cuộc sống của người dân Dật Châu đã trở nên thuận lợi hơn. Nhịp độ cao trào của bộ phim diễn ra khi Cố Mặc Nhiễm phải đối mặt với nhiều thử thách và thách thức. Với sự tài năng và quyết tâm của mình, Cố Mặc Nhiễm đã chứng minh rằng ngay cả trong hoàn cảnh khó khăn nhất, một người vẫn có thể đạt được thành công. Bộ phim mang lại cho người xem cảm xúc mạnh mẽ và trải nghiệm xem bản dài trọn bộ là một trải nghiệm đáng nhớ.",
+    "thumbnail": "/api/thumbnail/2751058802015149",
+    "coverImage": "/api/thumbnail/2751058802015149",
+    "channelName": "Nỡm Mê Phim",
+    "genres": [
+      "Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-27510588_02015149",
+        "seriesId": "series-long-27510588_02015149",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHẦN 8] XUYÊN SÁCH PHẢN DIỆN: TA CƯỚP MẤT HỒNG NHAN THIÊN MỆNH Bị biếm đến Dật Châu, Cố Mặc Nhiễm (Full Trọn Bộ 2:05:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2751058802015149",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2751058802015149&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:55",
+        "thumbnail": "/api/thumbnail/2751058802015149",
+        "viewsCount": 21903,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-15687996_65068678",
     "slug": "xem-tiep-xem-ngay-bo-phim-hoat-hinh-trung-quoc-cuc-hay-nhat-kiem-khai--8678",
     "title": "▶️ Xem tiếp: Xem ngay bộ phim hoạt hình Trung Quốc cực hay: Nhất Kiếm Khai Thiên - Thức Tỉnh Hệ Thống Gia Hào (Full Trọn Bộ 11:10:04)",
