@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10446433_14709841",
+    "slug": "phim-hay-tron-bo-ai-y-dien-nien-yeu-em-den-bac-dau-full-tron-bo-4-53-2-9841",
+    "title": "(PHIM HAY, TRỌN BỘ) - Ái Ý Diên Niên (Yêu Em Đến Bạc Đầu). (Full Trọn Bộ 4:53:20)",
+    "description": "Bộ phim Ái Ý Diên Niên (Yêu Em Đến Bạc Đầu) bắt đầu khi một bác sĩ trẻ gặp gỡ một người phụ nữ bí ẩn sau khi bị trộm cắp ở sân bay. Cả hai mất liên lạc, nhưng bác sĩ trẻ không thể quên được người phụ nữ đó. Sau một thời gian tìm kiếm, bác sĩ trẻ cuối cùng cũng tìm thấy người phụ nữ đó ở Tây Tạng. Anh quyết định theo đuổi cô đến nơi cô đang sống, bất chấp những khó khăn và nguy hiểm trên đường đi. Bộ phim mang lại một trải nghiệm hấp dẫn và cảm xúc sâu sắc cho người xem. Với thời lượng 4 giờ 53 phút, phim đã xây dựng một câu chuyện phức tạp và đầy đủ về tình yêu và sự kiên nhẫn. Mỗi cảnh quay đều được thể hiện một cách chi tiết và sống động, giúp người xem dễ dàng hình dung và thấu hiểu cảm xúc của nhân vật. Ái Ý Diên Niên là một bộ phim đáng xem, mang lại một trải nghiệm xem phim đầy đủ và thú vị.",
+    "thumbnail": "/api/thumbnail/1044643314709841",
+    "coverImage": "/api/thumbnail/1044643314709841",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-10446433_14709841",
+        "seriesId": "series-long-10446433_14709841",
+        "partNumber": 1,
+        "title": "(PHIM HAY, TRỌN BỘ) - Ái Ý Diên Niên (Yêu Em Đến Bạc Đầu). (Full Trọn Bộ 4:53:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1044643314709841",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1044643314709841&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:53:20",
+        "thumbnail": "/api/thumbnail/1044643314709841",
+        "viewsCount": 2500,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-26262083_14567090",
     "slug": "khoi-dau-la-tan-nhan-tran-ma-ty-ta-tung-buoc-vo-dich-thien-ha-xiu-revi-7090",
     "title": "Khởi Đầu Là Tân Nhân Trấn Ma Ty, Ta Từng Bước Vô Địch Thiên Hạ! | Xíu Review Phim Hànquốc (Full Trọn Bộ 7:11:30)",
