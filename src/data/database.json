@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16650517_44567603",
+    "slug": "tron-bo-16-trai-nghiem-ngay-hanh-trinh-xuyen-khong-day-kich-tinh-voi-b-7603",
+    "title": "Trọn bộ: [16+] Trải nghiệm ngay hành trình xuyên không đầy kịch tính với bộ phim hoạt hình Xuyên Không Đ... (Full Trọn Bộ 8:03:29)",
+    "description": "Trong bộ phim hoạt hình Xuyên Không Đ..., chúng ta được mang đến một thế giới đầy kịch tính và phiêu lưu. Nhân vật chính của câu chuyện là một người đang tìm kiếm một cách để vượt qua những khó khăn trong cuộc sống. Trong một đêm bất chợt, họ tình cờ bước vào một chiếc máy thời gian và được đưa đến một thế giới khác. Đây là lúc cuộc phiêu lưu thực sự bắt đầu, khi họ phải đối mặt với những thử thách và nguy hiểm mới. Bộ phim mang đến một trải nghiệm xem đầy hấp dẫn với nhịp độ cao trào và cảm xúc mạnh mẽ. Với thời lượng lên đến 8 giờ 3 phút, người xem sẽ được đưa vào một thế giới đầy màu sắc và thú vị. Mỗi cảnh quay đều được chăm chút và đầu tư kỹ lưỡng, mang đến một trải nghiệm xem tuyệt vời.",
+    "thumbnail": "/api/thumbnail/1665051744567603",
+    "coverImage": "/api/thumbnail/1665051744567603",
+    "channelName": "Matilda",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-16650517_44567603",
+        "seriesId": "series-long-16650517_44567603",
+        "partNumber": 1,
+        "title": "Trọn bộ: [16+] Trải nghiệm ngay hành trình xuyên không đầy kịch tính với bộ phim hoạt hình Xuyên Không Đ... (Full Trọn Bộ 8:03:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1665051744567603",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1665051744567603&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:03:29",
+        "thumbnail": "/api/thumbnail/1665051744567603",
+        "viewsCount": 49637,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-27510588_02015149",
     "slug": "tron-bo-phan-8-xuyen-sach-phan-dien-ta-cuop-mat-hong-nhan-thien-menh-b-5149",
     "title": "[TRỌN BỘ PHẦN 8] XUYÊN SÁCH PHẢN DIỆN: TA CƯỚP MẤT HỒNG NHAN THIÊN MỆNH Bị biếm đến Dật Châu, Cố Mặc Nhiễm (Full Trọn Bộ 2:05:55)",
@@ -5191,7 +5228,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "episodes": [
       {
         "id": "ep-long-11722435_75563560",
