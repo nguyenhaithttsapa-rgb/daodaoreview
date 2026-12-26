@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14605214_56064730",
+    "slug": "full-phu-dao-to-su-mua-11-bo-vietsub-phu-dao-to-su-mua-11-tap-1-328-ph-4730",
+    "title": "Full | Phù Đạo Tổ Sư Mùa 11 | Bơ Vietsub Phù Đạo Tổ Sư mùa 11, tập 1–328 | Phim hoạt hình tiên hiệp Trung (Full Trọn Bộ 5:24:46)",
+    "description": "Trong \"Phù Đạo Tổ Sư Mùa 11 | Bơ Vietsub Phù Đạo Tổ Sư mùa 11, tập 1–328\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hoạt Hình Trung Quốc Thuyết Minh thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1460521456064730",
+    "coverImage": "/api/thumbnail/1460521456064730",
+    "channelName": "Hoạt Hình Trung Quốc Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-14605214_56064730",
+        "seriesId": "series-long-14605214_56064730",
+        "partNumber": 1,
+        "title": "Full | Phù Đạo Tổ Sư Mùa 11 | Bơ Vietsub Phù Đạo Tổ Sư mùa 11, tập 1–328 | Phim hoạt hình tiên hiệp Trung (Full Trọn Bộ 5:24:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1460521456064730",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1460521456064730&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:24:46",
+        "thumbnail": "/api/thumbnail/1460521456064730",
+        "viewsCount": 27706,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-17993218_68077304",
     "slug": "tap-2-phim-hay-tron-bo-3-nam-pha-cuc-phim-thuyet-minh-moi-nhat-phim-ai-7304",
     "title": "Tập 2: Phim hay trọn bộ 3 năm phá cục, phim thuyết minh mới nhất, phim AI | Vitamin Sách 1988 (Full Trọn Bộ 31:04)",
