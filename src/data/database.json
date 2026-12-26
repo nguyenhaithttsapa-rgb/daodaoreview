@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14573572_66141439",
+    "slug": "full-toi-that-lung-buoc-bung-nuoi-anh-ban-cung-phong-ngheo-suot-nua-na-1439",
+    "title": "[FULL] Tôi thắt lưng buộc bụng nuôi anh bạn cùng phòng nghèo suốt nửa năm Ai ngờ anh lại là đại gia tỷ phú (Full Trọn Bộ 2:03:34)",
+    "description": "Trong \"[FULL] Tôi thắt lưng buộc bụng nuôi anh bạn cùng phòng nghèo suốt nửa năm Ai ngờ anh lại là đại gia tỷ phú\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 3 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chị Đại Review thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1457357266141439",
+    "coverImage": "/api/thumbnail/1457357266141439",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-14573572_66141439",
+        "seriesId": "series-long-14573572_66141439",
+        "partNumber": 1,
+        "title": "[FULL] Tôi thắt lưng buộc bụng nuôi anh bạn cùng phòng nghèo suốt nửa năm Ai ngờ anh lại là đại gia tỷ phú (Full Trọn Bộ 2:03:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1457357266141439",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1457357266141439&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:03:34",
+        "thumbnail": "/api/thumbnail/1457357266141439",
+        "viewsCount": 18650,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-15510534_60173369",
     "slug": "nguoi-doi-che-ta-khong-co-thien-phu-ta-luyen-khi-bua-cung-ra-bao-vat-c-3369",
     "title": "Người Đời Chê Ta Không Có Thiên Phú, Ta Luyện Khí Bừa Cũng Ra Bảo Vật Cực Phẩm. (Full Trọn Bộ 14:20:59)",
