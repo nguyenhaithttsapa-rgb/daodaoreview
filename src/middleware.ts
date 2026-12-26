@@ -44,7 +44,7 @@ const BARE_METAL_VPS_BOT_ASNS = new Set([
 // 26 quốc gia có đông cộng đồng người Việt sinh sống (cho phép điện thoại cài en-US/de-DE/ja-JP mở thẳng link từ iMessage/Zalo/Messenger mượt 100% không qua màn hình trung gian)
 const VIET_DIASPORA_COUNTRIES = new Set([
   'US', 'CA', 'AU', 'NZ', 'JP', 'KR', 'TW', 'SG', 'MY', 'TH',
-  'DE', 'FR', 'GB', 'CZ', 'PL', 'NL', 'SE', 'NO', 'DK', 'FI',
+  'DE', 'FR', 'GB', 'IE', 'IN', 'PH', 'ID', 'CZ', 'PL', 'NL', 'SE', 'NO', 'DK', 'FI',
   'CH', 'AT', 'BE', 'IT', 'ES', 'RU',
 ]);
 

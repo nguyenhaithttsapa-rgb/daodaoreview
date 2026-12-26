@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import SiteFooter from "@/components/SiteFooter";
 import Script from "next/script";
 
 
@@ -46,8 +47,13 @@ export const metadata: Metadata = {
     images: ["https://daodaoreview.com/og-image.jpg"],
   },
   alternates: {
-    // Next.js tự động xuất <link rel="canonical" href="https://daodaoreview.com/"> ở trang chủ và cho phép trang con /watch/[slug] ghi đè canonical riêng
+    // Next.js tự động xuất <link rel="canonical" href="https://daodaoreview.com/"> ở trang chủ và cho phép trang con /watch/[slug] hoặc /en ghi đè canonical riêng
     canonical: 'https://daodaoreview.com/',
+    languages: {
+      'vi-VN': 'https://daodaoreview.com/',
+      'en': 'https://daodaoreview.com/en',
+      'x-default': 'https://daodaoreview.com/',
+    },
     types: {
       'application/rss+xml': 'https://daodaoreview.com/feed.xml',
     },
@@ -90,53 +96,31 @@ export default function RootLayout({
         <meta name="robots" content="index, follow, max-image-preview:large" />
       </head>
       <body className="min-h-full flex flex-col bg-[#05010a] text-slate-100 font-sans selection:bg-cyan-500 selection:text-white relative overflow-x-hidden">
-        {/* Google Analytics (lọc headless bot & chỉ nạp gtag.js khi là người dùng Việt Nam / có Referer / có tương tác thật e.isTrusted) */}
+        {/* Google Analytics GA4 (bảo toàn 100% khách thật trên Android WebView Facebook/Zalo/Messenger & khách quốc tế /en, chỉ chặn đúng trình duyệt tự động webdriver/headless bot) */}
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             (function(){
               var ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
+              var isZeroViewport = (window.outerWidth === 0 && window.outerHeight === 0) && (window.innerWidth === 0 && window.innerHeight === 0);
               var isBot = (typeof navigator !== 'undefined' && navigator.webdriver === true) ||
-                /HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|Cypress|Bytespider|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|BLEXBot|bot|crawler|spider|Preview/i.test(ua) ||
-                (window.outerWidth === 0 && window.outerHeight === 0);
+                /\\b(?:HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|Cypress|SlimerJS|Bytespider|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|BLEXBot|Googlebot|bingbot|YandexBot|Applebot|DuckDuckBot|AdsBot-Google|Mediapartners-Google|Google-InspectionTool)\\b/i.test(ua) ||
+                isZeroViewport;
               if (isBot) {
                 window['ga-disable-G-HYVH98WXZN'] = true;
                 return;
               }
+              if (window.__ddrGaBooted) return;
+              window.__ddrGaBooted = true;
               window.dataLayer = window.dataLayer || [];
               window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
-
-              var langs = (navigator.languages ? navigator.languages.join(',') : (navigator.language || '')).toLowerCase();
-              var tz = '';
-              try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e) {}
-              var hasRef = Boolean(document.referrer);
-              var hasVi = langs.indexOf('vi') !== -1 || tz === 'Asia/Saigon' || tz === 'Asia/Ho_Chi_Minh' || tz === 'Asia/Bangkok';
-              var hasHumanCookie = document.cookie.indexOf('ddr_human=1') !== -1;
-
-              function bootGa() {
-                if (window.__ddrGaBooted) return;
-                window.__ddrGaBooted = true;
-                window.__ddrGaHold = false;
-                var s = document.createElement('script');
-                s.async = true;
-                s.src = 'https://www.googletagmanager.com/gtag/js?id=G-HYVH98WXZN';
-                document.head.appendChild(s);
-                window.gtag('js', new Date());
-                window.gtag('config', 'G-HYVH98WXZN');
-              }
-
-              if (hasVi || hasRef || hasHumanCookie) {
-                bootGa();
-              } else {
-                // Phiên Direct từ múi giờ/ngôn ngữ ngoại quốc (vd: Frankfurt datacenter anti-detect bot): chỉ tải gtag.js khi có thao tác chạm/cuộn/click thật (e.isTrusted)
-                window.__ddrGaHold = true;
-                var events = ['pointerdown', 'touchstart', 'keydown', 'wheel'];
-                var onHuman = function(e) {
-                  if (!e || e.isTrusted !== true) return;
-                  for (var i = 0; i < events.length; i++) window.removeEventListener(events[i], onHuman);
-                  bootGa();
-                };
-                for (var j = 0; j < events.length; j++) window.addEventListener(events[j], onHuman, { passive: true });
-              }
+              var s = document.createElement('script');
+              s.async = true;
+              s.src = 'https://www.googletagmanager.com/gtag/js?id=G-HYVH98WXZN';
+              document.head.appendChild(s);
+              window.gtag('js', new Date());
+              window.gtag('config', 'G-HYVH98WXZN', {
+                page_path: window.location.pathname + window.location.search
+              });
             })();
           `}
         </Script>
@@ -151,30 +135,7 @@ export default function RootLayout({
         <div className="relative z-0 flex flex-col min-h-screen">
           <Navbar />
           <main className="flex-1">{children}</main>
-          <div
-            data-ttv-deeplink="v2"
-            className="mx-auto my-6 max-w-4xl px-5 py-3.5 rounded-2xl bg-[#0c0618]/90 border border-purple-800/45 text-xs sm:text-sm leading-relaxed text-slate-300 shadow-[0_0_20px_rgba(168,85,247,0.08)]"
-          >
-            🎮 <strong className="text-cyan-300">Chuyên mục Đối tác Công nghệ &amp; Cấu hình Giải trí 3D:</strong> Tham khảo thêm{' '}
-            <a href="https://thuthuatviet.com/gaming-giai-tri/cach-tinh-cong-suat-nguon-psu-va-chong-nghen-co-chai-cpu-gpu/" target="_blank" rel="noopener" className="text-cyan-400 hover:text-cyan-300 font-semibold underline decoration-cyan-500/40">cách tính công suất nguồn PSU và kiểm tra nghẽn cổ chai PC</a> •{' '}
-            <a href="https://thuthuatviet.com/gaming-giai-tri/huong-dan-toi-uu-card-onboard-intel-uhd-choi-game-khong-lag/" target="_blank" rel="noopener" className="text-cyan-400 hover:text-cyan-300 font-semibold underline decoration-cyan-500/40">cách tối ưu card onboard Intel UHD tăng 20–30 FPS không lag</a> •{' '}
-            <a href="https://thuthuatviet.com/gaming-giai-tri/mot-so-meo-tang-fps-trong-khi-choi-game-tren-laptop/" target="_blank" rel="noopener" className="text-cyan-400 hover:text-cyan-300 font-semibold underline decoration-cyan-500/40">mẹo tăng FPS và giảm giật lag khi chơi game trên laptop</a> •{' '}
-            <a href="https://thuthuatviet.com/gaming-giai-tri/uu-va-nhuoc-diem-cua-viec-choi-game-tren-trinh-gia-lap/" target="_blank" rel="noopener" className="text-cyan-400 hover:text-cyan-300 font-semibold underline decoration-cyan-500/40">kinh nghiệm chọn và tối ưu trình giả lập game trên PC</a> trên <strong className="text-slate-200">Thủ Thuật Việt</strong>.
-          </div>
-          <footer className="border-t border-purple-900/50 bg-[#0a0514]/80 backdrop-blur py-8 text-center text-xs text-purple-300/60">
-            <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <p>© 2026 Dao Dao Review. Trang tổng hợp video nhúng trực tiếp từ các nền tảng mạng xã hội.</p>
-              <nav aria-label="Thông tin pháp lý và liên hệ" className="flex flex-wrap justify-center gap-4">
-                <Link href="/bo-phim" className="hover:text-cyan-400 transition-colors">Hệ liệt trọn bộ</Link>
-                <Link href="/muc-luc" className="hover:text-cyan-400 transition-colors">Mục lục toàn kho phim</Link>
-                <Link href="/about" className="hover:text-cyan-400 transition-colors">Giới thiệu</Link>
-                <Link href="/privacy-policy" className="hover:text-cyan-400 transition-colors">Chính sách bảo mật</Link>
-                <Link href="/terms" className="hover:text-cyan-400 transition-colors">Điều khoản</Link>
-                <Link href="/dmca" className="hover:text-cyan-400 transition-colors">Bản quyền DMCA</Link>
-                <Link href="/contact" className="hover:text-cyan-400 transition-colors">Liên hệ</Link>
-              </nav>
-            </div>
-          </footer>
+          <SiteFooter />
         </div>
       </body>
     </html>

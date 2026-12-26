@@ -536,6 +536,47 @@ function buildVideoSitemapXml(seriesList) {
       );
     }
 
+    // English Edition (/en) AdSense & International SEO Pillar Routes (curated high-value pages only — zero crawl-budget bloat)
+    const enPillarRoutes = [
+      ['/en', nowDateStr, 'daily', '0.90'],
+      ['/en/series', nowDateStr, 'daily', '0.85'],
+      ['/en/genre/3d-cultivation', nowDateStr, 'daily', '0.85'],
+      ['/en/genre/xianxia-swordplay', nowDateStr, 'daily', '0.85'],
+      ['/en/genre/apocalypse-survival', nowDateStr, 'daily', '0.85'],
+      ['/en/genre/time-travel-historical', nowDateStr, 'daily', '0.85'],
+      ['/en/genre/rebirth-revenge', nowDateStr, 'daily', '0.85'],
+      ['/en/genre/modern-ceo-romance', nowDateStr, 'daily', '0.85'],
+      ['/en/genre/palace-intrigue', nowDateStr, 'daily', '0.85'],
+      ['/en/about', nowDateStr, 'monthly', '0.50'],
+      ['/en/privacy-policy', nowDateStr, 'monthly', '0.40'],
+      ['/en/terms', nowDateStr, 'monthly', '0.40'],
+      ['/en/dmca', nowDateStr, 'monthly', '0.40'],
+      ['/en/contact', nowDateStr, 'monthly', '0.50'],
+    ];
+    for (const [p, d, freq, prio] of enPillarRoutes) {
+      xml.push(
+        `<url><loc>${baseUrl}${p}</loc><lastmod>${d}</lastmod><changefreq>${freq}</changefreq><priority>${prio}</priority></url>`
+      );
+    }
+
+    const curatedEnWatchSlugs = [
+      'than-an-40-tap-thuyet-minh-trieu-lo-tu-vuong-an-vu-full-tron-bo',
+      'hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan-youku',
+      '537k-luot-xem-7k-cam-xuc-tien-nghich-tap-1-20-thuyet-minh-full-4k-phim-1792',
+      'trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me-full-tron-bo',
+      'tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu-cuoi-rong-trang-full-tron-bo',
+      'vet-sach-app-vay-doi-mat-the-ai-ngo-bung-phat-som-2-ngay-full-tron-bo',
+      'bi-co-trung-can-bien-dang-khien-4-anh-em-tron-cuoi-lay-chu-ut-full-tron-bo',
+      'bac-si-thien-tai-xuyen-khong-ve-nam-1978-ly-huong-nam-mua-1-tron-bo',
+    ];
+    for (const cSlug of curatedEnWatchSlugs) {
+      if (seriesBySlugMap.has(cSlug) && !slugRedirectMap[cSlug]) {
+        xml.push(
+          `<url><loc>${escapeXml(`${baseUrl}/en/watch/${cSlug}`)}</loc><lastmod>${nowDateStr}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>`
+        );
+      }
+    }
+
     xml.push('</urlset>');
     return xml.join('\n');
   }

@@ -13,6 +13,7 @@ import { countWords, enrichMovieSummary } from '@/lib/summaryEnricher';
 import { buildDynamicSeoArticle, computeEditorialScores } from '@/lib/editorialArticleBuilder';
 import { formatCleanHeadline } from '@/lib/titleFormatter';
 import { getCategoryHubByLabel } from '@/lib/hubConfig';
+import { CURATED_EN_SERIES } from '@/lib/enEditorial';
 import { Play, ChevronRight, ChevronLeft, CheckCircle2, Sparkles, BookOpen, Award, ShieldCheck } from 'lucide-react';
 
 interface WatchPageProps {
@@ -238,6 +239,15 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
       : {}),
     alternates: {
       canonical: canonicalUrl,
+      ...(CURATED_EN_SERIES[series.slug]
+        ? {
+            languages: {
+              'vi-VN': canonicalUrl,
+              'en': `https://daodaoreview.com/en/watch/${series.slug}`,
+              'x-default': canonicalUrl,
+            },
+          }
+        : {}),
     },
     openGraph: {
       title: pageTitle,
