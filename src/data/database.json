@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-11180500_07488274",
+    "slug": "mua-1-mua-3-thai-huyen-thai-chau-truyen-tran-truong-an-nguoi-da-van-na-8274",
+    "title": "Mùa 1 - Mùa 3 | Thái Huyền Thai Châu Truyện Trần Trường An, người đã vạn năm không thể tu luyện, bị sư phụ (Full Trọn Bộ 6:20:43)",
+    "description": "Trần Trường An, một người đã sống vạn năm mà không thể tu luyện, đã bị sư phụ đuổi khỏi sư môn. Bị phán xét và bị loại khỏi thế giới tu luyện, hắn đã mang theo thần thú Kỳ Lân và trở về gia tộc họ Trần đang sa sút. Gia tộc họ Trần từng là một trong những gia đình quyền lực nhất, nhưng nay đã trở nên suy yếu và đang trên đà tuyệt diệt. Trần Trường An hy vọng rằng mình có thể sử dụng năng lực và kinh nghiệm của mình để giúp gia tộc họ Trần phục hồi lại vị thế của mình. Khi xem bộ phim này, bạn sẽ được trải nghiệm một hành trình đầy thách thức và cảm xúc. Với thời lượng 6 giờ 20 phút, bộ phim này sẽ mang lại cho bạn một trải nghiệm xem phim đầy đủ và thú vị. Bạn sẽ được xem những cảnh hành động đầy kịch tính, những tình huống hài hước và những khoảnh khắc cảm động.",
+    "thumbnail": "/api/thumbnail/1118050007488274",
+    "coverImage": "/api/thumbnail/1118050007488274",
+    "channelName": "Thái Huyền Thai Châu Truyện – Trần Trường An",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-11180500_07488274",
+        "seriesId": "series-long-11180500_07488274",
+        "partNumber": 1,
+        "title": "Mùa 1 - Mùa 3 | Thái Huyền Thai Châu Truyện Trần Trường An, người đã vạn năm không thể tu luyện, bị sư phụ (Full Trọn Bộ 6:20:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1118050007488274",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1118050007488274&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:20:43",
+        "thumbnail": "/api/thumbnail/1118050007488274",
+        "viewsCount": 140000,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "series-long-17284099_15051247",
+    "slug": "mua-4-mua-6-thai-huyen-thai-chau-truyen-tran-truong-an-sieu-tiet-kiem--1247",
+    "title": "Mùa 4 - Mùa 6 - Thái Huyền Thai Châu Truyện Trần Trường An - Siêu Tiết Kiệm Với | Phim HH AI (Full Trọn Bộ 6:28:27)",
+    "description": "Trong mùa hè nóng bức, một nhóm trẻ nhỏ quyết định tổ chức một chuyến đi chơi đến một khu rừng xa xôi. Tuy nhiên, chuyến đi của họ trở nên bất ngờ khi họ phát hiện ra một chiếc túi bị bỏ lại trong rừng. Khi mở túi, họ phát hiện ra một số đồ vật kỳ lạ và một bản đồ dẫn đến một ngôi nhà bí ẩn. Nhịp độ của phim tăng cao khi nhóm trẻ nhỏ quyết định khám phá ngôi nhà bí ẩn. Họ phải đối mặt với nhiều thử thách và nguy hiểm, nhưng cũng được trải nghiệm những điều thú vị và bất ngờ. Qua hành trình, nhóm trẻ nhỏ học được nhiều bài học quý giá về sự liều lĩnh, trung thực và đoàn kết.",
+    "thumbnail": "/api/thumbnail/1728409915051247",
+    "coverImage": "/api/thumbnail/1728409915051247",
+    "channelName": "Thái Huyền Thai Châu Truyện – Trần Trường An",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-17284099_15051247",
+        "seriesId": "series-long-17284099_15051247",
+        "partNumber": 1,
+        "title": "Mùa 4 - Mùa 6 - Thái Huyền Thai Châu Truyện Trần Trường An - Siêu Tiết Kiệm Với | Phim HH AI (Full Trọn Bộ 6:28:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1728409915051247",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1728409915051247&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:28:27",
+        "thumbnail": "/api/thumbnail/1728409915051247",
+        "viewsCount": 1500,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-20963605_67690425",
     "slug": "xuyen-thanh-co-gai-mo-coi-bi-ep-ga-nho-ruong-cua-me-ruot-de-lai-ma-lam-0425",
     "title": "Xuyên Thành Cô Gái Mồ Côi Bị Ép Gả Nhờ Rương Của Mẹ Ruột Để Lại Mà Làm Giàu | Review Phim Ngắn (Full Trọn Bộ 2:46:29)",
@@ -154633,7 +154707,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-26",
     "episodes": [
       {
         "id": "ep-long-17234135_55587452",
