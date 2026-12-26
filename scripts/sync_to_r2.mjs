@@ -871,6 +871,68 @@ function buildVideoSitemapXml(seriesList) {
     }
   }
 
+  // 6. Auto-submit newly published / updated clean URLs from sitemap.xml to Bing & Global IndexNow (eliminates Bing Webmaster Tools "not submitted via IndexNow" warning without spamming unchanged URLs)
+  try {
+    const INDEXNOW_HOST = 'daodaoreview.com';
+    const INDEXNOW_KEY = '5d1a03a3348433d435e89b34514de8f0';
+    const INDEXNOW_KEY_LOCATION = `https://${INDEXNOW_HOST}/${INDEXNOW_KEY}.txt`;
+    if (!manifest.indexNowUrls || typeof manifest.indexNowUrls !== 'object') {
+      manifest.indexNowUrls = {};
+    }
+
+    const urlEntries = [...mainSitemapXmlStr.matchAll(/<url><loc>(.*?)<\/loc><lastmod>(.*?)<\/lastmod>/g)];
+    const deltaUrls = [];
+    for (const m of urlEntries) {
+      const loc = m[1].replace(/&amp;/g, '&');
+      const lastMod = m[2];
+      if (manifest.indexNowUrls[loc] !== lastMod) {
+        deltaUrls.push({ loc, lastMod });
+      }
+    }
+
+    if (deltaUrls.length > 0) {
+      const batch = deltaUrls.slice(0, 9500);
+      const urlList = [...new Set([...batch.map((x) => x.loc), `https://${INDEXNOW_HOST}/sitemap.xml`])];
+      const payload = JSON.stringify({
+        host: INDEXNOW_HOST,
+        key: INDEXNOW_KEY,
+        keyLocation: INDEXNOW_KEY_LOCATION,
+        urlList,
+      });
+
+      const endpoints = ['https://www.bing.com/indexnow', 'https://api.indexnow.org/indexnow'];
+      let anyAccepted = false;
+      for (const ep of endpoints) {
+        try {
+          const idxRes = await fetch(ep, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json; charset=utf-8' },
+            body: payload,
+            signal: AbortSignal.timeout(30000),
+          });
+          console.log(`📡 IndexNow (${ep}): HTTP ${idxRes.status} (${urlList.length} URLs)`);
+          if (idxRes.status === 200 || idxRes.status === 202) {
+            anyAccepted = true;
+          }
+        } catch (epErr) {
+          console.warn(`⚠️ IndexNow (${ep}) network warning: ${epErr.message}`);
+        }
+      }
+
+      if (anyAccepted) {
+        for (const item of batch) {
+          manifest.indexNowUrls[item.loc] = item.lastMod;
+        }
+        fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest), 'utf8');
+        console.log(`✅ IndexNow delta recorded in manifest (${batch.length} new/updated URLs).`);
+      }
+    } else {
+      console.log('⏭️ IndexNow: 0 new/updated URLs since last submission.');
+    }
+  } catch (idxErr) {
+    console.warn(`⚠️ IndexNow auto-submit skipped: ${idxErr.message}`);
+  }
+
   console.log('🎉 R2 sync complete!');
 }
 
