@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19658377_50942698",
+    "slug": "review-phim-tho-san-hang-hoi-tron-bo-dua-vao-ky-nang-danh-gia-kho-bau--2698",
+    "title": "REVIEW PHIM : THỢ SĂN HÀNG HỜI.TRỌN BỘ Dựa vào kỹ năng đánh giá kho báu siêu phàm ở kiếp trước, bậc thầy tái (Full Trọn Bộ 2:07:26)",
+    "description": "Bộ phim \"THỢ SĂN HÀNG HỜI.TRỌN BỘ Dựa vào kỹ năng đánh giá kho báu siêu phàm ở kiếp trước, bậc thầy tái\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 7 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh AĐG Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1965837750942698",
+    "coverImage": "/api/thumbnail/1965837750942698",
+    "channelName": "AĐG Review",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-19658377_50942698",
+        "seriesId": "series-long-19658377_50942698",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : THỢ SĂN HÀNG HỜI.TRỌN BỘ Dựa vào kỹ năng đánh giá kho báu siêu phàm ở kiếp trước, bậc thầy tái (Full Trọn Bộ 2:07:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1965837750942698",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1965837750942698&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:07:26",
+        "thumbnail": "/api/thumbnail/1965837750942698",
+        "viewsCount": 408000,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-18206231_23406801",
     "slug": "2-co-gai-vua-tro-ve-da-khie-ca-hao-mon-phai-khiep-so-review-phim-ngan--6801",
     "title": "2.Cô gái vừa trở về đã khiế cả hào môn phải khiếp sợ | Review Phim Ngắn (Full Trọn Bộ 44:39)",
