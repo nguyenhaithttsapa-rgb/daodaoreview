@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22354941_37343012",
+    "slug": "phan-2-xuyen-khong-o-re-cung-nang-vuot-loan-the-full-tron-bo-3-07-35-3012",
+    "title": "Phần 2: Xuyên Không Ở Rể, Cùng Nàng Vượt Loạn Thế! (Full Trọn Bộ 3:07:35)",
+    "description": "Một sinh viên ngành lịch sử bất ngờ xuyên không về cuối thời Bắc Tống, trở thành chàng rể vô dụng bị cả Hàn gia khinh thường. Anh ta mang theo kiến thức và kỹ năng hiện đại, nhưng lại không thể thích nghi với cuộc sống ở thời đại đó. Cô dâu Hàn gia, một người phụ nữ thông minh và quyết đoán, bắt đầu nhận ra tiềm năng của chồng mình và quyết định giúp anh ta vượt qua khó khăn. Phim Phần 2: Xuyên Không Ở Rể, Cùng Nàng Vượt Loạn Thế! mang lại cho người xem một trải nghiệm thú vị và đầy bất ngờ. Với nhịp độ cao trào và tình tiết hấp dẫn, phim sẽ giữ bạn ngồi xem đến cuối. Cảm xúc và tình cảm giữa chàng rể và cô dâu sẽ khiến bạn cảm thấy ấm áp và hạnh phúc. Phim dài 3 giờ 7 phút, bạn có thể xem trên kênh Thỏ Phim 0H.",
+    "thumbnail": "/api/thumbnail/2235494137343012",
+    "coverImage": "/api/thumbnail/2235494137343012",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-22354941_37343012",
+        "seriesId": "series-long-22354941_37343012",
+        "partNumber": 1,
+        "title": "Phần 2: Xuyên Không Ở Rể, Cùng Nàng Vượt Loạn Thế! (Full Trọn Bộ 3:07:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2235494137343012",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2235494137343012&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:07:35",
+        "thumbnail": "/api/thumbnail/2235494137343012",
+        "viewsCount": 32195,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-29605468_28910209_8",
     "slug": "phan-6-tuyet-the-ma-than-diep-thu-full-tron-bo-7-00-14-2098",
     "title": "Phần 6 - Tuyệt Thế Ma Thần Diệp Thu. (Full Trọn Bộ 7:00:14)",
