@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29369974_75600429_4",
+    "slug": "full-mua-1-2-ta-la-em-gai-cua-tam-thanh-ai-me-the-loai-tien-hiep-hai-h-4294",
+    "title": "[FULL MÙA 1 + 2 ] TA LÀ EM GÁI CỦA TAM THANH Ai mê thể loại tiên hiệp hài hước, nữ chính vừa đáng yêu vừa bá (Full Trọn Bộ 3:45:33)",
+    "description": "\"[FULL MÙA 1 + 2 ] TA LÀ EM GÁI CỦA TAM THANH Ai mê thể loại tiên hiệp hài hước, nữ chính vừa đáng yêu vừa bá\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 45 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Cá Heo Hài Hước thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/29369974756004294",
+    "coverImage": "/api/thumbnail/29369974756004294",
+    "channelName": "Cá Heo Hài Hước",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-29369974_75600429_4",
+        "seriesId": "series-long-29369974_75600429_4",
+        "partNumber": 1,
+        "title": "[FULL MÙA 1 + 2 ] TA LÀ EM GÁI CỦA TAM THANH Ai mê thể loại tiên hiệp hài hước, nữ chính vừa đáng yêu vừa bá (Full Trọn Bộ 3:45:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29369974756004294",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29369974756004294&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:45:33",
+        "thumbnail": "/api/thumbnail/29369974756004294",
+        "viewsCount": 69000,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-14516106_46769106",
     "slug": "s1-cang-cuoi-cang-yeu-cuoc-hon-nhan-hai-nam-giua-tong-tai-va-nu-bac-si-9106",
     "title": "S1 - Càng Cưới Càng Yêu - Cuộc hôn nhân hai năm giữa tổng tài và nữ bác sĩ thú y - Lốp Ngôn Tình | Phim ngôn (Full Trọn Bộ 3:57:54)",
