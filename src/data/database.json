@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18719342_80620335",
+    "slug": "xem-tiep-bom-tan-hoat-hinh-xuyen-khong-cuc-cuon-xuyen-khong-vao-the-gi-0335",
+    "title": "▶️ Xem tiếp: Bom tấn hoạt hình xuyên không cực cuốn: Xuyên Không Vào Thế Giới Tây Du Ta Với Tôn Ngộ Không L... (Full Trọn Bộ 6:45:06)",
+    "description": "Bộ phim \"▶️ Xem tiếp: Bom tấn hoạt hình xuyên không cực cuốn: Xuyên Không Vào Thế Giới Tây Du Ta Với Tôn Ngộ Không L...\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 6 giờ 45 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Agatha thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1871934280620335",
+    "coverImage": "/api/thumbnail/1871934280620335",
+    "channelName": "Agatha",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-18719342_80620335",
+        "seriesId": "series-long-18719342_80620335",
+        "partNumber": 1,
+        "title": "▶️ Xem tiếp: Bom tấn hoạt hình xuyên không cực cuốn: Xuyên Không Vào Thế Giới Tây Du Ta Với Tôn Ngộ Không L... (Full Trọn Bộ 6:45:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1871934280620335",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1871934280620335&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:45:06",
+        "thumbnail": "/api/thumbnail/1871934280620335",
+        "viewsCount": 31995,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-28957105_31062903_4",
     "slug": "chong-cu-lai-yeu-toi-tu-cai-nhin-dau-tien-tron-bo-thuyet-minh-dien-vie-9034",
     "title": "Chồng Cũ Lại Yêu Tôi Từ Cái Nhìn Đầu Tiên – Trọn bộ thuyết minh ⭐ Diễn viên Chu Tiểu Tuyết, Hồ Gia Hào Tai (Full Trọn Bộ 1:40:36)",
@@ -234394,7 +234431,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "episodes": [
       {
         "id": "ep-long-36436948_42457200",
