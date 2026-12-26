@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29870462_60256589_2",
+    "slug": "ban-full-16-bo-phim-hoat-hinh-xuyen-khong-den-tu-tien-gioi-ta-thuc-tin-5892",
+    "title": "Bản full: [16+] Bộ phim hoạt hình Xuyên Không Đến Tu Tiên Giới: Ta Thức Tỉnh Hệ Thống Tông Môn Mạnh Nhất xo... (Full Trọn Bộ 10:13:45)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Bản full: [16+] Bộ phim hoạt hình Xuyên Không Đến Tu Tiên Giới: Ta Thức Tỉnh Hệ Thống Tông Môn Mạnh Nhất xo...\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 10 giờ 13 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hoạt hình full thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/29870462602565892",
+    "coverImage": "/api/thumbnail/29870462602565892",
+    "channelName": "Hoạt hình full",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-29870462_60256589_2",
+        "seriesId": "series-long-29870462_60256589_2",
+        "partNumber": 1,
+        "title": "Bản full: [16+] Bộ phim hoạt hình Xuyên Không Đến Tu Tiên Giới: Ta Thức Tỉnh Hệ Thống Tông Môn Mạnh Nhất xo... (Full Trọn Bộ 10:13:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29870462602565892",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29870462602565892&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "10:13:45",
+        "thumbnail": "/api/thumbnail/29870462602565892",
+        "viewsCount": 33783,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-12172133_50986303",
     "slug": "chan-vay-xep-ly-bong-benh-cong-so-thanh-lich-mua-1-trong-sinh-thanh-co-6303",
     "title": "Chân váy xếp ly bồng bềnh công sở thanh lịch [ Mùa 1 ] TRỌNG SINH THÀNH CÔ GÁI MÙ, THỨC TỈNH THIÊN PHÚ SSS (Full Trọn Bộ 6:12:45)",
@@ -3367,7 +3404,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "episodes": [
       {
         "id": "ep-long-25058381_56858179",
