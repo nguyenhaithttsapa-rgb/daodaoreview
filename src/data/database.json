@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-34417294_29366244",
+    "slug": "full-song-lai-xe-nat-kich-ban-phao-hoi-chi-dep-thau-tom-toan-bo-gioi-g-6244",
+    "title": "[FULL] Sống lại xé nát kịch bản pháo hôi Chị đẹp thâu tóm toàn bộ giới giải trí, được Tổng tài bá đạo nâng (Full Trọn Bộ 7:52:36)",
+    "description": "Trong \"[FULL] Sống lại xé nát kịch bản pháo hôi Chị đẹp thâu tóm toàn bộ giới giải trí, được Tổng tài bá đạo nâng\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Nhịp truyện dồn dập, cài cắm nhiều tình tiết vả mặt sảng khoái xen lẫn khoảnh khắc chữa lành cảm xúc, khiến người xem khó lòng rời mắt qua từng chặng diễn biến. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 52 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim Ngôn Tình thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3441729429366244",
+    "coverImage": "/api/thumbnail/3441729429366244",
+    "channelName": "Phim Ngôn Tình",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-34417294_29366244",
+        "seriesId": "series-long-34417294_29366244",
+        "partNumber": 1,
+        "title": "[FULL] Sống lại xé nát kịch bản pháo hôi Chị đẹp thâu tóm toàn bộ giới giải trí, được Tổng tài bá đạo nâng (Full Trọn Bộ 7:52:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3441729429366244",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3441729429366244&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "7:52:36",
+        "thumbnail": "/api/thumbnail/3441729429366244",
+        "viewsCount": 46074,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-32893209_58125231",
     "slug": "xuyen-khong-ve-thoi-bao-cap-co-nghe-hieu-tieng-muon-loai-thuc-tinh-he--5231",
     "title": "[ퟏퟔ+] 퐌퐮̀퐚 ퟏ+ퟐ | Xuyên Không Về Thời Bao Cấp, Cô Nghe Hiểu Tiếng Muôn Loài, Thức Tỉnh Hệ Thống Chăn Nuôi Làm Giàu! (Full Trọn Bộ 5:04:24)",
