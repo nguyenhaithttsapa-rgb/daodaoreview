@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-40312587_47024197",
+    "slug": "mua-4-5-tan-the-am-80-do-toi-o-ham-ngam-nong-toat-mo-hoi-full-tron-bo--4197",
+    "title": "略 [MÙA 4-5] TẬN THẾ ÂM 80 ĐỘ – TÔI Ở HẦM NGẦM NÓNG TOÁT MỒ HÔI! (Full Trọn Bộ 3:58:02)",
+    "description": "Bộ phim \"略 [MÙA 4-5] TẬN THẾ ÂM 80 ĐỘ – TÔI Ở HẦM NGẦM NÓNG TOÁT MỒ HÔI!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 58 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/4031258747024197",
+    "coverImage": "/api/thumbnail/4031258747024197",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-40312587_47024197",
+        "seriesId": "series-long-40312587_47024197",
+        "partNumber": 1,
+        "title": "略 [MÙA 4-5] TẬN THẾ ÂM 80 ĐỘ – TÔI Ở HẦM NGẦM NÓNG TOÁT MỒ HÔI! (Full Trọn Bộ 3:58:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4031258747024197",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4031258747024197&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:58:02",
+        "thumbnail": "/api/thumbnail/4031258747024197",
+        "viewsCount": 53877,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-15081502_28088654",
     "slug": "tieng-viet-dai-du-hap-hoi-ai-co-the-ban-cho-ta-con-duong-truong-sinh-m-8654",
     "title": "Tiếng Việt: Đại Du Hấp Hối, Ai Có Thể Ban Cho Ta Con Đường Trường Sinh – Mùa 2 | Animơ (Full Trọn Bộ 1:36:26)",
