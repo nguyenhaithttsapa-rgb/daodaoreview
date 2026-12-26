@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18787781_63454978",
+    "slug": "moi-tfit-phan-phu-chong-nang-spf50-pa-kiem-dau-24h-kho-thoang-de-dam-l-4978",
+    "title": "[Mới]TFIT Phấn Phủ Chống Nắng SPF50+ PA++++ Kiềm Dầu 24h Khô Thoáng Dễ Dặm Lại Translucent Set Sun Powder 7g (Full Trọn Bộ 2:34:53)",
+    "description": "\"[Mới]TFIT Phấn Phủ Chống Nắng SPF50+ PA++++ Kiềm Dầu 24h Khô Thoáng Dễ Dặm Lại Translucent Set Sun Powder 7g\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 34 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tủn Mũm Mĩm Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1878778163454978",
+    "coverImage": "/api/thumbnail/1878778163454978",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-18787781_63454978",
+        "seriesId": "series-long-18787781_63454978",
+        "partNumber": 1,
+        "title": "[Mới]TFIT Phấn Phủ Chống Nắng SPF50+ PA++++ Kiềm Dầu 24h Khô Thoáng Dễ Dặm Lại Translucent Set Sun Powder 7g (Full Trọn Bộ 2:34:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1878778163454978",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1878778163454978&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:34:53",
+        "thumbnail": "/api/thumbnail/1878778163454978",
+        "viewsCount": 25438,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-22354941_37343012",
     "slug": "phan-2-xuyen-khong-o-re-cung-nang-vuot-loan-the-full-tron-bo-3-07-35-3012",
     "title": "Phần 2: Xuyên Không Ở Rể, Cùng Nàng Vượt Loạn Thế! (Full Trọn Bộ 3:07:35)",
