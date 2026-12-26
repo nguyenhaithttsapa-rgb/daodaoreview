@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24459398_26214123",
+    "slug": "2-7-trieu-luot-xem-1-5k-cam-xuc-chung-ket-thien-ha-de-nhat-bang-dinh-c-4123",
+    "title": "2,7 triệu lượt xem · 1,5K cảm xúc | Chung kết Thiên Hạ Đệ Nhất Bang – Đỉnh cao đại chiến, tranh bá thiên hạ! (Full Trọn Bộ 3:40:03)",
+    "description": "Trong \"2,7 triệu lượt xem · 1,5K cảm xúc | Chung kết Thiên Hạ Đệ Nhất Bang – Đỉnh cao đại chiến, tranh bá thiên hạ!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 40 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Dược Vương Hạ Sơn Hay Cấn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2445939826214123",
+    "coverImage": "/api/thumbnail/2445939826214123",
+    "channelName": "Dược Vương Hạ Sơn Hay Cấn #210",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-24459398_26214123",
+        "seriesId": "series-long-24459398_26214123",
+        "partNumber": 1,
+        "title": "2,7 triệu lượt xem · 1,5K cảm xúc | Chung kết Thiên Hạ Đệ Nhất Bang – Đỉnh cao đại chiến, tranh bá thiên hạ! (Full Trọn Bộ 3:40:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2445939826214123",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2445939826214123&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:40:03",
+        "thumbnail": "/api/thumbnail/2445939826214123",
+        "viewsCount": 621000,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-29870462_60256589_2",
     "slug": "ban-full-16-bo-phim-hoat-hinh-xuyen-khong-den-tu-tien-gioi-ta-thuc-tin-5892",
     "title": "Bản full: [16+] Bộ phim hoạt hình Xuyên Không Đến Tu Tiên Giới: Ta Thức Tỉnh Hệ Thống Tông Môn Mạnh Nhất xo... (Full Trọn Bộ 10:13:45)",
