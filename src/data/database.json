@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20963605_67690425",
+    "slug": "xuyen-thanh-co-gai-mo-coi-bi-ep-ga-nho-ruong-cua-me-ruot-de-lai-ma-lam-0425",
+    "title": "Xuyên Thành Cô Gái Mồ Côi Bị Ép Gả Nhờ Rương Của Mẹ Ruột Để Lại Mà Làm Giàu | Review Phim Ngắn (Full Trọn Bộ 2:46:29)",
+    "description": "Bộ phim \"Xuyên Thành Cô Gái Mồ Côi Bị Ép Gả Nhờ Rương Của Mẹ Ruột Để Lại Mà Làm Giàu\" kể về cuộc sống của một cô gái mồ côi tên không rõ, bị mẹ ruột ép buộc gả cho một người đàn ông giàu có để có được sự giàu có và quyền lực. Cô gái này không đồng ý với quyết định này và quyết định sử dụng một chiếc rương mà mẹ ruột để lại để xuyên không về thời đại hiện đại. Tuy nhiên, cô không biết rằng chiếc rương này vẫn còn một số bí mật chưa được tiết lộ. Khi xuyên không về thời đại hiện đại, cô gái này phải đối mặt với một thế giới hoàn toàn mới và phải tìm cách thích nghi với cuộc sống hiện đại. Cô phải học cách sử dụng công nghệ, tìm kiếm công việc và xây dựng cuộc sống mới. Trong quá trình này, cô gái này cũng gặp được một số người bạn mới và phải quyết định liệu cô có nên ở lại với cuộc sống mới này hay trở về thời đại cũ của mình.",
+    "thumbnail": "/api/thumbnail/2096360567690425",
+    "coverImage": "/api/thumbnail/2096360567690425",
+    "channelName": "Reel by Review Phim Ngắn",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-26",
+    "episodes": [
+      {
+        "id": "ep-long-20963605_67690425",
+        "seriesId": "series-long-20963605_67690425",
+        "partNumber": 1,
+        "title": "Xuyên Thành Cô Gái Mồ Côi Bị Ép Gả Nhờ Rương Của Mẹ Ruột Để Lại Mà Làm Giàu | Review Phim Ngắn (Full Trọn Bộ 2:46:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2096360567690425",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2096360567690425&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:46:29",
+        "thumbnail": "/api/thumbnail/2096360567690425",
+        "viewsCount": 39218,
+        "publishedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-10446433_14709841",
     "slug": "phim-hay-tron-bo-ai-y-dien-nien-yeu-em-den-bac-dau-full-tron-bo-4-53-2-9841",
     "title": "(PHIM HAY, TRỌN BỘ) - Ái Ý Diên Niên (Yêu Em Đến Bạc Đầu). (Full Trọn Bộ 4:53:20)",
