@@ -1,5 +1,126 @@
 [
   {
+    "id": "series-long-12061277_55298342",
+    "slug": "thanh-khu-audio-tap-34-dai-chien-hai-toc-trong-khong-gian-than-bi-cuon-8342",
+    "title": "Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X (Full Trọn Bộ 1:27:50)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản hiện tại đã tổng hợp 7 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ 27 phút, âm thanh thuyết minh rõ ràng do kênh H2X Audio thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1206127755298342",
+    "coverImage": "/api/thumbnail/1206127755298342",
+    "channelName": "H2X Audio",
+    "genres": [
+      "Hồn Sư Đỉnh Cao",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 7,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11989304_82787084",
+        "seriesId": "series-long-12061277_55298342",
+        "partNumber": 1,
+        "title": "Thánh Khư Audio - Tập 26 - Đi Tới Long Hổ Sơn Thần Bí - Chiếc Bẫy Mưu Sát Tịch Lặc - H2X Audio | H2X Audio (Full Trọn Bộ 1:17:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1198930482787084",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198930482787084&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:17:50",
+        "thumbnail": "/api/thumbnail/1198930482787084",
+        "viewsCount": 48328,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-23790896_82873107",
+        "seriesId": "series-long-12061277_55298342",
+        "partNumber": 2,
+        "title": "Thánh Khư Audio - Tập 27 - Truyền Thừa Hàng Yêu Thuật - Đại Chiến Cùng Hắc Long Thái Tử - H2X Audio | H2X Audio (Full Trọn Bộ 1:19:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2379089682873107",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2379089682873107&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:19:25",
+        "thumbnail": "/api/thumbnail/2379089682873107",
+        "viewsCount": 22718,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-24120044_16215780",
+        "seriesId": "series-long-12061277_55298342",
+        "partNumber": 3,
+        "title": "Thánh Khư Audio - Tập 28 - Bị Vây Công Thập Tử Nhất Sinh - Đột Phá Gông Xiềng Thứ 5 Tại Trái Tim - H2X Audio (Full Trọn Bộ 1:17:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2412004416215780",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2412004416215780&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:17:51",
+        "thumbnail": "/api/thumbnail/2412004416215780",
+        "viewsCount": 39109,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-20378094_60510680",
+        "seriesId": "series-long-12061277_55298342",
+        "partNumber": 4,
+        "title": "Thánh Khư Audio - Tập 29 - Thu Được Trọn Bộ Hình Ý Quyền - Tái Chiến Hắc Long Thái Tử Nam Hải - H2X Audio (Full Trọn Bộ 1:22:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2037809460510680",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2037809460510680&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:13",
+        "thumbnail": "/api/thumbnail/2037809460510680",
+        "viewsCount": 24294,
+        "publishedAt": "2026-12-22"
+      },
+      {
+        "id": "ep-long-18945236_38437542",
+        "seriesId": "series-long-12061277_55298342",
+        "partNumber": 5,
+        "title": "Thánh Khư Audio - Tập 31 - Huyết Tẩy Thương Lang Tộc - Hưng Sư Vấn Tội Phổ Đà Sơn - H2X Audio | H2X Audio (Full Trọn Bộ 1:18:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1894523638437542",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1894523638437542&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:18:34",
+        "thumbnail": "/api/thumbnail/1894523638437542",
+        "viewsCount": 27309,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-34453202_58973945",
+        "seriesId": "series-long-12061277_55298342",
+        "partNumber": 6,
+        "title": "Thánh Khư Audio - Tập 32 - Tọa Kỵ Của Sở Phong - Đi Thu Nợ Các Đại Tài Phiệt - Sở Ma Vương Bị Tập Kích - H2X (Full Trọn Bộ 1:20:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3445320258973945",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3445320258973945&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:20:21",
+        "thumbnail": "/api/thumbnail/3445320258973945",
+        "viewsCount": 50901,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-12061277_55298342",
+        "seriesId": "series-long-12061277_55298342",
+        "partNumber": 7,
+        "title": "Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X (Full Trọn Bộ 1:27:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206127755298342",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206127755298342&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:27:50",
+        "thumbnail": "/api/thumbnail/1206127755298342",
+        "viewsCount": 25333,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-17866230_86590792",
     "slug": "hon-mot-nghin-nam-tu-man-hoang-co-vuc-toi-thien-ngoai-thien-han-pham-d-0792",
     "title": "Hơn một nghìn năm từ Man Hoang cổ vực tới Thiên Ngoại Thiên, Hàn Phàm đã sánh ngang Đại Tiên — vậy mà quyền (Full Trọn Bộ 2:32:25)",
@@ -13097,9 +13218,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11989304_82787084",
@@ -13184,6 +13305,20 @@
         "thumbnail": "/api/thumbnail/3445320258973945",
         "viewsCount": 50901,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-12061277_55298342",
+        "seriesId": "series-long-11989304_82787084",
+        "partNumber": 7,
+        "title": "Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X (Full Trọn Bộ 1:27:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206127755298342",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206127755298342&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:27:50",
+        "thumbnail": "/api/thumbnail/1206127755298342",
+        "viewsCount": 25333,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
@@ -13204,9 +13339,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11989304_82787084",
@@ -13291,6 +13426,20 @@
         "thumbnail": "/api/thumbnail/3445320258973945",
         "viewsCount": 50901,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-12061277_55298342",
+        "seriesId": "series-long-23790896_82873107",
+        "partNumber": 7,
+        "title": "Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X (Full Trọn Bộ 1:27:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206127755298342",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206127755298342&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:27:50",
+        "thumbnail": "/api/thumbnail/1206127755298342",
+        "viewsCount": 25333,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
@@ -13311,9 +13460,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11989304_82787084",
@@ -13398,6 +13547,20 @@
         "thumbnail": "/api/thumbnail/3445320258973945",
         "viewsCount": 50901,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-12061277_55298342",
+        "seriesId": "series-long-24120044_16215780",
+        "partNumber": 7,
+        "title": "Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X (Full Trọn Bộ 1:27:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206127755298342",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206127755298342&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:27:50",
+        "thumbnail": "/api/thumbnail/1206127755298342",
+        "viewsCount": 25333,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
@@ -13418,9 +13581,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11989304_82787084",
@@ -13505,6 +13668,20 @@
         "thumbnail": "/api/thumbnail/3445320258973945",
         "viewsCount": 50901,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-12061277_55298342",
+        "seriesId": "series-long-18945236_38437542",
+        "partNumber": 7,
+        "title": "Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X (Full Trọn Bộ 1:27:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206127755298342",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206127755298342&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:27:50",
+        "thumbnail": "/api/thumbnail/1206127755298342",
+        "viewsCount": 25333,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
@@ -13525,9 +13702,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11989304_82787084",
@@ -13612,6 +13789,20 @@
         "thumbnail": "/api/thumbnail/3445320258973945",
         "viewsCount": 50901,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-12061277_55298342",
+        "seriesId": "series-long-34453202_58973945",
+        "partNumber": 7,
+        "title": "Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X (Full Trọn Bộ 1:27:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206127755298342",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206127755298342&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:27:50",
+        "thumbnail": "/api/thumbnail/1206127755298342",
+        "viewsCount": 25333,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
@@ -27901,9 +28092,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 6,
+    "totalEpisodes": 7,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11989304_82787084",
@@ -27988,6 +28179,20 @@
         "thumbnail": "/api/thumbnail/3445320258973945",
         "viewsCount": 50901,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-12061277_55298342",
+        "seriesId": "series-long-20378094_60510680",
+        "partNumber": 7,
+        "title": "Thánh Khư Audio - Tập 34 - Đại Chiến Hải Tộc Trong Không Gian Thần Bí - Cường Giả Đất Liền Lâm Nguy - H2X (Full Trọn Bộ 1:27:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206127755298342",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206127755298342&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:27:50",
+        "thumbnail": "/api/thumbnail/1206127755298342",
+        "viewsCount": 25333,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
