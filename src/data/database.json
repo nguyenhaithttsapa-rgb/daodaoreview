@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11592521_06560059",
+    "slug": "xuong-den-vung-dat-hoang-bat-dau-tu-che-tao-dan-cap-1-the-gioi-hau-tan-0059",
+    "title": "XƯỞNG ĐEN VÙNG ĐẤT HOANG: BẮT ĐẦU TỪ CHẾ TẠO ĐẠN CẤP 1 Thế giới hậu tận thế, tài nguyên khan hiếm, nguy hiểm (Full Trọn Bộ 2:54:36)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"XƯỞNG ĐEN VÙNG ĐẤT HOANG: BẮT ĐẦU TỪ CHẾ TẠO ĐẠN CẤP 1 Thế giới hậu tận thế, tài nguyên khan hiếm, nguy hiểm\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 54 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Vạn Giới Review Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1159252106560059",
+    "coverImage": "/api/thumbnail/1159252106560059",
+    "channelName": "Vạn Giới Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11592521_06560059",
+        "seriesId": "series-long-11592521_06560059",
+        "partNumber": 1,
+        "title": "XƯỞNG ĐEN VÙNG ĐẤT HOANG: BẮT ĐẦU TỪ CHẾ TẠO ĐẠN CẤP 1 Thế giới hậu tận thế, tài nguyên khan hiếm, nguy hiểm (Full Trọn Bộ 2:54:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1159252106560059",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1159252106560059&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:54:36",
+        "thumbnail": "/api/thumbnail/1159252106560059",
+        "viewsCount": 54025,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-29465054_35650037_5",
     "slug": "xuyen-khong-thanh-truong-tu-luong-quoc-cong-noi-tieng-an-choi-pha-gia--0375",
     "title": "Xuyên không thành trưởng tử Lương Quốc Công nổi tiếng ăn chơi phá gia, đúng lúc Đại Chu quốc khố trống rỗng (Full Trọn Bộ 9:43:35)",
@@ -111230,7 +111267,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-19334258_20956588",
@@ -112892,7 +112929,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14065654_97648845",
