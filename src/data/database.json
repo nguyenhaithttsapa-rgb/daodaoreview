@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-15850560_96359146",
+    "slug": "xem-tiep-tai-p2-tap-2-dai-dau-tu-tien-ky-pham-nhan-tu-chat-kem-ta-vo-t-9146",
+    "title": "Xem Tiếp tại P2 - Tập 2 | ĐẠI ĐẦU TU TIÊN KÝ | Phàm Nhân Tư Chất Kém, Ta Vô Tình Có Được Vạn Hóa Đỉnh Nhân (Full Trọn Bộ 1:23:40)",
+    "description": "Trong \"Xem Tiếp tại P2 - Tập 2 | ĐẠI ĐẦU TU TIÊN KÝ | Phàm Nhân Tư Chất Kém, Ta Vô Tình Có Được Vạn Hóa Đỉnh Nhân\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ 23 phút, âm thanh thuyết minh rõ ràng do kênh Phàm Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1585056096359146",
+    "coverImage": "/api/thumbnail/1585056096359146",
+    "channelName": "Phàm Nhân",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-15850560_96359146",
+        "seriesId": "series-long-15850560_96359146",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P2 - Tập 2 | ĐẠI ĐẦU TU TIÊN KÝ | Phàm Nhân Tư Chất Kém, Ta Vô Tình Có Được Vạn Hóa Đỉnh Nhân (Full Trọn Bộ 1:23:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585056096359146",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585056096359146&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:23:40",
+        "thumbnail": "/api/thumbnail/1585056096359146",
+        "viewsCount": 18335,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-12060381_42601948",
+        "seriesId": "series-long-15850560_96359146",
+        "partNumber": 2,
+        "title": "Xem Tiếp tại P2 - Tập 3 | PHIÊU MIỂU TÔNG | Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên. (Full Trọn Bộ 35:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206038142601948",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206038142601948&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "35:04",
+        "thumbnail": "/api/thumbnail/1206038142601948",
+        "viewsCount": 55847,
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "series-long-18221972_98863032",
     "slug": "tron-bo-ten-phim-20-tieng-phan-1-6-dorothy-full-tron-bo-20-19-26-3032",
     "title": "Trọn bộ: Tên phim: 20 Tiếng (Phần 1 - 6) | Dorothy (Full Trọn Bộ 20:19:26)",
@@ -28745,14 +28796,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-27",
     "episodes": [
+      {
+        "id": "ep-long-15850560_96359146",
+        "seriesId": "series-long-12060381_42601948",
+        "partNumber": 1,
+        "title": "Xem Tiếp tại P2 - Tập 2 | ĐẠI ĐẦU TU TIÊN KÝ | Phàm Nhân Tư Chất Kém, Ta Vô Tình Có Được Vạn Hóa Đỉnh Nhân (Full Trọn Bộ 1:23:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585056096359146",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585056096359146&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:23:40",
+        "thumbnail": "/api/thumbnail/1585056096359146",
+        "viewsCount": 18335,
+        "publishedAt": "2026-12-27"
+      },
       {
         "id": "ep-long-12060381_42601948",
         "seriesId": "series-long-12060381_42601948",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Xem Tiếp tại P2 - Tập 3 | PHIÊU MIỂU TÔNG | Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên. (Full Trọn Bộ 35:04)",
         "originalUrl": "https://www.facebook.com/watch/?v=1206038142601948",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206038142601948&show_text=0&autoplay=0",
