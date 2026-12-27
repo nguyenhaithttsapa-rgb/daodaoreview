@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15390920_01486481",
+    "slug": "khi-suong-hoa-roi-chi-con-dau-thuong-bi-thai-tu-phan-boi-cong-chua-om--6481",
+    "title": "《 푻푹푶̣푵 푩푶̣̂ 》Khi Sương Hoa Rơi Chỉ Còn Đau Thương – Bị Thái Tử Phản Bội, Công Chúa Ôm Hận Đi Hòa Thân ️ 푪풂̉풎 (Full Trọn Bộ 2:27:51)",
+    "description": "Trong \"《 푻푹푶̣푵 푩푶̣̂ 》Khi Sương Hoa Rơi Chỉ Còn Đau Thương – Bị Thái Tử Phản Bội, Công Chúa Ôm Hận Đi Hòa Thân ️ 푪풂̉풎\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 27 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim Hay Sướng Nhá thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1539092001486481",
+    "coverImage": "/api/thumbnail/1539092001486481",
+    "channelName": "Phim Hay Sướng Nhá",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-15390920_01486481",
+        "seriesId": "series-long-15390920_01486481",
+        "partNumber": 1,
+        "title": "《 푻푹푶̣푵 푩푶̣̂ 》Khi Sương Hoa Rơi Chỉ Còn Đau Thương – Bị Thái Tử Phản Bội, Công Chúa Ôm Hận Đi Hòa Thân ️ 푪풂̉풎 (Full Trọn Bộ 2:27:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1539092001486481",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1539092001486481&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:27:51",
+        "thumbnail": "/api/thumbnail/1539092001486481",
+        "viewsCount": 53012,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-22767486_13188517",
     "slug": "phan-1-ta-da-thuc-tinh-chuoi-than-linh-roi-he-thong-moi-toi-mtp-vietsu-8517",
     "title": "(PHẦN 1) TA ĐÃ THỨC TỈNH CHUỖI THẦN LINH RỒI HỆ THỐNG MỚI TỚI | MTP vietsub (Full Trọn Bộ 3:46:39)",
@@ -13783,7 +13820,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-30753865_52859877",
@@ -31563,7 +31600,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-30753865_52859877",
