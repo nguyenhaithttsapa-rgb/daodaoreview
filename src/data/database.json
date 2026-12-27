@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-38421880_58412478_8",
+    "slug": "phan-7-tu-bao-tien-bon-tien-gioi-thien-ngu-hanh-linh-can-ta-co-tien-bo-4788",
+    "title": "Phần 7 | Tụ Bảo Tiên Bồn Tiên Giới Thiên: Ngũ Hành Linh Căn, Ta Có Tiên Bồn Đăng lâm Tiên Giới. (Full Trọn Bộ 5:19:41)",
+    "description": "Trong \"Phần 7 | Tụ Bảo Tiên Bồn Tiên Giới Thiên: Ngũ Hành Linh Căn, Ta Có Tiên Bồn Đăng lâm Tiên Giới.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 5 giờ 19 phút, âm thanh thuyết minh rõ ràng do kênh Gà Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/38421880584124788",
+    "coverImage": "/api/thumbnail/38421880584124788",
+    "channelName": "Gà Review",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-38421880_58412478_8",
+        "seriesId": "series-long-38421880_58412478_8",
+        "partNumber": 1,
+        "title": "Phần 7 | Tụ Bảo Tiên Bồn Tiên Giới Thiên: Ngũ Hành Linh Căn, Ta Có Tiên Bồn Đăng lâm Tiên Giới. (Full Trọn Bộ 5:19:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=38421880584124788",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D38421880584124788&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:19:41",
+        "thumbnail": "/api/thumbnail/38421880584124788",
+        "viewsCount": 10000,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-21943168_04800377",
     "slug": "tien-si-xuyen-khong-nguy-nghich-sinh-phan-16-nguy-nghich-sinh-tiep-tuc-0377",
     "title": "TIẾN SĨ XUYÊN KHÔNG – NGỤY NGHỊCH SINH | PHẦN 16 Ngụy Nghịch Sinh tiếp tục tiến sâu vào ván cờ quyền lực, nơi (Full Trọn Bộ 53:58)",
@@ -177973,7 +178010,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-17949409_91693082",
@@ -252227,7 +252264,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-17949409_91693082",
