@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-58674243_0052455",
+    "slug": "su-huynh-a-su-huynh-tap-07-chuong-31-35-chuan-audio-nghe-truyen-chuan--2455",
+    "title": "Sư Huynh À Sư Huynh Tập 07 : Chương 31 - 35 | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 1:02:37)",
+    "description": "\"Sư Huynh À Sư Huynh Tập 07 : Chương 31 - 35\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 2 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chuẩn Audio - Nghe Truyện Chuẩn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/586742430052455",
+    "coverImage": "/api/thumbnail/586742430052455",
+    "channelName": "Chuẩn Audio - Nghe Truyện Chuẩn",
+    "genres": [
+      "Tu Chân Nghịch Thiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-58674243_0052455",
+        "seriesId": "series-long-58674243_0052455",
+        "partNumber": 1,
+        "title": "Sư Huynh À Sư Huynh Tập 07 : Chương 31 - 35 | Chuẩn Audio - Nghe Truyện Chuẩn (Full Trọn Bộ 1:02:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=586742430052455",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D586742430052455&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:02:37",
+        "thumbnail": "/api/thumbnail/586742430052455",
+        "viewsCount": 20014,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-18233031_58781308",
     "slug": "tron-bo-7-mua-full-35h-bi-gia-toc-ruong-bo-ta-thuc-tinh-thien-phu-thi--1308",
     "title": "[Trọn Bộ 7 Mùa Full ~35h] Bị Gia Tộc Ruồng Bỏ, Ta Thức Tỉnh Thiên Phú Thị Huyết Ma Thần - Quét Sạch Ba Ngàn Châu! (Full Trọn Bộ 16:02:47)",
