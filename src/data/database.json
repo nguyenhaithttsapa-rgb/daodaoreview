@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24370003_86860822",
+    "slug": "full-p3-01-191-tron-bo-phu-hao-nuoi-am-binh-doi-boi-thuong-ho-bao-den--0822",
+    "title": "[FULL P3 (01-191)] Trọn bộ Phú hào nuôi âm binh đòi bồi thường Hổ báo đến mấy cũng bị hồ ly của Nữ thiên sư (Full Trọn Bộ 2:18:10)",
+    "description": "Trong thế giới tu tiên, một người phụ nữ có tài năng đặc biệt được gọi là \"Nữ thiên sư\". Cô ta có khả năng giải quyết mọi vấn đề một cách gọn gàng và hiệu quả. Trong trọn bộ phim \"Phú hào nuôi âm binh đòi bồi thường\", Nữ thiên sư phải đối mặt với một người đàn ông giàu có và có tài năng âm binh, người này đòi bồi thường vì một số lý do không rõ ràng. Nhịp độ cao trào của phim diễn ra khi Nữ thiên sư phải đối mặt với sự kiêu ngạo và đòi hỏi của người đàn ông giàu có. Cảm xúc của người xem được tạo ra bởi sự mâu thuẫn và sự đối đầu giữa hai nhân vật chính. Trải nghiệm xem bản dài trọn bộ phim 2 giờ 18 phút sẽ giúp người xem theo dõi sự phát triển của câu chuyện và thấy được cách Nữ thiên sư giải quyết mọi vấn đề một cách hiệu quả.",
+    "thumbnail": "/api/thumbnail/2437000386860822",
+    "coverImage": "/api/thumbnail/2437000386860822",
+    "channelName": "Tiểu muội ngôn tình 1",
+    "genres": [
+      "Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-24370003_86860822",
+        "seriesId": "series-long-24370003_86860822",
+        "partNumber": 1,
+        "title": "[FULL P3 (01-191)] Trọn bộ Phú hào nuôi âm binh đòi bồi thường Hổ báo đến mấy cũng bị hồ ly của Nữ thiên sư (Full Trọn Bộ 2:18:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2437000386860822",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2437000386860822&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:18:10",
+        "thumbnail": "/api/thumbnail/2437000386860822",
+        "viewsCount": 1500,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-11528285_74480166",
     "slug": "1-co-nang-thon-que-xong-pha-kinh-thanh-review-phim-ngan-full-tron-bo-1-0166",
     "title": "1.Cô Nàng Thôn Quê Xông Pha Kinh Thành | Review Phim Ngắn (Full Trọn Bộ 1:30:10)",
