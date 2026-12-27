@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-42632933_60473282",
+    "slug": "phan-7-ma-than-nhan-sinh-diep-thu-full-tron-bo-4-24-10-3282",
+    "title": "Phần 7 - Ma Thần Nhân Sinh Diệp Thu. (Full Trọn Bộ 4:24:10)",
+    "description": "Trong Phần 7 - Ma Thần Nhân Sinh Diệp Thu, chúng ta được bước vào thế giới của một nhân vật bí ẩn, được gọi là Ma Thần. Nhân vật này có khả năng siêu nhiên và được cho là có liên quan đến một bí mật kinh hoàng. Cốt truyện bắt đầu khi Ma Thần xuất hiện trong một thị trấn nhỏ, nơi mọi người đang sống trong sợ hãi và không biết điều gì đang chờ đợi họ. Ma Thần trở thành tâm điểm của sự chú ý và mọi người bắt đầu tìm kiếm câu trả lời về sự xuất hiện của nhân vật này. Nhịp độ cao trào của phim diễn ra khi Ma Thần bắt đầu giải quyết bí ẩn kinh hoàng của thị trấn. Quá trình này mang lại cho người xem cảm giác hồi hộp và bất ngờ. Khi xem bản dài trọn bộ của phim, bạn sẽ được trải nghiệm một thế giới bí ẩn và siêu nhiên, với những cảnh quay hấp dẫn và diễn xuất xuất sắc. Phim sẽ đưa bạn vào một thế giới khác biệt và bạn sẽ không thể rời mắt khỏi màn hình.",
+    "thumbnail": "/api/thumbnail/4263293360473282",
+    "coverImage": "/api/thumbnail/4263293360473282",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-42632933_60473282",
+        "seriesId": "series-long-42632933_60473282",
+        "partNumber": 1,
+        "title": "Phần 7 - Ma Thần Nhân Sinh Diệp Thu. (Full Trọn Bộ 4:24:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4263293360473282",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4263293360473282&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:24:10",
+        "thumbnail": "/api/thumbnail/4263293360473282",
+        "viewsCount": 55032,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-12253520_20145437",
     "slug": "full-bi-meo-he-thong-tinh-quai-gai-bay-ket-hon-voi-dan-anh-lanh-lung-n-5437",
     "title": "[FULL] Bị mèo hệ thống tinh quái gài bẫy kết hôn với đàn anh lạnh lùng Nào ngờ lỡ tay ký luôn hợp đồng định (Full Trọn Bộ 2:29:17)",
