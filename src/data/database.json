@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-24473298_69411191",
+    "slug": "xem-tiep-p2-ket-can-ca-am-duong-hoa-giai-moi-thu-thien-co-darius-full--1191",
+    "title": "Xem tiếp: P2 kết: Cân Cả Âm Dương, Hóa Giải Mối Thù Thiên Cổ | Darius (Full Trọn Bộ 1:00:57)",
+    "description": "Bộ phim \"Xem tiếp: P2 kết: Cân Cả Âm Dương, Hóa Giải Mối Thù Thiên Cổ\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ trọn vẹn, âm thanh thuyết minh rõ ràng do kênh Darius thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2447329869411191",
+    "coverImage": "/api/thumbnail/2447329869411191",
+    "channelName": "Darius",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-24473298_69411191",
+        "seriesId": "series-long-24473298_69411191",
+        "partNumber": 1,
+        "title": "Xem tiếp: P2 kết: Cân Cả Âm Dương, Hóa Giải Mối Thù Thiên Cổ | Darius (Full Trọn Bộ 1:00:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2447329869411191",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2447329869411191&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:57",
+        "thumbnail": "/api/thumbnail/2447329869411191",
+        "viewsCount": 24279,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-11538465_00790179",
+        "seriesId": "series-long-24473298_69411191",
+        "partNumber": 2,
+        "title": "Xem tiếp: Phần 4: Tiểu Sư Muội Đáng Yêu | Darius (Full Trọn Bộ 2:16:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1153846500790179",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1153846500790179&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:50",
+        "thumbnail": "/api/thumbnail/1153846500790179",
+        "viewsCount": 39355,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-14496205_57293203",
     "slug": "mua-47-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-fu-3203",
     "title": "Mùa 47 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:02:31)",
@@ -17816,7 +17867,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11740339_02179423",
@@ -17851,14 +17902,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
+      {
+        "id": "ep-long-24473298_69411191",
+        "seriesId": "series-long-11538465_00790179",
+        "partNumber": 1,
+        "title": "Xem tiếp: P2 kết: Cân Cả Âm Dương, Hóa Giải Mối Thù Thiên Cổ | Darius (Full Trọn Bộ 1:00:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2447329869411191",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2447329869411191&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:57",
+        "thumbnail": "/api/thumbnail/2447329869411191",
+        "viewsCount": 24279,
+        "publishedAt": "2026-12-27"
+      },
       {
         "id": "ep-long-11538465_00790179",
         "seriesId": "series-long-11538465_00790179",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Xem tiếp: Phần 4: Tiểu Sư Muội Đáng Yêu | Darius (Full Trọn Bộ 2:16:50)",
         "originalUrl": "https://www.facebook.com/watch/?v=1153846500790179",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1153846500790179&show_text=0&autoplay=0",
