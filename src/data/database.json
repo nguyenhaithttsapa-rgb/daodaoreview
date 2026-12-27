@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21042392_50283360",
+    "slug": "ao-khoac-trekking-xuyen-khong-vao-the-gioi-sinh-ton-co-gai-thuc-tinh-h-3360",
+    "title": "Áo khoác trekking XUYÊN KHÔNG VÀO THẾ GIỚI SINH TỒN, CÔ GÁI THỨC TỈNH HỆ THỐNG SIÊU HỢP THÀNH! (Full Trọn Bộ 7:18:50)",
+    "description": "Trong \"Áo khoác trekking XUYÊN KHÔNG VÀO THẾ GIỚI SINH TỒN, CÔ GÁI THỨC TỈNH HỆ THỐNG SIÊU HỢP THÀNH!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 18 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh BBTV Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2104239250283360",
+    "coverImage": "/api/thumbnail/2104239250283360",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-21042392_50283360",
+        "seriesId": "series-long-21042392_50283360",
+        "partNumber": 1,
+        "title": "Áo khoác trekking XUYÊN KHÔNG VÀO THẾ GIỚI SINH TỒN, CÔ GÁI THỨC TỈNH HỆ THỐNG SIÊU HỢP THÀNH! (Full Trọn Bộ 7:18:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2104239250283360",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2104239250283360&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:18:50",
+        "thumbnail": "/api/thumbnail/2104239250283360",
+        "viewsCount": 47530,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-11005943_39713089",
     "slug": "hong-trang-kiem-cot-tha-thi-thanh-phong-mua-1-mot-than-phan-bi-an-mot--3089",
     "title": "️ HỒNG TRANG KIẾM CỐT – THẢ THÍ THANH PHONG | MÙA 1 Một thân phận bí ẩn, một hành trình tu tiên đầy sóng gió! (Full Trọn Bộ 2:25:51)",
