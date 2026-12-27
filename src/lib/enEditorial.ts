@@ -161,6 +161,12 @@ export const CURATED_EN_SERIES: Record<string, CuratedEnSeriesMeta> = {
     enSynopsis:
       'A veteran modern surgeon awakens in 1978 as barefoot village doctor Li Xiangnan on the exact day his nominal wife Lin Suoqiao asks for a divorce. Accepting calmly and dedicating himself to saving lives with modern clinical mastery, he rises through the medical establishment.',
   },
+  'trong-sinh-tro-thanh-nam-than-hoc-duong-hoa-khoi-la-fan-cuong-full-tron-bo': {
+    enTitle: 'Reborn as a Campus Heartthrob—And the Aloof School Beauty Is My #1 Superfan (Qin Ming × Chen Xiaoyu)',
+    enTagline: 'Campus Rebirth & Web-Novel Prodigy • 2h09m Full Movie',
+    enSynopsis:
+      'Granted a second chance in his high-school youth, Qin Ming uses decades of future reading knowledge to write blockbuster web novels that earn hundreds of thousands in royalties—never expecting that 18-year-old campus beauty Chen Xiaoyu is secretly his most devoted reader and top donor.',
+  },
 };
 
 const TERM_REPLACEMENTS: Array<[RegExp, string]> = [
