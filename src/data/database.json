@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16971766_02189105",
+    "slug": "chan-vay-xep-ly-bong-benh-cong-so-thanh-lich-12h-trong-sinh-thanh-co-g-9105",
+    "title": "Chân váy xếp ly bồng bềnh công sở thanh lịch [ 12H ] TRỌNG SINH THÀNH CÔ GÁI MÙ, THỨC TỈNH THIÊN PHÚ SSS (Full Trọn Bộ 12:25:47)",
+    "description": "Thạch An Thư là một cô gái mù bẩm sinh, sống trong một thế giới đầy màu sắc và ánh sáng. Cô đã phải đối mặt với nhiều thách thức trong cuộc sống hàng ngày, từ việc tự chủ bản thân đến việc thích nghi với môi trường xung quanh. Tuy nhiên, khi được nhận vào một công ty lớn, Thạch An Thư đã bắt đầu một cuộc phiêu lưu mới. Cô đã phải vật lộn để thích nghi với môi trường công sở và đối mặt với nhiều khó khăn, từ việc tự tin bản thân đến việc xây dựng mối quan hệ với đồng nghiệp. Bộ phim này mang lại cho người xem một trải nghiệm đầy thách thức và thú vị. Với thời lượng 12 giờ 25 phút, bộ phim này sẽ đưa người xem vào một thế giới đầy màu sắc và ánh sáng, nơi mà Thạch An Thư phải đối mặt với nhiều thử thách và khó khăn.",
+    "thumbnail": "/api/thumbnail/1697176602189105",
+    "coverImage": "/api/thumbnail/1697176602189105",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-16971766_02189105",
+        "seriesId": "series-long-16971766_02189105",
+        "partNumber": 1,
+        "title": "Chân váy xếp ly bồng bềnh công sở thanh lịch [ 12H ] TRỌNG SINH THÀNH CÔ GÁI MÙ, THỨC TỈNH THIÊN PHÚ SSS (Full Trọn Bộ 12:25:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1697176602189105",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1697176602189105&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "12:25:47",
+        "thumbnail": "/api/thumbnail/1697176602189105",
+        "viewsCount": 36311,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-41527224_28687586_4",
     "slug": "bi-gia-dinh-gai-bay-ga-thay-hiem-ngheo-co-tuc-toc-mo-khog-gian-bau-vat-5864",
     "title": "Bị gia đình gài bẫy gả thay hiểm nghèo Cô tức tốc mở khôg gian báu vật dọn sạch sẽ nhà cửa khiến cha Áo khoác (Full Trọn Bộ 2:52:18)",
