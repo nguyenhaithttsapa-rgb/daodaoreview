@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-14710496_45203829",
+    "slug": "mat-the-lam-giau-tu-xuong-dan-chui-tap-2-to-mac-lac-toi-tang-day-thuon-3829",
+    "title": "Mạt Thế: Làm Giàu Từ Xưởng Đạn Chui – Tập 2 Tô Mặc lạc tới tầng đáy \"Thương Khư Phương Chu\", siêu cấu trúc (Full Trọn Bộ 57:08)",
+    "description": "Bộ phim \"Mạt Thế: Làm Giàu Từ Xưởng Đạn Chui – Tập 2 Tô Mặc lạc tới tầng đáy \"Thương Khư Phương Chu\", siêu cấu trúc\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 57 phút, âm thanh thuyết minh rõ ràng do kênh Thỏ Phim 0H thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1471049645203829",
+    "coverImage": "/api/thumbnail/1471049645203829",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-14710496_45203829",
+        "seriesId": "series-long-14710496_45203829",
+        "partNumber": 1,
+        "title": "Mạt Thế: Làm Giàu Từ Xưởng Đạn Chui – Tập 2 Tô Mặc lạc tới tầng đáy \"Thương Khư Phương Chu\", siêu cấu trúc (Full Trọn Bộ 57:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1471049645203829",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1471049645203829&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "57:08",
+        "thumbnail": "/api/thumbnail/1471049645203829",
+        "viewsCount": 45056,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-14512897_60328083",
+        "seriesId": "series-long-14710496_45203829",
+        "partNumber": 2,
+        "title": "Mạt Thế: Làm Giàu Từ Xưởng Đạn Chui – Tập 3 Tô Mặc lạc tới tầng đáy \"Thương Khư Phương Chu\", siêu cấu trúc (Full Trọn Bộ 58:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1451289760328083",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1451289760328083&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "58:16",
+        "thumbnail": "/api/thumbnail/1451289760328083",
+        "viewsCount": 49155,
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "series-long-12164553_70811553",
     "slug": "ai-bao-cong-tu-an-choi-khong-the-lam-trang-nguyen-giang-tieu-bach-mua--1553",
     "title": "AI BẢO CÔNG TỬ ĂN CHƠI KHÔNG THỂ LÀM TRẠNG NGUYÊN – GIANG TIỂU BẠCH | MÙA 10 Mang danh công tử ăn chơi, nhưng (Full Trọn Bộ 2:06:06)",
@@ -52517,14 +52568,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-27",
     "episodes": [
+      {
+        "id": "ep-long-14710496_45203829",
+        "seriesId": "series-long-14512897_60328083",
+        "partNumber": 1,
+        "title": "Mạt Thế: Làm Giàu Từ Xưởng Đạn Chui – Tập 2 Tô Mặc lạc tới tầng đáy \"Thương Khư Phương Chu\", siêu cấu trúc (Full Trọn Bộ 57:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1471049645203829",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1471049645203829&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "57:08",
+        "thumbnail": "/api/thumbnail/1471049645203829",
+        "viewsCount": 45056,
+        "publishedAt": "2026-12-27"
+      },
       {
         "id": "ep-long-14512897_60328083",
         "seriesId": "series-long-14512897_60328083",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Mạt Thế: Làm Giàu Từ Xưởng Đạn Chui – Tập 3 Tô Mặc lạc tới tầng đáy \"Thương Khư Phương Chu\", siêu cấu trúc (Full Trọn Bộ 58:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1451289760328083",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1451289760328083&show_text=0&autoplay=0",
