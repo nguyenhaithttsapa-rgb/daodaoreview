@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29289197_49076302_0",
+    "slug": "ao-len-det-kim-xuyen-sach-thanh-vo-cu-doc-ac-co-gai-quyet-dinh-mang-co-3020",
+    "title": "Áo len dệt kim XUYÊN SÁCH THÀNH VỢ CŨ ĐỘC ÁC, CÔ GÁI QUYẾT ĐỊNH MANG CON ĐẾN ĐÔNG BẮC TÌM CHỒNG, THAY ĐỔI SỐ PHẬN! (Full Trọn Bộ 2:50:11)",
+    "description": "Bộ phim kể về câu chuyện của Minh Mỹ, một người phụ nữ quyết định mang con đến Đông Bắc tìm chồng, thay đổi số phận. Sau một giấc ngủ bất ngờ, Minh Mỹ xuyên thời gian và trở về thời kỳ của người cha và ông nội. Cô quyết định tận dụng cơ hội này để thay đổi số phận của mình và tìm kiếm một cuộc sống tốt đẹp hơn. Nhịp độ của bộ phim cao trào khi Minh Mỹ bắt đầu khám phá và trải nghiệm cuộc sống trong thời kỳ đó. Cô phải đối mặt với nhiều khó khăn và thách thức, nhưng cũng có cơ hội để học hỏi và trưởng thành. Bộ phim mang lại cảm xúc mạnh mẽ và đầy cảm hứng cho người xem, đặc biệt là khi Minh Mỹ tìm thấy một người chồng tốt đẹp và có tình yêu thương. Trải nghiệm xem bộ phim này thật sự đáng nhớ và đầy ý nghĩa.",
+    "thumbnail": "/api/thumbnail/29289197490763020",
+    "coverImage": "/api/thumbnail/29289197490763020",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-29289197_49076302_0",
+        "seriesId": "series-long-29289197_49076302_0",
+        "partNumber": 1,
+        "title": "Áo len dệt kim XUYÊN SÁCH THÀNH VỢ CŨ ĐỘC ÁC, CÔ GÁI QUYẾT ĐỊNH MANG CON ĐẾN ĐÔNG BẮC TÌM CHỒNG, THAY ĐỔI SỐ PHẬN! (Full Trọn Bộ 2:50:11)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29289197490763020",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29289197490763020&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:50:11",
+        "thumbnail": "/api/thumbnail/29289197490763020",
+        "viewsCount": 50780,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-16576644_46114976",
     "slug": "serum-peach-microbiome-egf-serum-tang-cuong-phuc-hoi-miracle-gow-voi-c-4976",
     "title": "Serum Peach Microbiome EGF | Serum tăng cường phục hồi Miracle & Gow với Collagen (30ml) Mùa 2: Bị Gia Đình (Full Trọn Bộ 3:21:02)",
