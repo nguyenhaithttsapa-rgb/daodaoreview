@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10034672_89234224",
+    "slug": "thap-nien-70-gia-diec-huy-hon-phan-1-bo-nay-hien-chi-co-1-phan-phan-2--4224",
+    "title": "Thập Niên 70: Giả Điếc Hủy Hôn (Phần 1) Bộ này hiện chỉ có 1 phần, phần 2 đã bắt đầu được sản xuất, chưa rõ (Full Trọn Bộ 1:29:31)",
+    "description": "Bộ phim \"Thập Niên 70: Giả Điếc Hủy Hôn\" mở đầu bằng việc giới thiệu nhân vật chính, một người đàn ông trong độ tuổi 70 đã sống một cuộc đời đầy thử thách. Anh ta đã trải qua nhiều biến cố trong quá khứ, nhưng một điều gì đó đã khiến anh ta trở nên đặc biệt. Trong phần đầu tiên của bộ phim, chúng ta được thấy anh ta đang cố gắng sống một cuộc sống bình thường, nhưng một điều gì đó trong anh ta vẫn còn đó, chờ đợi để được khám phá. Bộ phim mang đến một trải nghiệm thú vị và đầy cảm xúc, với nhịp độ cao trào và những khoảnh khắc đáng nhớ. Với thời lượng 1 giờ 29 phút, người xem sẽ được chiêm ngưỡng một câu chuyện đầy thú vị và khám phá những bí mật của nhân vật chính. Bộ phim \"Thập Niên 70: Giả Điếc Hủy Hôn\" là một trải nghiệm đáng nhớ và đáng xem, đặc biệt là đối với những người yêu thích phim ngắn và phim dài full.",
+    "thumbnail": "/api/thumbnail/1003467289234224",
+    "coverImage": "/api/thumbnail/1003467289234224",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-10034672_89234224",
+        "seriesId": "series-long-10034672_89234224",
+        "partNumber": 1,
+        "title": "Thập Niên 70: Giả Điếc Hủy Hôn (Phần 1) Bộ này hiện chỉ có 1 phần, phần 2 đã bắt đầu được sản xuất, chưa rõ (Full Trọn Bộ 1:29:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1003467289234224",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1003467289234224&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:29:31",
+        "thumbnail": "/api/thumbnail/1003467289234224",
+        "viewsCount": 3500,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-12103301_25266609",
     "slug": "phan-1-2-cuu-cang-hon-luyen-trung-sinh-ve-nam-thu-ba-sau-ket-hon-full--6609",
     "title": "(Phần 1&2) - Cửu Cảng Hôn Luyến: Trùng Sinh Về Năm Thứ Ba Sau Kết Hôn. (Full Trọn Bộ 4:59:23)",
