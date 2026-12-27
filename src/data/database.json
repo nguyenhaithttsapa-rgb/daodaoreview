@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19444779_20220118",
+    "slug": "phan-4-phan-cuoi-diem-diem-den-voi-khoang-da-ngot-ngao-den-voi-khoang--0118",
+    "title": "Phần 4 (Phần cuối) | Điềm Điềm Đến Với Khoáng Dã (Ngọt Ngào Đến Với Khoáng Dã) An Hòa Điềm sắp đến ngày sinh (Full Trọn Bộ 2:06:27)",
+    "description": "Trong Phần 4 của Điềm Điềm Đến Với Khoáng Dã, chúng ta được chứng kiến cuộc sống hằng ngày của An Hòa Điềm, người sắp đến ngày sinh nở. Cô đang chuẩn bị cho cuộc đời mới của mình, trong khi đó, người chồng Chu Khoáng Dã lại càng ngày càng lo lắng và lo âu trước việc sắp tới. An Hòa Điềm cố gắng trấn an chồng mình, nhưng không thể tránh khỏi những cảm xúc hỗn loạn và bất an. Cuộc sống gia đình đang trở nên phức tạp hơn bao giờ hết. Khi nhịp độ cao trào của phim bắt đầu, chúng ta được chứng kiến sự thay đổi lớn trong cuộc sống của An Hòa Điềm và Chu Khoáng Dã. Cảm xúc của người xem cũng được đẩy lên cao khi họ chứng kiến những khoảnh khắc khó quên của gia đình này. Dù chỉ là một bộ phim ngắn, Điềm Điềm Đến Với Khoáng Dã đã mang lại một trải nghiệm xem đầy cảm xúc và ý nghĩa.",
+    "thumbnail": "/api/thumbnail/1944477920220118",
+    "coverImage": "/api/thumbnail/1944477920220118",
+    "channelName": "Góc Nhỏ Có Phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-19444779_20220118",
+        "seriesId": "series-long-19444779_20220118",
+        "partNumber": 1,
+        "title": "Phần 4 (Phần cuối) | Điềm Điềm Đến Với Khoáng Dã (Ngọt Ngào Đến Với Khoáng Dã) An Hòa Điềm sắp đến ngày sinh (Full Trọn Bộ 2:06:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1944477920220118",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1944477920220118&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:06:27",
+        "thumbnail": "/api/thumbnail/1944477920220118",
+        "viewsCount": 14000,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-15316033_68888362",
     "slug": "net-tinh-ao-doi-tuong-hoa-ra-la-sep-cua-toi-ung-ho-1-click-cho-ad-nhe--8362",
     "title": "Net Tình Ảo – Đối Tượng Hóa Ra Là Sếp Của Tôi Ủng hộ 1 click cho ad nhé : | Tiểu Hà Mễ (Full Trọn Bộ 2:04:37)",
