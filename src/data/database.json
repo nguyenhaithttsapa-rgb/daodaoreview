@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16648293_98097289",
+    "slug": "ma-hong-kem-e-l-f-camo-liquid-blush-len-mau-chuan-do-bam-cao-hieu-ung--7289",
+    "title": "Má Hồng Kem e.l.f Camo Liquid Blush | Lên Màu Chuẩn, Độ Bám Cao, Hiệu Ứng Căng Bóng, Đủ Tông Màu (Chai 4ml) (Full Trọn Bộ 2:19:05)",
+    "description": "Má hồng kem e.l.f Camo Liquid Blush là một sản phẩm làm đẹp được nhiều người ưa chuộng. Tuy nhiên, sự việc trở nên thú vị khi một cô gái sở hữu một sức mạnh kỳ lạ sau khi bị nhiễm một loại má hồng này 11 lần. Cô gái này không chỉ có một vẻ đẹp ngoài hấp dẫn mà còn sở hữu một sức mạnh kinh hoàng. Sau khi bị nhiễm má hồng, cô gái này trở nên mạnh mẽ và có khả năng làm nên điều kỳ diệu. Cô gái này đã trở thành một người có sức mạnh phi thường, có khả năng làm nên điều kỳ diệu và khiến mọi người phải kinh ngạc. Với sự kết hợp giữa vẻ đẹp và sức mạnh, cô gái này đã trở thành một biểu tượng của sự kỳ lạ và kinh hoàng.",
+    "thumbnail": "/api/thumbnail/1664829398097289",
+    "coverImage": "/api/thumbnail/1664829398097289",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-16648293_98097289",
+        "seriesId": "series-long-16648293_98097289",
+        "partNumber": 1,
+        "title": "Má Hồng Kem e.l.f Camo Liquid Blush | Lên Màu Chuẩn, Độ Bám Cao, Hiệu Ứng Căng Bóng, Đủ Tông Màu (Chai 4ml) (Full Trọn Bộ 2:19:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1664829398097289",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1664829398097289&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:19:05",
+        "thumbnail": "/api/thumbnail/1664829398097289",
+        "viewsCount": 40936,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-41427971_09363311",
     "slug": "trong-sinh-di-bien-di-kieu-nho-ran-da-ma-quy-ma-doi-doi-co-co-hoi-song-3311",
     "title": "TRỌNG SINH ĐI BIỂN – DÌ KIỀU NHỜ RẠN ĐÁ MA QUỶ MÀ ĐỔI ĐỜI Có cơ hội sống lại một lần nữa, dì Kiều quyết tâm (Full Trọn Bộ 8:33:38)",
