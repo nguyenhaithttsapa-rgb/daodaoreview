@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11813249_17816645",
+    "slug": "tron-bo-phan-4-tu-tien-cuoi-xiu-phap-bao-cua-su-thuc-hoi-ky-quac-nghe--6645",
+    "title": "[TRỌN BỘ PHẦN 4] TU TIÊN CƯỜI XỈU: PHÁP BẢO CỦA SƯ THÚC HƠI KỲ QUẶC ️ Nghe tin đồng môn Vân Thiên Trúc bị kẹt (Full Trọn Bộ 1:44:36)",
+    "description": "Trong phần bốn của bộ phim Tu Tiên Cưới Xỉu, chúng ta tiếp tục theo chân sư thúc Lý Hàn Chu, một người có năng lực phi thường trong thế giới Tu Tiên. Khi nghe tin đồng môn Vân Thiên Trúc bị kẹt ở Nam Hải, Lý Hàn Chu liền quyết định xách đồ đi cứu. Dường như nhiệm vụ này sẽ không quá khó khăn đối với một người có khả năng như Lý Hàn Chu. Tuy nhiên, trên đường đi, anh ta đụng trúng một thông tin bí ẩn khiến cho mọi thứ trở nên phức tạp hơn bao giờ hết. Nhịp độ cao trào của bộ phim này đến từ việc Lý Hàn Chu phải đối mặt với nhiều thử thách và nguy hiểm trên đường đi. Anh ta phải sử dụng hết khả năng của mình để vượt qua những khó khăn này và cuối cùng là cứu được đồng môn Vân Thiên Trúc. Cảm xúc mang lại cho người xem là sự bất ngờ và thú vị khi theo dõi hành trình của Lý Hàn Chu.",
+    "thumbnail": "/api/thumbnail/1181324917816645",
+    "coverImage": "/api/thumbnail/1181324917816645",
+    "channelName": "Mê phim AI",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11813249_17816645",
+        "seriesId": "series-long-11813249_17816645",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHẦN 4] TU TIÊN CƯỜI XỈU: PHÁP BẢO CỦA SƯ THÚC HƠI KỲ QUẶC ️ Nghe tin đồng môn Vân Thiên Trúc bị kẹt (Full Trọn Bộ 1:44:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1181324917816645",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1181324917816645&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:44:36",
+        "thumbnail": "/api/thumbnail/1181324917816645",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-42632933_60473282",
     "slug": "phan-7-ma-than-nhan-sinh-diep-thu-full-tron-bo-4-24-10-3282",
     "title": "Phần 7 - Ma Thần Nhân Sinh Diệp Thu. (Full Trọn Bộ 4:24:10)",
