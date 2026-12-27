@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-11528285_74480166",
+    "slug": "1-co-nang-thon-que-xong-pha-kinh-thanh-review-phim-ngan-full-tron-bo-1-0166",
+    "title": "1.Cô Nàng Thôn Quê Xông Pha Kinh Thành | Review Phim Ngắn (Full Trọn Bộ 1:30:10)",
+    "description": "Cô nàng thôn quê Xông Pha kinh thành là một câu chuyện về một cô gái nhỏ từ vùng nông thôn, người đã mơ ước trở thành một nhân vật nổi tiếng trong thành phố lớn. Cô đã phải đối mặt với nhiều khó khăn và thách thức khi cố gắng thực hiện ước mơ của mình. Cô phải vượt qua sự nghi ngờ và chê bai từ những người xung quanh, cũng như phải đối mặt với áp lực của cuộc sống thành phố. Khi cô cuối cùng cũng đạt được thành công, cô phải đối mặt với một số hậu quả không lường trước được. Cô phải quyết định giữa sự thành công và tình yêu, và phải đối mặt với sự thay đổi trong bản thân mình. Cô nàng thôn quê Xông Pha kinh thành là một câu chuyện về sự kiên nhẫn, sự quyết tâm và sự thay đổi.",
+    "thumbnail": "/api/thumbnail/1152828574480166",
+    "coverImage": "/api/thumbnail/1152828574480166",
+    "channelName": "Reel by Review Phim Ngắn",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11528285_74480166",
+        "seriesId": "series-long-11528285_74480166",
+        "partNumber": 1,
+        "title": "1.Cô Nàng Thôn Quê Xông Pha Kinh Thành | Review Phim Ngắn (Full Trọn Bộ 1:30:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1152828574480166",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1152828574480166&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:30:10",
+        "thumbnail": "/api/thumbnail/1152828574480166",
+        "viewsCount": 31925,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "series-long-11555554_37097692",
+    "slug": "be-cung-xuong-nui-review-phim-ngan-full-tron-bo-1-59-50-7692",
+    "title": "Bé cưng xuống núi | Review Phim Ngắn (Full Trọn Bộ 1:59:50)",
+    "description": "Bộ phim \"Bé cưng xuống núi\" là một câu chuyện thú vị và đầy bất ngờ. Câu chuyện xoay quanh một người phụ nữ tên là Linh, người đã sống một cuộc sống bình thường và an toàn trong thành phố. Tuy nhiên, cuộc sống của Linh đã thay đổi khi cô nhận được tin nhắn từ một người bạn cũ, mời cô đến thăm quê hương sau nhiều năm xa cách. Linh quyết định xuống núi để thăm người bạn và cũng để khám phá lại quê hương của mình. Khi đến quê hương, Linh đã gặp lại nhiều người bạn cũ và được mời tham gia một cuộc lễ truyền thống. Tuy nhiên, trong khi tham gia lễ hội, Linh đã gặp phải một số bất ngờ và trở ngại không ngờ. Cô phải đối mặt với những vấn đề và xung đột mà trước đây cô chưa từng gặp phải. Bộ phim \"Bé cưng xuống núi\" đã mang lại cho người xem một trải nghiệm thú vị và đầy bất ngờ, với những tình huống hài hước và đầy cảm xúc.",
+    "thumbnail": "/api/thumbnail/1155555437097692",
+    "coverImage": "/api/thumbnail/1155555437097692",
+    "channelName": "Reel by Review Phim Ngắn",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11555554_37097692",
+        "seriesId": "series-long-11555554_37097692",
+        "partNumber": 1,
+        "title": "Bé cưng xuống núi | Review Phim Ngắn (Full Trọn Bộ 1:59:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1155555437097692",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1155555437097692&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:59:50",
+        "thumbnail": "/api/thumbnail/1155555437097692",
+        "viewsCount": 29967,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-yt_Dci58YIOQ4E",
     "slug": "3-nam-ghe-lanh-nay-xin-quay-lai-anh-chet-lang-nhin-vo-cu-duoc-tong-tai-oq4e",
     "title": "3 năm ghẻ lạnh nay xin quay lại, anh chết lặng nhìn vợ cũ được tổng tài nghìn tỷ sủng tận trời! (Full Trọn Bộ 2:28:09)",
