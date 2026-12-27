@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-23464224_52825534",
+    "slug": "phieu-mieu-tong-phan-2-tiep-theo-tap-truoc-xuyen-khong-chan-hung-tong--5534",
+    "title": "Phiêu miểu tông -Phần 2( tiếp theo tập trước) xuyên không chấn hưng tông môn nhờ hệ thông tông chủ | Chào Đạo Hữu (Full Trọn Bộ 5:35:27)",
+    "description": "\"Phiêu miểu tông -Phần 2( tiếp theo tập trước) xuyên không chấn hưng tông môn nhờ hệ thông tông chủ\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 5 giờ 35 phút, âm thanh thuyết minh rõ ràng do kênh Phim Hot 24h thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2346422452825534",
+    "coverImage": "/api/thumbnail/2346422452825534",
+    "channelName": "Phim Hot 24h",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-23464224_52825534",
+        "seriesId": "series-long-23464224_52825534",
+        "partNumber": 1,
+        "title": "Phiêu miểu tông -Phần 2( tiếp theo tập trước) xuyên không chấn hưng tông môn nhờ hệ thông tông chủ | Chào Đạo Hữu (Full Trọn Bộ 5:35:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2346422452825534",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2346422452825534&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:35:27",
+        "thumbnail": "/api/thumbnail/2346422452825534",
+        "viewsCount": 14000,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-10618911_79626606",
+        "seriesId": "series-long-23464224_52825534",
+        "partNumber": 2,
+        "title": "Tập 6 | PHIÊU MIỂU TÔNG | Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư | Phim Hot 24h (Full Trọn Bộ 32:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1061891179626606",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1061891179626606&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "32:29",
+        "thumbnail": "/api/thumbnail/1061891179626606",
+        "viewsCount": 25766,
+        "publishedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-25389855_93573759",
     "slug": "full-bat-gap-vi-hon-phu-ngoai-tinh-voi-ban-than-truoc-ngay-cuoi-co-lap-3759",
     "title": "[FULL] Bắt gặp vị hôn phu ngoại tình với bạn thân trước ngày cưới Cô lập tức quay sang gả cho anh trai hắn để (Full Trọn Bộ 2:23:50)",
@@ -174679,14 +174730,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-27",
     "episodes": [
+      {
+        "id": "ep-long-23464224_52825534",
+        "seriesId": "series-long-10618911_79626606",
+        "partNumber": 1,
+        "title": "Phiêu miểu tông -Phần 2( tiếp theo tập trước) xuyên không chấn hưng tông môn nhờ hệ thông tông chủ | Chào Đạo Hữu (Full Trọn Bộ 5:35:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2346422452825534",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2346422452825534&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:35:27",
+        "thumbnail": "/api/thumbnail/2346422452825534",
+        "viewsCount": 14000,
+        "publishedAt": "2026-12-27"
+      },
       {
         "id": "ep-long-10618911_79626606",
         "seriesId": "series-long-10618911_79626606",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Tập 6 | PHIÊU MIỂU TÔNG | Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư | Phim Hot 24h (Full Trọn Bộ 32:29)",
         "originalUrl": "https://www.facebook.com/watch/?v=1061891179626606",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1061891179626606&show_text=0&autoplay=0",
