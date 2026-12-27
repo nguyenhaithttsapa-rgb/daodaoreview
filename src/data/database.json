@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22767486_13188517",
+    "slug": "phan-1-ta-da-thuc-tinh-chuoi-than-linh-roi-he-thong-moi-toi-mtp-vietsu-8517",
+    "title": "(PHẦN 1) TA ĐÃ THỨC TỈNH CHUỖI THẦN LINH RỒI HỆ THỐNG MỚI TỚI | MTP vietsub (Full Trọn Bộ 3:46:39)",
+    "description": "Bộ phim \"(PHẦN 1) TA ĐÃ THỨC TỈNH CHUỖI THẦN LINH RỒI HỆ THỐNG MỚI TỚI\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 46 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Linh Giới 3D thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2276748613188517",
+    "coverImage": "/api/thumbnail/2276748613188517",
+    "channelName": "Linh Giới 3D",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-22767486_13188517",
+        "seriesId": "series-long-22767486_13188517",
+        "partNumber": 1,
+        "title": "(PHẦN 1) TA ĐÃ THỨC TỈNH CHUỖI THẦN LINH RỒI HỆ THỐNG MỚI TỚI | MTP vietsub (Full Trọn Bộ 3:46:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2276748613188517",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2276748613188517&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:46:39",
+        "thumbnail": "/api/thumbnail/2276748613188517",
+        "viewsCount": 26000,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-76957721_2038554",
     "slug": "review-phim-tron-bo-truy-tim-bao-vat-ban-full-review-phim-tron-bo-full-8554",
     "title": "Review PHIM TRỌN BỘ TRUY TÌM BẢO VẬT BẢN FULL | Review PHIM TRỌN BỘ (Full Trọn Bộ 1:33:58)",
@@ -68752,7 +68789,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-12082771_95103382",
