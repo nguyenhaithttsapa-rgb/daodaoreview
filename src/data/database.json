@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10386935_85883534",
+    "slug": "giao-chu-u-minh-giao-phan-3-tap-1-tron-bo-full-y-review-phim-hay-full--3534",
+    "title": "GIÁO CHỦ U MINH GIÁO PHẦN 3 TẬP 1 TRỌN BỘ FULL | Ý review phim hay (Full Trọn Bộ 1:17:13)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"GIÁO CHỦ U MINH GIÁO PHẦN 3 TẬP 1 TRỌN BỘ FULL\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 17 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Review Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1038693585883534",
+    "coverImage": "/api/thumbnail/1038693585883534",
+    "channelName": "Review Phim",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-10386935_85883534",
+        "seriesId": "series-long-10386935_85883534",
+        "partNumber": 1,
+        "title": "GIÁO CHỦ U MINH GIÁO PHẦN 3 TẬP 1 TRỌN BỘ FULL | Ý review phim hay (Full Trọn Bộ 1:17:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1038693585883534",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1038693585883534&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:17:13",
+        "thumbnail": "/api/thumbnail/1038693585883534",
+        "viewsCount": 22244,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-17764745_67383178",
     "slug": "xuyen-khong-mo-he-thong-diem-danh-qua-ba-mot-kiem-diet-ca-tong-mon-ful-3178",
     "title": "《 푻푹푶̣푵 푩푶̣̂ 》Xuyên Không Mở Hệ Thống Điểm Danh Quá Bá, Một Kiếm Diệt Cả Tông Môn! (Full Trọn Bộ 2:22:43)",
@@ -61536,7 +61573,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-17149847_93341397",
