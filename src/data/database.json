@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-41427971_09363311",
+    "slug": "trong-sinh-di-bien-di-kieu-nho-ran-da-ma-quy-ma-doi-doi-co-co-hoi-song-3311",
+    "title": "TRỌNG SINH ĐI BIỂN – DÌ KIỀU NHỜ RẠN ĐÁ MA QUỶ MÀ ĐỔI ĐỜI Có cơ hội sống lại một lần nữa, dì Kiều quyết tâm (Full Trọn Bộ 8:33:38)",
+    "description": "Dì Kiều, một người phụ nữ đã sống một cuộc đời đầy thách thức, quyết định có cơ hội sống lại một lần nữa bằng cách trở thành một người đánh bắt hải sản trên biển. Cô ấy chọn một con tàu cũ kỹ để bắt đầu hành trình của mình, nhưng không ai biết rằng con tàu này đã từng là nơi xảy ra một thảm họa kinh hoàng. Rạn đá Ma Quỷ, nơi mà nhiều người đã chết, vẫn còn đầy những bí ẩn và nguy hiểm. Cảm giác căng thẳng và hồi hộp bao trùm khắp bộ phim khi dì Kiều phải đối mặt với những thử thách và nguy hiểm trên biển. Mỗi giây phút đều đầy tính chất quyết định, và người xem sẽ được trải nghiệm những khoảnh khắc đầy cảm xúc và bất ngờ. Với thời lượng 8 giờ 33 phút, bộ phim này sẽ mang lại cho bạn một trải nghiệm xem phim đầy thú vị và đáng nhớ.",
+    "thumbnail": "/api/thumbnail/4142797109363311",
+    "coverImage": "/api/thumbnail/4142797109363311",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-41427971_09363311",
+        "seriesId": "series-long-41427971_09363311",
+        "partNumber": 1,
+        "title": "TRỌNG SINH ĐI BIỂN – DÌ KIỀU NHỜ RẠN ĐÁ MA QUỶ MÀ ĐỔI ĐỜI Có cơ hội sống lại một lần nữa, dì Kiều quyết tâm (Full Trọn Bộ 8:33:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4142797109363311",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4142797109363311&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:33:38",
+        "thumbnail": "/api/thumbnail/4142797109363311",
+        "viewsCount": 21281,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-11352932_19512507",
     "slug": "phan-1-full-review-full-tron-bo-phim-gia-nh-lai-v-o-ye-u-phim-top-full-2507",
     "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Phim Top (Full Trọn Bộ 1:53:43)",
