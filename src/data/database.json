@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16576644_46114976",
+    "slug": "serum-peach-microbiome-egf-serum-tang-cuong-phuc-hoi-miracle-gow-voi-c-4976",
+    "title": "Serum Peach Microbiome EGF | Serum tăng cường phục hồi Miracle & Gow với Collagen (30ml) Mùa 2: Bị Gia Đình (Full Trọn Bộ 3:21:02)",
+    "description": "Bộ phim Serum Peach Microbiome EGF | Serum tăng cường phục hồi Miracle & Gow với Collagen (30ml) Mùa 2: Bị Gia Đình kể về một cô gái quyết đoán và mạnh mẽ, người đã quyết định chấm dứt mối quan hệ không lành mạnh với gia đình của mình. Cô đã chọn con đường độc lập và tự do, mặc dù điều đó có thể mang lại nhiều thách thức và khó khăn. Mối quan hệ của cô với gia đình đã trở nên tồi tệ đến mức cô đã phải đối mặt với sự phản đối và không đồng ý của họ. Bộ phim mang đến một nhịp độ cao trào, với nhiều tình huống và cuộc đối thoại đầy cảm xúc. Người xem sẽ được trải nghiệm một câu chuyện đầy thách thức và khó khăn, nhưng cũng đầy hy vọng và tự do. Với thời lượng 3 giờ 21 phút, bộ phim sẽ mang đến một trải nghiệm xem đầy cảm xúc và đáng nhớ.",
+    "thumbnail": "/api/thumbnail/1657664446114976",
+    "coverImage": "/api/thumbnail/1657664446114976",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-16576644_46114976",
+        "seriesId": "series-long-16576644_46114976",
+        "partNumber": 1,
+        "title": "Serum Peach Microbiome EGF | Serum tăng cường phục hồi Miracle & Gow với Collagen (30ml) Mùa 2: Bị Gia Đình (Full Trọn Bộ 3:21:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1657664446114976",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1657664446114976&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:21:02",
+        "thumbnail": "/api/thumbnail/1657664446114976",
+        "viewsCount": 24763,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-10034672_89234224",
     "slug": "thap-nien-70-gia-diec-huy-hon-phan-1-bo-nay-hien-chi-co-1-phan-phan-2--4224",
     "title": "Thập Niên 70: Giả Điếc Hủy Hôn (Phần 1) Bộ này hiện chỉ có 1 phần, phần 2 đã bắt đầu được sản xuất, chưa rõ (Full Trọn Bộ 1:29:31)",
