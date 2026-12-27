@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12103301_25266609",
+    "slug": "phan-1-2-cuu-cang-hon-luyen-trung-sinh-ve-nam-thu-ba-sau-ket-hon-full--6609",
+    "title": "(Phần 1&2) - Cửu Cảng Hôn Luyến: Trùng Sinh Về Năm Thứ Ba Sau Kết Hôn. (Full Trọn Bộ 4:59:23)",
+    "description": "Cửu Cảng Hôn Luyến: Trùng Sinh Về Năm Thứ Ba Sau Kết Hôn là bộ phim dài 4 giờ 59 phút của kênh Chang Hiện Đại, xoay quanh cuộc sống của Tư Cảnh Dận và Giang Nhu. Kiếp trước, hai người đã kết hôn nhưng luôn giữ khoảng cách và mang trong lòng nhiều khúc mắc. Sau khi qua đời, Giang Nhu bất ngờ tái sinh trở lại, nhưng lần này không phải là một cô dâu xinh đẹp mà là một người đàn ông trẻ tuổi, vô cùng bất ngờ. Cô phải đối mặt với thực tế mới và tìm cách để hiểu được những gì đã xảy ra. Sau khi tái sinh, Giang Nhu bắt đầu cuộc sống mới với tư cách một người đàn ông, và cô phải đối mặt với nhiều thử thách và khó khăn. Bộ phim mang lại cảm xúc mạnh mẽ và đầy bất ngờ, với những tình huống hài hước và cảm động. Khi xem bản dài trọn bộ, người xem sẽ được trải nghiệm một câu chuyện đầy thú vị và khám phá được nhiều bí mật trong mối quan hệ của Tư Cảnh Dận và Giang Nhu.",
+    "thumbnail": "/api/thumbnail/1210330125266609",
+    "coverImage": "/api/thumbnail/1210330125266609",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-12103301_25266609",
+        "seriesId": "series-long-12103301_25266609",
+        "partNumber": 1,
+        "title": "(Phần 1&2) - Cửu Cảng Hôn Luyến: Trùng Sinh Về Năm Thứ Ba Sau Kết Hôn. (Full Trọn Bộ 4:59:23)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1210330125266609",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1210330125266609&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:59:23",
+        "thumbnail": "/api/thumbnail/1210330125266609",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-19444779_20220118",
     "slug": "phan-4-phan-cuoi-diem-diem-den-voi-khoang-da-ngot-ngao-den-voi-khoang--0118",
     "title": "Phần 4 (Phần cuối) | Điềm Điềm Đến Với Khoáng Dã (Ngọt Ngào Đến Với Khoáng Dã) An Hòa Điềm sắp đến ngày sinh (Full Trọn Bộ 2:06:27)",
