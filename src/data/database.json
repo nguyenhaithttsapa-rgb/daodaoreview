@@ -1,5 +1,84 @@
 [
   {
+    "id": "series-long-14826476_40425745",
+    "slug": "lua-tinh-ngot-ngao-tap-7-phim-bo-ngon-tinh-trung-quoc-hay-nhat-2026-lo-5745",
+    "title": "Lửa Tình Ngọt Ngào - Tập 7 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất | Phim hay và những (Full Trọn Bộ 1:22:54)",
+    "description": "Bộ phim \"Lửa Tình Ngọt Ngào - Tập 7 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 4 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ 22 phút, âm thanh thuyết minh rõ ràng do kênh Mê Phim HH 3D Trung Quốc thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1482647640425745",
+    "coverImage": "/api/thumbnail/1482647640425745",
+    "channelName": "Mê Phim HH 3D Trung Quốc",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11182273_23951771",
+        "seriesId": "series-long-14826476_40425745",
+        "partNumber": 1,
+        "title": "Lửa Tình Ngọt Ngào - Tập 1 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Quần Bom Thụng | List phim hay cuối tuần (Full Trọn Bộ 1:22:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1118227323951771",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1118227323951771&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:57",
+        "thumbnail": "/api/thumbnail/1118227323951771",
+        "viewsCount": 23890,
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "ep-long-10487884_51549449",
+        "seriesId": "series-long-14826476_40425745",
+        "partNumber": 2,
+        "title": "Lửa Tình Ngọt Ngào - Tập 5 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Túi xách nữ đeo | Phim Tình Cảm Hay (Full Trọn Bộ 1:22:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1048788451549449",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1048788451549449&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:54",
+        "thumbnail": "/api/thumbnail/1048788451549449",
+        "viewsCount": 31679,
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "ep-long-14826476_40425745",
+        "seriesId": "series-long-14826476_40425745",
+        "partNumber": 3,
+        "title": "Lửa Tình Ngọt Ngào - Tập 7 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất | Phim hay và những (Full Trọn Bộ 1:22:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1482647640425745",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1482647640425745&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:54",
+        "thumbnail": "/api/thumbnail/1482647640425745",
+        "viewsCount": 24964,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-23833727_02067216",
+        "seriesId": "series-long-14826476_40425745",
+        "partNumber": 4,
+        "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2383372702067216",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2383372702067216&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:55",
+        "thumbnail": "/api/thumbnail/2383372702067216",
+        "viewsCount": 34066,
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "series-long-11157457_54563727",
     "slug": "tron-bo-xem-tai-day-phe-vat-nhat-bat-rach-thang-cap-van-vat-james-anth-3727",
     "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Phế Vật Nhặt Bát Rách Thăng Cấp Vạn Vật | James Anthony Thomas (Full Trọn Bộ 2:30:54)",
@@ -112132,9 +112211,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11182273_23951771",
@@ -112165,9 +112244,23 @@
         "publishedAt": "2026-11-28"
       },
       {
-        "id": "ep-long-23833727_02067216",
+        "id": "ep-long-14826476_40425745",
         "seriesId": "series-long-23833727_02067216",
         "partNumber": 3,
+        "title": "Lửa Tình Ngọt Ngào - Tập 7 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất | Phim hay và những (Full Trọn Bộ 1:22:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1482647640425745",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1482647640425745&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:54",
+        "thumbnail": "/api/thumbnail/1482647640425745",
+        "viewsCount": 24964,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-23833727_02067216",
+        "seriesId": "series-long-23833727_02067216",
+        "partNumber": 4,
         "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
         "originalUrl": "https://www.facebook.com/watch/?v=2383372702067216",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2383372702067216&show_text=0&autoplay=0",
@@ -157193,9 +157286,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11182273_23951771",
@@ -157226,9 +157319,23 @@
         "publishedAt": "2026-11-28"
       },
       {
-        "id": "ep-long-23833727_02067216",
+        "id": "ep-long-14826476_40425745",
         "seriesId": "series-long-10487884_51549449",
         "partNumber": 3,
+        "title": "Lửa Tình Ngọt Ngào - Tập 7 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất | Phim hay và những (Full Trọn Bộ 1:22:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1482647640425745",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1482647640425745&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:54",
+        "thumbnail": "/api/thumbnail/1482647640425745",
+        "viewsCount": 24964,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-23833727_02067216",
+        "seriesId": "series-long-10487884_51549449",
+        "partNumber": 4,
         "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
         "originalUrl": "https://www.facebook.com/watch/?v=2383372702067216",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2383372702067216&show_text=0&autoplay=0",
@@ -204593,9 +204700,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-11182273_23951771",
@@ -204626,9 +204733,23 @@
         "publishedAt": "2026-11-28"
       },
       {
-        "id": "ep-long-23833727_02067216",
+        "id": "ep-long-14826476_40425745",
         "seriesId": "series-long-11182273_23951771",
         "partNumber": 3,
+        "title": "Lửa Tình Ngọt Ngào - Tập 7 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất | Phim hay và những (Full Trọn Bộ 1:22:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1482647640425745",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1482647640425745&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:22:54",
+        "thumbnail": "/api/thumbnail/1482647640425745",
+        "viewsCount": 24964,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-23833727_02067216",
+        "seriesId": "series-long-11182273_23951771",
+        "partNumber": 4,
         "title": "Lửa Tình Ngọt Ngào - Tập 9 Phim Bộ Ngôn Tình Trung Quốc Hay Nhất 2026 Lồng Tiếng Mới Nhất Tặng kèm charm | Tổng Hợp Phim Cổ Trang (Full Trọn Bộ 1:22:55)",
         "originalUrl": "https://www.facebook.com/watch/?v=2383372702067216",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2383372702067216&show_text=0&autoplay=0",
