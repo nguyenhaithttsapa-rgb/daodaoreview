@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19116608_36855231",
+    "slug": "mua-5-moi-giay-tang-van-nam-tu-vi-mot-niem-ngang-trai-quet-sach-dong-h-5231",
+    "title": "[Mùa 5] Mỗi Giây Tăng Vạn Năm Tu Vi: Một Niệm Ngang Trái Quét Sạch Đông Hoang Thưởng thức Mùa 5 siêu cháy! (Full Trọn Bộ 1:54:37)",
+    "description": "\"[Mùa 5] Mỗi Giây Tăng Vạn Năm Tu Vi: Một Niệm Ngang Trái Quét Sạch Đông Hoang Thưởng thức Mùa 5 siêu cháy!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 54 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Xem Phim Cùng Phở Bò thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1911660836855231",
+    "coverImage": "/api/thumbnail/1911660836855231",
+    "channelName": "Xem Phim Cùng Phở Bò",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-19116608_36855231",
+        "seriesId": "series-long-19116608_36855231",
+        "partNumber": 1,
+        "title": "[Mùa 5] Mỗi Giây Tăng Vạn Năm Tu Vi: Một Niệm Ngang Trái Quét Sạch Đông Hoang Thưởng thức Mùa 5 siêu cháy! (Full Trọn Bộ 1:54:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1911660836855231",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1911660836855231&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:54:37",
+        "thumbnail": "/api/thumbnail/1911660836855231",
+        "viewsCount": 25538,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-16526683_96124175",
     "slug": "full-trong-sinh-ve-nam-nhat-dai-hoc-em-the-se-cuu-roi-va-che-cho-cho-c-4175",
     "title": "[FULL] Trọng sinh về năm nhất đại học Em thề sẽ cứu rỗi và che chở cho chàng trai khiếm thính sợ bóng đêm! (Full Trọn Bộ 5:20:17)",
