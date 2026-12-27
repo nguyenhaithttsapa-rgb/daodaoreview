@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10207799_07255956",
+    "slug": "thu-sinh-van-dao-vo-dich-dien-kiem-tien-tron-bo-mua-1-8-phan-2-thuc-su-5956",
+    "title": "THƯ SINH VẤN ĐẠO - VÔ ĐỊCH ĐIÊN KIẾM TIÊN (TRỌN BỘ MÙA 1 - 8 Phần 2 Thực sự xl vì đã ra chậm không được duyệt (Full Trọn Bộ 8:05:51)",
+    "description": "Bộ phim \"THƯ SINH VẤN ĐẠO - VÔ ĐỊCH ĐIÊN KIẾM TIÊN (TRỌN BỘ MÙA 1 - 8 Phần 2 Thực sự xl vì đã ra chậm không được duyệt\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 8 giờ 5 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Trạm Phim Chuyển Kiếp thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1020779907255956",
+    "coverImage": "/api/thumbnail/1020779907255956",
+    "channelName": "Trạm Phim Chuyển Kiếp",
+    "genres": [
+      "Hoạt Hình Chọn Lọc",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-10207799_07255956",
+        "seriesId": "series-long-10207799_07255956",
+        "partNumber": 1,
+        "title": "THƯ SINH VẤN ĐẠO - VÔ ĐỊCH ĐIÊN KIẾM TIÊN (TRỌN BỘ MÙA 1 - 8 Phần 2 Thực sự xl vì đã ra chậm không được duyệt (Full Trọn Bộ 8:05:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1020779907255956",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1020779907255956&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:05:51",
+        "thumbnail": "/api/thumbnail/1020779907255956",
+        "viewsCount": 56537,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-99244456_3746556",
     "slug": "tien-nghich-choc-ai-khong-choc-di-choc-anh-lam-dang-phe-thuoc-tien-ngh-6556",
     "title": "Tiên Nghịch: Chọc ai không chọc đi chọc Anh Lâm đang phe thuốc藍 | Tiên Nghịch - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 1:13:34)",
