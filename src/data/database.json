@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-32833495_61860594",
+    "slug": "phan-6-dai-can-doc-si-thien-co-de-tam-duong-muu-cao-duong-xuyen-khong--0594",
+    "title": "PHẦN 6 | ĐẠI CÀN ĐỘC SĨ – THIÊN CỔ ĐỆ TAM DƯƠNG MƯU Cao Dương xuyên không đến Đại Càn, trở thành đại công tử (Full Trọn Bộ 3:20:05)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"PHẦN 6 | ĐẠI CÀN ĐỘC SĨ – THIÊN CỔ ĐỆ TAM DƯƠNG MƯU Cao Dương xuyên không đến Đại Càn, trở thành đại công tử\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 3 giờ 20 phút, âm thanh thuyết minh rõ ràng do kênh Phim Nhà Mìn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3283349561860594",
+    "coverImage": "/api/thumbnail/3283349561860594",
+    "channelName": "Phim Nhà Mìn",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-32833495_61860594",
+        "seriesId": "series-long-32833495_61860594",
+        "partNumber": 1,
+        "title": "PHẦN 6 | ĐẠI CÀN ĐỘC SĨ – THIÊN CỔ ĐỆ TAM DƯƠNG MƯU Cao Dương xuyên không đến Đại Càn, trở thành đại công tử (Full Trọn Bộ 3:20:05)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3283349561860594",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3283349561860594&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:20:05",
+        "thumbnail": "/api/thumbnail/3283349561860594",
+        "viewsCount": 23000,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-15850560_96359146",
     "slug": "xem-tiep-tai-p2-tap-2-dai-dau-tu-tien-ky-pham-nhan-tu-chat-kem-ta-vo-t-9146",
     "title": "Xem Tiếp tại P2 - Tập 2 | ĐẠI ĐẦU TU TIÊN KÝ | Phàm Nhân Tư Chất Kém, Ta Vô Tình Có Được Vạn Hóa Đỉnh Nhân (Full Trọn Bộ 1:23:40)",
@@ -151547,7 +151584,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-10417343_98882093",
