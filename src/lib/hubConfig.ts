@@ -14,7 +14,7 @@ export const CATEGORY_HUBS: CategoryHubDef[] = [
     slug: 'tu-tien-3d',
     label: 'Tu Tiên 3D',
     shortLabel: 'Tu Tiên 3D',
-    seoTitle: 'Phim Hoạt Hình 3D Tu Tiên Trung Quốc Trọn Bộ Thuyết Minh | Đao Đao Review',
+    seoTitle: 'Phim Hoạt Hình 3D Tu Tiên Trọn Bộ Thuyết Minh | Đao Đao',
     metaDescription:
       'Tổng hợp kho phim hoạt hình 3D tu tiên, huyền huyễn Trung Quốc (Donghua) bản Full trọn bộ thuyết minh từ 30 phút đến 10 giờ không quảng cáo.',
     introHeading: 'Kho Phim Hoạt Hình 3D Tu Tiên & Huyền Huyễn Trọn Bộ',
@@ -26,7 +26,7 @@ export const CATEGORY_HUBS: CategoryHubDef[] = [
     slug: 'tien-hiep-tien-su-xuong-nui',
     label: 'Tiên Hiệp - Tiên Sư Xuống Núi',
     shortLabel: 'Tiên Hiệp',
-    seoTitle: 'Phim Tiên Hiệp & Tiên Sư Xuống Núi Full Trọn Bộ Thuyết Minh | Đao Đao Review',
+    seoTitle: 'Phim Tiên Hiệp & Tiên Sư Xuống Núi Trọn Bộ | Đao Đao',
     metaDescription:
       'Xem trọn bộ phim tiên hiệp kiếm tu, lão tổ xuất quan, tiên sư xuống núi bảo hộ gia tộc bản Full HD thuyết minh tiếng Việt liền mạch.',
     introHeading: 'Tuyển Tập Tiên Hiệp Kiếm Đạo & Lão Tổ Xuất Quan',
@@ -38,7 +38,7 @@ export const CATEGORY_HUBS: CategoryHubDef[] = [
     slug: 'mat-the-phao-dai-di-dong',
     label: 'Mạt Thế - Pháo Đài Di Động',
     shortLabel: 'Mạt Thế',
-    seoTitle: 'Phim Mạt Thế Tích Trữ Vật Tư & Pháo Đài Di Động Full Trọn Bộ | Đao Đao Review',
+    seoTitle: 'Phim Mạt Thế & Pháo Đài Di Động Full Trọn Bộ | Đao Đao',
     metaDescription:
       'Tổng hợp phim mạt thế xác sống, cực hàn băng phong, thức tỉnh không gian tích trữ vật tư và nâng cấp pháo đài di động bản Full thuyết minh.',
     introHeading: 'Phim Sinh Tồn Mạt Thế, Tích Trữ Không Gian & Pháo Đài Bất Khả Xâm Phạm',
@@ -50,7 +50,7 @@ export const CATEGORY_HUBS: CategoryHubDef[] = [
     slug: 'xuyen-khong-co-dai',
     label: 'Xuyên Không - Cổ Đại',
     shortLabel: 'Xuyên Không',
-    seoTitle: 'Phim Xuyên Không Cổ Đại, Niên Đại 70-80 & Làm Giàu Trọn Bộ | Đao Đao Review',
+    seoTitle: 'Phim Xuyên Không Cổ Đại & Niên Đại Trọn Bộ | Đao Đao',
     metaDescription:
       'Kho phim xuyên không cổ đại, xuyên sách, xuyên về thập niên 70-80 dùng tri thức hiện đại khởi nghiệp làm giàu và xoay chuyển vương triều.',
     introHeading: 'Phim Xuyên Không Cổ Đại, Xuyên Sách & Niên Đại Khởi Nghiệp',
@@ -62,7 +62,7 @@ export const CATEGORY_HUBS: CategoryHubDef[] = [
     slug: 'bao-thu-trung-sinh',
     label: 'Báo Thù - Trùng Sinh',
     shortLabel: 'Báo Thù - Trùng Sinh',
-    seoTitle: 'Phim Trùng Sinh Báo Thù & Lật Kèo Đỉnh Cao Full Thuyết Minh | Đao Đao Review',
+    seoTitle: 'Phim Trùng Sinh Báo Thù & Lật Kèo Trọn Bộ | Đao Đao',
     metaDescription:
       'Tuyển tập phim trùng sinh báo thù, sống lại sửa chữa sai lầm, thu hồi hào quang và vạch mặt kẻ phản bội bản Full trọn bộ không quảng cáo.',
     introHeading: 'Phim Trùng Sinh Báo Thù, Sống Lại Đời Thứ Hai Lật Ngược Thế Cờ',
@@ -74,7 +74,7 @@ export const CATEGORY_HUBS: CategoryHubDef[] = [
     slug: 'ngon-tinh-tong-tai',
     label: 'Ngôn Tình - Tổng Tài',
     shortLabel: 'Ngôn Tình - Tổng Tài',
-    seoTitle: 'Phim Ngôn Tình Tổng Tài, Hào Môn Thế Gia & Cưới Trước Yêu Sau Full | Đao Đao Review',
+    seoTitle: 'Phim Ngôn Tình Tổng Tài & Hào Môn Trọn Bộ | Đao Đao',
     metaDescription:
       'Xem phim ngắn ngôn tình tổng tài bá đạo, hào môn thế gia, manh bảo tìm cha và cưới trước yêu sau bản gộp trọn bộ thuyết minh tiếng Việt.',
     introHeading: 'Phim Ngôn Tình Đô Thị, Hào Môn Tổng Tài & Manh Bảo',
@@ -86,7 +86,7 @@ export const CATEGORY_HUBS: CategoryHubDef[] = [
     slug: 'cung-dau-gia-dau',
     label: 'Cung Đấu - Gia Đấu',
     shortLabel: 'Cung Đấu - Gia Đấu',
-    seoTitle: 'Phim Cung Đấu Hậu Cung & Gia Đấu Quyền Mưu Trọn Bộ Thuyết Minh | Đao Đao Review',
+    seoTitle: 'Phim Cung Đấu & Gia Đấu Quyền Mưu Trọn Bộ | Đao Đao',
     metaDescription:
       'Tổng hợp phim cung đấu hậu cung, gia đấu trạch đấu thế gia cổ đại đấu trí đỉnh cao bản Full trọn bộ thuyết minh chất lượng HD.',
     introHeading: 'Phim Cung Đấu Vương Triều & Trạch Đấu Gia Tộc Cổ Đại',

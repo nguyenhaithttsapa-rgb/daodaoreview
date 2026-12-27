@@ -47,7 +47,7 @@ export async function generateMetadata({ params, searchParams }: CategoryPagePro
       : `https://daodaoreview.com/the-loai/${catDef.slug}`;
 
   return {
-    title: `${catDef.seoTitle.replace(' | Đao Đao Review', '')}${pageSuffix} | Đao Đao Review`,
+    title: `${catDef.seoTitle.replace(/\s*\|\s*Đao Đao(?:\s+Review)?$/i, '')}${pageSuffix} | Đao Đao`,
     description: metaDesc,
     alternates: { canonical: canonicalUrl },
     openGraph: {

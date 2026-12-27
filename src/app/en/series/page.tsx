@@ -24,7 +24,7 @@ export async function generateMetadata({ searchParams }: EnSeriesDirectoryProps)
       : 'https://daodaoreview.com/en/series';
 
   return {
-    title: `Full 3D Donghua & Short-Drama Series Directory${pageNum > 1 ? ` (Page ${pageNum})` : ''} | Dao Dao Review`,
+    title: `3D Donghua & Short-Drama Directory${pageNum > 1 ? ` (P.${pageNum})` : ''} | Dao Dao Review`,
     description:
       'Complete bilingual directory of long-form 3D Chinese cultivation Donghua, Xianxia sagas, apocalypse survival, and rebirth drama compilations with English plot guides.',
     robots: pageNum > 1 ? { index: false, follow: true } : { index: true, follow: true },

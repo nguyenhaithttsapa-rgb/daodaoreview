@@ -22,7 +22,7 @@ export async function generateMetadata({ searchParams }: CatalogDirectoryProps):
       : 'https://daodaoreview.com/muc-luc';
 
   return {
-    title: `Mục Lục Toàn Bộ Kho Phim & Bài Phân Tích Chuyên Sâu${pageSuffix} | Đao Đao Review`,
+    title: `Mục Lục Kho Phim & Bài Phân Tích${pageSuffix} | Đao Đao Review`,
     description: `Mục lục tra cứu nhanh toàn bộ hơn 5.200 bộ phim hoạt hình 3D tu tiên, phim AI thuyết minh trọn bộ và các bài phân tích cốt truyện chuyên sâu${pageSuffix}.`,
     alternates: {
       canonical: canonicalUrl,

@@ -20,7 +20,7 @@ export const EN_CATEGORY_HUBS: EnCategoryHubDef[] = [
     viSlug: 'tu-tien-3d',
     label: '3D Cultivation & Donghua',
     shortLabel: '3D Cultivation',
-    seoTitle: '3D Chinese Cultivation Donghua Recaps, Lore Guides & Full Compilations | Dao Dao Review',
+    seoTitle: '3D Chinese Cultivation Donghua Lore & Recaps | Dao Dao Review',
     metaDescription:
       'Explore long-form 3D Chinese cultivation Donghua recaps, realm progression breakdowns, and full-arc compilations from mortal ascent to immortal tribulation.',
     introHeading: '3D Cultivation & High-Fantasy Donghua Editorial Hub',
@@ -32,7 +32,7 @@ export const EN_CATEGORY_HUBS: EnCategoryHubDef[] = [
     viSlug: 'tien-hiep-tien-su-xuong-nui',
     label: 'Xianxia & Hidden Masters',
     shortLabel: 'Xianxia',
-    seoTitle: 'Xianxia Swordplay & Hidden Immortal Master Drama Reviews | Dao Dao Review',
+    seoTitle: 'Xianxia Swordplay & Hidden Master Reviews | Dao Dao Review',
     metaDescription:
       'In-depth recaps and editorial reviews of Xianxia sword-sect dramas, secluded ancestors returning to the modern world, and martial clan rivalries.',
     introHeading: 'Xianxia Swordplay & Secluded Ancestor Chronicles',
@@ -44,7 +44,7 @@ export const EN_CATEGORY_HUBS: EnCategoryHubDef[] = [
     viSlug: 'mat-the-phao-dai-di-dong',
     label: 'Apocalypse & Spatial Survival',
     shortLabel: 'Apocalypse',
-    seoTitle: 'Apocalypse Survival, Spatial Hoarding & Mobile Fortress Series | Dao Dao Review',
+    seoTitle: 'Apocalypse Survival & Mobile Fortress Series | Dao Dao Review',
     metaDescription:
       'Reviews and full-arc compilations of zombie outbreak, extreme ice-age survival, spatial inventory stockpiling, and armored mobile fortress dramas.',
     introHeading: 'Apocalypse Survival, Spatial Stockpiling & Armored Fortresses',
@@ -56,7 +56,7 @@ export const EN_CATEGORY_HUBS: EnCategoryHubDef[] = [
     viSlug: 'xuyen-khong-co-dai',
     label: 'Time-Travel & Transmigration',
     shortLabel: 'Time-Travel',
-    seoTitle: 'Time-Travel, Book Transmigration & Period Rebirth Drama Guides | Dao Dao Review',
+    seoTitle: 'Time-Travel & Transmigration Drama Guides | Dao Dao Review',
     metaDescription:
       'Editorial recaps of historical transmigration, 1970s-1980s period entrepreneurship, and modern doctors or engineers reshaping ancient dynasties.',
     introHeading: 'Historical Time-Travel, Book Transmigration & Period Dramas',
@@ -68,7 +68,7 @@ export const EN_CATEGORY_HUBS: EnCategoryHubDef[] = [
     viSlug: 'bao-thu-trung-sinh',
     label: 'Rebirth & Tactical Revenge',
     shortLabel: 'Rebirth & Revenge',
-    seoTitle: 'Rebirth, Second-Chance & Tactical Revenge Short Drama Reviews | Dao Dao Review',
+    seoTitle: 'Rebirth & Tactical Revenge Drama Reviews | Dao Dao Review',
     metaDescription:
       'Sharp editorial recaps of second-chance rebirth dramas where clear-headed protagonists dismantle betrayal and reclaim their rightful legacy.',
     introHeading: 'Second-Chance Rebirth & Strategic Counterattack Series',
@@ -80,7 +80,7 @@ export const EN_CATEGORY_HUBS: EnCategoryHubDef[] = [
     viSlug: 'ngon-tinh-tong-tai',
     label: 'Modern Romance & Dynasty',
     shortLabel: 'Modern Romance',
-    seoTitle: 'Modern Romance, Tycoon Dynasty & Contract Marriage Drama Recaps | Dao Dao Review',
+    seoTitle: 'Modern Romance & Tycoon Dynasty Recaps | Dao Dao Review',
     metaDescription:
       'Curated long-form modern romance, hidden billionaire heiress, contract marriage, and corporate boardroom drama compilations with English plot guides.',
     introHeading: 'Modern Romance, Corporate Dynasties & Hidden Identity Dramas',
@@ -92,7 +92,7 @@ export const EN_CATEGORY_HUBS: EnCategoryHubDef[] = [
     viSlug: 'cung-dau-gia-dau',
     label: 'Palace & Noble Intrigue',
     shortLabel: 'Palace Intrigue',
-    seoTitle: 'Imperial Palace Intrigue & Noble House Strategy Drama Reviews | Dao Dao Review',
+    seoTitle: 'Imperial Palace & Noble Intrigue Reviews | Dao Dao Review',
     metaDescription:
       'Analytical guides and full-arc viewing for imperial court politics, noble house succession battles, and historical mystery dramas.',
     introHeading: 'Imperial Court Strategy & Noble Household Intrigue',

@@ -13,7 +13,7 @@ import {
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: 'Dao Dao Review (EN) — 3D Donghua, Xianxia & Asian Short Drama Recaps, Lore & Reviews',
+  title: 'Dao Dao Review — 3D Donghua, Xianxia & Drama Lore Guides',
   description:
     'English editorial portal for Chinese 3D cultivation Donghua, Xianxia fantasy, apocalypse survival, and modern rebirth short-drama compilations with full-arc plot guides.',
   alternates: {

@@ -102,15 +102,20 @@ function buildSeoPageTitle(
     }
   }
 
-  if (core.length > 62) {
-    const cut = core.slice(0, 62);
+  // Gắn nhãn định danh gọn [Thời lượng #XXXX] + giới hạn tổng độ dài <= 68 ký tự chuẩn Bing SEO/GEO & Google SERP (vẫn đảm bảo 0% trùng lặp <title>)
+  const compactMeta = [durTag, `#${editionCode}`].filter(Boolean).join(' ');
+  const tail = ` [${compactMeta}] | Đao Đao`;
+  const maxCoreLen = Math.max(24, 68 - partPrefix.length - tail.length);
+
+  if (core.length > maxCoreLen) {
+    const cut = core.slice(0, maxCoreLen);
     const lastSpace = cut.lastIndexOf(' ');
-    core = (lastSpace >= 38 ? cut.slice(0, lastSpace) : cut).replace(/[,:;–—-]+$/, '').trim();
+    core = (lastSpace >= Math.floor(maxCoreLen * 0.65) ? cut.slice(0, lastSpace) : cut)
+      .replace(/[,:;–—-]+$/, '')
+      .trim();
   }
 
-  // Gắn nhãn định danh phiên bản (Thời lượng • Kênh • Mã bản #XXXX) đảm bảo 0% trùng lặp <title> trên cả Bing & Google
-  const metaBits = [durTag, shortChannel, `#${editionCode}`].filter(Boolean).join(' • ');
-  return `${partPrefix}${core} [${metaBits}] | Đao Đao Review`;
+  return `${partPrefix}${core}${tail}`;
 }
 
 function buildUniqueWatchMetaDescription(params: {

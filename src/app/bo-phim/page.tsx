@@ -8,7 +8,7 @@ import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 export const revalidate = 120;
 
 export const metadata: Metadata = {
-  title: 'Tổng Hợp Hệ Liệt Phim Dài Kỳ & Hoạt Hình 3D Trọn Bộ Các Mùa | Đao Đao Review',
+  title: 'Hệ Liệt Phim Dài Kỳ & Hoạt Hình 3D Trọn Bộ | Đao Đao Review',
   description:
     'Danh mục hơn 200 bộ phim hệ liệt dài kỳ, hoạt hình 3D tu tiên Trung Quốc được sắp xếp đầy đủ từ Phần 1, Mùa 1 đến tập mới nhất thuyết minh trọn bộ không quảng cáo.',
   alternates: {

@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://daodaoreview.com'),
-  title: "Dao Dao Review - Chuyên Trang Review, Tóm Tắt & Phân Tích Phim Hoạt Hình 3D",
+  title: "Dao Dao Review - Tóm Tắt & Phân Tích Phim Hoạt Hình 3D",
   description: "Chuyên trang review, tóm tắt cốt truyện và phân tích chuyên sâu hoạt hình 3D tiên hiệp, huyền huyễn, anime và phim ngắn đặc sắc với hệ thống mục lục đầy đủ theo mùa.",
   keywords: ["Dao Dao Review", "daodaoreview", "hoạt hình 3D", "tu tiên", "anime", "truyện tranh", "review phim", "tóm tắt phim", "đấu phá thương khung", "phàm nhân tu tiên"],
   authors: [{ name: "Dao Dao Review" }],

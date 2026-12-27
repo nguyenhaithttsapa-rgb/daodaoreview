@@ -45,13 +45,19 @@ export async function generateMetadata({ params, searchParams }: EnWatchPageProp
   const pres = getEnglishSeriesPresentation(series);
   const requestedPart = part ? Math.max(1, parseInt(part, 10) || 1) : 1;
   const epCount = Array.isArray(series.episodes) ? series.episodes.length : 1;
-  const partLabel = epCount > 1 && requestedPart > 1 ? ` (Episode ${requestedPart})` : '';
+  const partLabel = epCount > 1 && requestedPart > 1 ? ` (Ep ${requestedPart})` : '';
+  const suffix = `${partLabel} | Dao Dao Review`;
+  const maxEnCore = Math.max(24, 68 - suffix.length);
+  const shortEnTitle =
+    pres.enTitle.length > maxEnCore
+      ? pres.enTitle.slice(0, maxEnCore).replace(/\s+\S*$/, '').replace(/[,:;–—-]+$/, '').trim()
+      : pres.enTitle;
   const canonicalUrl = `https://daodaoreview.com/en/watch/${series.slug}`;
   const safeThumb = getSafeThumbnail(series.thumbnail, series.id || series.title);
   const thumbUrl = safeThumb.startsWith('http') ? safeThumb : `https://daodaoreview.com${safeThumb}`;
 
   return {
-    title: `${pres.enTitle}${partLabel} — Recap & Lore Guide | Dao Dao Review`,
+    title: `${shortEnTitle}${suffix}`,
     description: pres.enSynopsis.slice(0, 158),
     // Protect Google Crawl Budget & AdSense Quality: index curated high-value English guides while keeping uncurated long-tail toggles follow-only
     robots:
