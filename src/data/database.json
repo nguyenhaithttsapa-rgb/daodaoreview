@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14612450_45993591",
+    "slug": "ao-ni-tam-long-tho-phoi-so-mi-trong-sinh-ve-thap-nien-xua-co-gai-quyet-3591",
+    "title": "Áo Nỉ Tăm Lông Thỏ Phối Sơ Mi TRỌNG SINH VỀ THẬP NIÊN XƯA, CÔ GÁI QUYẾT TÂM ĐÒI LẠI TẤT CẢ NHỮNG GÌ ĐÃ BỊ CƯỚP MẤT! (Full Trọn Bộ 7:01:02)",
+    "description": "Trong bộ phim này, chúng ta được theo dõi cuộc sống của một cô gái trẻ trong thời đại xa xôi. Cô gái này từng có một cuộc sống hạnh phúc nhưng đã bị người mẹ thiên vị chị gái của mình khiến cho cuộc sống của cô trở nên đau khổ. Khi kiếp trước kết thúc, cô được tái sinh trở lại thế giới này với mục tiêu quay trở lại và đòi lại tất cả những gì đã bị mất. Bộ phim này mang đến cho người xem một trải nghiệm đầy cảm xúc và hồi hộp. Với nhịp độ cao trào, chúng ta sẽ được theo dõi sự chuyển biến của nhân vật chính và cách cô gái trẻ này sử dụng tất cả mọi cách để đạt được mục tiêu của mình. Quá trình đòi lại những gì đã bị mất sẽ đưa cô gái trẻ này qua nhiều thử thách và khó khăn, nhưng cô gái trẻ này sẽ không bao giờ bỏ cuộc.",
+    "thumbnail": "/api/thumbnail/1461245045993591",
+    "coverImage": "/api/thumbnail/1461245045993591",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-14612450_45993591",
+        "seriesId": "series-long-14612450_45993591",
+        "partNumber": 1,
+        "title": "Áo Nỉ Tăm Lông Thỏ Phối Sơ Mi TRỌNG SINH VỀ THẬP NIÊN XƯA, CÔ GÁI QUYẾT TÂM ĐÒI LẠI TẤT CẢ NHỮNG GÌ ĐÃ BỊ CƯỚP MẤT! (Full Trọn Bộ 7:01:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1461245045993591",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1461245045993591&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:01:02",
+        "thumbnail": "/api/thumbnail/1461245045993591",
+        "viewsCount": 29162,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-16481637_06526662",
     "slug": "van-bac-tien-quan-tai-chuyen-ky-bi-dan-gian-dong-bac-ban-tong-hop-giua-6662",
     "title": "VÁN BẠC TIỀN QUAN TÀI – CHUYỆN KỲ BÍ DÂN GIAN ĐÔNG BẮC | BẢN TỔNG HỢP Giữa nghĩa địa hoang vu, một nhóm người (Full Trọn Bộ 6:47:29)",
