@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-30307887_60596627",
+    "slug": "16-mua-40-vo-linh-chung-dao-ai-bao-khong-co-linh-can-khong-the-tu-tien-6627",
+    "title": "[16+] Mùa 40 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:24:13)",
+    "description": "Trong \"Mùa 40 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên?\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản hiện tại đã tổng hợp 37 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 24 phút, âm thanh thuyết minh rõ ràng do kênh Linh San Vietsub thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/3030788760596627",
+    "coverImage": "/api/thumbnail/3030788760596627",
+    "channelName": "Linh San Vietsub",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-30307887_60596627",
+        "seriesId": "series-long-30307887_60596627",
+        "partNumber": 1,
+        "title": "[16+] Mùa 40 | Vô Linh Chứng Đạo - Ai bảo không có linh căn không thể tu tiên? (Full Trọn Bộ 2:24:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3030788760596627",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3030788760596627&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:24:13",
+        "thumbnail": "/api/thumbnail/3030788760596627",
+        "viewsCount": 24774,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-97145089_5921517",
     "slug": "vu-dong-can-khon-phan-7-tap-1-7-thuyet-minh-full-4k-vu-dong-can-khon-f-1517",
     "title": "Vũ Động Càn Khôn Phần 7 Tập 1 - 7 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 2:10:35)",
@@ -100684,7 +100721,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -106448,7 +106485,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -113527,7 +113564,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -115723,7 +115760,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -117071,7 +117108,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -122020,7 +122057,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -122547,7 +122584,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -129711,7 +129748,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -130386,7 +130423,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -131422,7 +131459,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -133040,7 +133077,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -133567,7 +133604,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -141070,7 +141107,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -143224,7 +143261,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -146442,7 +146479,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -149681,7 +149718,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -151704,7 +151741,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -169900,7 +169937,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -170427,7 +170464,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -171833,7 +171870,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -172360,7 +172397,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -177616,7 +177653,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -188435,7 +188472,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -195739,7 +195776,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -205993,7 +206030,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -207269,7 +207306,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -214988,7 +215025,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -230269,7 +230306,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -230796,7 +230833,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -237048,7 +237085,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -254867,7 +254904,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -279577,7 +279614,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -287420,7 +287457,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -290926,7 +290963,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -291453,7 +291490,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
@@ -292221,7 +292258,7 @@
     ],
     "totalEpisodes": 36,
     "featured": true,
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-14997483_98651940",
