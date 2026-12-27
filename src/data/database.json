@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11157457_54563727",
+    "slug": "tron-bo-xem-tai-day-phe-vat-nhat-bat-rach-thang-cap-van-vat-james-anth-3727",
+    "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Phế Vật Nhặt Bát Rách Thăng Cấp Vạn Vật | James Anthony Thomas (Full Trọn Bộ 2:30:54)",
+    "description": "\"[TRỌN BỘ] XEM TẠI ĐÂY: Phế Vật Nhặt Bát Rách Thăng Cấp Vạn Vật\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Daniel thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1115745754563727",
+    "coverImage": "/api/thumbnail/1115745754563727",
+    "channelName": "Daniel",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11157457_54563727",
+        "seriesId": "series-long-11157457_54563727",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ] XEM TẠI ĐÂY: Phế Vật Nhặt Bát Rách Thăng Cấp Vạn Vật | James Anthony Thomas (Full Trọn Bộ 2:30:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1115745754563727",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1115745754563727&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:30:54",
+        "thumbnail": "/api/thumbnail/1115745754563727",
+        "viewsCount": 45491,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-24473298_69411191",
     "slug": "xem-tiep-p2-ket-can-ca-am-duong-hoa-giai-moi-thu-thien-co-darius-full--1191",
     "title": "Xem tiếp: P2 kết: Cân Cả Âm Dương, Hóa Giải Mối Thù Thiên Cổ | Darius (Full Trọn Bộ 1:00:57)",
