@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16476157_79919261",
+    "slug": "full-phu-dao-to-su-mua-8-nong-trai-bo-lac-phu-dao-to-su-mua-8-tap-1-14-9261",
+    "title": "Full | Phù Đạo Tổ Sư Mùa 8 | Nông trại Bơ Lạc Phù Đạo Tổ Sư Mùa 8, tập 1–142, thuyết minh tiếng Việt. (Full Trọn Bộ 2:32:18)",
+    "description": "Bộ phim \"Phù Đạo Tổ Sư Mùa 8 | Nông trại Bơ Lạc Phù Đạo Tổ Sư Mùa 8, tập 1–142, thuyết minh tiếng Việt.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 32 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tu Tiên Giới thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1647615779919261",
+    "coverImage": "/api/thumbnail/1647615779919261",
+    "channelName": "Tu Tiên Giới",
+    "genres": [
+      "Donghua 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-16476157_79919261",
+        "seriesId": "series-long-16476157_79919261",
+        "partNumber": 1,
+        "title": "Full | Phù Đạo Tổ Sư Mùa 8 | Nông trại Bơ Lạc Phù Đạo Tổ Sư Mùa 8, tập 1–142, thuyết minh tiếng Việt. (Full Trọn Bộ 2:32:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1647615779919261",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1647615779919261&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:32:18",
+        "thumbnail": "/api/thumbnail/1647615779919261",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-14475178_17474036",
     "slug": "full-mua-35-luu-ly-kiem-tong-vo-linh-chung-dao-ai-noi-khong-co-linh-ca-4036",
     "title": "Full Mùa 35 | Lưu Ly Kiếm Tông - Vô Linh Chứng Đạo, Ai Nói Không Có Linh Căn Không Thể Tu Tiên Giới thiệu (Full Trọn Bộ 2:01:28)",
@@ -8089,7 +8126,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-29870462_60256589_2",
@@ -11873,7 +11910,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-19675156_37990938",
