@@ -1,5 +1,84 @@
 [
   {
+    "id": "series-long-22866602_88920379",
+    "slug": "tron-bo-phan-17-tu-bao-bon-peter-full-tron-bo-5-12-07-0379",
+    "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn | Peter (Full Trọn Bộ 5:12:07)",
+    "description": "Trong \"Phần 17 - Tụ Bảo Bồn\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 4 phần/tập liền mạch với tổng thời lượng khoảng 5 giờ 12 phút, âm thanh thuyết minh rõ ràng do kênh Tam Giới Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2286660288920379",
+    "coverImage": "/api/thumbnail/2286660288920379",
+    "channelName": "Tam Giới Review",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-15520364_70315545",
+        "seriesId": "series-long-22866602_88920379",
+        "partNumber": 1,
+        "title": "Trọn bộ: Phần 3 ( pas: 4 ): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới | Alan (Full Trọn Bộ 2:42:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:42:16",
+        "thumbnail": "/api/thumbnail/1552036470315545",
+        "viewsCount": 29457,
+        "publishedAt": "2026-12-26"
+      },
+      {
+        "id": "ep-long-25263105_24443685",
+        "seriesId": "series-long-22866602_88920379",
+        "partNumber": 2,
+        "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Darryl (Full Trọn Bộ 2:10:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:10:14",
+        "thumbnail": "/api/thumbnail/2526310524443685",
+        "viewsCount": 44282,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-16458718_43418549",
+        "seriesId": "series-long-22866602_88920379",
+        "partNumber": 3,
+        "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng | Hubert (Full Trọn Bộ 1:01:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:01:41",
+        "thumbnail": "/api/thumbnail/1645871843418549",
+        "viewsCount": 28641,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-22866602_88920379",
+        "seriesId": "series-long-22866602_88920379",
+        "partNumber": 4,
+        "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn | Peter (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/2286660288920379",
+        "viewsCount": 52409,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-23464224_52825534",
     "slug": "phieu-mieu-tong-phan-2-tiep-theo-tap-truoc-xuyen-khong-chan-hung-tong--5534",
     "title": "Phiêu miểu tông -Phần 2( tiếp theo tập trước) xuyên không chấn hưng tông môn nhờ hệ thông tông chủ | Chào Đạo Hữu (Full Trọn Bộ 5:35:27)",
@@ -6167,9 +6246,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-15520364_70315545",
@@ -6212,6 +6291,20 @@
         "thumbnail": "/api/thumbnail/1645871843418549",
         "viewsCount": 28641,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-22866602_88920379",
+        "seriesId": "series-long-15520364_70315545",
+        "partNumber": 4,
+        "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn | Peter (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/2286660288920379",
+        "viewsCount": 52409,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
@@ -9656,9 +9749,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-15520364_70315545",
@@ -9701,6 +9794,20 @@
         "thumbnail": "/api/thumbnail/1645871843418549",
         "viewsCount": 28641,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-22866602_88920379",
+        "seriesId": "series-long-25263105_24443685",
+        "partNumber": 4,
+        "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn | Peter (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/2286660288920379",
+        "viewsCount": 52409,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
@@ -9721,9 +9828,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-15520364_70315545",
@@ -9766,6 +9873,20 @@
         "thumbnail": "/api/thumbnail/1645871843418549",
         "viewsCount": 28641,
         "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-22866602_88920379",
+        "seriesId": "series-long-16458718_43418549",
+        "partNumber": 4,
+        "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn | Peter (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/2286660288920379",
+        "viewsCount": 52409,
+        "publishedAt": "2026-12-27"
       }
     ]
   },
