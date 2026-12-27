@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11005943_39713089",
+    "slug": "hong-trang-kiem-cot-tha-thi-thanh-phong-mua-1-mot-than-phan-bi-an-mot--3089",
+    "title": "️ HỒNG TRANG KIẾM CỐT – THẢ THÍ THANH PHONG | MÙA 1 Một thân phận bí ẩn, một hành trình tu tiên đầy sóng gió! (Full Trọn Bộ 2:25:51)",
+    "description": "\"️ HỒNG TRANG KIẾM CỐT – THẢ THÍ THANH PHONG | MÙA 1 Một thân phận bí ẩn, một hành trình tu tiên đầy sóng gió!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 25 phút, âm thanh thuyết minh rõ ràng do kênh Tu Tiên 3D Tiên Nghịch Review Chi Tiết thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1100594339713089",
+    "coverImage": "/api/thumbnail/1100594339713089",
+    "channelName": "Tu Tiên 3D Tiên Nghịch Review Chi Tiết #84",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11005943_39713089",
+        "seriesId": "series-long-11005943_39713089",
+        "partNumber": 1,
+        "title": "️ HỒNG TRANG KIẾM CỐT – THẢ THÍ THANH PHONG | MÙA 1 Một thân phận bí ẩn, một hành trình tu tiên đầy sóng gió! (Full Trọn Bộ 2:25:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1100594339713089",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1100594339713089&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:25:51",
+        "thumbnail": "/api/thumbnail/1100594339713089",
+        "viewsCount": 57381,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-22866602_88920379",
     "slug": "tron-bo-phan-17-tu-bao-bon-peter-full-tron-bo-5-12-07-0379",
     "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn | Peter (Full Trọn Bộ 5:12:07)",
@@ -142120,7 +142157,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-27",
     "episodes": [
       {
         "id": "ep-long-22166447_78946332",
