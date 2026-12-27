@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21875249_55466317",
+    "slug": "full-phan-cuoi-lo-than-phan-thien-kim-hao-mon-ho-tri-cuu-gia-duoc-dai--6317",
+    "title": "[FULL Phần Cuối] Lộ thân phận thiên kim hào môn họ Trì: Cửu Gia được đại Tổng tài mang sính lễ khủng đến cầu (Full Trọn Bộ 2:22:14)",
+    "description": "Bộ phim \"[FULL Phần Cuối] Lộ thân phận thiên kim hào môn họ Trì: Cửu Gia được đại Tổng tài mang sính lễ khủng đến cầu\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Nhịp truyện dồn dập, cài cắm nhiều tình tiết vả mặt sảng khoái xen lẫn khoảnh khắc chữa lành cảm xúc, khiến người xem khó lòng rời mắt qua từng chặng diễn biến. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 22 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiểu muội ngôn tình 1 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2187524955466317",
+    "coverImage": "/api/thumbnail/2187524955466317",
+    "channelName": "Tiểu muội ngôn tình 1",
+    "genres": [
+      "Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-21875249_55466317",
+        "seriesId": "series-long-21875249_55466317",
+        "partNumber": 1,
+        "title": "[FULL Phần Cuối] Lộ thân phận thiên kim hào môn họ Trì: Cửu Gia được đại Tổng tài mang sính lễ khủng đến cầu (Full Trọn Bộ 2:22:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2187524955466317",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2187524955466317&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:22:14",
+        "thumbnail": "/api/thumbnail/2187524955466317",
+        "viewsCount": 22336,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-11465169_28206089",
     "slug": "pham-nhan-tu-tien-truyen-tu-tien-cua-han-ca-tron-bo-phan-1-40-ban-day--6089",
     "title": "Phàm Nhân Tu Tiên: Truyện Tu Tiên Của Hàn Ca — Trọn bộ phần 1–40, bản đầy đủ siêu nét - Phần 1/44 - Tập 1/2 (Full Trọn Bộ 1:45:04)",
