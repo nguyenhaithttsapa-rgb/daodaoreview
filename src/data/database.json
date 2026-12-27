@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11352932_19512507",
+    "slug": "phan-1-full-review-full-tron-bo-phim-gia-nh-lai-v-o-ye-u-phim-top-full-2507",
+    "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Phim Top (Full Trọn Bộ 1:53:43)",
+    "description": "Bộ phim Già-nh Lại V-ợ Yê-u xoay quanh câu chuyện của một cặp vợ chồng già đã sống cùng nhau nhiều năm, nhưng dường như đã mất đi cảm giác yêu thương và gắn kết. Họ đã trở nên khô khan và thiếu hụt cảm xúc trong cuộc sống hàng ngày. Một ngày nọ, khi đang làm việc nhà, người vợ bất ngờ nhận được một tin nhắn từ một người đàn ông trẻ, người đã từng yêu cô khi còn trẻ. Tin nhắn này đã đánh thức lại những ký ức và cảm xúc đã bị chôn sâu trong lòng người vợ. Sau khi đọc tin nhắn, người vợ đã bắt đầu thay đổi, và mối quan hệ của cô với chồng đã trở nên khác biệt. Cô bắt đầu thể hiện sự quan tâm và yêu thương đối với chồng, và cả hai đã bắt đầu tìm lại cảm giác yêu thương và gắn kết đã mất. Bộ phim này mang lại cho người xem một trải nghiệm sâu sắc về tình yêu và sự gắn kết trong mối quan hệ hôn nhân.",
+    "thumbnail": "/api/thumbnail/1135293219512507",
+    "coverImage": "/api/thumbnail/1135293219512507",
+    "channelName": "Akatsuki Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-11352932_19512507",
+        "seriesId": "series-long-11352932_19512507",
+        "partNumber": 1,
+        "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Phim Top (Full Trọn Bộ 1:53:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1135293219512507",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1135293219512507&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:53:43",
+        "thumbnail": "/api/thumbnail/1135293219512507",
+        "viewsCount": 21014,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-10372493_26116385",
     "slug": "full-phu-dao-to-su-mua-14-nong-trai-bo-lac-phu-dao-to-su-phan-14-tron--6385",
     "title": "Full | Phù Đạo Tổ Sư Mùa 14 | Nông trại Bơ Lạc Phù Đạo Tổ Sư phần 14, trọn bộ tập 1-244, thuyết minh tiếng Việt. (Full Trọn Bộ 4:09:21)",
