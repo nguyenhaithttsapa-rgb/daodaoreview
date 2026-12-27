@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21102602_69678085",
+    "slug": "full-toi-ap-tai-vao-nguc-chong-moi-cuoi-nghe-tim-dap-deu-vay-ma-toi-vu-8085",
+    "title": "[FULL] Tôi áp tai vào ngực chồng mới cưới nghe tim đập đều Vậy mà tôi vừa bảo ghen, anh liền cười đắc ý lật (Full Trọn Bộ 2:11:49)",
+    "description": "Bộ phim \"Tôi áp tai vào ngực chồng mới cưới nghe tim đập đều Vậy mà tôi vừa bảo ghen, anh liền cười đắc ý lật tẩy trò giấu đầu hở đuôi!\" là một bộ phim đô thị đầy thú vị. Câu chuyện xoay quanh cuộc sống của một cô vợ trẻ vừa mới cưới chồng, nhưng không may mắn khi chồng cô có hành động kỳ lạ khiến cô không thể hiểu được. Cô áp tai vào ngực chồng để nghe tim đập đều, nhưng ngay sau đó, cô lại bảo chồng mình đang ghen tuông. Tuy nhiên, chồng cô lại cười đắc ý và lật tẩy trò giấu đầu hở đuôi của mình. Bộ phim này mang lại cho người xem một trải nghiệm thú vị và bất ngờ. Nhịp độ cao trào của phim tạo nên một sự bất ngờ liên tục, khiến người xem không thể đoán trước được gì. Cảm xúc của người xem sẽ được đẩy lên cao khi chứng kiến những hành động kỳ lạ của chồng cô và sự bất ngờ của cô.",
+    "thumbnail": "/api/thumbnail/2110260269678085",
+    "coverImage": "/api/thumbnail/2110260269678085",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-21102602_69678085",
+        "seriesId": "series-long-21102602_69678085",
+        "partNumber": 1,
+        "title": "[FULL] Tôi áp tai vào ngực chồng mới cưới nghe tim đập đều Vậy mà tôi vừa bảo ghen, anh liền cười đắc ý lật (Full Trọn Bộ 2:11:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2110260269678085",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2110260269678085&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:11:49",
+        "thumbnail": "/api/thumbnail/2110260269678085",
+        "viewsCount": 31532,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-19684277_60790006",
     "slug": "su-that-chan-dong-phia-sau-canh-cua-review-phim-ngan-full-tron-bo-1-07-0006",
     "title": "Sự Thật Chấn động phía sau cánh cửa | Review Phim Ngắn (Full Trọn Bộ 1:07:19)",
