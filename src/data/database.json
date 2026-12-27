@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16481637_06526662",
+    "slug": "van-bac-tien-quan-tai-chuyen-ky-bi-dan-gian-dong-bac-ban-tong-hop-giua-6662",
+    "title": "VÁN BẠC TIỀN QUAN TÀI – CHUYỆN KỲ BÍ DÂN GIAN ĐÔNG BẮC | BẢN TỔNG HỢP Giữa nghĩa địa hoang vu, một nhóm người (Full Trọn Bộ 6:47:29)",
+    "description": "Trong một nghĩa địa hoang vu, một nhóm người huyền bí ngồi đánh bài vào đêm tối. Những ngọn lửa ma thuật lập lòe trong bóng tối khiến ván bạc trở nên kỳ lạ và đầy bí ẩn. Tuy nhiên, không ai ngờ rằng cuộc chơi này sẽ dẫn đến một cuộc phiêu lưu đầy nguy hiểm và bí ẩn. Một trong những người tham gia, có vẻ như là người dẫn đầu nhóm, đã có một bí mật lớn mà không ai biết đến. Cuộc phiêu lưu này sẽ dẫn đến một cuộc truy bắt đầy căng thẳng và đầy bất ngờ. Với nhịp độ cao trào và những cảnh tượng đầy kinh dị, bộ phim sẽ mang lại cho người xem một trải nghiệm đầy thú vị và bất ngờ. Với thời lượng dài 6 giờ 47 phút, bộ phim sẽ đưa người xem vào một thế giới đầy bí ẩn và ma thuật, nơi mọi thứ đều có thể xảy ra.",
+    "thumbnail": "/api/thumbnail/1648163706526662",
+    "coverImage": "/api/thumbnail/1648163706526662",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-27",
+    "episodes": [
+      {
+        "id": "ep-long-16481637_06526662",
+        "seriesId": "series-long-16481637_06526662",
+        "partNumber": 1,
+        "title": "VÁN BẠC TIỀN QUAN TÀI – CHUYỆN KỲ BÍ DÂN GIAN ĐÔNG BẮC | BẢN TỔNG HỢP Giữa nghĩa địa hoang vu, một nhóm người (Full Trọn Bộ 6:47:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1648163706526662",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1648163706526662&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:47:29",
+        "thumbnail": "/api/thumbnail/1648163706526662",
+        "viewsCount": 30345,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "series-long-17298113_48669750",
     "slug": "phan-6-tap-cuoi-vua-bi-ban-gai-da-toi-quay-sang-cuoi-luon-dai-tieu-thu-9750",
     "title": "Phần 6 Tập cuối : Vừa Bị Bạn Gái Đá, Tôi Quay Sang Cưới Luôn Đại Tiểu Thư! | Thế giới phim hay (Full Trọn Bộ 1:45:11)",
