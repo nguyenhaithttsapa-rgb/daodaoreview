@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14686221_88341953",
+    "slug": "ban-full-xem-ngay-bo-phim-xuyen-khong-lam-trang-nguyen-thuc-tinh-he-th-1953",
+    "title": "Bản full: Xem ngay bộ phim Xuyên Không Làm Trạng Nguyên Thức Tỉnh Hệ Thống, kể về hành trình từng bước thay (Full Trọn Bộ 5:38:38)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Bản full: Xem ngay bộ phim Xuyên Không Làm Trạng Nguyên Thức Tỉnh Hệ Thống, kể về hành trình từng bước thay\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 38 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Eirian Arian thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1468622188341953",
+    "coverImage": "/api/thumbnail/1468622188341953",
+    "channelName": "Eirian Arian",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-14686221_88341953",
+        "seriesId": "series-long-14686221_88341953",
+        "partNumber": 1,
+        "title": "Bản full: Xem ngay bộ phim Xuyên Không Làm Trạng Nguyên Thức Tỉnh Hệ Thống, kể về hành trình từng bước thay (Full Trọn Bộ 5:38:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1468622188341953",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1468622188341953&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:38:38",
+        "thumbnail": "/api/thumbnail/1468622188341953",
+        "viewsCount": 22882,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-26485952_62329939",
     "slug": "tron-bo-phan-1-mai-muc-cho-chang-moi-tinh-thanh-mai-truc-ma-rufus-full-9939",
     "title": "▶️ Trọn bộ: Phần 1: Mài Mực Cho Chàng: Mối Tình Thanh Mai Trúc Mã | Rufus (Full Trọn Bộ 1:03:25)",
@@ -78288,7 +78325,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-28",
     "episodes": [
       {
         "id": "ep-long-16369224_88475996",
@@ -94112,7 +94149,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-28",
     "episodes": [
       {
         "id": "ep-long-14641511_29003451",
@@ -101687,7 +101724,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-28",
     "episodes": [
       {
         "id": "ep-long-14641511_29003451",
@@ -157126,7 +157163,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-28",
     "episodes": [
       {
         "id": "ep-long-14641511_29003451",
