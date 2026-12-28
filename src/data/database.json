@@ -28301,9 +28301,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-28",
     "episodes": [
       {
         "id": "ep-long-yt_IvvtHkq8Fxg",
@@ -28318,6 +28318,20 @@
         "thumbnail": "/api/thumbnail/yt_IvvtHkq8Fxg",
         "viewsCount": 35641,
         "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-yt_ic60E1rW_70",
+        "seriesId": "series-long-yt_IvvtHkq8Fxg",
+        "partNumber": 2,
+        "title": "Thu 50 tệ bị tố phạt 6.000, tôi đóng bãi, cả khu khóc vì hết chỗ đỗ Full trọn bộ ️ | Phim ngôn tình mới nhất (Full Trọn Bộ 50:33)",
+        "originalUrl": "https://www.youtube.com/watch?v=ic60E1rW_70",
+        "embedUrl": "https://www.youtube.com/embed/ic60E1rW_70?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "50:33",
+        "thumbnail": "/api/thumbnail/yt_ic60E1rW_70",
+        "viewsCount": 21704,
+        "publishedAt": "2026-12-28"
       }
     ]
   },
