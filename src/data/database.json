@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18320250_84491224",
+    "slug": "tu-vi-dai-de-tu-dau-ma-co-full-tron-bo-1-00-00-1224",
+    "title": "Tu vi Đại Đế từ đâu mà có? (Full Trọn Bộ 1:00:00)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Tu vi Đại Đế từ đâu mà có?\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ trọn vẹn được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hope Quinn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1832025084491224",
+    "coverImage": "/api/thumbnail/1832025084491224",
+    "channelName": "Hope Quinn",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-18320250_84491224",
+        "seriesId": "series-long-18320250_84491224",
+        "partNumber": 1,
+        "title": "Tu vi Đại Đế từ đâu mà có? (Full Trọn Bộ 1:00:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1832025084491224",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1832025084491224&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:00:00",
+        "thumbnail": "/api/thumbnail/1832025084491224",
+        "viewsCount": 56971,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-10566733_90826593",
     "slug": "full-bi-ban-trai-boi-bac-thoi-bao-cap-co-gai-dung-doi-ban-tay-vang-may-6593",
     "title": "[FULL] Bị bạn trai bội bạc thời bao cấp Cô gái dùng đôi bàn tay vàng may vá giúp chủ xưởng trả nợ, đổi đời chấn động! (Full Trọn Bộ 2:21:20)",
