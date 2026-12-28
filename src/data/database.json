@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19587212_68894543",
+    "slug": "hoa-ra-toi-la-co-gai-trong-buc-tranh-anh-tim-do-mat-dut-ao-bo-di-cho-y-4543",
+    "title": "Hóa ra tôi là cô gái trong bức tranh anh tìm đỏ mắt - dứt áo bỏ đi cho yên thân, ai dè khiến anh phát điên (Full Trọn Bộ 2:14:23)",
+    "description": "Cô gái trong bức tranh của anh ta đã biến mất, không chỉ là một người phụ nữ mà còn là một phần của cuộc sống. Anh ta đã tìm kiếm và săn lùng mãi không thôi, nhưng không thể tìm thấy được. Đến một ngày, anh ta nhận được một thông báo trên mạng xã hội rằng cô gái trong bức tranh đã trở lại, nhưng không ai biết được cô ta là ai. Anh ta đã quyết định phải tìm ra cô ta, bất kể giá trị của cuộc sống. Cuộc săn lùng của anh ta đã trở thành một trò đùa, nhưng cũng là một cuộc chiến không cân sức. Anh ta đã phải đối mặt với nhiều khó khăn và thử thách, nhưng anh ta không bao giờ bỏ cuộc. Cuối cùng, anh ta đã tìm ra cô gái trong bức tranh, và cuộc sống của anh ta đã thay đổi hoàn toàn. Phim đã mang lại cho người xem một cảm giác hồi hộp và bất ngờ, và trải nghiệm xem bản dài trọn bộ là một trải nghiệm đáng nhớ.",
+    "thumbnail": "/api/thumbnail/1958721268894543",
+    "coverImage": "/api/thumbnail/1958721268894543",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-19587212_68894543",
+        "seriesId": "series-long-19587212_68894543",
+        "partNumber": 1,
+        "title": "Hóa ra tôi là cô gái trong bức tranh anh tìm đỏ mắt - dứt áo bỏ đi cho yên thân, ai dè khiến anh phát điên (Full Trọn Bộ 2:14:23)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1958721268894543",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1958721268894543&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:14:23",
+        "thumbnail": "/api/thumbnail/1958721268894543",
+        "viewsCount": 28144,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-36965139_17196883",
     "slug": "full-tu-be-gai-khong-noi-nuong-tua-tro-thanh-baoboi-duoc-thieu-gia-hao-6883",
     "title": "Full: Từ bé gái không nơi nương tựa trở thành bảobối, được thiếu gia hào môn yêu thương suốtđời | Thảo Lác (Full Trọn Bộ 3:07:04)",
