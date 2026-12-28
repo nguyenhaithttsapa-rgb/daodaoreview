@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15012357_24777459",
+    "slug": "mac-chien-mua-ii-phan-2-tap-1-41-xem-ma-ha-he-drama-3d-vietsub-full-ph-7459",
+    "title": "Mặc Chiến mùa II phần 2 tập 1-41, xem mà hả hê Drama 3D vietsub full phần 2 tập 1-41 mùa II, Mặc Chiến, xem (Full Trọn Bộ 39:33)",
+    "description": "Trong thế giới huyền bí của Mặc Chiến, nơi mà các chiến binh mạnh mẽ và các thuật sĩ thông minh đang tranh chấp quyền lực, cuộc sống của người dân trở nên ngày càng khó khăn. Nhân vật chính của chúng ta, mặc dù không được đề cập rõ ràng, phải đối mặt với những thử thách và khó khăn khi cố gắng bảo vệ người thân và cộng đồng của mình. Cuộc đời của họ bị đảo lộn khi một biến cố bất ngờ xảy ra, đánh dấu sự bắt đầu của một cuộc chiến tranh ép đỉnh điểm. Khi nhịp độ cao trào, người xem sẽ được trải nghiệm một hành trình đầy cảm xúc và căng thẳng. Cảnh đấu trường, các trận chiến ép đỉnh điểm và các cuộc đối đầu giữa các nhân vật chính sẽ mang lại cho người xem một cảm giác mãn nhãn. Với 41 tập đầy đủ, người xem sẽ có cơ hội khám phá sâu hơn về thế giới của Mặc Chiến và các nhân vật trong đó.",
+    "thumbnail": "/api/thumbnail/1501235724777459",
+    "coverImage": "/api/thumbnail/1501235724777459",
+    "channelName": "Phim 3D trọn bộ",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-15012357_24777459",
+        "seriesId": "series-long-15012357_24777459",
+        "partNumber": 1,
+        "title": "Mặc Chiến mùa II phần 2 tập 1-41, xem mà hả hê Drama 3D vietsub full phần 2 tập 1-41 mùa II, Mặc Chiến, xem (Full Trọn Bộ 39:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1501235724777459",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1501235724777459&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "39:33",
+        "thumbnail": "/api/thumbnail/1501235724777459",
+        "viewsCount": 51404,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-46428736_19301270",
     "slug": "review-phim-tron-bo-xuyen-khong-lam-thai-giam-so-huong-sang-mai-em-len-1270",
     "title": "Review Phim trọn Bộ: Xuyên không làm thái giám số hưởng, sáng mai em lên sớm nhé! (Full Trọn Bộ 2:20:56)",
