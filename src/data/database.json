@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10424717_41742775",
+    "slug": "phim-hay-tron-bo-vo-y-thanh-hau-phim-thuyet-minh-moi-nhat-phim-ai-cay--2775",
+    "title": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI | Cày Phim (Full Trọn Bộ 2:11:45)",
+    "description": "Trong bộ phim Vô ý thành hậu, chúng ta được đưa đến một thế giới đầy bí ẩn và bất ngờ. Nhân vật chính của chúng ta, một người phụ nữ bình thường, sống một cuộc sống đơn giản cho đến khi một biến cố bất ngờ xảy ra. Cô nhận được một chiếc đồng hồ cổ từ người cha đã mất, và khi đeo nó lên, cô bất ngờ được đưa đến một thế giới khác, nơi cô gặp gỡ một số người phụ nữ khác, mỗi người đều có một câu chuyện riêng biệt và đầy thú vị. Khi xem phim này, bạn sẽ được trải nghiệm một hành trình đầy bất ngờ và thú vị. Với nhịp độ cao trào và những cảnh quay hấp dẫn, bạn sẽ không thể rời mắt khỏi màn hình. Mỗi bước ngoặt trong câu chuyện đều mang lại cho bạn một cảm xúc mới, từ bất ngờ đến hạnh phúc. Với thời lượng 2 giờ 11 phút, bạn sẽ được trải nghiệm một hành trình đầy thú vị và không thể quên.",
+    "thumbnail": "/api/thumbnail/1042471741742775",
+    "coverImage": "/api/thumbnail/1042471741742775",
+    "channelName": "Bỉm Sữa Review",
+    "genres": [
+      "Xuyên Không",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-10424717_41742775",
+        "seriesId": "series-long-10424717_41742775",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Vô ý thành hậu, phim thuyết minh mới nhất, phim AI | Cày Phim (Full Trọn Bộ 2:11:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1042471741742775",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1042471741742775&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:11:45",
+        "thumbnail": "/api/thumbnail/1042471741742775",
+        "viewsCount": 56042,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-11571471_57308419",
     "slug": "ban-full-xem-ngay-sieu-pham-hoat-hinh-3d-trung-quoc-xuyen-khong-den-tu-8419",
     "title": "Bản full: Xem ngay siêu phẩm hoạt hình 3D Trung Quốc: Xuyên Không Đến Tu Tiên Giới Ta Càng Rút Đao Càng... | Serena (Full Trọn Bộ 8:07:19)",
