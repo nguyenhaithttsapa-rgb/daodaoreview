@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11663364_32880582",
+    "slug": "tri-tri-khong-ngoan-full-tron-bo-2-01-08-0582",
+    "title": "Tri Tri Không Ngoan. (Full Trọn Bộ 2:01:08)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Tri Tri Không Ngoan.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 1 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chang Hiện Đại thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1166336432880582",
+    "coverImage": "/api/thumbnail/1166336432880582",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-11663364_32880582",
+        "seriesId": "series-long-11663364_32880582",
+        "partNumber": 1,
+        "title": "Tri Tri Không Ngoan. (Full Trọn Bộ 2:01:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1166336432880582",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1166336432880582&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:08",
+        "thumbnail": "/api/thumbnail/1166336432880582",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-29858273_15380419_4",
     "slug": "ket-thuc-2-nam-hon-nhan-lanh-nhat-co-vui-ve-doc-than-nao-ngo-ck-cu-qua-4194",
     "title": "Kết thúc 2 năm hôn nhân lạnh nhạt, cô vui vẻ độc thân, nào ngờ ck cũ quay xe níu kéo điên cuồng! (Full Trọn Bộ 2:11:59)",
