@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11368167_72120217",
+    "slug": "moi-tap-phim-hoan-thien-la-tam-huyet-va-mo-hoi-cong-suc-cua-doi-ngu-di-0217",
+    "title": "Mỗi tập phim hoàn thiện là tâm huyết và mồ hôi công sức của đội ngũ dịch thuật. (Full Trọn Bộ 1:23:49)",
+    "description": "\"Mỗi tập phim hoàn thiện là tâm huyết và mồ hôi công sức của đội ngũ dịch thuật.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 23 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh FULL Bánh Cuốn Radio thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1136816772120217",
+    "coverImage": "/api/thumbnail/1136816772120217",
+    "channelName": "FULL Bánh Cuốn Radio",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-11368167_72120217",
+        "seriesId": "series-long-11368167_72120217",
+        "partNumber": 1,
+        "title": "Mỗi tập phim hoàn thiện là tâm huyết và mồ hôi công sức của đội ngũ dịch thuật. (Full Trọn Bộ 1:23:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1136816772120217",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1136816772120217&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:23:49",
+        "thumbnail": "/api/thumbnail/1136816772120217",
+        "viewsCount": 96000,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-18320250_84491224",
     "slug": "tu-vi-dai-de-tu-dau-ma-co-full-tron-bo-1-00-00-1224",
     "title": "Tu vi Đại Đế từ đâu mà có? (Full Trọn Bộ 1:00:00)",
