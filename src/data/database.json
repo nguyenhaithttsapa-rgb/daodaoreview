@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10118703_48295461",
+    "slug": "phan-1-2-3-4-van-nam-ngu-say-sau-khi-thuc-tinh-suc-manh-toi-thuong-ta--5461",
+    "title": "Phần 1-2-3-4: Vạn Năm Ngủ Say, sau khi thức tỉnh sức mạnh tối thượng, ta trấn áp chư thiên vạn giới | Tiểu Hồ (Full Trọn Bộ 11:05:34)",
+    "description": "Bộ phim \"Phần 1-2-3-4: Vạn Năm Ngủ Say, sau khi thức tỉnh sức mạnh tối thượng, ta trấn áp chư thiên vạn giới\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 11 giờ 5 phút, âm thanh thuyết minh rõ ràng do kênh Thí chủ xin hãy dừng bước thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1011870348295461",
+    "coverImage": "/api/thumbnail/1011870348295461",
+    "channelName": "Thí chủ xin hãy dừng bước",
+    "genres": [
+      "Donghua 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-10118703_48295461",
+        "seriesId": "series-long-10118703_48295461",
+        "partNumber": 1,
+        "title": "Phần 1-2-3-4: Vạn Năm Ngủ Say, sau khi thức tỉnh sức mạnh tối thượng, ta trấn áp chư thiên vạn giới | Tiểu Hồ (Full Trọn Bộ 11:05:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1011870348295461",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1011870348295461&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:05:34",
+        "thumbnail": "/api/thumbnail/1011870348295461",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-39050497_92976639",
     "slug": "phan-3-4-toi-bien-thanh-bo-xuong-duoc-nu-than-ngay-ngo-trieu-hoi-khong-6639",
     "title": "[PHẦN 3-4] TÔI BIẾN THÀNH BỘ XƯƠNG, ĐƯỢC NỮ THẦN NGÂY NGÔ TRIỆU HỒI Không còn hình dáng con người, nam chính (Full Trọn Bộ 7:29:04)",
@@ -255691,7 +255728,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-28",
     "episodes": [
       {
         "id": "ep-long-20737606_63239595",
@@ -301243,7 +301280,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-28",
     "episodes": [
       {
         "id": "ep-long-20737606_63239595",
