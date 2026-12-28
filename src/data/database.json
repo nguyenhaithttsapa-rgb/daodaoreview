@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16419573_40712571",
+    "slug": "16-mua-15-tu-bao-tien-bon-khi-tap-linh-can-moi-chinh-la-boss-an-giau-t-2571",
+    "title": "[16+] Mùa 15: Tụ Bảo Tiên Bồn - Khi Tạp Linh Căn mới chính là BOSS ẩn giấu thực sự mà bạn không thể bỏ lỡ! (Full Trọn Bộ 7:08:59)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Mùa 15: Tụ Bảo Tiên Bồn - Khi Tạp Linh Căn mới chính là BOSS ẩn giấu thực sự mà bạn không thể bỏ lỡ!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 8 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiểu Cường Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1641957340712571",
+    "coverImage": "/api/thumbnail/1641957340712571",
+    "channelName": "Tiểu Cường Review",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-16419573_40712571",
+        "seriesId": "series-long-16419573_40712571",
+        "partNumber": 1,
+        "title": "[16+] Mùa 15: Tụ Bảo Tiên Bồn - Khi Tạp Linh Căn mới chính là BOSS ẩn giấu thực sự mà bạn không thể bỏ lỡ! (Full Trọn Bộ 7:08:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1641957340712571",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1641957340712571&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:08:59",
+        "thumbnail": "/api/thumbnail/1641957340712571",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-10118703_48295461",
     "slug": "phan-1-2-3-4-van-nam-ngu-say-sau-khi-thuc-tinh-suc-manh-toi-thuong-ta--5461",
     "title": "Phần 1-2-3-4: Vạn Năm Ngủ Say, sau khi thức tỉnh sức mạnh tối thượng, ta trấn áp chư thiên vạn giới | Tiểu Hồ (Full Trọn Bộ 11:05:34)",
