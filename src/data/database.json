@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27029482_93382959",
+    "slug": "review-phim-hoang-tu-billiard-tron-bo-menh-danh-la-than-bi-da-nhung-kh-2959",
+    "title": "REVIEW PHIM : HOÀNG TỬ BILLIARD.TRỌN BỘ Mệnh danh là thần Bi Da nhưng khi đối mặt với ông lão này lại phải (Full Trọn Bộ 1:41:44)",
+    "description": "Trong thế giới huyền huyễn này, Hoàng Tử Billiard được mệnh danh là thần Bi Da, người có khả năng đánh billiard xuất sắc. Tuy nhiên, khi ông gặp gỡ một ông lão bí ẩn, thì lại phải lép vế 8 phần. Ông lão này không chỉ có khả năng đánh billiard vượt trội mà còn có một bí mật sâu kín. Hoàng Tử Billiard quyết định thách đấu với ông lão này, nhưng liệu ông có thể vượt qua được sự thách thức này? Trải nghiệm xem bộ phim này sẽ mang lại cho người xem một cảm giác hồi hộp và bất ngờ. Với nhịp độ cao trào, bộ phim sẽ giữ chân bạn đến cuối cùng. Mỗi trận đấu sẽ trở nên căng thẳng và thú vị hơn, và bạn sẽ không thể rời mắt khỏi màn hình. Dù bạn là người yêu thích thể loại huyền huyễn hay chỉ muốn xem một bộ phim thú vị, thì Hoàng Tử Billiard.Trọn Bộ chắc chắn sẽ không làm bạn thất vọng.",
+    "thumbnail": "/api/thumbnail/2702948293382959",
+    "coverImage": "/api/thumbnail/2702948293382959",
+    "channelName": "AĐG TV2",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-27029482_93382959",
+        "seriesId": "series-long-27029482_93382959",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : HOÀNG TỬ BILLIARD.TRỌN BỘ Mệnh danh là thần Bi Da nhưng khi đối mặt với ông lão này lại phải (Full Trọn Bộ 1:41:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2702948293382959",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2702948293382959&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:41:44",
+        "thumbnail": "/api/thumbnail/2702948293382959",
+        "viewsCount": 15000,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-11871757_27226149",
     "slug": "review-phim-hay-tron-bo-vietsub-moi-nhat-2026-set-ao-det-kim-tieu-crop-6149",
     "title": "REVIEW PHIM HAY TRỌN BỘ VIETSUB MỚI NHẤT 2026 Set Áo Dệt Kim Tiêu Croptop Kèm Áo 2 Dây – mình để link đây để (Full Trọn Bộ 2:26:20)",
@@ -13745,7 +13782,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-28",
     "episodes": [
       {
         "id": "ep-long-19658377_50942698",
