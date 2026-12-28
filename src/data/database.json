@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11627224_06544555",
+    "slug": "full-tap-01-243-cong-chua-tien-gioi-di-lam-thay-boi-dung-tien-dap-mat--4555",
+    "title": "Full Tập 01~243 Công Chúa Tiên Giới Đi Làm Thầy Bói, Dùng Tiền Đập Mặt Quan To Mọi người ủng hộ mình một đơn (Full Trọn Bộ 4:39:14)",
+    "description": "Trong \"Tập 01~243 Công Chúa Tiên Giới Đi Làm Thầy Bói, Dùng Tiền Đập Mặt Quan To Mọi người ủng hộ mình một đơn\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 39 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiểu muội ngôn tình 1 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1162722406544555",
+    "coverImage": "/api/thumbnail/1162722406544555",
+    "channelName": "Tiểu muội ngôn tình 1",
+    "genres": [
+      "Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-11627224_06544555",
+        "seriesId": "series-long-11627224_06544555",
+        "partNumber": 1,
+        "title": "Full Tập 01~243 Công Chúa Tiên Giới Đi Làm Thầy Bói, Dùng Tiền Đập Mặt Quan To Mọi người ủng hộ mình một đơn (Full Trọn Bộ 4:39:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162722406544555",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162722406544555&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:39:14",
+        "thumbnail": "/api/thumbnail/1162722406544555",
+        "viewsCount": 55688,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-16880989_39471951",
     "slug": "ten-phim-trung-sinh-thap-nien-70-co-hoc-ba-nay-hoi-dang-yeu-truong-can-1951",
     "title": "Tên Phim: Trùng Sinh Thập Niên 70, Cô Học Bá Này Hơi Đáng Yêu Trương Cần × Lớp thiên tài – Quay về thập niên (Full Trọn Bộ 1:43:30)",
