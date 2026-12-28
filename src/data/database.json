@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11984143_79175348",
+    "slug": "tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-5348",
+    "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: XUYÊN KHÔNG THÀNH HOÀNG TỬ BỊ LƯU (Full Trọn Bộ 3:23:13)",
+    "description": "\"[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: XUYÊN KHÔNG THÀNH HOÀNG TỬ BỊ LƯU\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 23 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thống Soái Thần Bí Thuyết Minh thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1198414379175348",
+    "coverImage": "/api/thumbnail/1198414379175348",
+    "channelName": "Thống Soái Thần Bí Thuyết Minh #95.3",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-11984143_79175348",
+        "seriesId": "series-long-11984143_79175348",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHIM FULL HD THUYẾT MINH] Phim hay mỗi ngày cho mọi nhà XEM TẠI: XUYÊN KHÔNG THÀNH HOÀNG TỬ BỊ LƯU (Full Trọn Bộ 3:23:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1198414379175348",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198414379175348&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:23:13",
+        "thumbnail": "/api/thumbnail/1198414379175348",
+        "viewsCount": 36187,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-10475048_43153489",
     "slug": "moi-nguoi-vao-nhom-nay-de-xem-nhung-bo-phim-moi-nhat-nhe-hoi-me-phim-f-3489",
     "title": "Mọi người vào nhóm này để xem những bộ phim mới nhất nhé Hội Mê Phim Full trọn bộ - Review phim: CƯỚP ĐOẠT (Full Trọn Bộ 1:19:17)",
