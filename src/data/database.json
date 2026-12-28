@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10475048_43153489",
+    "slug": "moi-nguoi-vao-nhom-nay-de-xem-nhung-bo-phim-moi-nhat-nhe-hoi-me-phim-f-3489",
+    "title": "Mọi người vào nhóm này để xem những bộ phim mới nhất nhé Hội Mê Phim Full trọn bộ - Review phim: CƯỚP ĐOẠT (Full Trọn Bộ 1:19:17)",
+    "description": "Trong thế giới hiện đại đầy ắp công nghệ cao, một nhóm tội phạm có tài năng phi thường đã xuất hiện, gây ra những vụ cướp trộm tài sản lớn và di động. Họ sử dụng công nghệ và chiến thuật tinh vi để thực hiện các vụ cướp, khiến cảnh sát bế tắc và không thể bắt được họ. Một trong những thành viên của nhóm tội phạm này là một người có khả năng siêu phàm, khiến họ trở thành mục tiêu của một nhóm người có mục đích tốt. Họ quyết định theo dõi và bắt giữ thành viên này để sử dụng khả năng siêu phàm của họ cho công việc tốt đẹp. Bối cảnh phim được xây dựng một cách chi tiết, với các nhân vật được mô tả rõ ràng và có tính cách phức tạp. Phim mang lại cho người xem một trải nghiệm đầy đủ và thú vị, với các cảnh hành động nhanh chóng và các phân cảnh hài hước.",
+    "thumbnail": "/api/thumbnail/1047504843153489",
+    "coverImage": "/api/thumbnail/1047504843153489",
+    "channelName": "Matilda",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-28",
+    "episodes": [
+      {
+        "id": "ep-long-10475048_43153489",
+        "seriesId": "series-long-10475048_43153489",
+        "partNumber": 1,
+        "title": "Mọi người vào nhóm này để xem những bộ phim mới nhất nhé Hội Mê Phim Full trọn bộ - Review phim: CƯỚP ĐOẠT (Full Trọn Bộ 1:19:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1047504843153489",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1047504843153489&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:19:17",
+        "thumbnail": "/api/thumbnail/1047504843153489",
+        "viewsCount": 22145,
+        "publishedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "series-long-11585958_23832780",
     "slug": "full-ca-xuong-may-dau-dau-vi-hang-ton-kho-chat-dong-co-gai-tro-tai-bie-2780",
     "title": "[FULL] Cả xưởng may đau đầu vì hàng tồn kho chất đống Cô gái trổ tài biến vải thừa thành trang phục đắt khách hốt bạc tỷ! (Full Trọn Bộ 2:24:40)",
