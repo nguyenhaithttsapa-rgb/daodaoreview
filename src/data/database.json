@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12095125_41445485",
+    "slug": "con-zombie-nay-co-ve-kha-de-thuong-full-tron-bo-2-57-39-5485",
+    "title": "Con Zombie Này Có Vẻ Khá Dễ Thương. (Full Trọn Bộ 2:57:39)",
+    "description": "\"Con Zombie Này Có Vẻ Khá Dễ Thương.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 57 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chuột Xem Phim Suốt thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1209512541445485",
+    "coverImage": "/api/thumbnail/1209512541445485",
+    "channelName": "Chuột Xem Phim Suốt",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-12095125_41445485",
+        "seriesId": "series-long-12095125_41445485",
+        "partNumber": 1,
+        "title": "Con Zombie Này Có Vẻ Khá Dễ Thương. (Full Trọn Bộ 2:57:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1209512541445485",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1209512541445485&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:57:39",
+        "thumbnail": "/api/thumbnail/1209512541445485",
+        "viewsCount": 2800,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-22012656_53806396",
     "slug": "giau-quan-he-vo-chong-noi-cong-so-nang-nhan-vien-bat-luc-vi-ong-chong--6396",
     "title": "Giấu quan hệ vợ chồng nơi công sở Nàng nhân viên bất lực vì ông chồng Sếp Tổng cứ sơ hở là phát cẩu lương công khai! (Full Trọn Bộ 2:08:58)",
