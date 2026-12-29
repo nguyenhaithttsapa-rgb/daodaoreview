@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29610653_01191875_3",
+    "slug": "dt-vietsub-review-phim-on-reels-full-tron-bo-1-40-47-8753",
+    "title": "ĐT Vietsub - Review Phim on Reels (Full Trọn Bộ 1:40:47)",
+    "description": "\"ĐT Vietsub - Review Phim on Reels\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 40 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh HH 3D Video Thuyết Minh thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/29610653011918753",
+    "coverImage": "/api/thumbnail/29610653011918753",
+    "channelName": "HH 3D Video Thuyết Minh",
+    "genres": [
+      "Hoạt Hình 3D Thuyết Minh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-29610653_01191875_3",
+        "seriesId": "series-long-29610653_01191875_3",
+        "partNumber": 1,
+        "title": "ĐT Vietsub - Review Phim on Reels (Full Trọn Bộ 1:40:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29610653011918753",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29610653011918753&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:40:47",
+        "thumbnail": "/api/thumbnail/29610653011918753",
+        "viewsCount": 43796,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-14784454_70451720",
     "slug": "20-tuoi-phan-tu-thieu-gia-vuong-gia-xuyen-khong-thon-phe-tinh-khong-ta-1720",
     "title": "20 Tuổi Phán Tử Thiếu Gia Vương Gia | Xuyên Không Thôn Phệ Tinh Không Tập 8 Xuyên Không Thôn Phệ Tinh Không (Full Trọn Bộ 1:00:58)",
