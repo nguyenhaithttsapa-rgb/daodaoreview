@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13803144_14129421",
+    "slug": "sieu-pham-tien-hiep-linh-ho-tien-duyen-mua-4-mot-chiec-ho-lo-than-bi-m-9421",
+    "title": "SIÊU PHẨM TIÊN HIỆP – LINH HỒ TIÊN DUYÊN | MÙA 4 Một chiếc hồ lô thần bí, một cơ duyên nghịch thiên và hành (Full Trọn Bộ 5:12:15)",
+    "description": "\"SIÊU PHẨM TIÊN HIỆP – LINH HỒ TIÊN DUYÊN | MÙA 4 Một chiếc hồ lô thần bí, một cơ duyên nghịch thiên và hành\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 12 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiên Nghịch thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1380314414129421",
+    "coverImage": "/api/thumbnail/1380314414129421",
+    "channelName": "Tiên Nghịch",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-13803144_14129421",
+        "seriesId": "series-long-13803144_14129421",
+        "partNumber": 1,
+        "title": "SIÊU PHẨM TIÊN HIỆP – LINH HỒ TIÊN DUYÊN | MÙA 4 Một chiếc hồ lô thần bí, một cơ duyên nghịch thiên và hành (Full Trọn Bộ 5:12:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1380314414129421",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1380314414129421&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:15",
+        "thumbnail": "/api/thumbnail/1380314414129421",
+        "viewsCount": 22587,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-11945351_63436368",
     "slug": "phan-cuoi-nha-ca-nha-bo-nay-full-nhaaaaaa-full-tron-bo-7-27-10-6368",
     "title": "PHẦN CUỐI nha cả nhà, BỘ NÀY FULL NHAAAAAA. (Full Trọn Bộ 7:27:10)",
