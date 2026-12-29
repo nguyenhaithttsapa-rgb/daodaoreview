@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17009266_11854777",
+    "slug": "full-toi-tuong-minh-la-nguoi-keo-cau-ay-ra-khoi-bong-toi-den-khi-toi-g-4777",
+    "title": "[FULL] Tôi tưởng mình là người kéo cậu ấy ra khỏi bóng tối Đến khi tôi gục ngã, cậu ấy mới lộ diện là trùm (Full Trọn Bộ 5:20:12)",
+    "description": "Bộ phim \"[FULL] Tôi tưởng mình là người kéo cậu ấy ra khỏi bóng tối Đến khi tôi gục ngã, cậu ấy mới lộ diện là trùm\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 20 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chị Đại Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1700926611854777",
+    "coverImage": "/api/thumbnail/1700926611854777",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-17009266_11854777",
+        "seriesId": "series-long-17009266_11854777",
+        "partNumber": 1,
+        "title": "[FULL] Tôi tưởng mình là người kéo cậu ấy ra khỏi bóng tối Đến khi tôi gục ngã, cậu ấy mới lộ diện là trùm (Full Trọn Bộ 5:20:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1700926611854777",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1700926611854777&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:20:12",
+        "thumbnail": "/api/thumbnail/1700926611854777",
+        "viewsCount": 1100,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-14369643_48291803",
     "slug": "vietsub-tap-1-60-nghich-menh-tuong-su-ran-chet-tren-xa-tron-60-tap-ngh-1803",
     "title": "[Vietsub] Tập 1-60 | Nghịch Mệnh Tượng Sư: Rắn Chết Trên Xà Trọn 60 tập Nghịch Mệnh Tượng Sư vietsub trong (Full Trọn Bộ 3:57:06)",
