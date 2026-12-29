@@ -1,21 +1,81 @@
 {
-  "totalCatalog": 5679,
-  "coveredCount": 1626,
-  "coveragePct": 28.63,
+  "totalCatalog": 5915,
+  "coveredCount": 1918,
+  "coveragePct": 32.43,
   "targetPct": 45,
-  "targetCount": 2556,
-  "remainingToTarget": 930,
-  "dailyDate": "2026-12-25",
+  "targetCount": 2662,
+  "remainingToTarget": 744,
+  "dailyDate": "2026-12-27",
   "dailyWrittenCount": 6,
   "dailyCap": 135,
   "quotaPausedToday": true,
   "tierBreakdown": {
-    "tier1Remaining": 781,
-    "tier2Remaining": 1854,
-    "tier3Remaining": 637,
-    "tier4Remaining": 781
+    "tier1Remaining": 774,
+    "tier2Remaining": 1833,
+    "tier3Remaining": 622,
+    "tier4Remaining": 768
   },
   "recentGenerated": [
+    {
+      "slug": "son-bong-3ce-glazy-lip-phan-3-tu-choi-lam-pho-phu-nhan-full-tron-bo-2--0758",
+      "title": "Son Bóng 3CE Glazy Lip Phần 3: Từ Chối Làm Phó Phu Nhân! (Full Trọn Bộ 2:15:36)",
+      "tier": 1,
+      "wordCount": 1311,
+      "archetypeId": "do-thi-tam-ly",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Son Bóng 3CE Glazy Lip Phần 3: Từ Chối Làm Phó Phu Nhân! - Một Cuộc Tình Đầy Cảm Xúc và Rào Cản Thân Phận",
+      "generatedAt": "2026-12-27T08:16:13.964Z"
+    },
+    {
+      "slug": "son-bong-3ce-glazy-lip-phan-2-thap-nien-70-trong-sinh-cung-chong-lam-g-1286",
+      "title": "Son Bóng 3CE Glazy Lip Phần 2: Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! (Full Trọn Bộ 1:58:52)",
+      "tier": 1,
+      "wordCount": 540,
+      "archetypeId": "trong-sinh-phan-kich",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Trọng Sinh Cùng Chồng Làm Giàu: Hành Trình Vượt Qua Khó Khăn",
+      "generatedAt": "2026-12-27T08:16:04.404Z"
+    },
+    {
+      "slug": "son-bong-3ce-glazy-lip-phan-1-thap-nien-70-trong-sinh-cung-chong-lam-g-0116",
+      "title": "Son Bóng 3CE Glazy Lip Phần 1: Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! (Full Trọn Bộ 2:01:17)",
+      "tier": 1,
+      "wordCount": 648,
+      "archetypeId": "trong-sinh-phan-kich",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Tái Sinh Và Làm Giàu: Hành Trình Của Tô Tiểu Tiểu Trong Son Bóng 3CE Glazy Lip",
+      "generatedAt": "2026-12-27T08:15:45.688Z"
+    },
+    {
+      "slug": "thap-nien-70-trong-sinh-cung-chong-lam-giau-phan-3-ec-game-online-full-9077",
+      "title": "Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 3. | EC Game Online (Full Trọn Bộ 2:31:49)",
+      "tier": 1,
+      "wordCount": 1173,
+      "archetypeId": "trong-sinh-phan-kich",
+      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
+      "headline": "Thập Niên 70 - Trọng Sinh Cùng Chồng Làm Giàu! Phần 3: Một Cuộc Sống Đầy Màu Mắc",
+      "generatedAt": "2026-12-27T08:15:00.256Z"
+    },
+    {
+      "slug": "phan-9-ha-nhan-ke-bi-luu-day-tu-dua-tre-yeu-duoi-ngoc-ngech-tro-thanh--2171",
+      "title": "Phần 9 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:09)",
+      "tier": 1,
+      "wordCount": 618,
+      "archetypeId": "xuyen-khong-the-gioi",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Phân Tích Sắc Sảo: Hà Nhân Kẻ Bị Lưu Đày - Hành Trình Vượt Qua Khó Khăn",
+      "generatedAt": "2026-12-27T08:14:44.382Z"
+    },
+    {
+      "slug": "phan-8-ha-nhan-ke-bi-luu-day-tu-dua-tre-yeu-duoi-ngoc-ngech-tro-thanh--2215",
+      "title": "Phần 8 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 39:46)",
+      "tier": 1,
+      "wordCount": 668,
+      "archetypeId": "co-trang-quyen-muu",
+      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "headline": "Hà Nhân Kẻ Bị Lưu Đày Phần 8: Hành Trình Vươn Lên Của Một Chàng Trai Trẻ",
+      "generatedAt": "2026-12-27T08:14:24.193Z"
+    },
     {
       "slug": "phan-10-ha-nhan-ke-bi-luu-day-tu-dua-tre-yeu-duoi-ngoc-ngech-tro-thanh-2440",
       "title": "Phần 10 | Hà Nhân Kẻ Bị Lưu Đày - Từ Đứa Trẻ Yếu Đuối Ngốc Ngếch Trở Thành Hy Vọng Của Gia Tộc | Hà Nhân (Full Trọn Bộ 37:40)",
@@ -155,68 +215,8 @@
       "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
       "headline": "Phế Vật Tạp Dịch Ngũ Hành Linh Căn: Tìm kiếm Tự Tình Trong Thần Thụ Luyện",
       "generatedAt": "2026-12-19T03:03:44.483Z"
-    },
-    {
-      "slug": "phan-6-xuyen-thanh-tap-dich-dau-bep-ta-tro-thanh-de-nhat-vo-phu-full-t-3664",
-      "title": "Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu. (Full Trọn Bộ 2:04:43)",
-      "tier": 1,
-      "wordCount": 686,
-      "archetypeId": "tu-tien-canh-gioi",
-      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "headline": "Phân tích sâu sắc về Phần 6 | Xuyên Thành Tạp Dịch Đầu Bếp, Ta Trở Thành Đệ Nhất Võ Phu",
-      "generatedAt": "2026-12-19T03:03:36.946Z"
-    },
-    {
-      "slug": "phan-4-phe-vat-tap-dich-ngu-linh-can-ta-co-than-thu-luyen-phe-duoc-tha-8011",
-      "title": "Phần 4 | Phế Vật Tạp Dịch Ngũ Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan. (Full Trọn Bộ 2:20:36)",
-      "tier": 1,
-      "wordCount": 604,
-      "archetypeId": "tu-tien-canh-gioi",
-      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "headline": "Khám Phá Thế Giới Huyền Bí Của Phế Vật Tạp Dịch Ngũ Linh Căn Phần 4",
-      "generatedAt": "2026-12-19T03:03:14.018Z"
-    },
-    {
-      "slug": "phan-8-u-minh-van-gioi-ma-chu-he-thong-dai-phan-dien-full-tron-bo-2-19-5769",
-      "title": "PHẦN 8 | U Minh Vạn Giới Ma Chủ – Hệ Thống Đại Phản Diện! (Full Trọn Bộ 2:19:40)",
-      "tier": 1,
-      "wordCount": 730,
-      "archetypeId": "xuyen-khong-the-gioi",
-      "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "headline": "Phân tích sâu sắc về U Minh Vạn Giới Ma Chủ: Hành trình trở thành hệ thống đại phản diện",
-      "generatedAt": "2026-12-19T03:02:53.436Z"
-    },
-    {
-      "slug": "mua-9-nhat-mong-thanh-huyen-doan-sung-tieu-su-muoi-nhat-kiem-huy-thien-6649",
-      "title": "Mùa 9 | Nhất Mộng Thanh Huyền – Đoàn Sủng Tiểu Sư Muội, Nhất Kiếm Hủy Thiên Diệt Địa! (Full Trọn Bộ 3:04:10)",
-      "tier": 1,
-      "wordCount": 1397,
-      "archetypeId": "mat-the-sinh-ton",
-      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
-      "headline": "Mùa 9: Một Trải Nghiệm Hấp Dẫn và Dị Năng Giả Tưởng",
-      "generatedAt": "2026-12-19T03:02:15.880Z"
-    },
-    {
-      "slug": "vu-dong-can-khon-phan-4-tap-7-9-thuyet-minh-full-4k-vu-dong-can-khon-f-2313",
-      "title": "Vũ Động Càn Khôn Phần 4 Tập 7 - 9 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 1:03:07)",
-      "tier": 1,
-      "wordCount": 885,
-      "archetypeId": "xuyen-khong-the-gioi",
-      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
-      "headline": "Vũ Động Càn Khôn Phần 4 Tập 7 - 9: Một Cuộc Phiêu Lưu Huyền Bí",
-      "generatedAt": "2026-12-19T03:00:47.110Z"
-    },
-    {
-      "slug": "ten-phim-trung-sinh-nam-91-kiep-nay-toi-chi-muon-kiem-tien-giang-minh--8813",
-      "title": "Tên Phim: Trùng Sinh Năm 91, Kiếp Này Tôi Chỉ Muốn Kiếm Tiền Giang Minh × Thập niên 90 – Sống lại một đời (Full Trọn Bộ 1:30:02)",
-      "tier": 1,
-      "wordCount": 1151,
-      "archetypeId": "trong-sinh-phan-kich",
-      "modelUsed": "@cf/meta/llama-3.1-8b-instruct-fast",
-      "headline": "Trùng Sinh Năm 91: Một Hành Trình Khám Phá Của Giang Minh",
-      "generatedAt": "2026-12-19T03:00:22.103Z"
     }
   ],
-  "updatedAt": "2026-12-25T13:24:35.566Z",
+  "updatedAt": "2026-12-27T14:44:44.673Z",
   "state": "ai_quota_paused"
 }

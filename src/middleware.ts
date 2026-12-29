@@ -95,7 +95,36 @@ export function middleware(req: NextRequest) {
     Boolean(cf.botManagement?.verifiedBot) ||
     VERIFIED_GOOD_BOT_RE.test(ua);
 
-  // 0. Trả ngay 410 Gone cho các link clip ngắn cổ /watch/film-<số> đã xóa vĩnh viễn (trừ 5 bộ còn sống trong CSDL) để Googlebot ngừng quét lại ngay lập tức và giải phóng Crawl Budget
+  // 0. Trả ngay 410 Gone cho các link clip ngắn cổ /watch/film-<số> đã xóa vĩnh viễn (trừ 5 bộ còn sống trong CSDL) và 15 link rác phi-phim (Toán học / Podcast / Xin follow rỗng) để Googlebot ngừng quét ngay lập tức
+  const PURGED_NON_MOVIE_SLUGS = new Set([
+    'industry-insight-founder-zodiac-ii-media-va-trai-ngot-den-tu-su-dung-c-1971',
+    'toan-thuc-te-phong-toa-de-hoc-ki-i-cac-so-ngoc-huyen-lb-math-full-tron-1908',
+    'phim-hay-cho-em-xin-1-1-follow-nhe-full-tron-bo-7-57-12-2867',
+    'phim-hay-cho-em-xin-1-1-follow-nhe-em-cam-on-a-pham-nhan-tu-tien-tu-ta-0760',
+    '7-3-trieu-luot-xem-3-6k-cam-xuc-toan-11-2k9-cong-thuc-luong-giac-tai-l-6841',
+    'full-tap-8-re-loi-podcast-tu-giang-vien-dai-hoc-den-freelancer-va-mc-s-0539',
+    'phim-hay-cho-em-xin-1-1-follow-nhe-em-cam-on-a-pham-nhan-tu-tien-tu-ta-4659',
+    '2-2-trieu-luot-xem-79k-cam-xuc-learn-english-quickly-and-easily-slow-e-0634',
+    'phim-hay-cho-em-xin-1-1-follow-nhe-em-cam-on-a-pham-nhan-tu-tien-tu-ta-0341',
+    'phim-hay-cho-em-xin-1-1-follow-nhe-em-cam-on-a-pham-nhan-tu-tien-tu-ta-8858',
+    'phim-hay-cho-em-xin-1-1-follow-nhe-em-cam-on-a-pham-nhan-tu-tien-tu-ta-9160',
+    '1-9-trieu-luot-xem-2-3k-cam-xuc-nen-tang-toan-10-menh-de-tai-lieu-bit--9205',
+    'full-tap-re-loi-podcast-hoc-xong-mot-nganh-di-thuc-tap-roi-nhan-ra-day-8271',
+    '6-3-trieu-luot-xem-15k-cam-xuc-2k9-su-dong-bien-nghich-bien-cua-ham-so-4195',
+    'tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-5348',
+  ]);
+  const watchSlugMatch = url.pathname.match(/^\/(?:en\/)?watch\/([^/]+)\/?$/i);
+  if (watchSlugMatch && PURGED_NON_MOVIE_SLUGS.has(watchSlugMatch[1].toLowerCase())) {
+    return new NextResponse('Gone', {
+      status: 410,
+      headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Cache-Control': 'public, max-age=86400',
+        'X-Robots-Tag': 'noindex',
+      },
+    });
+  }
+
   const legacyFilmMatch = url.pathname.match(/^\/watch\/(film-\d+)\/?$/i);
   if (legacyFilmMatch) {
     const ACTIVE_LEGACY_FILM_SLUGS = new Set([

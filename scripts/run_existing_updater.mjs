@@ -27,24 +27,31 @@ function runScriptOnce(scriptPath, args = []) {
 
 async function loop() {
   console.log(`================================================================================`);
-  console.log(`🛡️ [SUPERVISOR] SĂN TẬP MỚI ƯU TIÊN + BÁC SĨ VIDEO + PHỦ BÀI ADSENSE 45% + CÀO KÊNH`);
+  console.log(`🛡️ [SUPERVISOR QUALITY MODE] SĂN PHIM VIP + BÁC SĨ VIDEO + PHỦ BÀI ADSENSE 65%`);
   console.log(`================================================================================\n`);
 
+  let cycle = 0;
   while (true) {
-    console.log(`[SUPERVISOR] 🎯 [ƯU TIÊN #1] Đang quét tập mới cho danh sách phim theo dõi đặc biệt (scripts/crawl_priority_watchlist.mjs)...`);
+    cycle++;
+    console.log(`[SUPERVISOR #${cycle}] 🎯 [ƯU TIÊN #1] Quét tập mới cho 20 bộ phim VIP có tên thật (scripts/crawl_priority_watchlist.mjs)...`);
     await runScriptOnce('scripts/crawl_priority_watchlist.mjs');
 
-    console.log(`[SUPERVISOR] 🩺 Đang tuần tra sức khỏe 60 video cũ (scripts/dead_video_doctor.mjs)...`);
+    console.log(`[SUPERVISOR #${cycle}] 🩺 Tuần tra sức khỏe 60 video cũ (scripts/dead_video_doctor.mjs)...`);
     await runScriptOnce('scripts/dead_video_doctor.mjs', ['--batch=60']);
 
-    console.log(`[SUPERVISOR] ✍️ Đang viết nhỏ giọt lô 6 bài phân tích chuyên sâu 550–750 từ (scripts/backfill_adsense_articles.mjs)...`);
-    await runScriptOnce('scripts/backfill_adsense_articles.mjs', ['--batch=6', '--target-pct=45']);
+    console.log(`[SUPERVISOR #${cycle}] ✍️ Viết lô 12 bài phân tích chuyên sâu 550–750 từ nâng độ phủ lên 65% (scripts/backfill_adsense_articles.mjs)...`);
+    await runScriptOnce('scripts/backfill_adsense_articles.mjs', ['--batch=12', '--target-pct=65']);
 
-    console.log(`[SUPERVISOR] 🚀 Đang chạy tiến trình cào tập mới (scripts/crawl_new_episodes_existing.mjs)...`);
-    await runScriptOnce('scripts/crawl_new_episodes_existing.mjs');
+    // Giảm 67% tốc độ bơm URL mới từ kênh đại trà (chỉ chạy mỗi 3 chu kỳ 1 lần) để bảo vệ Crawl Budget & tập trung nâng chất lượng bài sâu
+    if (cycle % 3 === 0) {
+      console.log(`[SUPERVISOR #${cycle}] 🚀 Quét chọn lọc tập mới (scripts/crawl_new_episodes_existing.mjs)...`);
+      await runScriptOnce('scripts/crawl_new_episodes_existing.mjs');
+    } else {
+      console.log(`[SUPERVISOR #${cycle}] 🛡️ Bỏ qua cào đại trà ở nhịp này để ưu tiên phủ bài sâu AdSense 65% & bảo vệ Crawl Budget.`);
+    }
 
-    console.log(`[SUPERVISOR] Tự động tiếp tục chu kỳ mới sau 5 giây...\n`);
-    await new Promise((r) => setTimeout(r, 5000));
+    console.log(`[SUPERVISOR #${cycle}] Tự động tiếp tục chu kỳ mới sau 10 giây...\n`);
+    await new Promise((r) => setTimeout(r, 10000));
   }
 }
 

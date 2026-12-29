@@ -43,11 +43,15 @@ export function formatCleanHeadline(raw?: string): string {
       /^\d[\d.,KMBkmb]*\s*(?:lượt\s*(?:xem|chia sẻ|thích)|views?|likes?|cảm xúc|reactions?|bình luận|comments?)(?:\s*[·•|\-]\s*\d[\d.,KMBkmb]*\s*(?:lượt\s*(?:xem|chia sẻ|thích)|views?|likes?|cảm xúc|reactions?|bình luận|comments?))*\s*[|·•\-]*\s*/i,
       ''
     )
-    // Bỏ dòng sản phẩm mỹ phẩm / Shopee đứng trước tên phim
+    // Bỏ dòng sản phẩm mỹ phẩm / thời trang Shopee & lời mời vào nhóm / bán hàng đứng trước tên phim
+    .replace(/^Em mới bán hàng mọi người ủng hộ em\s*\d*\s*Click nhé\s*/i, '')
+    .replace(/^Mọi người vào nhóm này để xem những bộ phim mới nhất nhé\s*(?:Hội Mê Phim\s*)?(?:Full trọn bộ\s*-\s*)?(?:Review phim\s*:\s*)?/i, '')
+    .replace(/^Nội dung phim\s*:\s*/i, '')
     .replace(
-      /^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ|Xịt dưỡng|MAQUILLAGE)[\s\S]*?(?=Mùa\s*\d+\s*:|Phần\s*\d+\s*:|Tập\s*\d+\s*:|Full\s*:|Xuyên\s+(?:Về|Không|Sách|Vào)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về)/i,
+      /^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Son\s+bóng(?:\s*3CE(?:\s*Glazy\s*Lip)?)?|Chân\s+váy(?:\s*xếp\s*ly[\s\S]{0,35}?thanh\s*lịch|\s*nhung\s*nữ)?|Set\s+áo\s+thun[\s\S]{0,35}?chân\s+váy|Váy\s+ngủ\s+xuyên\s+thấu[\s\S]{0,35}?(?:quần\s+chip|Xem\s+Full\s+Tại\s+Đây)|Áo\s+khoác\s+dạ|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ|Xịt dưỡng|MAQUILLAGE)[\s\S]*?(?=\[\s*(?:Mùa|Phần|Tập|\d+\s*H)|Mùa\s*\d+|Phần\s*\d+|Tập\s*\d+|Full|Trọn\s+bộ|Xuyên\s+(?:Về|Không|Sách|Vào)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về|Cô\s+Gái)/i,
       ''
     )
+    .replace(/\s+Túi\s+xách(?:\s+nữ(?:\s+đeo(?:\s+chéo)?)?)?(?=\s*\||$)/gi, '')
     .replace(/Cảm ơn mọi người đã luôn theo dõi[\s\S]*$/i, '')
     .replace(/S\.h\.o\.p\.e\.e[\s\S]*$/i, '')
     .replace(/Ủng hộ\s*\d*\s*lượt click Shopee[\s\S]*$/i, '')

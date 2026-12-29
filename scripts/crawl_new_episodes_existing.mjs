@@ -75,7 +75,13 @@ function safeWriteJson(filePath, data, maxRetries = 5, retryDelay = 300) {
 function stripCosmeticAndShopeeSpam(text) {
   if (!text) return '';
   return text
-    .replace(/^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ|Xịt dưỡng căng bóng|Nước tẩy trang|Sữa dưỡng thể|Dầu gội|Dầu xả|Khăn Tắm|Khăn Mặt Dùng 1 Lần|Sữa tắm Lifebuoy|Giấy vệ sinh treo tường|Mua \d+ chiếc khẩu trang)[\s\S]*?(?=Mùa\s*\d+|Phần\s*\d+|Tập\s*\d+|Full|Xuyên\s+(?:Về|Không|Sách)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về|Cả\s+Phủ|\(Full)/i, '')
+    .normalize('NFKC')
+    .normalize('NFC')
+    .replace(/^Em mới bán hàng mọi người ủng hộ em\s*\d*\s*Click nhé\s*/i, '')
+    .replace(/^Mọi người vào nhóm này để xem những bộ phim mới nhất nhé\s*(?:Hội Mê Phim\s*)?(?:Full trọn bộ\s*-\s*)?(?:Review phim\s*:\s*)?/i, '')
+    .replace(/^Nội dung phim\s*:\s*/i, '')
+    .replace(/^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Son\s+bóng(?:\s*3CE(?:\s*Glazy\s*Lip)?)?|Chân\s+váy(?:\s*xếp\s*ly[\s\S]{0,35}?thanh\s*lịch|\s*nhung\s*nữ)?|Set\s+áo\s+thun[\s\S]{0,35}?chân\s+váy|Váy\s+ngủ\s+xuyên\s+thấu[\s\S]{0,35}?(?:quần\s+chip|Xem\s+Full\s+Tại\s+Đây)|Áo\s+khoác\s+dạ|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ|Xịt dưỡng căng bóng|Nước tẩy trang|Sữa dưỡng thể|Dầu gội|Dầu xả|Khăn Tắm|Khăn Mặt Dùng 1 Lần|Sữa tắm Lifebuoy|Giấy vệ sinh treo tường|Mua \d+ chiếc khẩu trang)[\s\S]*?(?=\[\s*(?:Mùa|Phần|Tập|\d+\s*H)|Mùa\s*\d+|Phần\s*\d+|Tập\s*\d+|Full|Trọn\s+bộ|Xuyên\s+(?:Về|Không|Sách)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về|Cả\s+Phủ|Cô\s+Gái|\(Full)/i, '')
+    .replace(/\s+Túi\s+xách(?:\s+nữ(?:\s+đeo(?:\s+chéo)?)?)?(?=\s*\||\s*\(Full|$)/gi, '')
     .replace(/Khăn giấy\s*(?:cao cấp|vệ sinh)?\s*treo tường[\s\S]*?(?=\||\(Full|$)/gi, ' ')
     .replace(/Nước Giặt TopGia\s*3in1/gi, ' ')
     .replace(/LOTUSTOWE/gi, ' ')
@@ -172,7 +178,10 @@ function isMusicOrTrash(text) {
     'trọn bộ ở youtobe nhé', 'trọn bộ ở youtube nhé', 'hotline: 0', 'địa chỉ: 89a',
     'smart mom, rich mom', 'luxuo vietnam', 'hội thoại cùng doanh nhân', 'series video podcast', 'talkshow hàng quý',
     'thói quen người thành công', 'tham gia nhóm học tập', 'cài đặt mục tiêu vào tiềm thức', 'nguyễn hoàng vân',
-    'hướng dẫn chat gpt', 'thắng digital marketing', 'travel vlog', 'avenue of stars'
+    'hướng dẫn chat gpt', 'thắng digital marketing', 'travel vlog', 'avenue of stars',
+    'industry insight', 'rẽ lối podcast', 'lana career', 'slow english podcast', 'learn english quickly',
+    'ngoc huyen lb math', 'toán thực tế', 'phong tỏa đề học kì', 'nền tảng toán 10', 'toán 11 2k9', 'công thức lượng giác',
+    'sự đồng biến - nghịch biến của hàm số', 'cho em xin 1 follow nhé', 'cho em xin 1 ️ 1 follow nhé'
   ];
   return trashKeywords.some(kw => lower.includes(kw));
 }
