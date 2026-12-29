@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15453356_24191906",
+    "slug": "the-tu-hon-the-ma-vuong-chin-tuoi-danh-hoang-tu-muoi-nam-tu-thanh-cao--1906",
+    "title": "Thế Tử Hỗn Thế Ma Vương - Chín Tuổi Đánh Hoàng Tử, Mười Năm Tu Thành Cao Thủ. (Full Trọn Bộ 11:18:58)",
+    "description": "Bộ phim \"Thế Tử Hỗn Thế Ma Vương - Chín Tuổi Đánh Hoàng Tử, Mười Năm Tu Thành Cao Thủ\" là một câu chuyện đầy đủ về cuộc đời của một nhân vật chính, từ khi còn nhỏ đến khi trưởng thành. Câu chuyện bắt đầu khi nhân vật chính là một chàng trai trẻ có tài năng phi thường, được biết đến với khả năng đánh nhau và chiến đấu. Tuy nhiên, cuộc đời của anh ta không đơn giản như vậy, anh phải đối mặt với nhiều thử thách và xung đột, bao gồm cả những người bạn cũ đã trở nên thù địch. Câu chuyện sau đó phát triển theo hướng của sự nghiệp và cuộc sống của nhân vật chính, với những thử thách và khó khăn mà anh phải vượt qua. Bộ phim kéo dài 11 giờ 18 phút, mang lại cho người xem một trải nghiệm đầy đủ và hấp dẫn. Với nhịp độ cao trào và những khoảnh khắc đầy cảm xúc, bộ phim này sẽ không làm người xem thất vọng.",
+    "thumbnail": "/api/thumbnail/1545335624191906",
+    "coverImage": "/api/thumbnail/1545335624191906",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-15453356_24191906",
+        "seriesId": "series-long-15453356_24191906",
+        "partNumber": 1,
+        "title": "Thế Tử Hỗn Thế Ma Vương - Chín Tuổi Đánh Hoàng Tử, Mười Năm Tu Thành Cao Thủ. (Full Trọn Bộ 11:18:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1545335624191906",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1545335624191906&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:18:58",
+        "thumbnail": "/api/thumbnail/1545335624191906",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-15284591_16017705",
     "slug": "trong-sinh-mang-theo-khong-gian-co-ve-que-tim-lai-anh-bu-dap-ca-doi-re-7705",
     "title": "Trọng sinh mang theo không gian, cô về quê tìm lai anh bù đắp cả đời | Review Phim Ngắn (Full Trọn Bộ 2:16:46)",
