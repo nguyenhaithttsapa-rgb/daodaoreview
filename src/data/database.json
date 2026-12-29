@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-31888900_51442384",
+    "slug": "tron-bo-phan-9-tu-tien-cuoi-xiu-phap-bao-cua-su-thuc-hoi-ky-quac-ly-ha-2384",
+    "title": "[TRỌN BỘ PHẦN 9] TU TIÊN CƯỜI XỈU: PHÁP BẢO CỦA SƯ THÚC HƠI KỲ QUẶC ️ Lý Hàn Chu chính thức phi thăng Tiên (Full Trọn Bộ 2:41:51)",
+    "description": "Trong \"[TRỌN BỘ PHẦN 9] TU TIÊN CƯỜI XỈU: PHÁP BẢO CỦA SƯ THÚC HƠI KỲ QUẶC ️ Lý Hàn Chu chính thức phi thăng Tiên\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 41 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Mê phim AI thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3188890051442384",
+    "coverImage": "/api/thumbnail/3188890051442384",
+    "channelName": "Mê phim AI",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-31888900_51442384",
+        "seriesId": "series-long-31888900_51442384",
+        "partNumber": 1,
+        "title": "[TRỌN BỘ PHẦN 9] TU TIÊN CƯỜI XỈU: PHÁP BẢO CỦA SƯ THÚC HƠI KỲ QUẶC ️ Lý Hàn Chu chính thức phi thăng Tiên (Full Trọn Bộ 2:41:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3188890051442384",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3188890051442384&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:41:51",
+        "thumbnail": "/api/thumbnail/3188890051442384",
+        "viewsCount": 24971,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-12095125_41445485",
     "slug": "con-zombie-nay-co-ve-kha-de-thuong-full-tron-bo-2-57-39-5485",
     "title": "Con Zombie Này Có Vẻ Khá Dễ Thương. (Full Trọn Bộ 2:57:39)",
