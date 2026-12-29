@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17322933_45124650",
+    "slug": "trong-sinh-quay-ve-lang-chai-nam-1983-voi-hai-ban-tay-trang-chang-ngu--4650",
+    "title": "Trọng sinh quay về làng chài năm 1983 với hai bàn tay trắng, chàng ngư dân bất ngờ sở hữu Long Châu nhìn thấu (Full Trọn Bộ 3:04:02)",
+    "description": "Trong \"Trọng sinh quay về làng chài năm 1983 với hai bàn tay trắng, chàng ngư dân bất ngờ sở hữu Long Châu nhìn thấu\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 4 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh EC Game Online thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1732293345124650",
+    "coverImage": "/api/thumbnail/1732293345124650",
+    "channelName": "EC Game Online",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-17322933_45124650",
+        "seriesId": "series-long-17322933_45124650",
+        "partNumber": 1,
+        "title": "Trọng sinh quay về làng chài năm 1983 với hai bàn tay trắng, chàng ngư dân bất ngờ sở hữu Long Châu nhìn thấu (Full Trọn Bộ 3:04:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1732293345124650",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1732293345124650&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:04:02",
+        "thumbnail": "/api/thumbnail/1732293345124650",
+        "viewsCount": 7100,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-16922266_02398260",
     "slug": "mua-4-thap-nien-80-toi-dua-vo-con-song-cuoc-doi-sung-tuc-full-tron-bo--8260",
     "title": "[MÙA 4] THẬP NIÊN 80: TÔI ĐƯA VỢ CON SỐNG CUỘC ĐỜI SUNG TÚC! (Full Trọn Bộ 6:00:58)",
