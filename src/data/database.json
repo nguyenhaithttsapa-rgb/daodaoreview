@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15652890_38759735",
+    "slug": "tro-lai-thap-nien-60-hai-chi-em-cung-trong-sinh-phan-1-bo-nay-hien-moi-9735",
+    "title": "Trở Lại Thập Niên 60: Hai Chị Em Cùng Trọng Sinh (Phần 1) Bộ này hiện mới có Phần 1 thôi nha mấy bà :v Phần 2 (Full Trọn Bộ 2:19:32)",
+    "description": "\"Trở Lại Thập Niên 60: Hai Chị Em Cùng Trọng Sinh (Phần 1) Bộ này hiện mới có Phần 1 thôi nha mấy bà :v Phần 2\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 19 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Ô Long Cam Đào thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1565289038759735",
+    "coverImage": "/api/thumbnail/1565289038759735",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-15652890_38759735",
+        "seriesId": "series-long-15652890_38759735",
+        "partNumber": 1,
+        "title": "Trở Lại Thập Niên 60: Hai Chị Em Cùng Trọng Sinh (Phần 1) Bộ này hiện mới có Phần 1 thôi nha mấy bà :v Phần 2 (Full Trọn Bộ 2:19:32)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1565289038759735",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1565289038759735&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:19:32",
+        "thumbnail": "/api/thumbnail/1565289038759735",
+        "viewsCount": 8500,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-24143647_26032895",
     "slug": "full-phan-5-hai-nang-dau-xuyen-khong-ve-thap-nien-70-ca-nha-chong-khie-2895",
     "title": "Full Phần 5: Hai Nàng Dâu Xuyên Không Về Thập Niên 70, Cả Nhà Chồng Khiếp Sợ [Tặng phụ kiện]Máy chiếu Mini (Full Trọn Bộ 2:36:42)",
@@ -87034,7 +87071,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-29",
     "episodes": [
       {
         "id": "ep-long-15122062_67632735",
