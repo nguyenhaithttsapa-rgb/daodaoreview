@@ -161,7 +161,7 @@ function isBoilerplateOnlyLine(line) {
     .replace(/[:|\-–=>\s]+$/g, '')
     .trim();
   if (clean.length < 8) return true;
-  return /^(?:\d[\d.,KMBkmb]*\s*(?:lượt\s*(?:xem|thích|chia\s*sẻ)|cảm\s*xúc|views?|likes?|reactions?).*|facebook|watch|reels?|trọn\s+bộ|full\s+bộ|bản\s+full|full\s+trọn\s+bộ|xem\s+(?:hết\s+ở\s+đây|full(?:\s+tại(?:\s+đây)?)?|tiếp|trọn\s+bộ(?:\s+tập)?)|review\s+phim\s+hay\s+trọn\s+bộ(?:\s+vietsub)?(?:\s+mới\s+nhất\s*\d{4})?|ủng\s+hộ\s*\d*\s*lượt\s*click.*|đủ\s+điều\s+kiện\s+nhận.*|mọi\s+người\s+vào\s+nhóm.*|em\s+mới\s+bán\s+hàng.*)$/i.test(
+  return /^(?:\d[\d.,KMBkmb]*\s*(?:lượt\s*(?:xem|thích|chia\s*sẻ)|cảm\s*xúc|views?|likes?|reactions?).*|tab\s+video\s+là\s+nơi\s+để\s+cùng\s+thưởng\s+thức.*|facebook|watch|reels?|trọn\s+bộ|full\s+bộ|bản\s+full|full\s+trọn\s+bộ|xem\s+(?:hết\s+ở\s+đây|full(?:\s+tại(?:\s+đây)?)?|tiếp|trọn\s+bộ(?:\s+tập)?)|review\s+phim\s+hay\s+trọn\s+bộ(?:\s+vietsub)?(?:\s+mới\s+nhất\s*\d{4})?|ủng\s+hộ\s*\d*\s*lượt\s*click.*|đủ\s+điều\s+kiện\s+nhận.*|mọi\s+người\s+vào\s+nhóm.*|em\s+mới\s+bán\s+hàng.*)$/i.test(
     clean
   );
 }
@@ -537,7 +537,10 @@ async function main() {
     if (vipSlugSet.has(s.slug)) return false;
     const dec = repairMathUnicodeMojibake(s.title || '');
     const core = dec.replace(/\s*\(\s*Full\s+Trọn\s+Bộ[^)]*\)?\s*$/i, '').trim();
-    return PRODUCT_SPAM_REGEX.test(dec) || /\b(?:Mùa|Phần|Tập)\s*\d+\s*:\s*.{4,22}$/i.test(core);
+    return (
+      PRODUCT_SPAM_REGEX.test(dec) ||
+      (/^(?:Mùa|Phần|Tập)\s*\d+\s*:\s*.{4,18}$/i.test(core) && !/chương\s*\d+/i.test(core))
+    );
   });
 
   console.log(`🔍 Fetching original video metadata for ${needsSourceFetch.length} product-polluted / chopped items...`);
@@ -615,7 +618,7 @@ async function main() {
     // Pass 2 Cross-Season Sibling Completion (up to 68 chars for FB og:description truncated mid-clause!)
     const newCore = newTitle.replace(/\s*\(\s*Full\s+Trọn\s+Bộ[^)]*\)?\s*$/i, '').trim();
     const choppedPartMatch = newCore.match(/^((?:Mùa|Phần|Tập)\s*\d+(?:\s+END)?)\s*[:\-–]\s*(.{8,62})$/i);
-    if (choppedPartMatch && !/[!?]$/.test(choppedPartMatch[2])) {
+    if (choppedPartMatch && !/[!?]$/.test(choppedPartMatch[2]) && !/\b(?:chương|tập)\s*\d+/i.test(choppedPartMatch[2])) {
       const partLabel = choppedPartMatch[1];
       const fragNorm = removeAccents(choppedPartMatch[2]);
       if (fragNorm.length >= 16) {
