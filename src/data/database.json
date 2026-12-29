@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15388067_11482222",
+    "slug": "trong-sinh-ve-tuoi-15-bi-me-ep-nghi-hoc-co-dung-20-te-tien-von-buon-ba-2222",
+    "title": "[ퟏퟖ+] 퐌퐮̀퐚 ퟏ | Trọng Sinh Về Tuổi 15, Bị Mẹ Ép Nghỉ Học, Cô Dùng 20 Tệ Tiền Vốn Buôn Bán Đổi Đời! (Full Trọn Bộ 3:41:52)",
+    "description": "Bộ phim \"[ퟏퟖ+] 퐌퐮̀퐚 ퟏ | Trọng Sinh Về Tuổi 15, Bị Mẹ Ép Nghỉ Học, Cô Dùng 20 Tệ Tiền Vốn Buôn Bán Đổi Đời!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 41 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Nương Nương Ăn Dưa-3 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1538806711482222",
+    "coverImage": "/api/thumbnail/1538806711482222",
+    "channelName": "Nương Nương Ăn Dưa-3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-15388067_11482222",
+        "seriesId": "series-long-15388067_11482222",
+        "partNumber": 1,
+        "title": "[ퟏퟖ+] 퐌퐮̀퐚 ퟏ | Trọng Sinh Về Tuổi 15, Bị Mẹ Ép Nghỉ Học, Cô Dùng 20 Tệ Tiền Vốn Buôn Bán Đổi Đời! (Full Trọn Bộ 3:41:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1538806711482222",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538806711482222&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:41:52",
+        "thumbnail": "/api/thumbnail/1538806711482222",
+        "viewsCount": 2300,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-16119850_67615940",
     "slug": "full-toi-la-nhiep-anh-gia-chuyen-nghiep-vay-ma-nu-cuoi-dep-nhat-cua-ba-5940",
     "title": "[FULL] Tôi là nhiếp ảnh gia chuyên nghiệp Vậy mà nụ cười đẹp nhất của bạn gái lại lọt vào ống kính của người (Full Trọn Bộ 2:45:33)",
