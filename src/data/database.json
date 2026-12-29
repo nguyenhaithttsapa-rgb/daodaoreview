@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11962670_59570898",
+    "slug": "trong-sinh-ve-tuoi-15-bi-me-ep-nghi-hoc-co-dung-20-te-tien-von-buon-ba-0898",
+    "title": "[ퟏퟖ+] 퐌퐮̀퐚 ퟐ | Trọng Sinh Về Tuổi 15, Bị Mẹ Ép Nghỉ Học, Cô Dùng 20 Tệ Tiền Vốn Buôn Bán Đổi Đời! (Full Trọn Bộ 2:55:45)",
+    "description": "Trong \"[ퟏퟖ+] 퐌퐮̀퐚 ퟐ | Trọng Sinh Về Tuổi 15, Bị Mẹ Ép Nghỉ Học, Cô Dùng 20 Tệ Tiền Vốn Buôn Bán Đổi Đời!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 55 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Nương Nương Ăn Dưa-3 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1196267059570898",
+    "coverImage": "/api/thumbnail/1196267059570898",
+    "channelName": "Nương Nương Ăn Dưa-3",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-11962670_59570898",
+        "seriesId": "series-long-11962670_59570898",
+        "partNumber": 1,
+        "title": "[ퟏퟖ+] 퐌퐮̀퐚 ퟐ | Trọng Sinh Về Tuổi 15, Bị Mẹ Ép Nghỉ Học, Cô Dùng 20 Tệ Tiền Vốn Buôn Bán Đổi Đời! (Full Trọn Bộ 2:55:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1196267059570898",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1196267059570898&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:55:45",
+        "thumbnail": "/api/thumbnail/1196267059570898",
+        "viewsCount": 1600,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-22656801_74356053",
     "slug": "khong-co-tu-vi-ta-bi-ton-lam-thanh-to-vo-tinh-giai-cuu-thanh-dia-khoi--6053",
     "title": "Không Có Tu Vi, Ta Bị Tôn Làm Thánh Tổ, Vô Tình Giải Cứu Thánh Địa Khỏi Ma Tộc. (Full Trọn Bộ 10:15:02)",
