@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21460129_70119102",
+    "slug": "mat-na-ngu-danh-cho-moi-laneige-lip-sleeping-mask-20g-mua-1-con-gai-ut-9102",
+    "title": "Mặt nạ ngủ dành cho môi Laneige Lip Sleeping Mask 20G Mùa 1: CON GÁI ÚT BỊ BỎ ĐÓI, MẸ LẠI DỐC TIỀN NUÔI NHÀ (Full Trọn Bộ 2:46:41)",
+    "description": "Bộ phim \"Mặt nạ ngủ dành cho môi Laneige Lip Sleeping Mask 20G Mùa 1: CON GÁI ÚT BỊ BỎ ĐÓI, MẸ LẠI DỐC TIỀN NUÔI NHÀ\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 46 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tủn Mũm Mĩm Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2146012970119102",
+    "coverImage": "/api/thumbnail/2146012970119102",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-21460129_70119102",
+        "seriesId": "series-long-21460129_70119102",
+        "partNumber": 1,
+        "title": "Mặt nạ ngủ dành cho môi Laneige Lip Sleeping Mask 20G Mùa 1: CON GÁI ÚT BỊ BỎ ĐÓI, MẸ LẠI DỐC TIỀN NUÔI NHÀ (Full Trọn Bộ 2:46:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2146012970119102",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2146012970119102&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:46:41",
+        "thumbnail": "/api/thumbnail/2146012970119102",
+        "viewsCount": 33914,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-10390323_35330904",
     "slug": "cu-ngo-chi-la-ban-dong-hanh-den-tay-tang-nao-ngo-chang-bac-si-lai-muon-0904",
     "title": "Cứ Ngỡ Chỉ Là Bạn Đồng Hành Đến Tây Tạng, Nào Ngờ Chàng Bác Sĩ Lại Muốn Cùng Cô Đi Hết Đời | Múi Giờ Review (Full Trọn Bộ 3:28:55)",
