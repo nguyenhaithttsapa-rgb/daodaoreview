@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17485126_46853272",
+    "slug": "tung-la-ke-luy-tinh-m-u-quang-khien-gia-dinh-roi-vao-canh-kiet-que-nga-3272",
+    "title": "Từng là kẻ lụy tình m-ù quáng khiến gia đình rơi vào cảnh kiệt quệ Ngày tỉnh ngộ quay đầu, chàng trai dốc sức (Full Trọn Bộ 2:07:16)",
+    "description": "\"Từng là kẻ lụy tình m-ù quáng khiến gia đình rơi vào cảnh kiệt quệ Ngày tỉnh ngộ quay đầu, chàng trai dốc sức\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 7 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh EC Game Online thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1748512646853272",
+    "coverImage": "/api/thumbnail/1748512646853272",
+    "channelName": "EC Game Online",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-17485126_46853272",
+        "seriesId": "series-long-17485126_46853272",
+        "partNumber": 1,
+        "title": "Từng là kẻ lụy tình m-ù quáng khiến gia đình rơi vào cảnh kiệt quệ Ngày tỉnh ngộ quay đầu, chàng trai dốc sức (Full Trọn Bộ 2:07:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1748512646853272",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1748512646853272&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:07:16",
+        "thumbnail": "/api/thumbnail/1748512646853272",
+        "viewsCount": 34792,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-12022235_05649595",
     "slug": "son-bong-3ce-glazy-lip-phan-7-han-the-duong-gia-dung-my-thuc-vuc-day-c-9595",
     "title": "Son Bóng 3CE Glazy Lip Phần 7: Hãn Thê Đương Gia - Dùng Mỹ Thực Vực Dậy Cả Nhà! (Full Trọn Bộ 2:38:18)",
