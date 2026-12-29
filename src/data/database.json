@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16119850_67615940",
+    "slug": "full-toi-la-nhiep-anh-gia-chuyen-nghiep-vay-ma-nu-cuoi-dep-nhat-cua-ba-5940",
+    "title": "[FULL] Tôi là nhiếp ảnh gia chuyên nghiệp Vậy mà nụ cười đẹp nhất của bạn gái lại lọt vào ống kính của người (Full Trọn Bộ 2:45:33)",
+    "description": "Trong \"[FULL] Tôi là nhiếp ảnh gia chuyên nghiệp Vậy mà nụ cười đẹp nhất của bạn gái lại lọt vào ống kính của người\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 45 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chị Đại Review thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1611985067615940",
+    "coverImage": "/api/thumbnail/1611985067615940",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-16119850_67615940",
+        "seriesId": "series-long-16119850_67615940",
+        "partNumber": 1,
+        "title": "[FULL] Tôi là nhiếp ảnh gia chuyên nghiệp Vậy mà nụ cười đẹp nhất của bạn gái lại lọt vào ống kính của người (Full Trọn Bộ 2:45:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1611985067615940",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1611985067615940&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:45:33",
+        "thumbnail": "/api/thumbnail/1611985067615940",
+        "viewsCount": 55356,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-11897358_34059902",
     "slug": "nang-dau-trong-sinh-giau-than-phan-di-khai-mo-vang-mot-buoc-lam-giau-r-9902",
     "title": "Nàng dâu trọng sinh giấu thân phận đi khai mỏ vàng, một bước làm giàu | Review Phim Ngắn (Full Trọn Bộ 1:48:53)",
