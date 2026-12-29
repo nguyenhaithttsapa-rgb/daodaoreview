@@ -43,13 +43,17 @@ export function formatCleanHeadline(raw?: string): string {
       /^\d[\d.,KMBkmb]*\s*(?:lượt\s*(?:xem|chia sẻ|thích)|views?|likes?|cảm xúc|reactions?|bình luận|comments?)(?:\s*[·•|\-]\s*\d[\d.,KMBkmb]*\s*(?:lượt\s*(?:xem|chia sẻ|thích)|views?|likes?|cảm xúc|reactions?|bình luận|comments?))*\s*[|·•\-]*\s*/i,
       ''
     )
-    // Bỏ dòng sản phẩm mỹ phẩm / thời trang Shopee & lời mời vào nhóm / bán hàng đứng trước tên phim
-    .replace(/^Em mới bán hàng mọi người ủng hộ em\s*\d*\s*Click nhé\s*/i, '')
-    .replace(/^Mọi người vào nhóm này để xem những bộ phim mới nhất nhé\s*(?:Hội Mê Phim\s*)?(?:Full trọn bộ\s*-\s*)?(?:Review phim\s*:\s*)?/i, '')
+    // Bỏ dòng sản phẩm mỹ phẩm / thời trang Shopee & lời mời vào nhóm / bán hàng (cả đầu câu lẫn giữa câu sau "Review & Phân Tích")
+    .replace(/Em mới bán hàng mọi người ủng hộ em\s*\d*\s*Click nhé\s*/gi, ' ')
+    .replace(/Mọi người vào nhóm này để xem những bộ phim mới nhất nhé\s*(?:Hội Mê Phim\s*)?(?:Full trọn bộ\s*-\s*)?(?:Review phim\s*:\s*)?/gi, ' ')
     .replace(/^Nội dung phim\s*:\s*/i, '')
     .replace(
       /^(?:\[[^\]]+\]\s*)?(?:Bảng phấn mắt|Phấn má hồng|Son kem lì|Son\s+bóng(?:\s*3CE(?:\s*Glazy\s*Lip)?)?|Chân\s+váy(?:\s*xếp\s*ly[\s\S]{0,35}?thanh\s*lịch|\s*nhung\s*nữ)?|Set\s+áo\s+thun[\s\S]{0,35}?chân\s+váy|Váy\s+ngủ\s+xuyên\s+thấu[\s\S]{0,35}?(?:quần\s+chip|Xem\s+Full\s+Tại\s+Đây)|Áo\s+khoác\s+dạ|Sữa rửa mặt|Kem đánh răng|Kem chống nắng|Kem Blush|Serum hỗ trợ|Xịt dưỡng|MAQUILLAGE)[\s\S]*?(?=\[\s*(?:Mùa|Phần|Tập|\d+\s*H)|Mùa\s*\d+|Phần\s*\d+|Tập\s*\d+|Full|Trọn\s+bộ|Xuyên\s+(?:Về|Không|Sách|Vào)|Trùng\s+Sinh|Trọng\s+Sinh|Tưởng\s+Về|Cô\s+Gái)/i,
       ''
+    )
+    .replace(
+      /(?:Son\s+Bóng\s+3CE(?:\s+Glazy\s+Lip)?|Chân\s+váy\s+xếp\s+ly\s+bồng\s+bềnh\s+công\s+sở\s+thanh\s+lịch|Chân\s+váy\s+nhung\s+nữ|Set\s+áo\s+thun\s+tăm\s+viền\s+khuy\s+vàng\s+kèm\s+chân\s+váy|Váy\s+ngủ\s+xuyên\s+thấu(?:\s+kèm\s+quần\s+chip)?(?:\s*[-–|]\s*Xem\s+Full\s+Tại\s+Đây)?|Bảng\s+Phấn\s+Mắt\s+Và\s+Má\s+WAKEMAKE[^:|!\n]{0,60}?(?:-\s*FS)?|Bảng\s+phấn\s+mắt\s+Cheeryep[^:|!\n]{0,60}|Áo\s+Khoác\s+Dạ(?=\s+Cô\s+Gái))\s*/gi,
+      ' '
     )
     .replace(/\s+Túi\s+xách(?:\s+nữ(?:\s+đeo(?:\s+chéo)?)?)?(?=\s*\||$)/gi, '')
     .replace(/Cảm ơn mọi người đã luôn theo dõi[\s\S]*$/i, '')
