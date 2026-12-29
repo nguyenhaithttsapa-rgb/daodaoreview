@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22656801_74356053",
+    "slug": "khong-co-tu-vi-ta-bi-ton-lam-thanh-to-vo-tinh-giai-cuu-thanh-dia-khoi--6053",
+    "title": "Không Có Tu Vi, Ta Bị Tôn Làm Thánh Tổ, Vô Tình Giải Cứu Thánh Địa Khỏi Ma Tộc. (Full Trọn Bộ 10:15:02)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Không Có Tu Vi, Ta Bị Tôn Làm Thánh Tổ, Vô Tình Giải Cứu Thánh Địa Khỏi Ma Tộc.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 10 giờ 15 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2265680174356053",
+    "coverImage": "/api/thumbnail/2265680174356053",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-22656801_74356053",
+        "seriesId": "series-long-22656801_74356053",
+        "partNumber": 1,
+        "title": "Không Có Tu Vi, Ta Bị Tôn Làm Thánh Tổ, Vô Tình Giải Cứu Thánh Địa Khỏi Ma Tộc. (Full Trọn Bộ 10:15:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2265680174356053",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2265680174356053&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "10:15:02",
+        "thumbnail": "/api/thumbnail/2265680174356053",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-19420735_70570811",
     "slug": "sau-sau-nam-o-nong-thon-thay-chi-gai-co-tro-ve-voi-bang-dai-hoc-va-tro-0811",
     "title": "Sau Sáu Năm Ở Nông Thôn Thay Chị Gái, Cô Trở Về Với Bằng Đại Học Và Tro Thanh To Truóng Nhà Máy | Review Phim Ngắn (Full Trọn Bộ 2:05:58)",
