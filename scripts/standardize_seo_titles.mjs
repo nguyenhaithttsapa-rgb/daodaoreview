@@ -115,7 +115,7 @@ async function fetchOriginalVideoMetadata(src) {
 
 // Note: \b\d+(?:\.\d+)?g\b requires NO space before 'g' (e.g. 14g, 5.5g) so "3 gác" never false-matches!
 export const PRODUCT_SPAM_REGEX =
-  /(\b\d+(?:\.\d+)?\s*(?:ml|gr|oz)\b|\b\d+(?:\.\d+)?g\b|spf\s*\d+|\b(?:bảng\s+phấn\s+mắt|phấn\s+(?:nước|phủ|má|nền)|má\s+hồng\s+(?:kem|hiệu\s+ứng)|highlight\s+dạng\s+thỏi|gel\s+kẻ\s+mắt|son\s+(?:bóng|tint|kem|thỏi|dưỡng|lì|môi\s+hai\s+đầu)|cushion|sữa\s+rửa\s+mặt|dung\s+dịch\s+làm\s+sạch|tẩy\s+trang\s+công\s+nghệ\s+micellar|kem\s+(?:chống\s*nắng|dưỡng|nền|blush|đánh\s+răng|che\s+khuyết\s+điểm)|che\s+khuyết\s+điểm\s+cover\s+up|bộ\s+kem\s+pdrn|tinh\s+chất\s+(?:anua|cosrx|skin1004|dưỡng\s+trắng)|serum\s+(?:peach|vitamin\s+c|b3|35ml|tăng\s+cường|hỗ\s+trợ|phục\s+hồi|dưỡng\s+sáng)|sivel\s+serum|xịt\s+dưỡng\s+căng\s+bóng|tinh\s+dầu\s+refill|dầu\s+xả\s+giúp\s+tăng|dầu\s+gội\s+(?:royal\s+men|romano)|khăn\s+ướt\s+cao\s+cấp|giấy\s+mini\s+tiểu\s+hạ|thùng\s+24\s+hộp\s+sữa\s+hạt|set\s+5\s+gói\s+mì\s+tươi|set\s+(?:váy\s+ngủ|đồ\s+ngủ|áo\s+dài|áo\s+dệt\s+kim|áo\s+thun|mỹ\s+phẩm)|bộ\s+quà\s+tặng\s+trang\s+điểm|váy\s+ngủ\s+(?:ren\s+lụa|xuyên\s+thấu|2\s+dây)|chân\s+váy\s+(?:xếp\s+ly|nhung)|áo\s+(?:khoác\s+(?:len|trekking|dạ)|dài\s+tết|thun\s+nữ|cardigan\s+nữ)|\[màu\s+mới\]|tai\s+nghe\s+ai\s+thông\s+minh|đệm\s+massage|cặp\s+đèn\s+thờ|túi\s+xách\s+nữ|flower\s+knows|muzigae\s+mansion|joocyee|wakemake|cheeryep|arencia|aqualabel|shiseido|tfit|3ce\s+(?:glazy|mịn\s+lì)|bbia\s+glow|srm\s+svr|sữa\s+rửa\s+mặt\s+svr|torriden|pdrn\s+ampoule|kérastase|kerastase|nars\s+light|tonymoly|mistine|bioderma|judydoll|anua\s+pdrn|cosrx|skin1004|integrate\s+son|e\.l\.f\s+camo|có\s+video\s+test\s+form|mình\s+để\s+link\s+đây)\b)/i;
+  /(\b\d+(?:\.\d+)?\s*(?:ml|gr|oz)\b|\b\d+(?:\.\d+)?g\b|spf\s*\d+|\b(?:combo\s+\d+|mua\s+\d+\s+tặng\s+\d+|topgia|bao\s+lì\s+xì|nước\s+rửa\s+chén|chocolate\s+hòa\s+tan|aik\s+cheong|nước\s+xả\s+vải|bảng\s+phấn\s+mắt|phấn\s+(?:nước|phủ|má|nền)|má\s+hồng\s+(?:kem|hiệu\s+ứng)|highlight\s+dạng\s+thỏi|gel\s+kẻ\s+mắt|son\s+(?:bóng|tint|kem|thỏi|dưỡng|lì|môi\s+hai\s+đầu)|cushion|sữa\s+rửa\s+mặt|dung\s+dịch\s+làm\s+sạch|tẩy\s+trang\s+công\s+nghệ\s+micellar|kem\s+(?:chống\s*nắng|dưỡng|nền|blush|đánh\s+răng|che\s+khuyết\s+điểm)|che\s+khuyết\s+điểm\s+cover\s+up|bộ\s+kem\s+pdrn|tinh\s+chất\s+(?:anua|cosrx|skin1004|dưỡng\s+trắng)|serum\s+(?:peach|vitamin\s+c|b3|35ml|tăng\s+cường|hỗ\s+trợ|phục\s+hồi|dưỡng\s+sáng)|sivel\s+serum|xịt\s+dưỡng\s+căng\s+bóng|tinh\s+dầu\s+refill|dầu\s+xả\s+giúp\s+tăng|dầu\s+gội\s+(?:royal\s+men|romano)|khăn\s+ướt\s+cao\s+cấp|giấy\s+mini\s+tiểu\s+hạ|thùng\s+24\s+hộp\s+sữa\s+hạt|set\s+5\s+gói\s+mì\s+tươi|set\s+(?:váy\s+ngủ|đồ\s+ngủ|áo\s+dài|áo\s+dệt\s+kim|áo\s+thun|mỹ\s+phẩm)|bộ\s+quà\s+tặng\s+trang\s+điểm|váy\s+ngủ\s+(?:ren\s+lụa|xuyên\s+thấu|2\s+dây)|chân\s+váy\s+(?:xếp\s+ly|nhung)|áo\s+(?:khoác\s+(?:len|trekking|dạ)|dài\s+tết|thun\s+nữ|cardigan\s+nữ)|\[màu\s+mới\]|tai\s+nghe\s+ai\s+thông\s+minh|đệm\s+massage|cặp\s+đèn\s+thờ|túi\s+xách\s+nữ|flower\s+knows|muzigae\s+mansion|joocyee|wakemake|cheeryep|arencia|aqualabel|shiseido|tfit|3ce\s+(?:glazy|mịn\s+lì)|bbia\s+glow|srm\s+svr|sữa\s+rửa\s+mặt\s+svr|torriden|pdrn\s+ampoule|kérastase|kerastase|nars\s+light|tonymoly|mistine|bioderma|judydoll|anua\s+pdrn|cosrx|skin1004|integrate\s+son|e\.l\.f\s+camo|có\s+video\s+test\s+form|mình\s+để\s+link\s+đây)\b)/i;
 
 const CANONICAL_FRANCHISE_RULES = [
   {
@@ -183,7 +183,7 @@ function extractBestMovieLineFromCaption(caption) {
     if (isBoilerplateOnlyLine(line)) continue;
     if (PRODUCT_SPAM_REGEX.test(line)) {
       const beforeProd = line.split(
-        /\s*(?:\.mp4\s*[-–]?|\bThùng\s+\d+\s+hộp|\bDầu\s+gội\s+(?:Royal|Romano)|\[\s*MỚI\s*\]\s*Kem\s+đánh\s+răng|\[\s*MÀU\s+MỚI\s*\]\s*Áo|\bSet\s+(?:váy\s+ngủ|đồ\s+ngủ|áo\s+dệt\s+kim)|\bVáy\s+ngủ\s+ren\s+lụa)/i
+        /\s*(?:\.mp4\s*[-–]?|\bThùng\s+\d+\s+hộp|\bCombo\s+\d+|\bDầu\s+gội\s+(?:Royal|Romano)|\[\s*MỚI\s*\]\s*Kem\s+đánh\s+răng|\[\s*MÀU\s+MỚI\s*\]\s*Áo|\bSet\s+(?:váy\s+ngủ|đồ\s+ngủ|áo\s+dệt\s+kim)|\bVáy\s+ngủ\s+ren\s+lụa)/i
       )[0];
       if (
         beforeProd &&
@@ -712,7 +712,7 @@ async function main() {
           }
         }
         if (JSON.stringify(art) !== beforeArt) {
-          art.updatedAt = '2026-12-29';
+          art.updatedAt = nowIso;
           seoChangedCount++;
         }
       }
