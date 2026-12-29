@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25239648_68131001",
+    "slug": "thap-nien-80-vo-cu-hat-qua-hay-chong-cu-lanh-lung-truy-the-den-do-mat--1001",
+    "title": "Thập Niên 80: Vợ Cũ Hát Quá Hay, Chồng Cũ Lạnh Lùng Truy Thê Đến Đỏ Mắt (Phần 1) Bộ này trước mắt chỉ có 1 (Full Trọn Bộ 2:30:41)",
+    "description": "Bộ phim \"Thập Niên 80: Vợ Cũ Hát Quá Hay, Chồng Cũ Lạnh Lùng Truy Thê Đến Đỏ Mắt (Phần 1) Bộ này trước mắt chỉ có 1\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Ô Long Cam Đào thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2523964868131001",
+    "coverImage": "/api/thumbnail/2523964868131001",
+    "channelName": "Ô Long Cam Đào",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-25239648_68131001",
+        "seriesId": "series-long-25239648_68131001",
+        "partNumber": 1,
+        "title": "Thập Niên 80: Vợ Cũ Hát Quá Hay, Chồng Cũ Lạnh Lùng Truy Thê Đến Đỏ Mắt (Phần 1) Bộ này trước mắt chỉ có 1 (Full Trọn Bộ 2:30:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2523964868131001",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2523964868131001&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:30:41",
+        "thumbnail": "/api/thumbnail/2523964868131001",
+        "viewsCount": 22748,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-18894534_05524261",
     "slug": "doi-vui-dap-toi-day-cung-quyet-khong-cui-dau-co-gai-can-rang-tu-dung-l-4261",
     "title": "Đời vùi dập tới đáy cũng quyết không cúi đầu, cô gái cắn răng tự đứng lên rồi vả mặt cả thế giới | Thiều Gia Phim (Full Trọn Bộ 7:19:48)",
