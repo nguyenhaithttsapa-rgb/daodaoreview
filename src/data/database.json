@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12083258_88441445",
+    "slug": "bai-bo-de-to-su-lam-thay-ngao-du-khap-the-gioi-tay-du-buoc-chan-vao-th-1445",
+    "title": "BÁI BỒ ĐỀ TỔ SƯ LÀM THẦY – NGAO DU KHẮP THẾ GIỚI TÂY DU Bước chân vào thế giới Tây Du đầy huyền bí, nam chính (Full Trọn Bộ 1:59:25)",
+    "description": "Trong \"BÁI BỒ ĐỀ TỔ SƯ LÀM THẦY – NGAO DU KHẮP THẾ GIỚI TÂY DU Bước chân vào thế giới Tây Du đầy huyền bí, nam chính\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 59 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1208325888441445",
+    "coverImage": "/api/thumbnail/1208325888441445",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-29",
+    "episodes": [
+      {
+        "id": "ep-long-12083258_88441445",
+        "seriesId": "series-long-12083258_88441445",
+        "partNumber": 1,
+        "title": "BÁI BỒ ĐỀ TỔ SƯ LÀM THẦY – NGAO DU KHẮP THẾ GIỚI TÂY DU Bước chân vào thế giới Tây Du đầy huyền bí, nam chính (Full Trọn Bộ 1:59:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1208325888441445",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1208325888441445&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:59:25",
+        "thumbnail": "/api/thumbnail/1208325888441445",
+        "viewsCount": 41397,
+        "publishedAt": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "series-long-11713639_05789154",
     "slug": "full-bi-phu-bac-sau-bon-nam-yeu-nhau-nang-bo-pho-ve-que-xay-dung-co-ng-9154",
     "title": "[FULL] Bị phụ bạc sau bốn năm yêu nhau Nàng bỏ phố về quê xây dựng cơ nghiệp, bất ngờ gặp được chân ái đời mình! (Full Trọn Bộ 1:30:04)",
