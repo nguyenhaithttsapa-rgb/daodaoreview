@@ -26,12 +26,28 @@ function toSmartTitleCaseIfShouting(text: string): string {
   return text;
 }
 
+function repairMathUnicodeMojibake(str: string): string {
+  if (!str) return '';
+  let out = '';
+  for (const ch of Array.from(str)) {
+    const cp = ch.codePointAt(0) || 0;
+    if (cp >= 0xd400 && cp <= 0xd7ff) {
+      const candidate = String.fromCodePoint(cp + 0x10000).normalize('NFKC');
+      if (/^[A-Za-z0-9]$/.test(candidate)) {
+        out += candidate;
+        continue;
+      }
+    }
+    out += ch;
+  }
+  return out.normalize('NFKC').normalize('NFC');
+}
+
 export function formatCleanHeadline(raw?: string): string {
   if (!raw) return 'Phim Review Trọn Bộ';
 
-  // 1. NFKC giải mã toàn bộ chữ kiểu toán học (푻푹푶̣푵 푩푶̣̂ / 푺.풉.풐.풑.풆.풆) về chữ thường để lọc sạch spam
-  let text = raw
-    .normalize('NFKC')
+  // 1. Giải mã toàn bộ chữ kiểu toán học (cả U+1D400..1D7FF lẫn lỗi dịch bit 0xD400..D7FF) về chữ thường chuẩn
+  let text = repairMathUnicodeMojibake(raw)
     .replace(/[\uE000-\uF8FF\uFFFD]/g, ' ')
     .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, ' ')
     .replace(/\*\*|__/g, ' ')

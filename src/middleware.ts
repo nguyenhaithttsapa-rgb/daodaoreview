@@ -112,6 +112,18 @@ export function middleware(req: NextRequest) {
     'full-tap-re-loi-podcast-hoc-xong-mot-nganh-di-thuc-tap-roi-nhan-ra-day-8271',
     '6-3-trieu-luot-xem-15k-cam-xuc-2k9-su-dong-bien-nghich-bien-cua-ham-so-4195',
     'tron-bo-phim-full-hd-thuyet-minh-phim-hay-moi-ngay-cho-moi-nha-xem-tai-5348',
+    'quan-ly-wifi-tu-xa-gia-re-tang-toc-wifi-tenda-ac1200-ac5-bang-tang-kep-3779',
+    'bo-tong-do-cat-toc-cao-cap-jichen-jc-0817-tang-kem-7-mon-hoac-9-mon-1--5611',
+    'may-phun-son-pt-795-nhieu-anh-em-nganh-son-co-inbox-cho-anh-hung-phat--1329',
+    'xem-tron-bo-tap-mp4-hope-quinn-full-tron-bo-1-12-43-4017',
+    'xem-tron-bo-tap-mp4-hope-quinn-full-tron-bo-1-12-43-9757',
+    'xem-tron-bo-tap-mp4-jackie-west-full-tron-bo-1-12-43-8442',
+    'xem-tron-bo-tap-mp4-jeremiah-bates-full-tron-bo-1-12-43-1805',
+    'xem-tron-bo-tap-mp4-garrett-malone-full-tron-bo-1-12-43-3006',
+    'xem-tron-bo-tap-mp4-eileen-rios-full-tron-bo-1-12-43-8432',
+    'xem-tron-bo-tap-mp4-action-reviews-guild-full-tron-bo-1-12-43-4378',
+    'xem-tron-bo-tap-mp4-eva-jacobs-full-tron-bo-1-12-43-8619',
+    'xem-tron-bo-tap-mp4-juanita-mcbride-full-tron-bo-1-12-43-2458',
   ]);
   const watchSlugMatch = url.pathname.match(/^\/(?:en\/)?watch\/([^/]+)\/?$/i);
   if (watchSlugMatch && PURGED_NON_MOVIE_SLUGS.has(watchSlugMatch[1].toLowerCase())) {

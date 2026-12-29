@@ -110,7 +110,10 @@ export async function GET() {
   }
 
   let extraCount = 0;
-  for (const s of initialSeries) {
+  const freshSortedSeries = [...initialSeries].sort((a, b) =>
+    String(b?.updatedAt || '').localeCompare(String(a?.updatedAt || ''))
+  );
+  for (const s of freshSortedSeries) {
     if (!s || !s.slug || emitted.has(s.slug)) continue;
     emitted.add(s.slug);
     const lastMod = s.updatedAt ? new Date(s.updatedAt).toISOString() : nowIso;
@@ -123,7 +126,7 @@ export async function GET() {
     if (videoXml) lines.push(videoXml);
     lines.push('</url>');
     extraCount++;
-    if (extraCount >= 16) break;
+    if (extraCount >= 180) break;
   }
 
   lines.push('</urlset>');
