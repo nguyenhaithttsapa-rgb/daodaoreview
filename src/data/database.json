@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15929026_56059929",
+    "slug": "phan-48-nhat-kiem-truong-sinh-tap-dich-khong-linh-can-ta-dung-tan-kiem-9929",
+    "title": "Phần 48 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh ️ Dao làm (Full Trọn Bộ 2:25:31)",
+    "description": "\"Phần 48 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh ️ Dao làm\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 25 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Akatsuki Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1592902656059929",
+    "coverImage": "/api/thumbnail/1592902656059929",
+    "channelName": "Akatsuki Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-15929026_56059929",
+        "seriesId": "series-long-15929026_56059929",
+        "partNumber": 1,
+        "title": "Phần 48 | Nhất Kiếm Trường Sinh: Tạp Dịch Không Linh Căn, Ta Dùng Tàn Kiếm Nghịch Chuyển Thiên Mệnh ️ Dao làm (Full Trọn Bộ 2:25:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1592902656059929",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1592902656059929&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:25:31",
+        "thumbnail": "/api/thumbnail/1592902656059929",
+        "viewsCount": 43238,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-29520017_28506694",
     "slug": "sieu-pham-hoat-hinh-ai-tu-tien-han-ca-tu-tien-truyen-phan-4-chinh-thuc-6694",
     "title": "SIÊU PHẨM HOẠT HÌNH AI TU TIÊN: HÀN CA TU TIÊN TRUYỆN – PHẦN 4 CHÍNH THỨC LÊN SÓNG! (Full Trọn Bộ 1:08:59)",
