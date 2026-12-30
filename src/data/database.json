@@ -1,5 +1,480 @@
 [
   {
+    "id": "series-long-26787215_42588040",
+    "slug": "tron-bo-phan-15-van-yeu-do-luc-jezebel-full-tron-bo-3-56-40-8040",
+    "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+    "description": "Bộ phim \"Phần 15 - Vạn Yêu Đồ Lục\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 13 phần/tập liền mạch với tổng thời lượng khoảng 3 giờ 56 phút, âm thanh thuyết minh rõ ràng do kênh Jezebel thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2678721542588040",
+    "coverImage": "/api/thumbnail/2678721542588040",
+    "channelName": "Jezebel",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 14,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-30910529_67903805",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 1,
+        "title": "Trọn bộ: Phần 1: (Part 1): Ác Nữ Thần Toán: Mạng Của Các Người Do Ta Định Đoạt (Full Trọn Bộ 3:00:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3091052967903805",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3091052967903805&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:00:50",
+        "thumbnail": "/api/thumbnail/3091052967903805",
+        "viewsCount": 36992,
+        "publishedAt": "2026-12-28"
+      },
+      {
+        "id": "ep-long-26485952_62329939",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 2,
+        "title": "Trọn bộ: Phần 1: Mài Mực Cho Chàng: Mối Tình Thanh Mai Trúc Mã (Full Trọn Bộ 1:03:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2648595262329939",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2648595262329939&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:03:25",
+        "thumbnail": "/api/thumbnail/2648595262329939",
+        "viewsCount": 48016,
+        "publishedAt": "2026-12-28"
+      },
+      {
+        "id": "ep-long-11904983_96939451",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 3,
+        "title": "Trọn bộ: Phần 1: Nghịch Thiên Hồng Hoang: Thần Ma Hắc Liên Trở Thành Thủ Đồ Của Hồng Quân (Full Trọn Bộ 1:25:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1190498396939451",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1190498396939451&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:25:20",
+        "thumbnail": "/api/thumbnail/1190498396939451",
+        "viewsCount": 57782,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-22538263_58905895",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 4,
+        "title": "Trọn bộ: PHẦN 1: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng ( phần 2,3 đã có trong nhóm ) (Full Trọn Bộ 2:05:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2253826358905895",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2253826358905895&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:05:44",
+        "thumbnail": "/api/thumbnail/2253826358905895",
+        "viewsCount": 29890,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-17233420_06015899",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 5,
+        "title": "Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé) (Full Trọn Bộ 1:40:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1723342006015899",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1723342006015899&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:40:03",
+        "thumbnail": "/api/thumbnail/1723342006015899",
+        "viewsCount": 34518,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-19642718_51221100",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 7,
+        "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:26",
+        "thumbnail": "/api/thumbnail/1736083764709911",
+        "viewsCount": 37077,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-11980067_52684251",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 8,
+        "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:47:10",
+        "thumbnail": "/api/thumbnail/1198006752684251",
+        "viewsCount": 42441,
+        "publishedAt": "2026-12-28"
+      },
+      {
+        "id": "ep-long-15520364_70315545",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 9,
+        "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:42:16",
+        "thumbnail": "/api/thumbnail/1552036470315545",
+        "viewsCount": 29457,
+        "publishedAt": "2026-12-26"
+      },
+      {
+        "id": "ep-long-25263105_24443685",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 10,
+        "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:10:14",
+        "thumbnail": "/api/thumbnail/2526310524443685",
+        "viewsCount": 44282,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-16458718_43418549",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 11,
+        "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:01:41",
+        "thumbnail": "/api/thumbnail/1645871843418549",
+        "viewsCount": 28641,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-16233413_16227897",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 12,
+        "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:29:34",
+        "thumbnail": "/api/thumbnail/1623341316227897",
+        "viewsCount": 36506,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-22866602_88920379",
+        "seriesId": "series-long-26787215_42588040",
+        "partNumber": 14,
+        "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/2286660288920379",
+        "viewsCount": 52409,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "series-long-19642718_51221100",
+    "slug": "tron-bo-phan-2-co-vo-dang-yeu-hoa-ra-la-ta-than-cam-ky-jezebel-full-tr-1100",
+    "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+    "description": "\"PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản hiện tại đã tổng hợp 14 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 16 phút, âm thanh thuyết minh rõ ràng do kênh Jezebel thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1964271851221100",
+    "coverImage": "/api/thumbnail/1964271851221100",
+    "channelName": "Jezebel",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 14,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-30910529_67903805",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 1,
+        "title": "Trọn bộ: Phần 1: (Part 1): Ác Nữ Thần Toán: Mạng Của Các Người Do Ta Định Đoạt (Full Trọn Bộ 3:00:50)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3091052967903805",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3091052967903805&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:00:50",
+        "thumbnail": "/api/thumbnail/3091052967903805",
+        "viewsCount": 36992,
+        "publishedAt": "2026-12-28"
+      },
+      {
+        "id": "ep-long-26485952_62329939",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 2,
+        "title": "Trọn bộ: Phần 1: Mài Mực Cho Chàng: Mối Tình Thanh Mai Trúc Mã (Full Trọn Bộ 1:03:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2648595262329939",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2648595262329939&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:03:25",
+        "thumbnail": "/api/thumbnail/2648595262329939",
+        "viewsCount": 48016,
+        "publishedAt": "2026-12-28"
+      },
+      {
+        "id": "ep-long-11904983_96939451",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 3,
+        "title": "Trọn bộ: Phần 1: Nghịch Thiên Hồng Hoang: Thần Ma Hắc Liên Trở Thành Thủ Đồ Của Hồng Quân (Full Trọn Bộ 1:25:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1190498396939451",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1190498396939451&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:25:20",
+        "thumbnail": "/api/thumbnail/1190498396939451",
+        "viewsCount": 57782,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-22538263_58905895",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 4,
+        "title": "Trọn bộ: PHẦN 1: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng ( phần 2,3 đã có trong nhóm ) (Full Trọn Bộ 2:05:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2253826358905895",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2253826358905895&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:05:44",
+        "thumbnail": "/api/thumbnail/2253826358905895",
+        "viewsCount": 29890,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-17233420_06015899",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 5,
+        "title": "Trọn bộ: Phần 1: Nhất Niệm Thấu Thiên Cơ ( bộ này rất dài nhé có 4p tổng khoảng hơn 8h nhé) (Full Trọn Bộ 1:40:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1723342006015899",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1723342006015899&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:40:03",
+        "thumbnail": "/api/thumbnail/1723342006015899",
+        "viewsCount": 34518,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-19642718_51221100",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 7,
+        "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:26",
+        "thumbnail": "/api/thumbnail/1736083764709911",
+        "viewsCount": 37077,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-11980067_52684251",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 8,
+        "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:47:10",
+        "thumbnail": "/api/thumbnail/1198006752684251",
+        "viewsCount": 42441,
+        "publishedAt": "2026-12-28"
+      },
+      {
+        "id": "ep-long-15520364_70315545",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 9,
+        "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:42:16",
+        "thumbnail": "/api/thumbnail/1552036470315545",
+        "viewsCount": 29457,
+        "publishedAt": "2026-12-26"
+      },
+      {
+        "id": "ep-long-25263105_24443685",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 10,
+        "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:10:14",
+        "thumbnail": "/api/thumbnail/2526310524443685",
+        "viewsCount": 44282,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-16458718_43418549",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 11,
+        "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:01:41",
+        "thumbnail": "/api/thumbnail/1645871843418549",
+        "viewsCount": 28641,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-16233413_16227897",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 12,
+        "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:29:34",
+        "thumbnail": "/api/thumbnail/1623341316227897",
+        "viewsCount": 36506,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-22866602_88920379",
+        "seriesId": "series-long-19642718_51221100",
+        "partNumber": 14,
+        "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/2286660288920379",
+        "viewsCount": 52409,
+        "publishedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "series-long-36785042_52315252",
+    "slug": "xem-tiep-bom-tan-hoat-hinh-trung-quoc-xuyen-khong-den-the-gioi-di-thu--5252",
+    "title": "Xem tiếp: Bom tấn hoạt hình Trung Quốc: Xuyên Không Đến Thế Giới Dị Thú Thức Tỉnh Hệ Thống Vạn Pháp Nung... (Full Trọn Bộ 9:58:02)",
+    "description": "Trong \"Xem tiếp: Bom tấn hoạt hình Trung Quốc: Xuyên Không Đến Thế Giới Dị Thú Thức Tỉnh Hệ Thống Vạn Pháp Nung...\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 9 giờ 58 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Jezebel thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/3678504252315252",
+    "coverImage": "/api/thumbnail/3678504252315252",
+    "channelName": "Jezebel",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-36785042_52315252",
+        "seriesId": "series-long-36785042_52315252",
+        "partNumber": 1,
+        "title": "Xem tiếp: Bom tấn hoạt hình Trung Quốc: Xuyên Không Đến Thế Giới Dị Thú Thức Tỉnh Hệ Thống Vạn Pháp Nung... (Full Trọn Bộ 9:58:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3678504252315252",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3678504252315252&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:58:02",
+        "thumbnail": "/api/thumbnail/3678504252315252",
+        "viewsCount": 38479,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-28332009_62643094_8",
     "slug": "bat-dau-tu-quan-he-hop-dong-vita-media-tomahawk-full-tron-bo-1-55-39-0948",
     "title": "《 푭풖풍풍 푻풓풐̣풏 푩풐̣̂ - 푻풉풖풚풆̂́풕 푴풊풏풉 》 BẮT ĐẦU TỪ QUAN HỆ HỢP ĐỒNG | Vita media Tomahawk (Full Trọn Bộ 1:55:39)",
@@ -2937,7 +3412,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -3012,9 +3487,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-17360837_64709911",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-17360837_64709911",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -3028,7 +3517,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-17360837_64709911",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -3042,7 +3531,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-17360837_64709911",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -3056,7 +3545,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-17360837_64709911",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -3070,7 +3559,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-17360837_64709911",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -3084,7 +3573,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-17360837_64709911",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -3096,9 +3585,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-17360837_64709911",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-17360837_64709911",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -15473,7 +15976,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -15548,9 +16051,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-11980067_52684251",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-11980067_52684251",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -15564,7 +16081,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-11980067_52684251",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -15578,7 +16095,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-11980067_52684251",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -15592,7 +16109,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-11980067_52684251",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -15606,7 +16123,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-11980067_52684251",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -15620,7 +16137,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-11980067_52684251",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -15632,9 +16149,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-11980067_52684251",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-11980067_52684251",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -15738,7 +16269,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -15813,9 +16344,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-30910529_67903805",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-30910529_67903805",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -15829,7 +16374,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-30910529_67903805",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -15843,7 +16388,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-30910529_67903805",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -15857,7 +16402,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-30910529_67903805",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -15871,7 +16416,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-30910529_67903805",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -15885,7 +16430,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-30910529_67903805",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -15897,9 +16442,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-30910529_67903805",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-30910529_67903805",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -16299,7 +16858,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -16374,9 +16933,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-26485952_62329939",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-26485952_62329939",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -16390,7 +16963,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-26485952_62329939",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -16404,7 +16977,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-26485952_62329939",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -16418,7 +16991,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-26485952_62329939",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -16432,7 +17005,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-26485952_62329939",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -16446,7 +17019,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-26485952_62329939",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -16458,9 +17031,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-26485952_62329939",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-26485952_62329939",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -20695,7 +21282,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -20770,9 +21357,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-22866602_88920379",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-22866602_88920379",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -20786,7 +21387,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-22866602_88920379",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -20800,7 +21401,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-22866602_88920379",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -20814,7 +21415,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-22866602_88920379",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -20828,7 +21429,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-22866602_88920379",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -20842,7 +21443,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-22866602_88920379",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -20854,9 +21455,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-22866602_88920379",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-22866602_88920379",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -21844,7 +22459,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -21919,9 +22534,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-11904983_96939451",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-11904983_96939451",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -21935,7 +22564,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-11904983_96939451",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -21949,7 +22578,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-11904983_96939451",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -21963,7 +22592,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-11904983_96939451",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -21977,7 +22606,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-11904983_96939451",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -21991,7 +22620,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-11904983_96939451",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -22003,9 +22632,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-11904983_96939451",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-11904983_96939451",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -26101,7 +26744,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -26176,9 +26819,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-15520364_70315545",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-15520364_70315545",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -26192,7 +26849,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-15520364_70315545",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -26206,7 +26863,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-15520364_70315545",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -26220,7 +26877,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-15520364_70315545",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -26234,7 +26891,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-15520364_70315545",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -26248,7 +26905,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-15520364_70315545",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -26260,9 +26917,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-15520364_70315545",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-15520364_70315545",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -29800,7 +30471,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -29875,9 +30546,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-25263105_24443685",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-25263105_24443685",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -29891,7 +30576,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-25263105_24443685",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -29905,7 +30590,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-25263105_24443685",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -29919,7 +30604,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-25263105_24443685",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -29933,7 +30618,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-25263105_24443685",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -29947,7 +30632,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-25263105_24443685",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -29959,9 +30644,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-25263105_24443685",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-25263105_24443685",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -29991,7 +30690,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -30066,9 +30765,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-16458718_43418549",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-16458718_43418549",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -30082,7 +30795,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-16458718_43418549",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -30096,7 +30809,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-16458718_43418549",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -30110,7 +30823,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-16458718_43418549",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -30124,7 +30837,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-16458718_43418549",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -30138,7 +30851,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-16458718_43418549",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -30150,9 +30863,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-16458718_43418549",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-16458718_43418549",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -35730,7 +36457,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -35805,9 +36532,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-16233413_16227897",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-16233413_16227897",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -35821,7 +36562,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-16233413_16227897",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -35835,7 +36576,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-16233413_16227897",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -35849,7 +36590,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-16233413_16227897",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -35863,7 +36604,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-16233413_16227897",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -35877,7 +36618,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-16233413_16227897",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -35889,9 +36630,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-16233413_16227897",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-16233413_16227897",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -40653,7 +41408,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -40728,9 +41483,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-22538263_58905895",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-22538263_58905895",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -40744,7 +41513,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-22538263_58905895",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -40758,7 +41527,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-22538263_58905895",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -40772,7 +41541,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-22538263_58905895",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -40786,7 +41555,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-22538263_58905895",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -40800,7 +41569,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-22538263_58905895",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -40812,9 +41581,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-22538263_58905895",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-22538263_58905895",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
@@ -44922,7 +45705,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 12,
+    "totalEpisodes": 14,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -44997,9 +45780,23 @@
         "publishedAt": "2026-12-23"
       },
       {
-        "id": "ep-long-17360837_64709911",
+        "id": "ep-long-19642718_51221100",
         "seriesId": "series-long-17233420_06015899",
         "partNumber": 6,
+        "title": "Trọn bộ: PHẦN 2: Cô Vợ Đáng Yêu Hóa Ra Là Tà Thần Cấm Kỵ | Jezebel (Full Trọn Bộ 2:16:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1964271851221100",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1964271851221100&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:57",
+        "thumbnail": "/api/thumbnail/1964271851221100",
+        "viewsCount": 29657,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17360837_64709911",
+        "seriesId": "series-long-17233420_06015899",
+        "partNumber": 7,
         "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
         "originalUrl": "https://www.facebook.com/watch/?v=1736083764709911",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1736083764709911&show_text=0&autoplay=0",
@@ -45013,7 +45810,7 @@
       {
         "id": "ep-long-11980067_52684251",
         "seriesId": "series-long-17233420_06015899",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "Trọn bộ: PHẦN 3: Thần Hồn Quy Vị: Tuyệt Thế Đế Nữ Trở Lại, Nghiền Nát Tất Cả (Full Trọn Bộ 2:47:10)",
         "originalUrl": "https://www.facebook.com/watch/?v=1198006752684251",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1198006752684251&show_text=0&autoplay=0",
@@ -45027,7 +45824,7 @@
       {
         "id": "ep-long-15520364_70315545",
         "seriesId": "series-long-17233420_06015899",
-        "partNumber": 8,
+        "partNumber": 9,
         "title": "Trọn bộ: Phần 3 (Part 4): Tiểu sư muội là nữ phù sư mạnh nhất Tiên giới (Full Trọn Bộ 2:42:16)",
         "originalUrl": "https://www.facebook.com/watch/?v=1552036470315545",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1552036470315545&show_text=0&autoplay=0",
@@ -45041,7 +45838,7 @@
       {
         "id": "ep-long-25263105_24443685",
         "seriesId": "series-long-17233420_06015899",
-        "partNumber": 9,
+        "partNumber": 10,
         "title": "Trọn bộ: PHẦN 4: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu (Full Trọn Bộ 2:10:14)",
         "originalUrl": "https://www.facebook.com/watch/?v=2526310524443685",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526310524443685&show_text=0&autoplay=0",
@@ -45055,7 +45852,7 @@
       {
         "id": "ep-long-16458718_43418549",
         "seriesId": "series-long-17233420_06015899",
-        "partNumber": 10,
+        "partNumber": 11,
         "title": "Trọn bộ: PHẦN 5: Từ kẻ vô danh có mỗi cái bát, hóa thân thành bậc đại năng (Full Trọn Bộ 1:01:41)",
         "originalUrl": "https://www.facebook.com/watch/?v=1645871843418549",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1645871843418549&show_text=0&autoplay=0",
@@ -45069,7 +45866,7 @@
       {
         "id": "ep-long-16233413_16227897",
         "seriesId": "series-long-17233420_06015899",
-        "partNumber": 11,
+        "partNumber": 12,
         "title": "Trọn bộ: Phần 7: Nhặt Được Nữ Đế: Đôi Ta Nghịch Thiên Cải Mệnh (Full Trọn Bộ 2:29:34)",
         "originalUrl": "https://www.facebook.com/watch/?v=1623341316227897",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623341316227897&show_text=0&autoplay=0",
@@ -45081,9 +45878,23 @@
         "publishedAt": "2026-12-25"
       },
       {
+        "id": "ep-long-26787215_42588040",
+        "seriesId": "series-long-17233420_06015899",
+        "partNumber": 13,
+        "title": "Trọn bộ: Phần 15 - Vạn Yêu Đồ Lục | Jezebel (Full Trọn Bộ 3:56:40)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2678721542588040",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2678721542588040&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:56:40",
+        "thumbnail": "/api/thumbnail/2678721542588040",
+        "viewsCount": 44055,
+        "publishedAt": "2026-12-30"
+      },
+      {
         "id": "ep-long-22866602_88920379",
         "seriesId": "series-long-17233420_06015899",
-        "partNumber": 12,
+        "partNumber": 14,
         "title": "Trọn bộ: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=2286660288920379",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2286660288920379&show_text=0&autoplay=0",
