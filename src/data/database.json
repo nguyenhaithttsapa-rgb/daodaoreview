@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-56937771_04181742",
+    "slug": "review-phim-thuc-ha-tri-vi-tuong-la-duyen-moi-hoa-ra-da-dinh-tu-lau-ph-1742",
+    "title": "Review phim Thức Hạ Tri Vị Tưởng là duyên mới, hóa ra đã định từ lâu Phim ngắn TQ Túi xách nữ thời trang có (Full Trọn Bộ 1:24:31)",
+    "description": "\"Thức Hạ Tri Vị Tưởng là duyên mới, hóa ra đã định từ lâu Phim ngắn TQ Túi xách nữ thời trang có\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Review Phim Ngắn TQ thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/5693777104181742",
+    "coverImage": "/api/thumbnail/5693777104181742",
+    "channelName": "Review Phim Ngắn TQ",
+    "genres": [
+      "Review Phim Ngắn TQ",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-56937771_04181742",
+        "seriesId": "series-long-56937771_04181742",
+        "partNumber": 1,
+        "title": "Review phim Thức Hạ Tri Vị Tưởng là duyên mới, hóa ra đã định từ lâu Phim ngắn TQ Túi xách nữ thời trang có (Full Trọn Bộ 1:24:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=5693777104181742",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D5693777104181742&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:24:31",
+        "thumbnail": "/api/thumbnail/5693777104181742",
+        "viewsCount": 18310,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-17672919_28352672",
     "slug": "khoi-dau-la-cai-nguc-tran-ma-ty-cang-bi-yeu-ma-tan-cong-ta-cang-manh-l-2672",
     "title": "Khởi Đầu Là Cai Ngục Trấn Ma Ty, Càng Bị Yêu Ma Tấn Công Ta Càng Mạnh Lên. (Full Trọn Bộ 9:24:09)",
