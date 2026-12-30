@@ -1,5 +1,98 @@
 [
   {
+    "id": "series-long-15858359_86041968",
+    "slug": "van-yeu-do-luc-truyen-tron-bo-mua-13-ky-nguyen-sang-the-van-dao-quy-ch-1968",
+    "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân) | Mèo Béo review (Full Trọn Bộ 4:34:49)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân)\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản hiện tại đã tổng hợp 5 phần/tập liền mạch với tổng thời lượng khoảng 4 giờ 34 phút, âm thanh thuyết minh rõ ràng do kênh Chiến Thần Giả Nghèo Full Mùa thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1585835986041968",
+    "coverImage": "/api/thumbnail/1585835986041968",
+    "channelName": "Chiến Thần Giả Nghèo Full Mùa #157.4",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-14339992_82155804",
+        "seriesId": "series-long-15858359_86041968",
+        "partNumber": 1,
+        "title": "Vạn Yêu Đồ Lục Truyện - Mùa 6 – Tập 2 (Thuyết Minh) Khương Tuần Tra Nào Ngờ Là Công Chúa Theo dõi trang (Full Trọn Bộ 30:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1105256818649670",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1105256818649670&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:17:11",
+        "thumbnail": "/api/thumbnail/1105256818649670",
+        "viewsCount": 55329,
+        "publishedAt": "2026-10-15"
+      },
+      {
+        "id": "ep-long-33343485_13427199",
+        "seriesId": "series-long-15858359_86041968",
+        "partNumber": 3,
+        "title": "Vạn Yêu Đồ Lục Truyện - Phần 9 Nàng vừa bước lên Đăng Lâu đã phải chạy về cứu Trường An khỏi tay năm chân (Full Trọn Bộ 2:35:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3334348513427199",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3334348513427199&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:35:25",
+        "thumbnail": "/api/thumbnail/3334348513427199",
+        "viewsCount": 38585,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-16019506_34481285",
+        "seriesId": "series-long-15858359_86041968",
+        "partNumber": 4,
+        "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 9 (Hỗn Độn Thần Vực - Khởi Nguyên Thần Triều) Từ thân phận nữ nô tịch (Full Trọn Bộ 2:35:53)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1601950634481285",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1601950634481285&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:35:53",
+        "thumbnail": "/api/thumbnail/1601950634481285",
+        "viewsCount": 16000,
+        "publishedAt": "2026-10-20"
+      },
+      {
+        "id": "ep-long-14477465_00790758",
+        "seriesId": "series-long-15858359_86041968",
+        "partNumber": 5,
+        "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 12 (Đại Chiến Thời Không - Đột Phá Vô Thượng Cảnh) Bình định xong ranh (Full Trọn Bộ 4:41:28)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1447746500790758",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1447746500790758&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:41:28",
+        "thumbnail": "/api/thumbnail/1447746500790758",
+        "viewsCount": 21681,
+        "publishedAt": "2026-10-19"
+      },
+      {
+        "id": "ep-long-15858359_86041968",
+        "seriesId": "series-long-15858359_86041968",
+        "partNumber": 6,
+        "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân) | Mèo Béo review (Full Trọn Bộ 4:34:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585835986041968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585835986041968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:34:49",
+        "thumbnail": "/api/thumbnail/1585835986041968",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-23688348_93975292",
     "slug": "mua-48-thai-huyen-thai-chau-truyen-noi-dung-giai-tri-hu-cau-ho-tro-boi-5292",
     "title": "Mùa 48 | Thái Huyền Thai Châu Truyện (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi) (Full Trọn Bộ 2:55:37)",
@@ -27378,9 +27471,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-14339992_82155804",
@@ -27437,6 +27530,20 @@
         "thumbnail": "/api/thumbnail/1447746500790758",
         "viewsCount": 21681,
         "publishedAt": "2026-10-19"
+      },
+      {
+        "id": "ep-long-15858359_86041968",
+        "seriesId": "series-long-33343485_13427199",
+        "partNumber": 6,
+        "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân) | Mèo Béo review (Full Trọn Bộ 4:34:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585835986041968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585835986041968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:34:49",
+        "thumbnail": "/api/thumbnail/1585835986041968",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-30"
       }
     ]
   },
@@ -173601,9 +173708,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-14339992_82155804",
@@ -173660,6 +173767,20 @@
         "thumbnail": "/api/thumbnail/1447746500790758",
         "viewsCount": 21681,
         "publishedAt": "2026-10-19"
+      },
+      {
+        "id": "ep-long-15858359_86041968",
+        "seriesId": "series-long-14339992_82155804",
+        "partNumber": 6,
+        "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân) | Mèo Béo review (Full Trọn Bộ 4:34:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585835986041968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585835986041968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:34:49",
+        "thumbnail": "/api/thumbnail/1585835986041968",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-30"
       }
     ]
   },
@@ -238364,9 +238485,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-14339992_82155804",
@@ -238423,6 +238544,20 @@
         "thumbnail": "/api/thumbnail/1447746500790758",
         "viewsCount": 21681,
         "publishedAt": "2026-10-19"
+      },
+      {
+        "id": "ep-long-15858359_86041968",
+        "seriesId": "series-long-16019506_34481285",
+        "partNumber": 6,
+        "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân) | Mèo Béo review (Full Trọn Bộ 4:34:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585835986041968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585835986041968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:34:49",
+        "thumbnail": "/api/thumbnail/1585835986041968",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-30"
       }
     ]
   },
@@ -238628,9 +238763,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-14339992_82155804",
@@ -238687,6 +238822,20 @@
         "thumbnail": "/api/thumbnail/1447746500790758",
         "viewsCount": 21681,
         "publishedAt": "2026-10-19"
+      },
+      {
+        "id": "ep-long-15858359_86041968",
+        "seriesId": "series-long-14477465_00790758",
+        "partNumber": 6,
+        "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân) | Mèo Béo review (Full Trọn Bộ 4:34:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585835986041968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585835986041968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:34:49",
+        "thumbnail": "/api/thumbnail/1585835986041968",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-30"
       }
     ]
   },
@@ -240813,9 +240962,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-14339992_82155804",
@@ -240872,6 +241021,20 @@
         "thumbnail": "/api/thumbnail/1447746500790758",
         "viewsCount": 21681,
         "publishedAt": "2026-10-19"
+      },
+      {
+        "id": "ep-long-15858359_86041968",
+        "seriesId": "series-long-11052568_18649670",
+        "partNumber": 6,
+        "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân) | Mèo Béo review (Full Trọn Bộ 4:34:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1585835986041968",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1585835986041968&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:34:49",
+        "thumbnail": "/api/thumbnail/1585835986041968",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-30"
       }
     ]
   },
