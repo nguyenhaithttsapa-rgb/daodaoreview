@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29376679_02533361_7",
+    "slug": "full-phan-1-menh-cach-dai-khi-van-thanh-bo-vietsub-bo-vietsub-gui-den--3617",
+    "title": "Full phần 1 | Mệnh Cách Đại Khí Vãn Thành | Bơ Vietsub Bơ Vietsub gửi đến bạn tập 1 phần 1 của Mệnh Cách Đại (Full Trọn Bộ 2:05:57)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"phần 1 | Mệnh Cách Đại Khí Vãn Thành | Bơ Vietsub Bơ Vietsub gửi đến bạn tập 1 phần 1 của Mệnh Cách Đại\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 5 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hoạt Hình Trung Quốc Thuyết Minh thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/29376679025333617",
+    "coverImage": "/api/thumbnail/29376679025333617",
+    "channelName": "Hoạt Hình Trung Quốc Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-29376679_02533361_7",
+        "seriesId": "series-long-29376679_02533361_7",
+        "partNumber": 1,
+        "title": "Full phần 1 | Mệnh Cách Đại Khí Vãn Thành | Bơ Vietsub Bơ Vietsub gửi đến bạn tập 1 phần 1 của Mệnh Cách Đại (Full Trọn Bộ 2:05:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=29376679025333617",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D29376679025333617&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:05:57",
+        "thumbnail": "/api/thumbnail/29376679025333617",
+        "viewsCount": 49416,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-17360837_64709911",
     "slug": "tron-bo-phan-2-tuong-ga-mo-hoa-trum-cuoi-rowan-full-tron-bo-3-06-26-9911",
     "title": "Trọn bộ: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Rowan (Full Trọn Bộ 3:06:26)",
