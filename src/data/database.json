@@ -1,5 +1,140 @@
 [
   {
+    "id": "series-long-16820664_90265502",
+    "slug": "mat-the-vinh-da-tap-7-tap-7-mat-the-vinh-da-con-dau-muc-dieu-tang-quy--5502",
+    "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+    "description": "Trong \"MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Nhịp truyện dồn dập, cài cắm nhiều tình tiết vả mặt sảng khoái xen lẫn khoảnh khắc chữa lành cảm xúc, khiến người xem khó lòng rời mắt qua từng chặng diễn biến. Phiên bản hiện tại đã tổng hợp 8 phần/tập liền mạch với tổng thời lượng khoảng 58 phút, âm thanh thuyết minh rõ ràng do kênh Hạ Trâm Audio thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1682066490265502",
+    "coverImage": "/api/thumbnail/1682066490265502",
+    "channelName": "Hạ Trâm Audio",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 8,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-18577297_22134249",
+        "seriesId": "series-long-16820664_90265502",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 2 TẬP 2 «MẠT THẾ VĨNH DẠ» — Mùa mưa năm nay đến sớm hẳn một tháng! (Full Trọn Bộ 1:02:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857729722134249",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857729722134249&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:02:46",
+        "thumbnail": "/api/thumbnail/1857729722134249",
+        "viewsCount": 42811,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-16790009_24026397",
+        "seriesId": "series-long-16820664_90265502",
+        "partNumber": 2,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 6 TẬP 6 «MẠT THẾ VĨNH DẠ» — Giang Bắc thành lâm nguy trước triều nhục trùng quỷ: bang (Full Trọn Bộ 1:03:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1679000924026397",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1679000924026397&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:03:58",
+        "thumbnail": "/api/thumbnail/1679000924026397",
+        "viewsCount": 44228,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-16820664_90265502",
+        "seriesId": "series-long-16820664_90265502",
+        "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1682066490265502",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1682066490265502&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1682066490265502",
+        "viewsCount": 52950,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-19149342_59682700",
+        "seriesId": "series-long-16820664_90265502",
+        "partNumber": 4,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 8 TẬP 8 «MẠT THẾ VĨNH DẠ» — Ống đồng nối liền hai trại, trại cũ chính thức thành TRẠM (Full Trọn Bộ 1:01:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1914934259682700",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914934259682700&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:01:08",
+        "thumbnail": "/api/thumbnail/1914934259682700",
+        "viewsCount": 21475,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-18298943_14893625",
+        "seriesId": "series-long-16820664_90265502",
+        "partNumber": 5,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:00",
+        "thumbnail": "/api/thumbnail/1829894314893625",
+        "viewsCount": 33295,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-11085959_72201744",
+        "seriesId": "series-long-16820664_90265502",
+        "partNumber": 6,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:12:21",
+        "thumbnail": "/api/thumbnail/1108595972201744",
+        "viewsCount": 47154,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-11691117_55900213",
+        "seriesId": "series-long-16820664_90265502",
+        "partNumber": 7,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:54",
+        "thumbnail": "/api/thumbnail/1169111755900213",
+        "viewsCount": 29298,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-22198778_08924603",
+        "seriesId": "series-long-16820664_90265502",
+        "partNumber": 8,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:58",
+        "thumbnail": "/api/thumbnail/2219877808924603",
+        "viewsCount": 55848,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-11620011_56353346",
     "slug": "tien-nghich-tap-140-160-thuyet-minh-moi-nhat-full-4k-khong-quang-cao-t-3346",
     "title": "Tiên Nghịch Tập 140 - 160 Thuyết Minh Mới Nhất Full 4K - Không Quảng Cáo | Tiên Nghịch 3D Thuyết Minh 4K (Full Trọn Bộ 6:03:01)",
@@ -1779,7 +1914,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -1812,9 +1947,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-19149342_59682700",
+        "id": "ep-long-16820664_90265502",
         "seriesId": "series-long-19149342_59682700",
         "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1682066490265502",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1682066490265502&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1682066490265502",
+        "viewsCount": 52950,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-19149342_59682700",
+        "seriesId": "series-long-19149342_59682700",
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 8 TẬP 8 «MẠT THẾ VĨNH DẠ» — Ống đồng nối liền hai trại, trại cũ chính thức thành TRẠM (Full Trọn Bộ 1:01:08)",
         "originalUrl": "https://www.facebook.com/watch/?v=1914934259682700",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914934259682700&show_text=0&autoplay=0",
@@ -1828,7 +1977,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-19149342_59682700",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -1842,7 +1991,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-19149342_59682700",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -1856,7 +2005,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-19149342_59682700",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -1870,7 +2019,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-19149342_59682700",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -3175,7 +3324,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -3208,9 +3357,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-19149342_59682700",
+        "id": "ep-long-16820664_90265502",
         "seriesId": "series-long-18577297_22134249",
         "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1682066490265502",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1682066490265502&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1682066490265502",
+        "viewsCount": 52950,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-19149342_59682700",
+        "seriesId": "series-long-18577297_22134249",
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 8 TẬP 8 «MẠT THẾ VĨNH DẠ» — Ống đồng nối liền hai trại, trại cũ chính thức thành TRẠM (Full Trọn Bộ 1:01:08)",
         "originalUrl": "https://www.facebook.com/watch/?v=1914934259682700",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914934259682700&show_text=0&autoplay=0",
@@ -3224,7 +3387,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-18577297_22134249",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -3238,7 +3401,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-18577297_22134249",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -3252,7 +3415,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-18577297_22134249",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -3266,7 +3429,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-18577297_22134249",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -28627,7 +28790,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -28660,9 +28823,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-19149342_59682700",
+        "id": "ep-long-16820664_90265502",
         "seriesId": "series-long-11691117_55900213",
         "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1682066490265502",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1682066490265502&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1682066490265502",
+        "viewsCount": 52950,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-19149342_59682700",
+        "seriesId": "series-long-11691117_55900213",
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 8 TẬP 8 «MẠT THẾ VĨNH DẠ» — Ống đồng nối liền hai trại, trại cũ chính thức thành TRẠM (Full Trọn Bộ 1:01:08)",
         "originalUrl": "https://www.facebook.com/watch/?v=1914934259682700",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914934259682700&show_text=0&autoplay=0",
@@ -28676,7 +28853,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -28690,7 +28867,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -28704,7 +28881,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -28718,7 +28895,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -28748,7 +28925,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -28781,9 +28958,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-19149342_59682700",
+        "id": "ep-long-16820664_90265502",
         "seriesId": "series-long-16790009_24026397",
         "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1682066490265502",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1682066490265502&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1682066490265502",
+        "viewsCount": 52950,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-19149342_59682700",
+        "seriesId": "series-long-16790009_24026397",
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 8 TẬP 8 «MẠT THẾ VĨNH DẠ» — Ống đồng nối liền hai trại, trại cũ chính thức thành TRẠM (Full Trọn Bộ 1:01:08)",
         "originalUrl": "https://www.facebook.com/watch/?v=1914934259682700",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914934259682700&show_text=0&autoplay=0",
@@ -28797,7 +28988,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -28811,7 +29002,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -28825,7 +29016,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -28839,7 +29030,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -36299,7 +36490,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -36332,9 +36523,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-19149342_59682700",
+        "id": "ep-long-16820664_90265502",
         "seriesId": "series-long-22198778_08924603",
         "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1682066490265502",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1682066490265502&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1682066490265502",
+        "viewsCount": 52950,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-19149342_59682700",
+        "seriesId": "series-long-22198778_08924603",
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 8 TẬP 8 «MẠT THẾ VĨNH DẠ» — Ống đồng nối liền hai trại, trại cũ chính thức thành TRẠM (Full Trọn Bộ 1:01:08)",
         "originalUrl": "https://www.facebook.com/watch/?v=1914934259682700",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914934259682700&show_text=0&autoplay=0",
@@ -36348,7 +36553,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -36362,7 +36567,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -36376,7 +36581,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -36390,7 +36595,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -41544,7 +41749,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -41577,9 +41782,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-19149342_59682700",
+        "id": "ep-long-16820664_90265502",
         "seriesId": "series-long-11085959_72201744",
         "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1682066490265502",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1682066490265502&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1682066490265502",
+        "viewsCount": 52950,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-19149342_59682700",
+        "seriesId": "series-long-11085959_72201744",
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 8 TẬP 8 «MẠT THẾ VĨNH DẠ» — Ống đồng nối liền hai trại, trại cũ chính thức thành TRẠM (Full Trọn Bộ 1:01:08)",
         "originalUrl": "https://www.facebook.com/watch/?v=1914934259682700",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914934259682700&show_text=0&autoplay=0",
@@ -41593,7 +41812,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -41607,7 +41826,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -41621,7 +41840,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -41635,7 +41854,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -44413,7 +44632,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 7,
+    "totalEpisodes": 8,
     "featured": true,
     "updatedAt": "2026-12-30",
     "episodes": [
@@ -44446,9 +44665,23 @@
         "publishedAt": "2026-12-25"
       },
       {
-        "id": "ep-long-19149342_59682700",
+        "id": "ep-long-16820664_90265502",
         "seriesId": "series-long-18298943_14893625",
         "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 7 TẬP 7 «MẠT THẾ VĨNH DẠ» — Con đầu mục Điếu Tang Quỷ đứng NGOÀI phạm vi trại, chùm (Full Trọn Bộ 58:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1682066490265502",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1682066490265502&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "58:57",
+        "thumbnail": "/api/thumbnail/1682066490265502",
+        "viewsCount": 52950,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-19149342_59682700",
+        "seriesId": "series-long-18298943_14893625",
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 8 TẬP 8 «MẠT THẾ VĨNH DẠ» — Ống đồng nối liền hai trại, trại cũ chính thức thành TRẠM (Full Trọn Bộ 1:01:08)",
         "originalUrl": "https://www.facebook.com/watch/?v=1914934259682700",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1914934259682700&show_text=0&autoplay=0",
@@ -44462,7 +44695,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -44476,7 +44709,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -44490,7 +44723,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 6,
+        "partNumber": 7,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -44504,7 +44737,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 7,
+        "partNumber": 8,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
