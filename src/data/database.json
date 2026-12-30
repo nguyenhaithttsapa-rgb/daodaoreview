@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-yt_2apwLwwUvtI",
+    "slug": "tieu-su-muoi-duoc-cung-chieu-cua-kiem-tong-ngoai-truyen-mua-2-phim-hay-uvti",
+    "title": "Tiểu Sư Muội Được Cưng Chiều Của Kiếm Tông - Ngoại Truyện ( mùa 2 ) | Phim Hay (Full Trọn Bộ 2:37:24)",
+    "description": "Trong thế giới của những kiếm sĩ tài năng, Tiểu Sư Muội Được Cưng Chiều Của Kiếm Tông - Ngoại Truyện (mùa 2) mang đến một câu chuyện mới về sự vươn lên của một vị tiểu sư muội. Cô ta được cưng chiều bởi Kiếm Tông, nhưng cuộc sống bình yên của cô ta sớm bị phá vỡ khi một biến cố bất ngờ xảy ra. Một nhóm kiếm sĩ mạnh mẽ xuất hiện, tạo ra một mối đe dọa lớn đối với thế giới của những kiếm sĩ. Tiểu Sư Muội phải đối mặt với thử thách mới và phát triển khả năng của mình để bảo vệ người mình yêu quý. Bộ phim mang đến một nhịp độ cao trào nhanh chóng, với các cảnh hành động dồn dập và những pha hài hước hài hòa. Người xem sẽ được trải nghiệm một hành trình đầy cảm xúc, từ sự khát vọng trở thành một kiếm sĩ tài năng đến sự quyết tâm bảo vệ người mình yêu quý. Với thời lượng 2 giờ 37 phút, bộ phim hứa hẹn sẽ mang đến một trải nghiệm xem hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/yt_2apwLwwUvtI",
+    "coverImage": "/api/thumbnail/yt_2apwLwwUvtI",
+    "channelName": "LCK Phim Hay",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-yt_2apwLwwUvtI",
+        "seriesId": "series-long-yt_2apwLwwUvtI",
+        "partNumber": 1,
+        "title": "Tiểu Sư Muội Được Cưng Chiều Của Kiếm Tông - Ngoại Truyện ( mùa 2 ) | Phim Hay (Full Trọn Bộ 2:37:24)",
+        "originalUrl": "https://www.youtube.com/watch?v=2apwLwwUvtI",
+        "embedUrl": "https://www.youtube.com/embed/2apwLwwUvtI?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:37:24",
+        "thumbnail": "/api/thumbnail/yt_2apwLwwUvtI",
+        "viewsCount": 57871,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-17808238_13411079",
     "slug": "full-phu-dao-to-su-mua-19-nong-trai-bo-lac-phu-dao-to-su-mua-19-thuyet-1079",
     "title": "Full | Phù Đạo Tổ Sư Mùa 19 | Nông trại Bơ Lạc Phù Đạo Tổ Sư mùa 19 | Thuyết minh tiếng Việt. (Full Trọn Bộ 4:10:39)",
