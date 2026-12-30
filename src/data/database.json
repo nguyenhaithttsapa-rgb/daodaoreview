@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12161482_20986052",
+    "slug": "dau-pha-thuong-khung-p1-tron-bo-12-tap-dau-pha-thuong-khung-phan-1-ban-6052",
+    "title": "️ Đấu phá thương khung P1 Trọn bộ 12 tập Đấu phá thương khung phần 1 bản thuyết minh 4K đã lên sóng cho cả nhà cày liền. (Full Trọn Bộ 3:00:06)",
+    "description": "Hành trình của Tiêu Viêm bắt đầu từ một phế vật, người này không có tài năng, không có khả năng chiến đấu và không có tương lai sáng lạn. Tuy nhiên, cuộc sống của anh ta thay đổi hoàn toàn khi anh gặp một người bạn thân, một người có tài năng và có khả năng chiến đấu xuất sắc. Cùng nhau, họ bắt đầu một cuộc hành trình đầy thách thức và thử thách, nhằm mục đích trở thành những chiến binh mạnh mẽ và có tiếng nói trong thế giới đấu khí. Cuộc hành trình của Tiêu Viêm và người bạn thân của anh ta đầy đủ những khoảnh khắc hành động sôi nổi, những cảnh chiến đấu gay cấn và những tình huống hài hước. Bộ phim kéo dài 3 giờ trọn vẹn, mang lại cho người xem một trải nghiệm đầy đủ và thú vị. Với những cảnh chiến đấu đỉnh cao và những nhân vật đầy sức hút, bộ phim chắc chắn sẽ không khiến người xem thất vọng.",
+    "thumbnail": "/api/thumbnail/1216148220986052",
+    "coverImage": "/api/thumbnail/1216148220986052",
+    "channelName": "Đấu Phá Thương Khung 3D",
+    "genres": [
+      "Donghua Đấu Khí",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-12161482_20986052",
+        "seriesId": "series-long-12161482_20986052",
+        "partNumber": 1,
+        "title": "️ Đấu phá thương khung P1 Trọn bộ 12 tập Đấu phá thương khung phần 1 bản thuyết minh 4K đã lên sóng cho cả nhà cày liền. (Full Trọn Bộ 3:00:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1216148220986052",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1216148220986052&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:00:06",
+        "thumbnail": "/api/thumbnail/1216148220986052",
+        "viewsCount": 23293,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-99686028_6623586",
     "slug": "phan-1-full-review-full-tron-bo-phim-gia-nh-lai-v-o-ye-u-tran-phan-95--3586",
     "title": "Phần 1 full ► Review Full Trọn Bộ Phim: Già-nh Lại V-ợ Yê-u | Trần Phan 95 (Full Trọn Bộ 2:48:33)",
@@ -257412,7 +257449,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-15627033_81306785",
@@ -257477,7 +257514,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-15627033_81306785",
@@ -258173,7 +258210,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-15627033_81306785",
