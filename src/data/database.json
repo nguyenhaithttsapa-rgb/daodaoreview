@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12015885_85938593",
+    "slug": "kiem-si-lang-thang-song-an-dat-mot-khi-rut-kiem-lien-khien-toan-bo-tu--8593",
+    "title": "Kiếm Sĩ Lang Thang Sống Ẩn Dật, Một Khi Rút Kiếm Liền Khiến Toàn Bộ Tu Tiên Giới Chấn Động! (Full Trọn Bộ 3:18:31)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Kiếm Sĩ Lang Thang Sống Ẩn Dật, Một Khi Rút Kiếm Liền Khiến Toàn Bộ Tu Tiên Giới Chấn Động!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 18 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim hay Vlog thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1201588585938593",
+    "coverImage": "/api/thumbnail/1201588585938593",
+    "channelName": "Phim hay Vlog",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-12015885_85938593",
+        "seriesId": "series-long-12015885_85938593",
+        "partNumber": 1,
+        "title": "Kiếm Sĩ Lang Thang Sống Ẩn Dật, Một Khi Rút Kiếm Liền Khiến Toàn Bộ Tu Tiên Giới Chấn Động! (Full Trọn Bộ 3:18:31)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1201588585938593",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1201588585938593&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:18:31",
+        "thumbnail": "/api/thumbnail/1201588585938593",
+        "viewsCount": 42868,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-16494023_06940341",
     "slug": "set-ao-dai-me-va-be-phan-2-cam-dong-long-lai-chang-the-kiem-soat-full--0341",
     "title": "set áo dài mẹ và bé Phần 2: Cấm Động Lòng, Lại Chẳng Thể Kiểm Soát! (Full Trọn Bộ 5:04:04)",
