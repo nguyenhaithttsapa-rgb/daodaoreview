@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16729587_97301113",
+    "slug": "p3-sau-khi-xuyen-thanh-dai-lao-ca-thien-ha-bat-dau-nao-loan-full-tron--1113",
+    "title": "P3 - Sau Khi Xuyên Thành Đại Lão, Cả Thiên Hạ Bắt Đầu Náo Loạn ! (Full Trọn Bộ 7:27:10)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"P3 - Sau Khi Xuyên Thành Đại Lão, Cả Thiên Hạ Bắt Đầu Náo Loạn !\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Đối mặt với cạm bẫy quyền mưu và sự đố kỵ chốn hoàng thành, nhân vật chính dùng mưu lược sắc bén cùng khí phách kiên định để lật tẩy kẻ gian, bảo vệ người thân cận và khẳng định vị thế vững chắc. Âm mưu đan xen duyên phận tạo nên chiều sâu kịch tính, mang đến những cao trào vừa gay cấn vừa giàu cảm xúc. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 27 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thiện Review 2 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1672958797301113",
+    "coverImage": "/api/thumbnail/1672958797301113",
+    "channelName": "Thiện Review 2",
+    "genres": [
+      "Thần Y Đô Thị & Cứu Thế",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-16729587_97301113",
+        "seriesId": "series-long-16729587_97301113",
+        "partNumber": 1,
+        "title": "P3 - Sau Khi Xuyên Thành Đại Lão, Cả Thiên Hạ Bắt Đầu Náo Loạn ! (Full Trọn Bộ 7:27:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1672958797301113",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1672958797301113&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:27:10",
+        "thumbnail": "/api/thumbnail/1672958797301113",
+        "viewsCount": 21089,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-18003216_71064684",
     "slug": "mua-1-mua-2-sinh-ton-tren-duong-cao-toc-chi-minh-ta-co-the-hop-thanh-t-4684",
     "title": "Mùa 1 + Mùa 2 | Sinh Tồn Trên Đường Cao Tốc: Chỉ Mình Ta Có Thể Hợp Thành Tiến Hóa Vô Hạn Người chơi toàn cầu (Full Trọn Bộ 10:28:27)",
@@ -213330,7 +213367,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-44013696_23511297",
