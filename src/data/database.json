@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11831667_71024515",
+    "slug": "xuyen-khong-tam-quoc-hoi-sinh-ngu-ho-bac-phat-mua-1-tap-1-den-10-tron--4515",
+    "title": "Xuyên Không Tam Quốc Hồi Sinh Ngũ Hổ Bắc Phạt (Mùa 1, Tập 1 đến 10) (TRỌN BỘ) Thể loại: Xuyên không Cổ đại & (Full Trọn Bộ 35:26)",
+    "description": "Trong \"Xuyên Không Tam Quốc Hồi Sinh Ngũ Hổ Bắc Phạt (Mùa 1, Tập 1 đến 10) (TRỌN BỘ) Thể loại: Xuyên không Cổ đại &\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 35 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Xuyên Không Làm Giàu Hài Hước Trọn Bộ thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1183166771024515",
+    "coverImage": "/api/thumbnail/1183166771024515",
+    "channelName": "Xuyên Không Làm Giàu Hài Hước Trọn Bộ #106.3",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-11831667_71024515",
+        "seriesId": "series-long-11831667_71024515",
+        "partNumber": 1,
+        "title": "Xuyên Không Tam Quốc Hồi Sinh Ngũ Hổ Bắc Phạt (Mùa 1, Tập 1 đến 10) (TRỌN BỘ) Thể loại: Xuyên không Cổ đại & (Full Trọn Bộ 35:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1183166771024515",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1183166771024515&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "35:26",
+        "thumbnail": "/api/thumbnail/1183166771024515",
+        "viewsCount": 37938,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-99849735_6351584",
     "slug": "p1-co-gai-xuyen-khong-thanh-ac-nu-ngang-nguoc-noi-tieng-khap-ca-kinh-t-1584",
     "title": "[P1] Cô Gái Xuyên Không Thành Ác Nữ Ngang Ngược Nổi Tiếng Khắp Cả Kinh Thành! (Full Trọn Bộ 2:04:04)",
