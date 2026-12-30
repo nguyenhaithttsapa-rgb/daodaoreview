@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12066821_28374614",
+    "slug": "ban-full-full-phan-11-14-gio-pho-ma-tran-quoc-quy-binh-an-moi-nguoi-tu-4614",
+    "title": "Bản full: FULL PHẦN 11 (14 Giờ) - PHÒ MÃ TRẤN QUỐC - QUÝ BÌNH AN Mọi người tua tới 1H12P để bắt đầu phần 11... (Full Trọn Bộ 3:38:04)",
+    "description": "Bản full 11 tiếng của \"Phò Mã Trấn Quốc - Quý Bình An\" bắt đầu từ nơi mà hai người tình, Trấn Quốc và Quý Bình An, đã chia tay nhau sau nhiều năm đau khổ và chia cắt. Xung đột cốt truyện chính bắt đầu khi Trấn Quốc quyết định trở về tìm kiếm Quý Bình An, người mà anh đã yêu mãi không quên. Trấn Quốc phải đối mặt với nhiều khó khăn và thử thách để tìm lại người yêu, đồng thời phải đối mặt với bản thân mình và những cảm xúc phức tạp mà anh đã cố gắng che giấu. Nhịp độ cao trào của bộ phim đến từ những khoảnh khắc xúc động và bất ngờ khi Trấn Quốc và Quý Bình An cuối cùng cũng tìm thấy nhau sau nhiều năm chia tay. Cảm xúc của người xem sẽ được đẩy lên cao khi chứng kiến quá trình tái hợp của hai nhân vật chính và những thử thách mà họ phải đối mặt để giữ cho tình yêu của mình.",
+    "thumbnail": "/api/thumbnail/1206682128374614",
+    "coverImage": "/api/thumbnail/1206682128374614",
+    "channelName": "Trùm Đoản Kịch Trọng Sinh Hot Trend #123.2",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-12066821_28374614",
+        "seriesId": "series-long-12066821_28374614",
+        "partNumber": 1,
+        "title": "Bản full: FULL PHẦN 11 (14 Giờ) - PHÒ MÃ TRẤN QUỐC - QUÝ BÌNH AN Mọi người tua tới 1H12P để bắt đầu phần 11... (Full Trọn Bộ 3:38:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1206682128374614",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1206682128374614&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:38:04",
+        "thumbnail": "/api/thumbnail/1206682128374614",
+        "viewsCount": 43372,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-11864971_93757549",
     "slug": "phan-1-tu-tien-ta-co-mot-he-thong-de-xuat-full-o-ytb-luudi3105-luc-huy-7549",
     "title": "Phần 1-Tu Tiên Ta Có Một Hệ Thống Đề Xuất Full ở YTB @luudi3105 Lục Huyền mắc kẹt ở Luyện Khí nhiều năm, nhờ (Full Trọn Bộ 2:09:54)",
@@ -44208,7 +44245,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-18856255_89298539",
