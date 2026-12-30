@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19306290_88353680",
+    "slug": "ta-co-the-hoi-sinh-vo-han-lan-sieu-hot-huong-duong-nguyen-vi-goi-55g-h-3680",
+    "title": "Ta Có Thể Hồi Sinh Vô Hạn Lần. [SIÊU HOT] Hướng dương nguyên vị gói 55g | Hà Nhân (Full Trọn Bộ 8:01:25)",
+    "description": "Trong bộ phim Ta Có Thể Hồi Sinh Vô Hạn Lần, bối cảnh được đặt tại một thế giới tương lai nơi mà con người đã tìm ra cách để hồi sinh vô hạn lần. Nhân vật chính, một người đàn ông, đã trải qua nhiều lần hồi sinh và đang tìm kiếm ý nghĩa của cuộc sống. Tuy nhiên, trong lần hồi sinh này, anh gặp một người phụ nữ bí ẩn khiến anh phải suy ngẫm về giá trị của cuộc sống. Bộ phim kéo dài 8 giờ 1 phút, mang đến một trải nghiệm xem đầy hấp dẫn. Nhịp độ cao trào của bộ phim khiến người xem phải theo dõi chặt chẽ, cảm xúc của nhân vật chính cũng như người xem được đẩy lên cao. Mỗi bước phát triển của cốt truyện đều mang lại cho người xem những cảm xúc mới mẻ, khiến họ không thể rời mắt khỏi màn hình.",
+    "thumbnail": "/api/thumbnail/1930629088353680",
+    "coverImage": "/api/thumbnail/1930629088353680",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-19306290_88353680",
+        "seriesId": "series-long-19306290_88353680",
+        "partNumber": 1,
+        "title": "Ta Có Thể Hồi Sinh Vô Hạn Lần. [SIÊU HOT] Hướng dương nguyên vị gói 55g | Hà Nhân (Full Trọn Bộ 8:01:25)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1930629088353680",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1930629088353680&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:01:25",
+        "thumbnail": "/api/thumbnail/1930629088353680",
+        "viewsCount": 55012,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-19199054_75703392",
     "slug": "trong-sinh-ve-nam-1976-ngay-doi-hon-nao-ngo-chong-an-choi-la-cho-dua-r-3392",
     "title": "Trọng Sinh Về Năm 1976 Ngày Đổi Hôn Nào Ngờ Chồng Ăn Chơi Là Chỗ Dựa | Review Phim Ngắn (Full Trọn Bộ 2:12:06)",
