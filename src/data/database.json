@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18421561_24576650",
+    "slug": "ban-full-bo-phim-hoat-hinh-3d-trung-quoc-thuoc-the-loai-tu-tien-xuyen--6650",
+    "title": "Bản full: Bộ phim hoạt hình 3D Trung Quốc thuộc thể loại tu tiên, xuyên không: Tu Tiên Giới: Thức Tỉnh Hệ (Full Trọn Bộ 8:17:44)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Bản full: Bộ phim hoạt hình 3D Trung Quốc thuộc thể loại tu tiên, xuyên không: Tu Tiên Giới: Thức Tỉnh Hệ\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 8 giờ 17 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hoạt Hình 3D Thôn Phệ Full Mùa thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1842156124576650",
+    "coverImage": "/api/thumbnail/1842156124576650",
+    "channelName": "Hoạt Hình 3D Thôn Phệ Full Mùa #172",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-18421561_24576650",
+        "seriesId": "series-long-18421561_24576650",
+        "partNumber": 1,
+        "title": "Bản full: Bộ phim hoạt hình 3D Trung Quốc thuộc thể loại tu tiên, xuyên không: Tu Tiên Giới: Thức Tỉnh Hệ (Full Trọn Bộ 8:17:44)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1842156124576650",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1842156124576650&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:17:44",
+        "thumbnail": "/api/thumbnail/1842156124576650",
+        "viewsCount": 35569,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-18965774_68320945",
     "slug": "full-18-tuoi-di-lam-thue-kiem-hoc-phi-khong-ngo-vi-khach-kho-tinh-khet-0945",
     "title": "[Full] 18 Tuổi Đi Làm Thuê Kiếm Học Phí Không Ngờ Vị Khách Khó Tính Khét Tiếng Lại Chính Là Hôn Phu Hào Môn! (Full Trọn Bộ 2:09:27)",
@@ -23951,7 +23988,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-46526996_04966563",
