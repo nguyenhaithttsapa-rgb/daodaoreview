@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-17148709_16270414",
+    "slug": "full-tron-bo-lac-vao-quy-tong-bat-ngo-thanh-cuc-cung-mua-1-hot-xoan-sa-0414",
+    "title": "《Full Trọn Bộ》Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng – Mùa 1 | Hột Xoàn Săn Phim (Full Trọn Bộ 1:05:08)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"《Full Trọn Bộ》Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng – Mùa 1\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ 5 phút, âm thanh thuyết minh rõ ràng do kênh Hột Xoàn Săn Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1714870916270414",
+    "coverImage": "/api/thumbnail/1714870916270414",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-17148709_16270414",
+        "seriesId": "series-long-17148709_16270414",
+        "partNumber": 1,
+        "title": "《Full Trọn Bộ》Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng – Mùa 1 | Hột Xoàn Săn Phim (Full Trọn Bộ 1:05:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1714870916270414",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1714870916270414&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:05:08",
+        "thumbnail": "/api/thumbnail/1714870916270414",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-15886668_12955858",
+        "seriesId": "series-long-17148709_16270414",
+        "partNumber": 2,
+        "title": "《Full Trọn Bộ》Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng – Mùa 2 (Full Trọn Bộ 2:01:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1588666812955858",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1588666812955858&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:47",
+        "thumbnail": "/api/thumbnail/1588666812955858",
+        "viewsCount": 1800,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-11999005_32774494",
     "slug": "xem-tiep-full-phan-10-u-minh-ma-chu-tuong-ma-giao-im-hoi-lang-tieng-ho-4494",
     "title": "▶️ Xem tiếp: FULL Phần 10 - U MINH MA CHỦ Tưởng Ma Giáo Im Hơi Lặng Tiếng Hơn Một Năm, Không Ngờ Chu Khung Vừa... (Full Trọn Bộ 5:41:53)",
@@ -12759,7 +12810,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-21295952_31011601",
@@ -42975,14 +43026,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
+      {
+        "id": "ep-long-17148709_16270414",
+        "seriesId": "series-long-15886668_12955858",
+        "partNumber": 1,
+        "title": "《Full Trọn Bộ》Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng – Mùa 1 | Hột Xoàn Săn Phim (Full Trọn Bộ 1:05:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1714870916270414",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1714870916270414&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:05:08",
+        "thumbnail": "/api/thumbnail/1714870916270414",
+        "viewsCount": 2100,
+        "publishedAt": "2026-12-30"
+      },
       {
         "id": "ep-long-15886668_12955858",
         "seriesId": "series-long-15886668_12955858",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "《Full Trọn Bộ》Lạc Vào Quỷ Tông, Bất Ngờ Thành Cục Cưng – Mùa 2 (Full Trọn Bộ 2:01:47)",
         "originalUrl": "https://www.facebook.com/watch/?v=1588666812955858",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1588666812955858&show_text=0&autoplay=0",
