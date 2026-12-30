@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-yt_x4fmGtF5u08",
+    "slug": "tinh-lai-giua-troi-tuyet-anh-thuc-tinh-ban-do-san-nui-vua-len-nui-da-t-5u08",
+    "title": "Tỉnh Lại Giữa Trời Tuyết, Anh Thức Tỉnh Bản Đồ Săn Núi Vừa Lên Núi Đã Thu Hoạch Bội Thu | Phim ngôn tình lãng mạn (Full Trọn Bộ 2:19:12)",
+    "description": "Bộ phim \"Tỉnh Lại Giữa Trời Tuyết, Anh Thức Tỉnh Bản Đồ Săn Núi Vừa Lên Núi Đã Thu Hoạch Bội Thu\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 19 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim ngôn tình lãng mạn thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/yt_x4fmGtF5u08",
+    "coverImage": "/api/thumbnail/yt_x4fmGtF5u08",
+    "channelName": "Phim ngôn tình lãng mạn",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-yt_x4fmGtF5u08",
+        "seriesId": "series-long-yt_x4fmGtF5u08",
+        "partNumber": 1,
+        "title": "Tỉnh Lại Giữa Trời Tuyết, Anh Thức Tỉnh Bản Đồ Săn Núi Vừa Lên Núi Đã Thu Hoạch Bội Thu | Phim ngôn tình lãng mạn (Full Trọn Bộ 2:19:12)",
+        "originalUrl": "https://www.youtube.com/watch?v=x4fmGtF5u08",
+        "embedUrl": "https://www.youtube.com/embed/x4fmGtF5u08?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:19:12",
+        "thumbnail": "/api/thumbnail/yt_x4fmGtF5u08",
+        "viewsCount": 26023,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-11070509_15770585",
     "slug": "full-kiep-truoc-chi-gai-oan-han-day-co-vao-duong-cung-mo-mat-trong-sin-0585",
     "title": "[FULL] Kiếp trước chị gái oán hận đẩy cô vào đường cùng Mở mắt trọng sinh trở lại, nàng dứt khoát viết lại số (Full Trọn Bộ 2:02:08)",
