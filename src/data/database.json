@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24427659_86551877",
+    "slug": "tap-1-4-khoi-dau-voi-300-te-de-do-xe-ba-banh-toi-dung-noi-ap-suat-che--1877",
+    "title": "Tập 1-4 Khởi đầu với 300 tệ để độ xe ba bánh, tôi dùng nồi áp suất chế tạo ra động cơ máy bay: Tập 1-4, càng (Full Trọn Bộ 40:33)",
+    "description": "Bộ phim \"Tập 1-4 Khởi đầu với 300 tệ để độ xe ba bánh, tôi dùng nồi áp suất chế tạo ra động cơ máy bay: Tập 1-4, càng\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 40 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Nghiền Anime 3D thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2442765986551877",
+    "coverImage": "/api/thumbnail/2442765986551877",
+    "channelName": "Nghiền Anime 3D",
+    "genres": [
+      "Donghua Tiên Nghịch 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-24427659_86551877",
+        "seriesId": "series-long-24427659_86551877",
+        "partNumber": 1,
+        "title": "Tập 1-4 Khởi đầu với 300 tệ để độ xe ba bánh, tôi dùng nồi áp suất chế tạo ra động cơ máy bay: Tập 1-4, càng (Full Trọn Bộ 40:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2442765986551877",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2442765986551877&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "40:33",
+        "thumbnail": "/api/thumbnail/2442765986551877",
+        "viewsCount": 56783,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-27018946_53659778",
     "slug": "ss1-13-gio-xuyen-khong-thanh-tap-dich-nhat-than-kiem-khuay-dong-chu-th-9778",
     "title": "SS1 13 GIỜ | Xuyên Không Thành Tạp Dịch, Nhặt Thần Kiếm Khuấy Động Chư Thiên Vạn Giới! (Full Trọn Bộ 13:07:30)",
