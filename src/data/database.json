@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18248217_95535474",
+    "slug": "mua-5-nghich-giang-ho-lay-chung-sinh-lam-ban-co-vo-su-giam-len-xuong-t-5474",
+    "title": "Mùa 5 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ Võ sư giẫm lên xương trắng mà đi, phương sĩ ngự khí mà (Full Trọn Bộ 2:12:01)",
+    "description": "Trong thế giới Đại Hạ, nơi có vô số võ sư và phương sĩ, ai cũng muốn khẳng định vị thế của mình. Võ sư giẫm lên xương trắng mà đi, còn phương sĩ ngự khí mà sinh. Trong bối cảnh này, một khách săn tiền thưởng đã xuất hiện, sẵn sàng đem mạng để kiếm tiền. Họ đã trở thành một phần không thể thiếu trong cuộc sống của võ sĩ và phương sĩ. Khi khách săn tiền thưởng xuất hiện, cuộc sống của võ sĩ và phương sĩ đã trở nên phức tạp hơn. Họ phải đối mặt với nguy hiểm và thử thách mới, đồng thời phải cạnh tranh với nhau để giành được phần thưởng. Nhịp độ cao trào của phim đã mang lại cho người xem một trải nghiệm đầy hấp dẫn, với những cảnh đấu võ và chiêu thức thần kỳ.",
+    "thumbnail": "/api/thumbnail/1824821795535474",
+    "coverImage": "/api/thumbnail/1824821795535474",
+    "channelName": "Animơ",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-18248217_95535474",
+        "seriesId": "series-long-18248217_95535474",
+        "partNumber": 1,
+        "title": "Mùa 5 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ Võ sư giẫm lên xương trắng mà đi, phương sĩ ngự khí mà (Full Trọn Bộ 2:12:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1824821795535474",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1824821795535474&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:12:01",
+        "thumbnail": "/api/thumbnail/1824821795535474",
+        "viewsCount": 1900,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-yt_2apwLwwUvtI",
     "slug": "tieu-su-muoi-duoc-cung-chieu-cua-kiem-tong-ngoai-truyen-mua-2-phim-hay-uvti",
     "title": "Tiểu Sư Muội Được Cưng Chiều Của Kiếm Tông - Ngoại Truyện ( mùa 2 ) | Phim Hay (Full Trọn Bộ 2:37:24)",
