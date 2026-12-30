@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-44766681_39310274",
+    "slug": "full-phu-dao-to-su-mua-16-nong-trai-bo-lac-phu-dao-to-su-mua-16-tap-1--0274",
+    "title": "Full | Phù Đạo Tổ Sư Mùa 16 | Nông trại Bơ Lạc Phù Đạo Tổ Sư mùa 16, tập 1–270, thuyết minh tiếng Việt. (Full Trọn Bộ 4:22:34)",
+    "description": "Bộ phim \"Phù Đạo Tổ Sư Mùa 16 | Nông trại Bơ Lạc Phù Đạo Tổ Sư mùa 16, tập 1–270, thuyết minh tiếng Việt.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 4 giờ 22 phút, âm thanh thuyết minh rõ ràng do kênh Xíu Review Phim 3D Tu Tiên thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/4476668139310274",
+    "coverImage": "/api/thumbnail/4476668139310274",
+    "channelName": "Xíu Review Phim 3D Tu Tiên",
+    "genres": [
+      "Hoạt Hình 3D Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-44766681_39310274",
+        "seriesId": "series-long-44766681_39310274",
+        "partNumber": 1,
+        "title": "Full | Phù Đạo Tổ Sư Mùa 16 | Nông trại Bơ Lạc Phù Đạo Tổ Sư mùa 16, tập 1–270, thuyết minh tiếng Việt. (Full Trọn Bộ 4:22:34)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4476668139310274",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4476668139310274&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:22:34",
+        "thumbnail": "/api/thumbnail/4476668139310274",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-34383859_63034102",
     "slug": "vo-linh-chung-dao-luu-ly-kiem-tong-nhat-kiem-truong-sinh-tap-24-full-t-4102",
     "title": "Vô linh chứng đạo - Lưu lý kiếm tông - Nhất kiếm trường sinh (Tập 24). (Full Trọn Bộ 2:38:03)",
@@ -28893,7 +28930,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-18094076_53579911",
@@ -46045,7 +46082,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-18094076_53579911",
