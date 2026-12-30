@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-47344260_53494230",
+    "slug": "quan-thuong-dung-hon-thiep-nua-phan-1-moi-nguoi-ung-ho-em-thi-vao-shop-4230",
+    "title": "Quân Thượng Đừng Hôn Thiếp Nữa Phần 1 Mọi người ủng hộ em thì vào shoppe đặt vào món để em có kinh phí ra (Full Trọn Bộ 1:30:47)",
+    "description": "Bộ phim \"Quân Thượng Đừng Hôn Thiếp Nữa Phần 1 Mọi người ủng hộ em thì vào shoppe đặt vào món để em có kinh phí ra\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiểu Hà Mễ thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/4734426053494230",
+    "coverImage": "/api/thumbnail/4734426053494230",
+    "channelName": "Tiểu Hà Mễ",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-47344260_53494230",
+        "seriesId": "series-long-47344260_53494230",
+        "partNumber": 1,
+        "title": "Quân Thượng Đừng Hôn Thiếp Nữa Phần 1 Mọi người ủng hộ em thì vào shoppe đặt vào món để em có kinh phí ra (Full Trọn Bộ 1:30:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4734426053494230",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4734426053494230&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:30:47",
+        "thumbnail": "/api/thumbnail/4734426053494230",
+        "viewsCount": 37796,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-17585283_12409039",
     "slug": "full-bi-ca-lang-che-cuoi-lay-phai-anh-chong-luoi-an-choi-nao-ngo-hai-v-9039",
     "title": "[FULL] Bị cả làng chê cười lấy phải anh chồng lười ăn chơi Nào ngờ hai vợ chồng âm thầm gom sạch đất đai (Full Trọn Bộ 2:25:50)",
