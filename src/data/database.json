@@ -1,5 +1,112 @@
 [
   {
+    "id": "series-long-18577297_22134249",
+    "slug": "mat-the-vinh-da-tap-2-tap-2-mat-the-vinh-da-mua-mua-nam-nay-den-som-ha-4249",
+    "title": "MẠT THẾ VĨNH DẠ — TẬP 2 TẬP 2 «MẠT THẾ VĨNH DẠ» — Mùa mưa năm nay đến sớm hẳn một tháng! (Full Trọn Bộ 1:02:46)",
+    "description": "Trong thế giới Vĩnh Dạ, mùa mưa đến sớm hẳn một tháng, mang theo những biến chuyển không thể lường trước được. Quỷ vật trở nên hung hãn, dám xông thẳng vào vòng sáng quỷ hỏa. Nhân vật chính của câu chuyện này vẫn chưa được tiết lộ, nhưng chúng ta biết rằng họ đang đối mặt với những thách thức không nhỏ. Họ phải đối đầu với những quỷ vật hung hãn và tìm cách bảo vệ bản thân trong một thế giới đầy nguy hiểm. Mùa mưa năm nay mang lại một nhịp độ cao trào đầy kịch tính cho bộ phim. Người xem sẽ được trải nghiệm một thế giới đầy nguy hiểm và thú vị. Với thời lượng 1 giờ 2 phút, bộ phim sẽ mang lại cho bạn một trải nghiệm xem hấp dẫn và đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/1857729722134249",
+    "coverImage": "/api/thumbnail/1857729722134249",
+    "channelName": "Tỏi Audio",
+    "genres": [
+      "Tổng Tài Bá Đạo & Hào Môn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 6,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-18577297_22134249",
+        "seriesId": "series-long-18577297_22134249",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 2 TẬP 2 «MẠT THẾ VĨNH DẠ» — Mùa mưa năm nay đến sớm hẳn một tháng! (Full Trọn Bộ 1:02:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857729722134249",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857729722134249&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:02:46",
+        "thumbnail": "/api/thumbnail/1857729722134249",
+        "viewsCount": 42811,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-16790009_24026397",
+        "seriesId": "series-long-18577297_22134249",
+        "partNumber": 2,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 6 TẬP 6 «MẠT THẾ VĨNH DẠ» — Giang Bắc thành lâm nguy trước triều nhục trùng quỷ: bang (Full Trọn Bộ 1:03:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1679000924026397",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1679000924026397&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:03:58",
+        "thumbnail": "/api/thumbnail/1679000924026397",
+        "viewsCount": 44228,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-18298943_14893625",
+        "seriesId": "series-long-18577297_22134249",
+        "partNumber": 3,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:00",
+        "thumbnail": "/api/thumbnail/1829894314893625",
+        "viewsCount": 33295,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-11085959_72201744",
+        "seriesId": "series-long-18577297_22134249",
+        "partNumber": 4,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:12:21",
+        "thumbnail": "/api/thumbnail/1108595972201744",
+        "viewsCount": 47154,
+        "publishedAt": "2026-12-23"
+      },
+      {
+        "id": "ep-long-11691117_55900213",
+        "seriesId": "series-long-18577297_22134249",
+        "partNumber": 5,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:54",
+        "thumbnail": "/api/thumbnail/1169111755900213",
+        "viewsCount": 29298,
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "id": "ep-long-22198778_08924603",
+        "seriesId": "series-long-18577297_22134249",
+        "partNumber": 6,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:09:58",
+        "thumbnail": "/api/thumbnail/2219877808924603",
+        "viewsCount": 55848,
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "series-long-52770825_9964471",
     "slug": "review-phim-duong-van-kiet-tron-bo-goc-nho-full-tron-bo-1-48-02-4471",
     "title": "REVIEW PHIM : DƯƠNG VĂN KIỆT.TRỌN BỘ | Góc Nhỏ (Full Trọn Bộ 1:48:02)",
@@ -25339,14 +25446,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-30",
     "episodes": [
+      {
+        "id": "ep-long-18577297_22134249",
+        "seriesId": "series-long-11691117_55900213",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 2 TẬP 2 «MẠT THẾ VĨNH DẠ» — Mùa mưa năm nay đến sớm hẳn một tháng! (Full Trọn Bộ 1:02:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857729722134249",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857729722134249&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:02:46",
+        "thumbnail": "/api/thumbnail/1857729722134249",
+        "viewsCount": 42811,
+        "publishedAt": "2026-12-30"
+      },
       {
         "id": "ep-long-16790009_24026397",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 6 TẬP 6 «MẠT THẾ VĨNH DẠ» — Giang Bắc thành lâm nguy trước triều nhục trùng quỷ: bang (Full Trọn Bộ 1:03:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=1679000924026397",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1679000924026397&show_text=0&autoplay=0",
@@ -25360,7 +25481,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -25374,7 +25495,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -25388,7 +25509,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -25402,7 +25523,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-11691117_55900213",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -25432,14 +25553,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-30",
     "episodes": [
+      {
+        "id": "ep-long-18577297_22134249",
+        "seriesId": "series-long-16790009_24026397",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 2 TẬP 2 «MẠT THẾ VĨNH DẠ» — Mùa mưa năm nay đến sớm hẳn một tháng! (Full Trọn Bộ 1:02:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857729722134249",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857729722134249&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:02:46",
+        "thumbnail": "/api/thumbnail/1857729722134249",
+        "viewsCount": 42811,
+        "publishedAt": "2026-12-30"
+      },
       {
         "id": "ep-long-16790009_24026397",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 6 TẬP 6 «MẠT THẾ VĨNH DẠ» — Giang Bắc thành lâm nguy trước triều nhục trùng quỷ: bang (Full Trọn Bộ 1:03:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=1679000924026397",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1679000924026397&show_text=0&autoplay=0",
@@ -25453,7 +25588,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -25467,7 +25602,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -25481,7 +25616,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -25495,7 +25630,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-16790009_24026397",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -32899,14 +33034,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-30",
     "episodes": [
+      {
+        "id": "ep-long-18577297_22134249",
+        "seriesId": "series-long-22198778_08924603",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 2 TẬP 2 «MẠT THẾ VĨNH DẠ» — Mùa mưa năm nay đến sớm hẳn một tháng! (Full Trọn Bộ 1:02:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857729722134249",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857729722134249&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:02:46",
+        "thumbnail": "/api/thumbnail/1857729722134249",
+        "viewsCount": 42811,
+        "publishedAt": "2026-12-30"
+      },
       {
         "id": "ep-long-16790009_24026397",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 6 TẬP 6 «MẠT THẾ VĨNH DẠ» — Giang Bắc thành lâm nguy trước triều nhục trùng quỷ: bang (Full Trọn Bộ 1:03:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=1679000924026397",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1679000924026397&show_text=0&autoplay=0",
@@ -32920,7 +33069,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -32934,7 +33083,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -32948,7 +33097,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -32962,7 +33111,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-22198778_08924603",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -38102,14 +38251,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-30",
     "episodes": [
+      {
+        "id": "ep-long-18577297_22134249",
+        "seriesId": "series-long-11085959_72201744",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 2 TẬP 2 «MẠT THẾ VĨNH DẠ» — Mùa mưa năm nay đến sớm hẳn một tháng! (Full Trọn Bộ 1:02:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857729722134249",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857729722134249&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:02:46",
+        "thumbnail": "/api/thumbnail/1857729722134249",
+        "viewsCount": 42811,
+        "publishedAt": "2026-12-30"
+      },
       {
         "id": "ep-long-16790009_24026397",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 6 TẬP 6 «MẠT THẾ VĨNH DẠ» — Giang Bắc thành lâm nguy trước triều nhục trùng quỷ: bang (Full Trọn Bộ 1:03:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=1679000924026397",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1679000924026397&show_text=0&autoplay=0",
@@ -38123,7 +38286,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -38137,7 +38300,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -38151,7 +38314,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -38165,7 +38328,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-11085959_72201744",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
@@ -40929,14 +41092,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 5,
+    "totalEpisodes": 6,
     "featured": true,
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-30",
     "episodes": [
+      {
+        "id": "ep-long-18577297_22134249",
+        "seriesId": "series-long-18298943_14893625",
+        "partNumber": 1,
+        "title": "MẠT THẾ VĨNH DẠ — TẬP 2 TẬP 2 «MẠT THẾ VĨNH DẠ» — Mùa mưa năm nay đến sớm hẳn một tháng! (Full Trọn Bộ 1:02:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1857729722134249",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1857729722134249&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:02:46",
+        "thumbnail": "/api/thumbnail/1857729722134249",
+        "viewsCount": 42811,
+        "publishedAt": "2026-12-30"
+      },
       {
         "id": "ep-long-16790009_24026397",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 6 TẬP 6 «MẠT THẾ VĨNH DẠ» — Giang Bắc thành lâm nguy trước triều nhục trùng quỷ: bang (Full Trọn Bộ 1:03:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=1679000924026397",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1679000924026397&show_text=0&autoplay=0",
@@ -40950,7 +41127,7 @@
       {
         "id": "ep-long-18298943_14893625",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 12 TẬP 12 «MẠT THẾ VĨNH DẠ» — Mở đầu tập là một con số khiến cả trại nín thở: mười bảy (Full Trọn Bộ 1:09:00)",
         "originalUrl": "https://www.facebook.com/watch/?v=1829894314893625",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1829894314893625&show_text=0&autoplay=0",
@@ -40964,7 +41141,7 @@
       {
         "id": "ep-long-11085959_72201744",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 14 TẬP 14 «MẠT THẾ VĨNH DẠ» — Đêm cuối mùa mưa đã tới! (Full Trọn Bộ 1:12:21)",
         "originalUrl": "https://www.facebook.com/watch/?v=1108595972201744",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1108595972201744&show_text=0&autoplay=0",
@@ -40978,7 +41155,7 @@
       {
         "id": "ep-long-11691117_55900213",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 16 TẬP 16 «MẠT THẾ VĨNH DẠ» — Tin Đan Tông bị đồ thành trong một nén hương lan khắp (Full Trọn Bộ 1:09:54)",
         "originalUrl": "https://www.facebook.com/watch/?v=1169111755900213",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1169111755900213&show_text=0&autoplay=0",
@@ -40992,7 +41169,7 @@
       {
         "id": "ep-long-22198778_08924603",
         "seriesId": "series-long-18298943_14893625",
-        "partNumber": 5,
+        "partNumber": 6,
         "title": "MẠT THẾ VĨNH DẠ — TẬP 17 TẬP 17 «MẠT THẾ VĨNH DẠ» — Huyết trận hiến tế cả thành Giang Bắc vừa khởi động đã SỤP ĐỔ! (Full Trọn Bộ 1:09:58)",
         "originalUrl": "https://www.facebook.com/watch/?v=2219877808924603",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2219877808924603&show_text=0&autoplay=0",
