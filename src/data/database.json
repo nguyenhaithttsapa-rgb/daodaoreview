@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-17170921_20066851",
+    "slug": "phan-2-thanh-nien-that-nghiep-duoc-hac-bach-vo-thuong-tuyen-dung-khai--6851",
+    "title": "Phần 2 - Thanh Niên Thất Nghiệp Được Hắc Bạch Vô Thường Tuyển Dụng, Khai Mở Thiên Nhãn. (Full Trọn Bộ 3:22:55)",
+    "description": "\"Phần 2 - Thanh Niên Thất Nghiệp Được Hắc Bạch Vô Thường Tuyển Dụng, Khai Mở Thiên Nhãn.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 22 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1717092120066851",
+    "coverImage": "/api/thumbnail/1717092120066851",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-17170921_20066851",
+        "seriesId": "series-long-17170921_20066851",
+        "partNumber": 1,
+        "title": "Phần 2 - Thanh Niên Thất Nghiệp Được Hắc Bạch Vô Thường Tuyển Dụng, Khai Mở Thiên Nhãn. (Full Trọn Bộ 3:22:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1717092120066851",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1717092120066851&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:22:55",
+        "thumbnail": "/api/thumbnail/1717092120066851",
+        "viewsCount": 28638,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
+    "id": "series-long-19818765_66522784",
+    "slug": "xuyen-khong-thanh-lanh-chua-vong-linh-thuc-tinh-thien-phu-hoi-sinh-xay-2784",
+    "title": "Xuyên Không Thành Lãnh Chúa Vong Linh, Thức Tỉnh Thiên Phú Hồi Sinh, Xây Dựng Quân Đoàn Bất Tử. (Full Trọn Bộ 6:26:19)",
+    "description": "Bộ phim \"Xuyên Không Thành Lãnh Chúa Vong Linh, Thức Tỉnh Thiên Phú Hồi Sinh, Xây Dựng Quân Đoàn Bất Tử.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản trọn bộ có thời lượng khoảng 6 giờ 26 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1981876566522784",
+    "coverImage": "/api/thumbnail/1981876566522784",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-19818765_66522784",
+        "seriesId": "series-long-19818765_66522784",
+        "partNumber": 1,
+        "title": "Xuyên Không Thành Lãnh Chúa Vong Linh, Thức Tỉnh Thiên Phú Hồi Sinh, Xây Dựng Quân Đoàn Bất Tử. (Full Trọn Bộ 6:26:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1981876566522784",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1981876566522784&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:26:19",
+        "thumbnail": "/api/thumbnail/1981876566522784",
+        "viewsCount": 45691,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-16106688_73383175",
     "slug": "review-phim-dac-cong-xuyen-khong-tron-bo-di-ganh-nuoc-thi-nhat-duoc-1--3175",
     "title": "REVIEW PHIM : ĐẶC CÔNG XUYÊN KHÔNG.TRỌN BỘ Đi gánh nước thì nhặt được 1 chàng đặc công xuyên không đến và cái (Full Trọn Bộ 3:05:22)",
