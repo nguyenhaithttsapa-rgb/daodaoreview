@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-12295270_68077844",
+    "slug": "nhat-niem-vinh-hang-tap-112-den-tap-115-vu-tru-hoat-hinh-3d-tq-full-tr-7844",
+    "title": "Nhất Niệm Vĩnh Hằng - Tập 112 đến Tập 115 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 59:58)",
+    "description": "Bộ phim \"Nhất Niệm Vĩnh Hằng - Tập 112 đến Tập 115\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 59 phút, âm thanh thuyết minh rõ ràng do kênh Vũ Trụ Hoạt Hình 3D TQ thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1229527068077844",
+    "coverImage": "/api/thumbnail/1229527068077844",
+    "channelName": "Vũ Trụ Hoạt Hình 3D TQ",
+    "genres": [
+      "Võ Hiệp Huyền Ảo",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-12295270_68077844",
+        "seriesId": "series-long-12295270_68077844",
+        "partNumber": 1,
+        "title": "Nhất Niệm Vĩnh Hằng - Tập 112 đến Tập 115 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 59:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1229527068077844",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1229527068077844&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "59:58",
+        "thumbnail": "/api/thumbnail/1229527068077844",
+        "viewsCount": 3300,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-17273058_81490387",
+        "seriesId": "series-long-12295270_68077844",
+        "partNumber": 2,
+        "title": "Nhất Niệm Vĩnh Hằng - Tập 157 đến Tập 158 (Full Trọn Bộ 30:24)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1727305881490387",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1727305881490387&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "30:24",
+        "thumbnail": "/api/thumbnail/1727305881490387",
+        "viewsCount": 5300,
+        "publishedAt": "2026-11-01"
+      },
+      {
+        "id": "ep-long-14333022_81044196",
+        "seriesId": "series-long-12295270_68077844",
+        "partNumber": 3,
+        "title": "Nhất Niệm Vĩnh Hằng - Tập 159 đến Tập 161 (Full Trọn Bộ 45:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1433302281044196",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1433302281044196&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "45:27",
+        "thumbnail": "/api/thumbnail/1433302281044196",
+        "viewsCount": 2900,
+        "publishedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
     "id": "series-long-10461899_45160691",
     "slug": "vo-linh-ung-dao-phan-45-luu-ly-kiem-tong-vy-huynh-full-tron-bo-2-54-09-0691",
     "title": "Vô linh ứng đạo phần 45 (lưu ly kiếm tông) | Vy Huỳnh (Full Trọn Bộ 2:54:09)",
@@ -165064,14 +165129,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
+      {
+        "id": "ep-long-12295270_68077844",
+        "seriesId": "series-long-14333022_81044196",
+        "partNumber": 1,
+        "title": "Nhất Niệm Vĩnh Hằng - Tập 112 đến Tập 115 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 59:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1229527068077844",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1229527068077844&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "59:58",
+        "thumbnail": "/api/thumbnail/1229527068077844",
+        "viewsCount": 3300,
+        "publishedAt": "2026-12-30"
+      },
       {
         "id": "ep-long-17273058_81490387",
         "seriesId": "series-long-14333022_81044196",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Nhất Niệm Vĩnh Hằng - Tập 157 đến Tập 158 (Full Trọn Bộ 30:24)",
         "originalUrl": "https://www.facebook.com/watch/?v=1727305881490387",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1727305881490387&show_text=0&autoplay=0",
@@ -165085,7 +165164,7 @@
       {
         "id": "ep-long-14333022_81044196",
         "seriesId": "series-long-14333022_81044196",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Nhất Niệm Vĩnh Hằng - Tập 159 đến Tập 161 (Full Trọn Bộ 45:27)",
         "originalUrl": "https://www.facebook.com/watch/?v=1433302281044196",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1433302281044196&show_text=0&autoplay=0",
@@ -204500,14 +204579,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
+      {
+        "id": "ep-long-12295270_68077844",
+        "seriesId": "series-long-17273058_81490387",
+        "partNumber": 1,
+        "title": "Nhất Niệm Vĩnh Hằng - Tập 112 đến Tập 115 | Vũ Trụ Hoạt Hình 3D TQ (Full Trọn Bộ 59:58)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1229527068077844",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1229527068077844&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "59:58",
+        "thumbnail": "/api/thumbnail/1229527068077844",
+        "viewsCount": 3300,
+        "publishedAt": "2026-12-30"
+      },
       {
         "id": "ep-long-17273058_81490387",
         "seriesId": "series-long-17273058_81490387",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Nhất Niệm Vĩnh Hằng - Tập 157 đến Tập 158 (Full Trọn Bộ 30:24)",
         "originalUrl": "https://www.facebook.com/watch/?v=1727305881490387",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1727305881490387&show_text=0&autoplay=0",
@@ -204521,7 +204614,7 @@
       {
         "id": "ep-long-14333022_81044196",
         "seriesId": "series-long-17273058_81490387",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Nhất Niệm Vĩnh Hằng - Tập 159 đến Tập 161 (Full Trọn Bộ 45:27)",
         "originalUrl": "https://www.facebook.com/watch/?v=1433302281044196",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1433302281044196&show_text=0&autoplay=0",
