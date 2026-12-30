@@ -73,6 +73,9 @@ export default async function Home() {
       <nav aria-label="Danh mục chuyên mục và phim mới cập nhật" className="sr-only">
         <ul>
           <li>
+            <Link href="/bang-xep-hang">Bảng Xếp Hạng Phim Hoạt Hình 3D &amp; Phim AI Hot Nhất 2026</Link>
+          </li>
+          <li>
             <Link href="/bo-phim">Tổng Hợp Hệ Liệt Phim Dài Kỳ Trọn Bộ</Link>
           </li>
           <li>

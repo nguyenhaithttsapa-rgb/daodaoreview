@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BookOpen, Flame, Globe, Heart, LayoutGrid, Lightbulb, Search, Sparkles } from 'lucide-react';
+import { BookOpen, Flame, Globe, Heart, LayoutGrid, Lightbulb, Search, Sparkles, Trophy } from 'lucide-react';
 import MovieRequestModal, { openMovieRequestModal } from '@/components/MovieRequestModal';
 import GlobalSearchModal, { openGlobalSearchModal } from '@/components/GlobalSearchModal';
 import { EN_CATEGORY_HUBS, getEnCategoryByAnySlug } from '@/lib/enEditorial';
@@ -52,6 +52,7 @@ export default function Navbar() {
   const { favorites, mounted } = useUserLibrary();
 
   const isSeriesRoute = pathname.startsWith('/bo-phim') || pathname === '/en/series';
+  const isRankingRoute = pathname === '/bang-xep-hang';
   const isCatalogRoute = pathname === '/muc-luc';
 
   return (
@@ -113,6 +114,21 @@ export default function Navbar() {
               <BookOpen className="w-3.5 h-3.5 text-cyan-400" />
               <span>{isEn ? 'Full Series' : 'Hệ Liệt'}</span>
             </Link>
+
+            {!isEn && (
+              <Link
+                href="/bang-xep-hang"
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs sm:text-sm font-bold whitespace-nowrap transition ${
+                  isRankingRoute
+                    ? 'bg-amber-500/25 border-amber-400 text-white shadow-[0_0_14px_rgba(245,158,11,0.3)]'
+                    : 'bg-amber-500/12 hover:bg-amber-500/22 border-amber-500/35 text-amber-300'
+                }`}
+              >
+                <Trophy className="w-3.5 h-3.5 text-amber-400" />
+                <span className="hidden sm:inline">BXH Hot</span>
+                <span className="sm:hidden">BXH</span>
+              </Link>
+            )}
 
             {!isEn && (
               <Link

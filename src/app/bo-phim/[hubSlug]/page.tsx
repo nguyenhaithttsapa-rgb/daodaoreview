@@ -31,7 +31,15 @@ export async function generateMetadata({ params }: HubPageProps): Promise<Metada
     };
   }
 
-  const pageTitle = `Trọn Bộ ${hub.title} (Đủ ${hub.partCount} Phần/Mùa Thuyết Minh Full) | Đao Đao Review`;
+  const tail = ` (${hub.partCount} Phần) | Đao Đao`;
+  const maxNameLen = Math.max(20, 66 - 'Trọn Bộ '.length - tail.length);
+  let shortHubName = hub.title.trim();
+  if (shortHubName.length > maxNameLen) {
+    const cut = shortHubName.slice(0, maxNameLen);
+    const sp = cut.lastIndexOf(' ');
+    shortHubName = (sp >= 14 ? cut.slice(0, sp) : cut).replace(/[,:;–—-]+$/, '').trim();
+  }
+  const pageTitle = `Trọn Bộ ${shortHubName}${tail}`;
   const pageDesc = `Xem trọn bộ ${hub.title} đủ ${hub.partCount} phần/mùa (${hub.totalDurationLabel}) sắp xếp đúng thứ tự từ Phần 1 đến tập mới nhất thuyết minh chất lượng cao không quảng cáo.`;
   const canonicalUrl = `https://daodaoreview.com/bo-phim/${hub.hubSlug}`;
   const safeThumb = getSafeThumbnail(hub.thumbnail, hub.hubSlug);

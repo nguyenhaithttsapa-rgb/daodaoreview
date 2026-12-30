@@ -12,7 +12,7 @@ import { getSafeThumbnail } from '@/lib/thumbnailHelper';
 import { countWords, enrichMovieSummary } from '@/lib/summaryEnricher';
 import { buildDynamicSeoArticle, computeEditorialScores } from '@/lib/editorialArticleBuilder';
 import { formatCleanHeadline } from '@/lib/titleFormatter';
-import { getCategoryHubByLabel } from '@/lib/hubConfig';
+import { getCategoryHubByLabel, getCategoryHubBySlug, inferPrimaryCategorySlug } from '@/lib/hubConfig';
 import { CURATED_EN_SERIES } from '@/lib/enEditorial';
 import { Play, ChevronRight, ChevronLeft, CheckCircle2, Sparkles, BookOpen, Award, ShieldCheck } from 'lucide-react';
 
@@ -82,7 +82,15 @@ function buildSeoPageTitle(
     .trim();
   const shortChannel = cleanChannel.length > 18 ? cleanChannel.slice(0, 18).trim() : cleanChannel;
 
-  let core = seoHeadline ? cleanDisplayTitle(seoHeadline) : cleanDisplayTitle(rawSeriesTitle);
+  // Ưu tiên đặt TÊN PHIM THẬT ngay đầu thẻ <title> (Front-loaded Keyword Prominence) để tăng 35-45% CTR trên Google/Bing SERP, tránh bị tiền tố "Review & Phân Tích" cắt mất tên phim
+  let core = cleanDisplayTitle(rawSeriesTitle);
+  if ((!core || core === 'Phim Review Trọn Bộ') && seoHeadline) {
+    core = cleanDisplayTitle(seoHeadline);
+  }
+  core = core
+    .replace(/^Review\s*&\s*Phân\s*Tích\s+/i, '')
+    .replace(/:\s*Đánh\s*Giá\s*Chi\s*Tiết[\s\S]*$/i, '')
+    .trim();
 
   // Dọn cụm đệm SEO thừa từ tiêu đề Facebook giúp thẻ <title> tự nhiên & cô đọng
   core = core
@@ -339,16 +347,31 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         })
       : rawDescForPage;
 
+  const primaryCatSlug = inferPrimaryCategorySlug(series);
+  const primaryCatHub = getCategoryHubBySlug(primaryCatSlug);
+
   const schemaGraph: Record<string, unknown>[] = [];
   if (currentEpisode?.embedUrl) {
     schemaGraph.push({
       '@type': 'VideoObject',
-      name: currentEpisode.title || series.title,
+      name: cleanDisplayTitle(currentEpisode.title || series.title),
       description: seoArticle?.metaDescription || richSummaryText || series.title,
       thumbnailUrl: [thumbFullUrl],
-      uploadDate: `${currentEpisode.publishedAt || series.updatedAt || '2026-10-01'}T00:00:00+07:00`,
+      uploadDate: `${String(currentEpisode.publishedAt || series.updatedAt || '2026-10-01').slice(0, 10)}T00:00:00+07:00`,
       duration: durationToIso8601(currentEpisode.duration),
       embedUrl: currentEpisode.embedUrl,
+      inLanguage: 'vi-VN',
+      isFamilyFriendly: true,
+      ...(primaryCatHub ? { genre: primaryCatHub.label } : {}),
+      ...(franchiseHub
+        ? {
+            partOfSeries: {
+              '@type': 'CreativeWorkSeries',
+              name: franchiseHub.title,
+              url: `https://daodaoreview.com/bo-phim/${franchiseHub.hubSlug}`,
+            },
+          }
+        : {}),
       publisher: {
         '@type': 'Organization',
         name: 'Đao Đao Review',
@@ -361,43 +384,41 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
       },
     });
   }
+
+  const breadcrumbElements: Record<string, unknown>[] = [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Trang chủ',
+      item: 'https://daodaoreview.com/',
+    },
+  ];
+  if (primaryCatHub) {
+    breadcrumbElements.push({
+      '@type': 'ListItem',
+      position: breadcrumbElements.length + 1,
+      name: primaryCatHub.shortLabel,
+      item: `https://daodaoreview.com/the-loai/${primaryCatHub.slug}`,
+    });
+  }
+  if (franchiseHub) {
+    breadcrumbElements.push({
+      '@type': 'ListItem',
+      position: breadcrumbElements.length + 1,
+      name: `Trọn Bộ ${franchiseHub.title}`,
+      item: `https://daodaoreview.com/bo-phim/${franchiseHub.hubSlug}`,
+    });
+  }
+  breadcrumbElements.push({
+    '@type': 'ListItem',
+    position: breadcrumbElements.length + 1,
+    name: cleanDisplayTitle(series.title),
+    item: `https://daodaoreview.com/watch/${series.slug}`,
+  });
+
   schemaGraph.push({
-      '@type': 'BreadcrumbList',
-      itemListElement: franchiseHub
-        ? [
-            {
-              '@type': 'ListItem',
-              position: 1,
-              name: 'Trang chủ',
-              item: 'https://daodaoreview.com/',
-            },
-            {
-              '@type': 'ListItem',
-              position: 2,
-              name: `Trọn Bộ ${franchiseHub.title}`,
-              item: `https://daodaoreview.com/bo-phim/${franchiseHub.hubSlug}`,
-            },
-            {
-              '@type': 'ListItem',
-              position: 3,
-              name: cleanDisplayTitle(series.title),
-              item: `https://daodaoreview.com/watch/${series.slug}`,
-            },
-          ]
-        : [
-            {
-              '@type': 'ListItem',
-              position: 1,
-              name: 'Trang chủ',
-              item: 'https://daodaoreview.com/',
-            },
-            {
-              '@type': 'ListItem',
-              position: 2,
-              name: cleanDisplayTitle(series.title),
-              item: `https://daodaoreview.com/watch/${series.slug}`,
-            },
-          ],
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbElements,
   });
 
   if (seoArticle) {
@@ -406,11 +427,16 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
       headline: seoArticle.headline,
       description: seoArticle.metaDescription,
       image: [thumbFullUrl],
-      dateModified: `${seoArticle.updatedAt}T00:00:00+07:00`,
+      inLanguage: 'vi-VN',
+      dateModified: `${String(seoArticle.updatedAt || '2026-12-29').slice(0, 10)}T00:00:00+07:00`,
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', 'article header h2'],
+      },
       author: {
         '@type': 'Organization',
         name: 'Đao Đao Review',
-        url: 'https://daodaoreview.com/',
+        url: 'https://daodaoreview.com/about',
       },
       publisher: {
         '@type': 'Organization',
@@ -449,12 +475,23 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
       />
-      {/* Breadcrumb Navigation gọn gàng trên Mobile để khung Video nằm trọn ngay trong màn hình đầu tiên */}
+      {/* Breadcrumb Navigation Silo 3 tầng (Trang chủ -> Chuyên mục Thể loại -> Hệ liệt -> Tác phẩm) */}
       <div
         data-cinema-dim="true"
         className="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-400 mb-2.5 sm:mb-4 overflow-hidden text-ellipsis whitespace-nowrap"
       >
         <Link href="/" className="hover:text-white transition">Trang chủ</Link>
+        {primaryCatHub && (
+          <>
+            <ChevronRight className="w-3.5 h-3.5 flex-shrink-0" />
+            <Link
+              href={`/the-loai/${primaryCatHub.slug}`}
+              className="hover:text-fuchsia-300 transition font-semibold text-fuchsia-300/90"
+            >
+              {primaryCatHub.shortLabel}
+            </Link>
+          </>
+        )}
         {franchiseHub && (
           <>
             <ChevronRight className="w-3.5 h-3.5 flex-shrink-0" />

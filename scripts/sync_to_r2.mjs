@@ -476,6 +476,7 @@ function buildVideoSitemapXml(seriesList) {
     }
 
     xml.push(
+      `<url><loc>${baseUrl}/bang-xep-hang</loc><lastmod>${nowDateStr}</lastmod><changefreq>daily</changefreq><priority>0.98</priority></url>`,
       `<url><loc>${baseUrl}/bo-phim</loc><lastmod>${nowDateStr}</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>`,
       `<url><loc>${baseUrl}/muc-luc</loc><lastmod>${nowDateStr}</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>`
     );
@@ -494,6 +495,7 @@ function buildVideoSitemapXml(seriesList) {
         );
       }
     }
+    const pillarHeaderEndIdx = xml.length;
 
     const enriched = [];
     const standard = [];
@@ -578,10 +580,62 @@ function buildVideoSitemapXml(seriesList) {
     }
 
     xml.push('</urlset>');
-    return xml.join('\n');
+    return {
+      combinedXml: xml.join('\n'),
+      editorialXml: [
+        ...xml.slice(0, pillarHeaderEndIdx),
+        ...enriched.map(
+          (item) =>
+            `<url><loc>${escapeXml(`${baseUrl}/watch/${item.slug}`)}</loc><lastmod>${escapeXml(item.lastMod)}</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>`
+        ),
+        ...enPillarRoutes.map(
+          ([p, d, freq, prio]) =>
+            `<url><loc>${baseUrl}${p}</loc><lastmod>${d}</lastmod><changefreq>${freq}</changefreq><priority>${prio}</priority></url>`
+        ),
+        ...curatedEnWatchSlugs
+          .filter((cSlug) => seriesBySlugMap.has(cSlug) && !slugRedirectMap[cSlug])
+          .map(
+            (cSlug) =>
+              `<url><loc>${escapeXml(`${baseUrl}/en/watch/${cSlug}`)}</loc><lastmod>${nowDateStr}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>`
+          ),
+        '</urlset>',
+      ].join('\n'),
+      archiveXml: [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        ...standard.map(
+          (item) =>
+            `<url><loc>${escapeXml(`${baseUrl}/watch/${item.slug}`)}</loc><lastmod>${escapeXml(item.lastMod)}</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>`
+        ),
+        ...[
+          ['/about', '0.5'],
+          ['/privacy-policy', '0.3'],
+          ['/terms', '0.3'],
+          ['/dmca', '0.3'],
+          ['/contact', '0.4'],
+        ].map(
+          (sp) =>
+            `<url><loc>${baseUrl}${sp[0]}</loc><lastmod>${staticLegalDateStr}</lastmod><changefreq>monthly</changefreq><priority>${sp[1]}</priority></url>`
+        ),
+        '</urlset>',
+      ].join('\n'),
+      sitemapIndexXml: [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        `<sitemap><loc>${baseUrl}/priority-sitemap.xml</loc><lastmod>${nowDateStr}</lastmod></sitemap>`,
+        `<sitemap><loc>${baseUrl}/sitemap-editorial.xml</loc><lastmod>${nowDateStr}</lastmod></sitemap>`,
+        `<sitemap><loc>${baseUrl}/sitemap-archive.xml</loc><lastmod>${nowDateStr}</lastmod></sitemap>`,
+        `<sitemap><loc>${baseUrl}/video-sitemap.xml</loc><lastmod>${nowDateStr}</lastmod></sitemap>`,
+        '</sitemapindex>',
+      ].join('\n'),
+    };
   }
 
-  const mainSitemapXmlStr = buildMainSitemapXml();
+  const builtSitemaps = buildMainSitemapXml();
+  const mainSitemapXmlStr = builtSitemaps.combinedXml;
+  const editorialSitemapXmlStr = builtSitemaps.editorialXml;
+  const archiveSitemapXmlStr = builtSitemaps.archiveXml;
+  const sitemapIndexXmlStr = builtSitemaps.sitemapIndexXml;
 
   // Pre-slice /muc-luc catalog pages (~25 KB each -> < 0.35ms Worker cold-start CPU!)
   const CATALOG_PAGE_SIZE = 200;
@@ -636,6 +690,9 @@ function buildVideoSitemapXml(seriesList) {
     { key: 'data/series-compact.json', body: compactStr, hash: hashString(compactStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/sitemap-slugs.json', body: sitemapStr, hash: hashString(sitemapStr), contentType: 'application/json; charset=utf-8' },
     { key: 'data/slug-redirects.json', body: redirectsStr, hash: hashString(redirectsStr), contentType: 'application/json; charset=utf-8' },
+    { key: 'data/sitemap-index.xml', body: sitemapIndexXmlStr, hash: hashString(sitemapIndexXmlStr), contentType: 'application/xml; charset=utf-8' },
+    { key: 'data/sitemap-editorial.xml', body: editorialSitemapXmlStr, hash: hashString(editorialSitemapXmlStr), contentType: 'application/xml; charset=utf-8' },
+    { key: 'data/sitemap-archive.xml', body: archiveSitemapXmlStr, hash: hashString(archiveSitemapXmlStr), contentType: 'application/xml; charset=utf-8' },
     { key: 'data/sitemap.xml', body: mainSitemapXmlStr, hash: hashString(mainSitemapXmlStr), contentType: 'application/xml; charset=utf-8' },
     { key: 'data/video-sitemap.xml', body: videoSitemapStr, hash: hashString(videoSitemapStr), contentType: 'application/xml; charset=utf-8' },
     ...catalogPayloads,
