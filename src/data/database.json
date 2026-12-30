@@ -1,5 +1,79 @@
 [
   {
+    "id": "series-long-17672919_28352672",
+    "slug": "khoi-dau-la-cai-nguc-tran-ma-ty-cang-bi-yeu-ma-tan-cong-ta-cang-manh-l-2672",
+    "title": "Khởi Đầu Là Cai Ngục Trấn Ma Ty, Càng Bị Yêu Ma Tấn Công Ta Càng Mạnh Lên. (Full Trọn Bộ 9:24:09)",
+    "description": "Trong \"Khởi Đầu Là Cai Ngục Trấn Ma Ty, Càng Bị Yêu Ma Tấn Công Ta Càng Mạnh Lên.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 9 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1767291928352672",
+    "coverImage": "/api/thumbnail/1767291928352672",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-17672919_28352672",
+        "seriesId": "series-long-17672919_28352672",
+        "partNumber": 1,
+        "title": "Khởi Đầu Là Cai Ngục Trấn Ma Ty, Càng Bị Yêu Ma Tấn Công Ta Càng Mạnh Lên. (Full Trọn Bộ 9:24:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1767291928352672",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1767291928352672&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:24:09",
+        "thumbnail": "/api/thumbnail/1767291928352672",
+        "viewsCount": 42181,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
+    "id": "series-long-21114248_79516758",
+    "slug": "xuyen-khong-lam-tap-dich-thuc-tinh-he-thong-tang-ca-gap-10-lan-full-tr-6758",
+    "title": "Xuyên Không Làm Tạp Dịch, Thức Tỉnh Hệ Thống Tăng Ca Gấp 10 Lần. (Full Trọn Bộ 13:06:07)",
+    "description": "\"Xuyên Không Làm Tạp Dịch, Thức Tỉnh Hệ Thống Tăng Ca Gấp 10 Lần.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 13 giờ 6 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2111424879516758",
+    "coverImage": "/api/thumbnail/2111424879516758",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-21114248_79516758",
+        "seriesId": "series-long-21114248_79516758",
+        "partNumber": 1,
+        "title": "Xuyên Không Làm Tạp Dịch, Thức Tỉnh Hệ Thống Tăng Ca Gấp 10 Lần. (Full Trọn Bộ 13:06:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2111424879516758",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2111424879516758&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "13:06:07",
+        "thumbnail": "/api/thumbnail/2111424879516758",
+        "viewsCount": 32536,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-11831667_71024515",
     "slug": "xuyen-khong-tam-quoc-hoi-sinh-ngu-ho-bac-phat-mua-1-tap-1-den-10-tron--4515",
     "title": "Xuyên Không Tam Quốc Hồi Sinh Ngũ Hổ Bắc Phạt (Mùa 1, Tập 1 đến 10) (TRỌN BỘ) Thể loại: Xuyên không Cổ đại & (Full Trọn Bộ 35:26)",
