@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10311861_53405303",
+    "slug": "xuyen-khong-dai-duong-ta-co-than-luc-vo-song-mot-quyen-danh-ho-khuay-d-5303",
+    "title": "Xuyên Không Đại Đường - Ta Có Thần Lực Vô Song, Một Quyền Đánh Hổ Khuấy Đảo Triều Đình. (Full Trọn Bộ 6:17:41)",
+    "description": "Trong \"Xuyên Không Đại Đường - Ta Có Thần Lực Vô Song, Một Quyền Đánh Hổ Khuấy Đảo Triều Đình.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Đối mặt với cạm bẫy quyền mưu và sự đố kỵ chốn hoàng thành, nhân vật chính dùng mưu lược sắc bén cùng khí phách kiên định để lật tẩy kẻ gian, bảo vệ người thân cận và khẳng định vị thế vững chắc. Âm mưu đan xen duyên phận tạo nên chiều sâu kịch tính, mang đến những cao trào vừa gay cấn vừa giàu cảm xúc. Phiên bản trọn bộ có thời lượng khoảng 6 giờ 17 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1031186153405303",
+    "coverImage": "/api/thumbnail/1031186153405303",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-10311861_53405303",
+        "seriesId": "series-long-10311861_53405303",
+        "partNumber": 1,
+        "title": "Xuyên Không Đại Đường - Ta Có Thần Lực Vô Song, Một Quyền Đánh Hổ Khuấy Đảo Triều Đình. (Full Trọn Bộ 6:17:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1031186153405303",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1031186153405303&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:17:41",
+        "thumbnail": "/api/thumbnail/1031186153405303",
+        "viewsCount": 36771,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-15431445_67954696",
     "slug": "thanh-nien-mo-tiem-vang-ma-thuc-tinh-he-thong-cong-duc-review-phim-nga-4696",
     "title": "Thanh Niên Mở Tiệm Vàng Mã Thức Tỉnh Hệ Thống Công Đức | Review Phim Ngắn (Full Trọn Bộ 2:16:05)",
