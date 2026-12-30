@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21437847_79616903",
+    "slug": "phan-gia-tay-trang-toi-dua-vao-danh-bat-hai-san-de-lam-giau-phan-gia-m-6903",
+    "title": "PHÂN GIA TAY TRẮNG – TÔI DỰA VÀO ĐÁNH BẮT HẢI SẢN ĐỂ LÀM GIÀU Phân gia mà chẳng được chia bất cứ tài sản nào (Full Trọn Bộ 4:40:18)",
+    "description": "Bộ phim \"PHÂN GIA TAY TRẮNG – TÔI DỰA VÀO ĐÁNH BẮT HẢI SẢN ĐỂ LÀM GIÀU Phân gia mà chẳng được chia bất cứ tài sản nào\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 40 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2143784779616903",
+    "coverImage": "/api/thumbnail/2143784779616903",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-21437847_79616903",
+        "seriesId": "series-long-21437847_79616903",
+        "partNumber": 1,
+        "title": "PHÂN GIA TAY TRẮNG – TÔI DỰA VÀO ĐÁNH BẮT HẢI SẢN ĐỂ LÀM GIÀU Phân gia mà chẳng được chia bất cứ tài sản nào (Full Trọn Bộ 4:40:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2143784779616903",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2143784779616903&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:40:18",
+        "thumbnail": "/api/thumbnail/2143784779616903",
+        "viewsCount": 19396,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-22598976_15408598",
     "slug": "full-kiep-truoc-bi-tinh-cu-lua-tien-lan-tinh-dau-don-nang-trong-sinh-v-8598",
     "title": "[FULL] Kiếp trước bị tình cũ lừa tiền lẫn tình đau đớn Nàng trọng sinh vả mặt vạch trần hắn, quyết nên duyên (Full Trọn Bộ 1:49:08)",
