@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-46424360_25970841",
+    "slug": "phan-1-tri-tri-em-khong-ngoan-roi-full-tron-bo-2-01-04-0841",
+    "title": "Phần 1: Tri Tri, Em Không Ngoan Rồi! (Full Trọn Bộ 2:01:04)",
+    "description": "Trong một thế giới cổ tích, Tần Tri được mang đến với thân phận thiên kim giả, nhưng cuộc sống của cô không phải lúc nào cũng dễ dàng. Cô sống trong sự ngược đãi của gia đình nuôi và bị ép buộc phải kết hôn với Phật tử kinh thành Yến Hoài Khôn. Mọi thứ dường như không thể thay đổi, nhưng Tần Tri lại có một bí mật không ai biết. Khi Tần Tri nhìn thấy một bức tranh kỳ lạ, cuộc sống của cô bắt đầu thay đổi. Cô nhận ra rằng mình có một khả năng đặc biệt và quyết định phải tìm cách thoát khỏi cuộc sống không thoải mái của mình. Nhưng với gia đình nuôi và người chú rể không thể tin tưởng, Tần Tri phải đối mặt với nhiều thử thách và khó khăn để đạt được mục tiêu của mình.",
+    "thumbnail": "/api/thumbnail/4642436025970841",
+    "coverImage": "/api/thumbnail/4642436025970841",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-46424360_25970841",
+        "seriesId": "series-long-46424360_25970841",
+        "partNumber": 1,
+        "title": "Phần 1: Tri Tri, Em Không Ngoan Rồi! (Full Trọn Bộ 2:01:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4642436025970841",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4642436025970841&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:04",
+        "thumbnail": "/api/thumbnail/4642436025970841",
+        "viewsCount": 21000,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-19306290_88353680",
     "slug": "ta-co-the-hoi-sinh-vo-han-lan-sieu-hot-huong-duong-nguyen-vi-goi-55g-h-3680",
     "title": "Ta Có Thể Hồi Sinh Vô Hạn Lần. [SIÊU HOT] Hướng dương nguyên vị gói 55g | Hà Nhân (Full Trọn Bộ 8:01:25)",
