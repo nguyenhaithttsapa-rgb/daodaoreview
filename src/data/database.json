@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-29520017_28506694",
+    "slug": "sieu-pham-hoat-hinh-ai-tu-tien-han-ca-tu-tien-truyen-phan-4-chinh-thuc-6694",
+    "title": "SIÊU PHẨM HOẠT HÌNH AI TU TIÊN: HÀN CA TU TIÊN TRUYỆN – PHẦN 4 CHÍNH THỨC LÊN SÓNG! (Full Trọn Bộ 1:08:59)",
+    "description": "Bộ phim \"SIÊU PHẨM HOẠT HÌNH AI TU TIÊN: HÀN CA TU TIÊN TRUYỆN – PHẦN 4 CHÍNH THỨC LÊN SÓNG!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 8 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Xíu Review Phim 3D Tu Tiên thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2952001728506694",
+    "coverImage": "/api/thumbnail/2952001728506694",
+    "channelName": "Xíu Review Phim 3D Tu Tiên",
+    "genres": [
+      "Hoạt Hình 3D Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-29520017_28506694",
+        "seriesId": "series-long-29520017_28506694",
+        "partNumber": 1,
+        "title": "SIÊU PHẨM HOẠT HÌNH AI TU TIÊN: HÀN CA TU TIÊN TRUYỆN – PHẦN 4 CHÍNH THỨC LÊN SÓNG! (Full Trọn Bộ 1:08:59)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2952001728506694",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2952001728506694&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:08:59",
+        "thumbnail": "/api/thumbnail/2952001728506694",
+        "viewsCount": 23476,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-30068116_22282041_1",
     "slug": "full-ngay-dau-nhap-hoc-da-lot-vao-mat-xanh-cua-nam-than-nang-dau-biet--0411",
     "title": "[FULL] Ngày đầu nhập học đã lọt vào mắt xanh của nam thần Nàng đâu biết vị Tổng tài quyền lực này đã âm thầm (Full Trọn Bộ 1:59:56)",
