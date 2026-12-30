@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18601782_05267972",
+    "slug": "ban-full-full-phan-10-14-gio-tap-1-pho-ma-tran-quoc-dai-han-chinh-thuc-7972",
+    "title": "Bản full: FULL PHẦN 10 ( 14 Giờ ) Tập 1 - PHÒ MÃ TRẤN QUỐC Đại Hán chính thức được thành lập, Quý Bình An t... (Full Trọn Bộ 3:37:14)",
+    "description": "\"Bản full: FULL PHẦN 10 ( 14 Giờ ) Tập 1 - PHÒ MÃ TRẤN QUỐC Đại Hán chính thức được thành lập, Quý Bình An t...\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 37 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Eirian Arian thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1860178205267972",
+    "coverImage": "/api/thumbnail/1860178205267972",
+    "channelName": "Eirian Arian",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-18601782_05267972",
+        "seriesId": "series-long-18601782_05267972",
+        "partNumber": 1,
+        "title": "Bản full: FULL PHẦN 10 ( 14 Giờ ) Tập 1 - PHÒ MÃ TRẤN QUỐC Đại Hán chính thức được thành lập, Quý Bình An t... (Full Trọn Bộ 3:37:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1860178205267972",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1860178205267972&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:37:14",
+        "thumbnail": "/api/thumbnail/1860178205267972",
+        "viewsCount": 35070,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-12119364_71359726",
     "slug": "full-bo-phan-5-pas-6-thien-co-de-tam-duong-muu-charmaine-sharmaine-ful-9726",
     "title": "▶️ Full bộ: Phần 5: (pas: 6): Thiên cổ đệ tam dương mưu | Charmaine Sharmaine (Full Trọn Bộ 2:49:28)",
@@ -45662,7 +45699,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-22754179_43007693",
