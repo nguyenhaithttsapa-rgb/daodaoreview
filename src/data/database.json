@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23688348_93975292",
+    "slug": "mua-48-thai-huyen-thai-chau-truyen-noi-dung-giai-tri-hu-cau-ho-tro-boi-5292",
+    "title": "Mùa 48 | Thái Huyền Thai Châu Truyện (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi) (Full Trọn Bộ 2:55:37)",
+    "description": "Trong thế giới này, tu luyện đã trở thành một phần không thể thiếu của cuộc sống. Tuy nhiên, không phải ai cũng may mắn được học hỏi và phát triển kỹ năng này. Trần Trường An, một người đã vạn năm không thể tu luyện, đã bị sư phụ đuổi khỏi sư môn vì không đủ tài năng. Sau khi bị đuổi ra ngoài, Trần Trường An đã quyết định tìm kiếm một con đường mới để cải thiện bản thân. Mùa 48 là một câu chuyện đầy bất ngờ và thú vị, với nhịp độ cao trào và cảm xúc mạnh mẽ. Người xem sẽ được trải nghiệm một hành trình đầy thử thách và thử nghiệm của Trần Trường An, từ việc tìm kiếm con đường mới đến việc đối mặt với những thử thách và khó khăn. Với thời lượng 2 giờ 55 phút, Mùa 48 là một bộ phim dài đầy hấp dẫn và đáng xem.",
+    "thumbnail": "/api/thumbnail/2368834893975292",
+    "coverImage": "/api/thumbnail/2368834893975292",
+    "channelName": "Nghịch Thiên Kỳ Tích Review #111",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-23688348_93975292",
+        "seriesId": "series-long-23688348_93975292",
+        "partNumber": 1,
+        "title": "Mùa 48 | Thái Huyền Thai Châu Truyện (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi) (Full Trọn Bộ 2:55:37)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2368834893975292",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2368834893975292&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:55:37",
+        "thumbnail": "/api/thumbnail/2368834893975292",
+        "viewsCount": 19045,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-11741151_71987576",
     "slug": "phan-12-ngu-linh-can-tu-tien-ta-co-mot-khong-gian-thon-phe-nao-phang-s-7576",
     "title": "Phần 12: Ngũ Linh Căn Tu Tiên, Ta Có Một Không Gian Thôn Phệ | Não Phẳng Studio (Full Trọn Bộ 2:08:59)",
@@ -163817,7 +163854,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-10462683_94969794",
@@ -254431,7 +254468,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-10462683_94969794",
