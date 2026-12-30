@@ -1,50 +1,97 @@
 @import "tailwindcss";
 
 :root {
-  --background: #05010a;
+  --background: #06030f;
   --foreground: #f8fafc;
+  --surface-1: #0c071a;
+  --surface-2: #130b26;
+  --border-subtle: rgba(148, 163, 184, 0.14);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  color-scheme: dark;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  text-rendering: optimizeLegibility;
 }
 
-@keyframes drift {
-  0% { transform: translate(0, 0) scale(1); opacity: 0.4; }
-  33% { transform: translate(50px, -50px) scale(1.1); opacity: 0.6; }
-  66% { transform: translate(-30px, 30px) scale(0.95); opacity: 0.5; }
-  100% { transform: translate(0, 0) scale(1); opacity: 0.4; }
+/* Ẩn thanh cuộn ngang thô trên Windows/Chrome cho các dải chip & kệ phim vuốt ngang */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
 }
 
-.animate-drift {
-  animation: drift 18s ease-in-out infinite;
+/* Thanh cuộn mảnh hiện đại cho danh sách tập và bài đọc dài */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(34, 211, 238, 0.35) rgba(15, 23, 42, 0.5);
 }
-.animate-drift-slow {
-  animation: drift 28s ease-in-out infinite reverse;
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
 }
-.animate-drift-slower {
-  animation: drift 40s ease-in-out infinite;
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.45);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(6, 182, 212, 0.55), rgba(168, 85, 247, 0.55));
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(34, 211, 238, 0.85), rgba(192, 132, 252, 0.85));
 }
 
-/* Neon glow utilities */
+/* Chuẩn Focus Ring rõ nét cho bàn phím & Accessibility (WCAG AA) */
+:focus-visible {
+  outline: 2px solid rgba(34, 211, 238, 0.85);
+  outline-offset: 2px;
+}
+
+/* Glass & Surface tokens */
+.glass-panel {
+  background: linear-gradient(180deg, rgba(16, 9, 32, 0.86) 0%, rgba(10, 5, 21, 0.92) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Neon glow tinh tế, sắc nét không nhòe chữ */
 .neon-text-blue {
-  text-shadow: 0 0 10px rgba(6, 182, 212, 0.7), 0 0 20px rgba(6, 182, 212, 0.4);
+  text-shadow: 0 0 12px rgba(6, 182, 212, 0.45);
 }
 .neon-text-purple {
-  text-shadow: 0 0 10px rgba(168, 85, 247, 0.7), 0 0 20px rgba(168, 85, 247, 0.4);
+  text-shadow: 0 0 12px rgba(168, 85, 247, 0.45);
 }
 .neon-border-blue {
-  box-shadow: 0 0 15px rgba(6, 182, 212, 0.3), inset 0 0 10px rgba(6, 182, 212, 0.2);
+  box-shadow: 0 0 18px rgba(6, 182, 212, 0.22), inset 0 0 8px rgba(6, 182, 212, 0.12);
 }
 .neon-border-purple {
-  box-shadow: 0 0 15px rgba(168, 85, 247, 0.3), inset 0 0 10px rgba(168, 85, 247, 0.2);
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.22), inset 0 0 8px rgba(168, 85, 247, 0.12);
+}
+
+/* Chế độ Tắt đèn Rạp phim (Cinema Lights Off) */
+body.cinema-lights-off header,
+body.cinema-lights-off footer,
+body.cinema-lights-off [data-cinema-dim="true"] {
+  opacity: 0.15;
+  transition: opacity 0.3s ease;
+}
+body.cinema-lights-off header:hover,
+body.cinema-lights-off [data-cinema-dim="true"]:hover {
+  opacity: 0.95;
 }

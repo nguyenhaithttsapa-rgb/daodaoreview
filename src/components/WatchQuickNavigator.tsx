@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   BookOpen,
@@ -41,6 +41,8 @@ interface WatchQuickNavigatorProps {
   franchiseHub?: QuickFranchiseHub | null;
 }
 
+const CHUNK_SIZE = 15;
+
 export default function WatchQuickNavigator({
   seriesSlug,
   seriesTitle,
@@ -53,24 +55,57 @@ export default function WatchQuickNavigator({
   const activeChipRef = useRef<HTMLAnchorElement | null>(null);
   const relatedScrollRef = useRef<HTMLDivElement | null>(null);
 
-  // Tự động đưa nút Tập đang phát vào giữa tầm mắt trong thanh cuộn ngang (không làm trôi trang dọc)
+  const currentIdx = useMemo(() => {
+    const idx = episodes.findIndex((ep) => ep.partNumber === currentPartNumber);
+    return idx >= 0 ? idx : 0;
+  }, [episodes, currentPartNumber]);
+
+  const useRangeChunks = episodes.length > 16;
+  const [activeChunk, setActiveChunk] = useState(() => Math.floor(currentIdx / CHUNK_SIZE));
+
+  // Khi người dùng chuyển tập, tự động chuyển sang cụm tập chứa tập đang phát
   useEffect(() => {
-    if (!activeChipRef.current) return;
+    setActiveChunk(Math.floor(currentIdx / CHUNK_SIZE));
+  }, [currentIdx]);
+
+  useEffect(() => {
+    if (useRangeChunks || !activeChipRef.current) return;
     const chip = activeChipRef.current;
     const parent = chip.parentElement;
     if (!parent) return;
     const targetLeft = chip.offsetLeft - parent.clientWidth / 2 + chip.clientWidth / 2;
     parent.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
-  }, [currentPartNumber]);
+  }, [currentPartNumber, useRangeChunks]);
 
-  const currentIdx = episodes.findIndex((ep) => ep.partNumber === currentPartNumber);
   const prevEp = currentIdx > 0 ? episodes[currentIdx - 1] : null;
   const nextEp =
     currentIdx >= 0 && currentIdx < episodes.length - 1 ? episodes[currentIdx + 1] : null;
 
-  // Đưa các phần CÙNG BỘ PHIM lên đầu tiên, tiếp theo là các bộ liên quan cùng thể loại
-  const sortedRelated = [...relatedSeries].sort(
-    (a, b) => Number(Boolean(b.isSameMovie)) - Number(Boolean(a.isSameMovie))
+  const chunks = useMemo(() => {
+    if (!useRangeChunks) return [];
+    const totalChunks = Math.ceil(episodes.length / CHUNK_SIZE);
+    return Array.from({ length: totalChunks }, (_, idx) => {
+      const slice = episodes.slice(idx * CHUNK_SIZE, (idx + 1) * CHUNK_SIZE);
+      const firstNum = slice[0]?.partNumber ?? idx * CHUNK_SIZE + 1;
+      const lastNum = slice[slice.length - 1]?.partNumber ?? firstNum;
+      return {
+        index: idx,
+        label: `Tập ${firstNum}–${lastNum}`,
+        items: slice,
+      };
+    });
+  }, [episodes, useRangeChunks]);
+
+  const visibleEpisodes = useRangeChunks
+    ? chunks[activeChunk]?.items || episodes.slice(0, CHUNK_SIZE)
+    : episodes;
+
+  const sortedRelated = useMemo(
+    () =>
+      [...relatedSeries].sort(
+        (a, b) => Number(Boolean(b.isSameMovie)) - Number(Boolean(a.isSameMovie))
+      ),
+    [relatedSeries]
   );
   const sameMovieCount = sortedRelated.filter((r) => r.isSameMovie).length;
 
@@ -88,26 +123,24 @@ export default function WatchQuickNavigator({
   if (!hasMultipleEpisodes && !hasRelatedOrHub) return null;
 
   return (
-    <div className="space-y-3.5">
-      {/* 1. KHUNG CHỌN NHANH TẬP / SERVER CÙNG BỘ NGAY DƯỚI KHUNG VIDEO (HIỂN THỊ NỔI BẬT TRÊN MOBILE & TABLET + GỌN TRÊN DESKTOP) */}
+    <div className="space-y-3.5" data-cinema-dim="true">
+      {/* 1. KHUNG CHỌN NHANH TẬP / SERVER CÙNG BỘ (TÍCH HỢP PHÂN CỤM 1-15, 16-30 CHO PHIM DÀI 40 TẬP) */}
       {hasMultipleEpisodes && (
         <section
           aria-label="Chọn tập và server cùng bộ phim"
-          className="rounded-2xl bg-gradient-to-br from-[#110722]/95 via-[#0a0514]/95 to-slate-950 border border-cyan-500/35 shadow-[0_0_20px_rgba(6,182,212,0.12)] p-3.5 sm:p-4 space-y-3"
+          className="rounded-2xl bg-gradient-to-br from-[#120826]/95 via-[#0b0518]/95 to-slate-950 border border-cyan-500/35 shadow-[0_6px_24px_rgba(0,0,0,0.45)] p-3.5 sm:p-4 space-y-3"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <div className="w-7 h-7 rounded-lg bg-cyan-500/15 border border-cyan-400/40 flex items-center justify-center flex-shrink-0">
                 <ListVideo className="w-4 h-4 text-cyan-400" />
               </div>
-              <div>
-                <h2 className="text-sm sm:text-base font-extrabold text-white flex items-center gap-2">
-                  <span>Chọn Tập / Server Cùng Bộ</span>
-                  <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/35">
-                    Tập {currentPartNumber}/{episodes.length}
-                  </span>
-                </h2>
-              </div>
+              <h2 className="text-sm sm:text-base font-extrabold text-white flex items-center gap-2">
+                <span>Chọn Tập Cùng Bộ</span>
+                <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/35">
+                  Tập {currentPartNumber}/{episodes.length}
+                </span>
+              </h2>
             </div>
 
             <div className="flex items-center gap-1.5">
@@ -134,7 +167,7 @@ export default function WatchQuickNavigator({
                 onClick={() => setShowEpisodeDetails((v) => !v)}
                 className="min-h-[36px] inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-purple-950/60 hover:bg-purple-900/70 border border-purple-500/35 text-xs font-semibold text-fuchsia-200 transition cursor-pointer"
               >
-                <span>{showEpisodeDetails ? 'Thu gọn' : 'Tên tập'}</span>
+                <span>{showEpisodeDetails ? 'Thu gọn' : 'Chi tiết'}</span>
                 {showEpisodeDetails ? (
                   <ChevronUp className="w-3.5 h-3.5" />
                 ) : (
@@ -144,16 +177,38 @@ export default function WatchQuickNavigator({
             </div>
           </div>
 
-          {/* Dải nút chọn Tập / Server 1 chạm chuẩn công thái học Mobile (Tap target >= 40px) */}
+          {/* Thanh phân cụm nhanh (Tập 1–15 | Tập 16–30 | Tập 31–40) giúp chọn tập trên Mobile không cần vuốt mỏi tay */}
+          {useRangeChunks && !showEpisodeDetails && (
+            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-0.5">
+              {chunks.map((ch) => {
+                const isChunkSelected = ch.index === activeChunk;
+                return (
+                  <button
+                    key={`chunk-${ch.index}`}
+                    type="button"
+                    onClick={() => setActiveChunk(ch.index)}
+                    className={`px-3 py-1.5 rounded-xl text-xs font-extrabold border whitespace-nowrap transition cursor-pointer ${
+                      isChunkSelected
+                        ? 'bg-cyan-500/20 border-cyan-400 text-cyan-200'
+                        : 'bg-slate-900/80 hover:bg-slate-800 border-slate-800 text-slate-400 hover:text-slate-200'
+                    }`}
+                  >
+                    {ch.label}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
           {!showEpisodeDetails ? (
             <div
               className={
-                episodes.length <= 10
-                  ? 'flex flex-wrap gap-2'
+                useRangeChunks || episodes.length <= 15
+                  ? 'grid grid-cols-3 xs:grid-cols-4 sm:grid-cols-5 md:grid-cols-6 gap-2'
                   : 'flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none snap-x'
               }
             >
-              {episodes.map((ep) => {
+              {visibleEpisodes.map((ep) => {
                 const isActive = ep.partNumber === currentPartNumber;
                 const isYt =
                   ep.platform === 'youtube' || (ep.embedUrl || '').includes('youtube.com');
@@ -162,9 +217,9 @@ export default function WatchQuickNavigator({
                     key={ep.id}
                     ref={isActive ? activeChipRef : null}
                     href={`/watch/${seriesSlug}?part=${ep.partNumber}`}
-                    className={`snap-start flex-shrink-0 min-h-[40px] min-w-[68px] px-3 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 border transition ${
+                    className={`min-h-[40px] px-2.5 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1 border transition ${
                       isActive
-                        ? 'bg-gradient-to-r from-cyan-600 to-purple-600 border-cyan-300 text-white shadow-[0_0_15px_rgba(6,182,212,0.45)]'
+                        ? 'bg-gradient-to-r from-cyan-600 to-purple-600 border-cyan-300 text-white shadow-[0_0_14px_rgba(6,182,212,0.4)]'
                         : 'bg-slate-900/90 hover:bg-slate-800 border-slate-700/90 hover:border-cyan-500/50 text-slate-200'
                     }`}
                   >
@@ -172,7 +227,7 @@ export default function WatchQuickNavigator({
                     <span>Tập {ep.partNumber}</span>
                     {isYt && (
                       <span
-                        className={`text-[9px] px-1 py-0.2 rounded font-bold ${
+                        className={`text-[9px] px-1 rounded font-bold ${
                           isActive
                             ? 'bg-black/35 text-cyan-100'
                             : 'bg-cyan-950 text-cyan-300 border border-cyan-500/30'
@@ -186,7 +241,7 @@ export default function WatchQuickNavigator({
               })}
             </div>
           ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-72 overflow-y-auto pr-1">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-72 overflow-y-auto custom-scrollbar pr-1">
               {episodes.map((ep) => {
                 const isActive = ep.partNumber === currentPartNumber;
                 return (
@@ -229,11 +284,11 @@ export default function WatchQuickNavigator({
         </section>
       )}
 
-      {/* 2. DẢI CHỌN NHANH CÁC PHẦN CÙNG HỆ LIỆT & BỘ PHIM LIÊN QUAN NGAY TRÊN MOBILE & DESKTOP (KHÔNG CẦN CUỘN QUA BÀI DÀI 800 TỪ) */}
+      {/* 2. DẢI CHỌN NHANH CÁC PHẦN CÙNG HỆ LIỆT & PHIM LIÊN QUAN NGAY DƯỚI VIDEO */}
       {hasRelatedOrHub && (
         <section
           aria-label="Các phần cùng bộ và phim liên quan"
-          className="rounded-2xl bg-[#0a0514]/85 border border-purple-500/30 p-3.5 sm:p-4 space-y-3"
+          className="rounded-2xl glass-panel border border-purple-500/30 p-3.5 sm:p-4 space-y-3"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2 min-w-0">
@@ -282,7 +337,7 @@ export default function WatchQuickNavigator({
           {sortedRelated.length > 0 && (
             <div
               ref={relatedScrollRef}
-              className="flex gap-3 overflow-x-auto pb-1.5 scrollbar-none snap-x snap-mandatory"
+              className="flex gap-3 overflow-x-auto pb-1 scrollbar-none snap-x snap-mandatory"
             >
               {sortedRelated.slice(0, 12).map((rel) => {
                 const cleanRelTitle = formatCleanHeadline(rel.title);

@@ -450,7 +450,10 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
       />
       {/* Breadcrumb Navigation gọn gàng trên Mobile để khung Video nằm trọn ngay trong màn hình đầu tiên */}
-      <div className="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-400 mb-2.5 sm:mb-4 overflow-hidden text-ellipsis whitespace-nowrap">
+      <div
+        data-cinema-dim="true"
+        className="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-400 mb-2.5 sm:mb-4 overflow-hidden text-ellipsis whitespace-nowrap"
+      >
         <Link href="/" className="hover:text-white transition">Trang chủ</Link>
         {franchiseHub && (
           <>
@@ -524,7 +527,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
           />
 
           {/* Tiêu đề & Tác vụ */}
-          <div className="space-y-4">
+          <div className="space-y-4" data-cinema-dim="true">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
                 <h1 className="text-xl sm:text-3xl font-bold text-white tracking-tight leading-snug">
@@ -726,18 +729,18 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
           </div>
         </div>
 
-        {/* Cột phụ: Danh sách tập (Next Episodes Playlist) & Quảng cáo Sidebar */}
-        <div className="space-y-6">
-          <div className="bg-[#0a0514]/80 backdrop-blur-md border border-purple-900/40 rounded-2xl p-4 shadow-xl">
+        {/* Cột phụ Desktop (Sticky): Danh sách tập & Phim Đề Xuất Xem Tiếp (ẩn danh sách tập lặp lại trên Mobile vì Mobile đã có WatchQuickNavigator ngay sát dưới video) */}
+        <div className="space-y-6 lg:sticky lg:top-20 lg:self-start" data-cinema-dim="true">
+          <div className="hidden lg:block glass-panel border border-purple-900/40 rounded-2xl p-4 shadow-xl">
             <div className="flex items-center justify-between pb-3 border-b border-purple-900/40">
-              <h3 className="font-bold text-white text-lg flex items-center gap-2">
+              <h3 className="font-extrabold text-white text-base flex items-center gap-2">
                 <Play className="w-4 h-4 text-cyan-400 fill-cyan-400" />
                 <span>Danh Sách Tập ({episodesList.length})</span>
               </h3>
-              <span className="text-sm text-slate-400">Bấm để đổi tập</span>
+              <span className="text-xs text-slate-400">Bấm để đổi tập</span>
             </div>
 
-            <div className="divide-y divide-slate-800/60 mt-2 max-h-[520px] overflow-y-auto pr-1">
+            <div className="divide-y divide-slate-800/60 mt-2 max-h-[380px] overflow-y-auto custom-scrollbar pr-1">
               {episodesList.length === 0 && (
                 <div className="py-6 text-center text-xs text-slate-400">
                   Chưa có tập video nào. Hãy thêm tập đầu tiên tại trang Quản trị.
@@ -749,31 +752,37 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
                   <Link
                     key={ep.id}
                     href={`/watch/${series.slug}?part=${ep.partNumber}`}
-                    className={`flex items-center gap-3 p-3 rounded-xl my-1 transition ${
+                    className={`flex items-center gap-3 p-2.5 rounded-xl my-1 transition ${
                       isActive
-                        ? 'bg-purple-600/20 border border-purple-500/40 text-fuchsia-300 shadow-[inset_0_0_15px_rgba(168,85,247,0.2)]'
+                        ? 'bg-purple-600/20 border border-cyan-400/45 text-fuchsia-300 shadow-[inset_0_0_15px_rgba(6,182,212,0.15)]'
                         : 'hover:bg-purple-900/20 text-slate-300'
                     }`}
                   >
                     <div
-                      className={`w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center font-bold text-xs ${
-                        isActive ? 'bg-gradient-to-r from-cyan-600 to-purple-600 text-white shadow-[0_0_10px_rgba(168,85,247,0.5)] border-transparent' : 'bg-purple-900/30 border border-purple-500/20 text-slate-400'
+                      className={`w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center font-extrabold text-xs ${
+                        isActive
+                          ? 'bg-gradient-to-r from-cyan-600 to-purple-600 text-white shadow-[0_0_10px_rgba(6,182,212,0.45)]'
+                          : 'bg-purple-900/30 border border-purple-500/20 text-slate-400'
                       }`}
                     >
                       {ep.partNumber}
                     </div>
                     <div className="flex-1 min-w-0">
-                      <p className={`text-sm font-semibold truncate ${isActive ? 'text-white' : ''}`}>
-                        {ep.title}
+                      <p className={`text-xs sm:text-sm font-bold truncate ${isActive ? 'text-white' : ''}`}>
+                        {cleanDisplayTitle(ep.title || `Tập ${ep.partNumber}`)}
                       </p>
-                      <div className="flex items-center gap-2 text-xs text-slate-400 mt-0.5">
+                      <div className="flex items-center gap-2 text-[11px] text-slate-400 mt-0.5">
                         <span className="uppercase">{ep.platform}</span>
-                        <span>•</span>
-                        <span>{ep.aspectRatio === '9:16' ? 'Dọc (Reel)' : 'Ngang (16:9)'}</span>
+                        {ep.duration && (
+                          <>
+                            <span>•</span>
+                            <span className="text-amber-300/90 font-mono">{ep.duration}</span>
+                          </>
+                        )}
                       </div>
                     </div>
                     {isActive && (
-                      <span className="text-xs font-bold px-1.5 py-0.5 rounded bg-fuchsia-500 shadow-[0_0_10px_rgba(168,85,247,0.5)] text-white flex-shrink-0">
+                      <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-md bg-cyan-500/25 border border-cyan-400/40 text-cyan-200 flex-shrink-0">
                         Đang xem
                       </span>
                     )}
@@ -782,6 +791,62 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
               })}
             </div>
           </div>
+
+          {/* Kệ Đề Xuất Xem Tiếp Sticky bên phải cho Desktop giúp chuyển phim nhanh & tăng thời lượng phiên AdSense */}
+          {relatedSeries.length > 0 && (
+            <div className="hidden lg:block glass-panel border border-cyan-500/25 rounded-2xl p-4 shadow-xl space-y-3">
+              <div className="flex items-center justify-between pb-2.5 border-b border-purple-900/40">
+                <h3 className="font-extrabold text-white text-sm uppercase tracking-wider flex items-center gap-2">
+                  <Sparkles className="w-4 h-4 text-amber-400" />
+                  <span>Đề Xuất Xem Tiếp</span>
+                </h3>
+                {franchiseHub && (
+                  <Link
+                    href={`/bo-phim/${franchiseHub.hubSlug}`}
+                    className="text-xs font-bold text-cyan-400 hover:underline"
+                  >
+                    Đủ {franchiseHub.partCount} phần
+                  </Link>
+                )}
+              </div>
+              <div className="space-y-2.5 max-h-[430px] overflow-y-auto custom-scrollbar pr-1">
+                {relatedSeries.slice(0, 8).map((rel) => {
+                  const relTitle = cleanDisplayTitle(rel.title);
+                  return (
+                    <Link
+                      key={`side-rel-${rel.id}-${rel.slug}`}
+                      href={`/watch/${rel.slug}`}
+                      className="group flex items-start gap-2.5 p-1.5 rounded-xl hover:bg-slate-900/80 border border-transparent hover:border-cyan-500/30 transition"
+                    >
+                      <div className="relative w-28 aspect-video rounded-lg overflow-hidden bg-slate-950 flex-shrink-0 border border-slate-800">
+                        <img
+                          src={getSafeThumbnail(rel.thumbnail, rel.id || rel.slug)}
+                          alt={relTitle}
+                          loading="lazy"
+                          className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                        />
+                        {rel.isSameMovie && (
+                          <span className="absolute top-1 left-1 px-1.5 py-0.5 rounded bg-amber-500 text-[9px] font-black text-slate-950">
+                            Cùng bộ
+                          </span>
+                        )}
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <h4 className="text-xs font-bold text-slate-200 group-hover:text-cyan-300 line-clamp-2 leading-snug">
+                          {relTitle}
+                        </h4>
+                        {rel.channelName && (
+                          <p className="text-[11px] text-slate-400 truncate mt-1">
+                            {rel.channelName}
+                          </p>
+                        )}
+                      </div>
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          )}
 
           {/* Quảng cáo sidebar */}
           <AdBanner position="sidebar" />
@@ -820,7 +885,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         const hasSameMovie = combinedCards.some((c) => Boolean(c.badge));
 
         return (
-          <section className="mt-10 pt-8 border-t border-purple-900/40">
+          <section className="mt-10 pt-8 border-t border-purple-900/40" data-cinema-dim="true">
             <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
               <Sparkles className="w-5 h-5 text-cyan-400" />
               <span>{hasSameMovie ? 'Các Tập Cùng Phim & Đề Xuất Đang Hot' : 'Phim Đề Xuất Đang Hot'}</span>

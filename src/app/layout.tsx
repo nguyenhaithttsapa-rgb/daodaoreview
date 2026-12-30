@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Be_Vietnam_Pro, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import SiteFooter from "@/components/SiteFooter";
+import MobileBottomNav from "@/components/MobileBottomNav";
 import Script from "next/script";
 
 
-const geistSans = Geist({
+const beVietnamPro = Be_Vietnam_Pro({
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  subsets: ["latin", "vietnamese"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
 });
 
 const geistMono = Geist_Mono({
@@ -90,7 +93,7 @@ export default function RootLayout({
   return (
     <html
       lang="vi"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
+      className={`${beVietnamPro.variable} ${geistMono.variable} h-full antialiased dark scroll-smooth`}
     >
       <head>
         <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -125,17 +128,17 @@ export default function RootLayout({
           `}
         </Script>
 
-        {/* Hieu ung May mu / Neon Fog */}
-        <div className="fixed inset-0 pointer-events-none overflow-hidden z-[-1]">
-          <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-purple-600/20 rounded-full blur-[120px] animate-drift"></div>
-          <div className="absolute top-[30%] right-[-10%] w-[40%] h-[60%] bg-cyan-600/20 rounded-full blur-[150px] animate-drift-slow"></div>
-          <div className="absolute bottom-[-20%] left-[20%] w-[60%] h-[50%] bg-fuchsia-600/20 rounded-full blur-[140px] animate-drift-slower"></div>
-        </div>
+        {/* Ánh sáng nền Cinema Ambient siêu nhẹ GPU (0 repaint khi phát video dài trên Mobile) */}
+        <div
+          aria-hidden="true"
+          className="fixed inset-0 pointer-events-none z-[-1] bg-[radial-gradient(ellipse_75%_50%_at_15%_0%,rgba(147,51,234,0.16),transparent_65%),radial-gradient(ellipse_60%_50%_at_88%_25%,rgba(6,182,212,0.13),transparent_65%),radial-gradient(ellipse_70%_45%_at_50%_100%,rgba(217,70,239,0.10),transparent_70%)]"
+        />
 
-        <div className="relative z-0 flex flex-col min-h-screen">
+        <div className="relative z-0 flex flex-col min-h-screen pb-16 md:pb-0">
           <Navbar />
-          <main className="flex-1">{children}</main>
+          <main id="main-content" className="flex-1">{children}</main>
           <SiteFooter />
+          <MobileBottomNav />
         </div>
       </body>
     </html>

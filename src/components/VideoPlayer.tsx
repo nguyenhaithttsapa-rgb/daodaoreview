@@ -13,6 +13,7 @@ import {
   X,
   RotateCcw,
   RotateCw,
+  Lightbulb,
 } from 'lucide-react';
 import { Episode } from '@/types/video';
 import { trackGaEvent } from '@/lib/analytics';
@@ -213,6 +214,16 @@ export default function VideoPlayer({
   const [sleepRemainingSec, setSleepRemainingSec] = useState<number>(0);
   const [sleepMenuOpen, setSleepMenuOpen] = useState(false);
   const [isSleepPaused, setIsSleepPaused] = useState(false);
+  // Chế độ Tắt đèn Rạp phim (Cinema Lights-Off)
+  const [lightsOff, setLightsOff] = useState(false);
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    document.body.classList.toggle('cinema-lights-off', lightsOff);
+    return () => {
+      document.body.classList.remove('cinema-lights-off');
+    };
+  }, [lightsOff]);
 
   const isVertical =
     episode.aspectRatio === '9:16' ||
@@ -630,12 +641,22 @@ export default function VideoPlayer({
         isFullscreen
           ? 'w-full h-full bg-black p-0 justify-center overflow-hidden'
           : `overflow-visible rounded-2xl shadow-[0_0_30px_rgba(168,85,247,0.15)] border border-purple-900/40 p-2 sm:p-3.5 space-y-2.5 ${
+              lightsOff ? 'z-[55] ring-2 ring-cyan-400/50 shadow-[0_0_60px_rgba(6,182,212,0.3)]' : ''
+            } ${
               isVertical
-                ? 'w-full max-w-[420px] mx-auto bg-[#0a0514]/85 backdrop-blur-xl'
-                : 'w-full bg-[#0a0514]/85 backdrop-blur-md'
+                ? 'w-full max-w-[420px] mx-auto bg-[#0a0514]/95 backdrop-blur-xl'
+                : 'w-full bg-[#0a0514]/95 backdrop-blur-md'
             }`
       }`}
     >
+      {/* Màn che Tắt đèn Rạp phim (bấm ra ngoài để bật lại đèn ngay) */}
+      {lightsOff && !isFullscreen && (
+        <div
+          aria-hidden="true"
+          onClick={() => setLightsOff(false)}
+          className="fixed inset-0 z-[-1] bg-black/82 backdrop-blur-[2px] cursor-pointer"
+        />
+      )}
       {/* Huy hiệu thứ tự phim & đồng hồ đếm ngược hẹn giờ ngủ góc trên bên trái */}
       {((typeof currentIndex === 'number' && typeof totalFilms === 'number' && !isFullscreen) ||
         sleepEndAt !== null) && (
@@ -898,6 +919,21 @@ export default function VideoPlayer({
                 </div>
               )}
             </div>
+
+            {/* Nút Tắt đèn Rạp phim giúp tập trung xem phim dài không mỏi mắt */}
+            <button
+              type="button"
+              onClick={() => setLightsOff((v) => !v)}
+              className={`min-h-[40px] flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-bold transition cursor-pointer ${
+                lightsOff
+                  ? 'bg-cyan-500 text-slate-950 border-cyan-300 shadow-[0_0_16px_rgba(34,211,238,0.6)]'
+                  : 'bg-slate-900/90 hover:bg-slate-800 border-purple-500/35 text-slate-200 hover:text-cyan-200'
+              }`}
+              title={lightsOff ? 'Bật sáng lại giao diện xung quanh' : 'Tắt đèn xung quanh để tập trung xem phim'}
+            >
+              <Lightbulb className={`w-3.5 h-3.5 ${lightsOff ? 'text-slate-950 fill-slate-950' : 'text-cyan-300'}`} />
+              <span className="hidden xs:inline sm:inline">{lightsOff ? 'Bật đèn' : 'Tắt đèn'}</span>
+            </button>
           </div>
 
           {/* Cụm chuyển Phim khác / Phóng to ngang màn hình */}
