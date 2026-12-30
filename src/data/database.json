@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10516288_30631143",
+    "slug": "nam-ha-cuoc-doi-toi-o-hoan-thanh-hanh-trinh-lap-nghiep-nam-2005-nam-20-1143",
+    "title": "NAM HẠ: CUỘC ĐỜI TÔI Ở HOÀN THÀNH – HÀNH TRÌNH LẬP NGHIỆP NĂM 2005 Năm 2005, mang theo hành lý và khát vọng (Full Trọn Bộ 7:17:14)",
+    "description": "Bộ phim \"NAM HẠ: CUỘC ĐỜI TÔI Ở HOÀN THÀNH – HÀNH TRÌNH LẬP NGHIỆP NĂM 2005 Năm 2005, mang theo hành lý và khát vọng\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 17 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1051628830631143",
+    "coverImage": "/api/thumbnail/1051628830631143",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-10516288_30631143",
+        "seriesId": "series-long-10516288_30631143",
+        "partNumber": 1,
+        "title": "NAM HẠ: CUỘC ĐỜI TÔI Ở HOÀN THÀNH – HÀNH TRÌNH LẬP NGHIỆP NĂM 2005 Năm 2005, mang theo hành lý và khát vọng (Full Trọn Bộ 7:17:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1051628830631143",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1051628830631143&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "7:17:14",
+        "thumbnail": "/api/thumbnail/1051628830631143",
+        "viewsCount": 33914,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-14821656_40164430",
     "slug": "thap-nien-80-vo-chong-son-nam-bat-thoi-co-lang-le-phat-tai-va-mat-ke-g-4430",
     "title": "Thập Niên 80: Vợ Chồng Son Nắm Bắt Thời Cơ Lặng Lẽ Phát Tài, Vả Mặt Kẻ Ghen Ăn Tức Ở ( Phần 8 ) Ai chưa xem 7 (Full Trọn Bộ 2:16:03)",
