@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15265984_86044613",
+    "slug": "full-dinh-cao-tu-luc-canh-sinh-chieu-re-bang-5-lang-bac-u-khong-can-fu-4613",
+    "title": "FULL Đỉnh cao tự lực cánh sinh Chiêu rể bằng 5 lạng bạc ư Không cần! (Full Trọn Bộ 3:01:20)",
+    "description": "Trong thế giới khoa học viễn tưởng, có một người phụ nữ trẻ tài năng và quyết tâm, quyết định tự kiếm tiền để xây dựng một cuộc sống độc lập. Cô không cần đến sự giúp đỡ của bất kỳ ai, và đã tạo ra một cuộc sống ổn định cho bản thân. Tuy nhiên, cuộc sống của cô bắt đầu thay đổi khi cô gặp một chàng trai thâm tình và quyến rũ, người đã trở thành mục tiêu của cô. Khi nhịp độ của phim đạt đến cao trào, người xem sẽ được trải nghiệm một câu chuyện đầy cảm xúc và hành động. Câu chuyện xoay quanh cuộc đấu tranh giữa cô gái độc lập và chàng trai thâm tình, tạo ra một sự cân bằng thú vị giữa tình cảm và tự lực. Với thời lượng 3 giờ 1 phút, người xem sẽ được khám phá một thế giới đầy màu sắc và cảm xúc, và trải nghiệm một câu chuyện đầy thú vị.",
+    "thumbnail": "/api/thumbnail/1526598486044613",
+    "coverImage": "/api/thumbnail/1526598486044613",
+    "channelName": "Trùng Sinh Revieww",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-15265984_86044613",
+        "seriesId": "series-long-15265984_86044613",
+        "partNumber": 1,
+        "title": "FULL Đỉnh cao tự lực cánh sinh Chiêu rể bằng 5 lạng bạc ư Không cần! (Full Trọn Bộ 3:01:20)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1526598486044613",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1526598486044613&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:01:20",
+        "thumbnail": "/api/thumbnail/1526598486044613",
+        "viewsCount": 40049,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-46424360_25970841",
     "slug": "phan-1-tri-tri-em-khong-ngoan-roi-full-tron-bo-2-01-04-0841",
     "title": "Phần 1: Tri Tri, Em Không Ngoan Rồi! (Full Trọn Bộ 2:01:04)",
