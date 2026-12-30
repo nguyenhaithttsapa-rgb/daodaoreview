@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17274569_59086565",
+    "slug": "tap-1-thap-nhi-tu-tien-truyen-kiem-tien-tap-1-full-long-tieng-viet-lay-6565",
+    "title": "[TẬP 1] THẬP NHỊ TU TIÊN TRUYỆN (KIẾM TIÊN) – TẬP 1 FULL (Lồng Tiếng Việt) LẤY TRỘM LÒ RÁCH CỦA ÔNG NỘI ĐI (Full Trọn Bộ 1:58:35)",
+    "description": "Trong \"[TẬP 1] THẬP NHỊ TU TIÊN TRUYỆN (KIẾM TIÊN) – TẬP 1 FULL (Lồng Tiếng Việt) LẤY TRỘM LÒ RÁCH CỦA ÔNG NỘI ĐI\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 58 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thiên Đạo 3D Già Thiên Marathon thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1727456959086565",
+    "coverImage": "/api/thumbnail/1727456959086565",
+    "channelName": "Thiên Đạo 3D Già Thiên Marathon #116.3",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-17274569_59086565",
+        "seriesId": "series-long-17274569_59086565",
+        "partNumber": 1,
+        "title": "[TẬP 1] THẬP NHỊ TU TIÊN TRUYỆN (KIẾM TIÊN) – TẬP 1 FULL (Lồng Tiếng Việt) LẤY TRỘM LÒ RÁCH CỦA ÔNG NỘI ĐI (Full Trọn Bộ 1:58:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1727456959086565",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1727456959086565&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:58:35",
+        "thumbnail": "/api/thumbnail/1727456959086565",
+        "viewsCount": 57552,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-12365370_15387471",
     "slug": "full-tron-bo-phim-co-trang-hoa-ngu-hay-nhat-thai-tu-phi-gia-dao-thung--7471",
     "title": "[full] trọn bộ phim cổ trang Hoa ngữ hay nhất; THÁI TỬ PHI GIÁ ĐÁO Thùng 30 gói giấy ăn TopGia TẾT dập vân 4D (Full Trọn Bộ 2:23:32)",
