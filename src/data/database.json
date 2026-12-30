@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10375709_09395907",
+    "slug": "5-tieng-doi-mo-song-day-nhiep-chinh-vuong-phi-than-y-giang-the-chao-mu-5907",
+    "title": "[ 5 TIẾNG] ĐỘI MỒ SỐNG DẬY NHIẾP CHÍNH VƯƠNG PHI THẦN Y GIÁNG THẾ CHÀO MỪNG BẠN ĐẾN VỚI Hí Ảnh Các! (Full Trọn Bộ 5:04:57)",
+    "description": "\"[ 5 TIẾNG] ĐỘI MỒ SỐNG DẬY NHIẾP CHÍNH VƯƠNG PHI THẦN Y GIÁNG THẾ CHÀO MỪNG BẠN ĐẾN VỚI Hí Ảnh Các!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Đối mặt với cạm bẫy quyền mưu và sự đố kỵ chốn hoàng thành, nhân vật chính dùng mưu lược sắc bén cùng khí phách kiên định để lật tẩy kẻ gian, bảo vệ người thân cận và khẳng định vị thế vững chắc. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 4 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Vương Phi Thật Giả Phim Ngắn Hay thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1037570909395907",
+    "coverImage": "/api/thumbnail/1037570909395907",
+    "channelName": "Vương Phi Thật Giả Phim Ngắn Hay #176",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-10375709_09395907",
+        "seriesId": "series-long-10375709_09395907",
+        "partNumber": 1,
+        "title": "[ 5 TIẾNG] ĐỘI MỒ SỐNG DẬY NHIẾP CHÍNH VƯƠNG PHI THẦN Y GIÁNG THẾ CHÀO MỪNG BẠN ĐẾN VỚI Hí Ảnh Các! (Full Trọn Bộ 5:04:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1037570909395907",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1037570909395907&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:04:57",
+        "thumbnail": "/api/thumbnail/1037570909395907",
+        "viewsCount": 41386,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-95734018_3347073",
     "slug": "review-phim-tron-bo-full-phim-cau-be-thong-minh-vua-nhin-thay-chi-gai--7073",
     "title": "Review phim trọn bộ (full phim) - Cậu bé thông minh vừa nhìn thấy chị gái bán hàng rong thì biết ngay đó (Full Trọn Bộ 2:34:35)",
