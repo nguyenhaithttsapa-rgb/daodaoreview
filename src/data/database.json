@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15388407_01436554",
+    "slug": "ao-khoac-da-nu-linh-ton-xuyen-khong-ve-thap-nien-70-thien-kim-gia-lat--6554",
+    "title": "Áo Khoác Dạ NỮ LINH TÔN XUYÊN KHÔNG VỀ THẬP NIÊN 70 – THIÊN KIM GIẢ LẬT NGƯỢC SỐ PHẬN! (Full Trọn Bộ 5:41:38)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Áo Khoác Dạ NỮ LINH TÔN XUYÊN KHÔNG VỀ THẬP NIÊN 70 – THIÊN KIM GIẢ LẬT NGƯỢC SỐ PHẬN!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 41 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh BBTV Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1538840701436554",
+    "coverImage": "/api/thumbnail/1538840701436554",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-15388407_01436554",
+        "seriesId": "series-long-15388407_01436554",
+        "partNumber": 1,
+        "title": "Áo Khoác Dạ NỮ LINH TÔN XUYÊN KHÔNG VỀ THẬP NIÊN 70 – THIÊN KIM GIẢ LẬT NGƯỢC SỐ PHẬN! (Full Trọn Bộ 5:41:38)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1538840701436554",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1538840701436554&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:41:38",
+        "thumbnail": "/api/thumbnail/1538840701436554",
+        "viewsCount": 22636,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-22765812_13236458",
     "slug": "xuyen-thanh-nu-nhu-trong-truyen-co-mo-he-thong-diem-danh-viet-lai-so-p-6458",
     "title": "Xuyên thành nữ nhụ trong truyện, Cô mở hệ thống điểm danh viết lại số phận | Review Phim Ngắn (Full Trọn Bộ 2:43:08)",
