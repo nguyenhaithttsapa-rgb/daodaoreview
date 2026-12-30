@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-26678655_34173951_9",
+    "slug": "phan-1-xuyen-khong-ve-thoi-co-dai-phat-minh-ra-dien-thoai-tau-hoa-lam--9519",
+    "title": "Phần 1 | Xuyên Không Về Thời Cổ Đại, Phát Minh Ra Điện Thoại, Tàu Hỏa Làm Trùm Ở Đại Tần | Hà Nhân Vietsub (Full Trọn Bộ 56:06)",
+    "description": "Trong phần đầu của bộ phim này, chúng ta được đưa vào thế giới cổ đại của Đại Tần, nơi mà các nhân vật chính phải đối mặt với những thử thách và khó khăn. Một người đàn ông hiện đại bất ngờ được kéo vào thời đại này và phải thích nghi với cuộc sống mới. Anh ta không thể tin được khi thấy mình được trang bị một chiếc điện thoại thông minh, một công cụ mà anh ta đã từng sử dụng hàng ngày. Tuy nhiên, anh ta sớm nhận ra rằng chiếc điện thoại này không chỉ giúp anh ta liên lạc mà còn trở thành một công cụ để anh ta kiểm soát và thống trị thế giới cổ đại. Khi xem bộ phim này, bạn sẽ được trải nghiệm một thế giới đầy thú vị và bất ngờ. Với nhịp độ cao trào và các tình huống hài hước, bộ phim này sẽ mang lại cho bạn những cảm xúc bất ngờ và thú vị. Dù bạn có quan tâm đến thế giới cổ đại hay không, bộ phim này sẽ giúp bạn khám phá một thế giới mới và thú vị.",
+    "thumbnail": "/api/thumbnail/26678655341739519",
+    "coverImage": "/api/thumbnail/26678655341739519",
+    "channelName": "Hà Nhân Vietsub Mọi người nếu",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-26678655_34173951_9",
+        "seriesId": "series-long-26678655_34173951_9",
+        "partNumber": 1,
+        "title": "Phần 1 | Xuyên Không Về Thời Cổ Đại, Phát Minh Ra Điện Thoại, Tàu Hỏa Làm Trùm Ở Đại Tần | Hà Nhân Vietsub (Full Trọn Bộ 56:06)",
+        "originalUrl": "https://www.facebook.com/watch/?v=26678655341739519",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D26678655341739519&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "56:06",
+        "thumbnail": "/api/thumbnail/26678655341739519",
+        "viewsCount": 21000,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-12015885_85938593",
     "slug": "kiem-si-lang-thang-song-an-dat-mot-khi-rut-kiem-lien-khien-toan-bo-tu--8593",
     "title": "Kiếm Sĩ Lang Thang Sống Ẩn Dật, Một Khi Rút Kiếm Liền Khiến Toàn Bộ Tu Tiên Giới Chấn Động! (Full Trọn Bộ 3:18:31)",
