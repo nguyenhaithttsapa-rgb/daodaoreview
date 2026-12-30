@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11627989_69872032",
+    "slug": "2h17-full-phan-1-su-ton-cua-ta-la-de-nhat-nu-ma-dau-dong-chau-hoat-hin-2032",
+    "title": "[2H17 • FULL PHẦN 1] Sư Tôn Của Ta Là Đệ Nhất Nữ Ma Đầu Đông Châu — Hoạt Hình 3D Tu Tiên Thuyết Minh Tiếng (Full Trọn Bộ 2:16:30)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[2H17 • FULL PHẦN 1] Sư Tôn Của Ta Là Đệ Nhất Nữ Ma Đầu Đông Châu — Hoạt Hình 3D Tu Tiên Thuyết Minh Tiếng\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 16 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Nghịch Thiên Kỳ Tích Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1162798969872032",
+    "coverImage": "/api/thumbnail/1162798969872032",
+    "channelName": "Nghịch Thiên Kỳ Tích Review #311",
+    "genres": [
+      "Trọng Sinh",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-11627989_69872032",
+        "seriesId": "series-long-11627989_69872032",
+        "partNumber": 1,
+        "title": "[2H17 • FULL PHẦN 1] Sư Tôn Của Ta Là Đệ Nhất Nữ Ma Đầu Đông Châu — Hoạt Hình 3D Tu Tiên Thuyết Minh Tiếng (Full Trọn Bộ 2:16:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1162798969872032",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1162798969872032&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:16:30",
+        "thumbnail": "/api/thumbnail/1162798969872032",
+        "viewsCount": 37456,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-15858359_86041968",
     "slug": "van-yeu-do-luc-truyen-tron-bo-mua-13-ky-nguyen-sang-the-van-dao-quy-ch-1968",
     "title": "Vạn Yêu Đồ Lục Truyện - Trọn Bộ Mùa 13 (Kỷ Nguyên Sáng Thế - Vạn Đạo Quy Chân) | Mèo Béo review (Full Trọn Bộ 4:34:49)",
