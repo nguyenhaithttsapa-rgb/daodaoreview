@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-52770825_9964471",
+    "slug": "review-phim-duong-van-kiet-tron-bo-goc-nho-full-tron-bo-1-48-02-4471",
+    "title": "REVIEW PHIM : DƯƠNG VĂN KIỆT.TRỌN BỘ | Góc Nhỏ (Full Trọn Bộ 1:48:02)",
+    "description": "Bộ phim \"Dương Văn Kiệt.Trọn Bộ\" là một tác phẩm hoạt hình 3D đầy màu sắc và hấp dẫn. Câu chuyện xoay quanh cuộc phiêu lưu của một nhân vật chính tên là Dương Văn Kiệt, người đã trở thành một nhân vật huyền thoại trong thế giới hoạt hình. Biến cố mở đầu của phim là việc Dương Văn Kiệt bị bắt cóc bởi một nhóm tội phạm khủng khiếp, khiến cho anh phải đối mặt với một cuộc chiến sống còn để tìm lại tự do. Cuộc phiêu lưu của Dương Văn Kiệt đã mang lại một nhịp độ cao trào đầy kịch tính và cảm xúc cho người xem. Với thời lượng 1 giờ 48 phút, bộ phim này đã tạo ra một trải nghiệm xem đầy thú vị và hấp dẫn. Người xem sẽ được theo dõi từng bước của Dương Văn Kiệt trong cuộc chiến đấu của mình, từ những khoảnh khắc đầy hồi hộp đến những giây phút đầy hào hứng.",
+    "thumbnail": "/api/thumbnail/527708259964471",
+    "coverImage": "/api/thumbnail/527708259964471",
+    "channelName": "Ghiền Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-52770825_9964471",
+        "seriesId": "series-long-52770825_9964471",
+        "partNumber": 1,
+        "title": "REVIEW PHIM : DƯƠNG VĂN KIỆT.TRỌN BỘ | Góc Nhỏ (Full Trọn Bộ 1:48:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=527708259964471",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D527708259964471&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:48:02",
+        "thumbnail": "/api/thumbnail/527708259964471",
+        "viewsCount": 2400,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-12161482_20986052",
     "slug": "dau-pha-thuong-khung-p1-tron-bo-12-tap-dau-pha-thuong-khung-phan-1-ban-6052",
     "title": "️ Đấu phá thương khung P1 Trọn bộ 12 tập Đấu phá thương khung phần 1 bản thuyết minh 4K đã lên sóng cho cả nhà cày liền. (Full Trọn Bộ 3:00:06)",
