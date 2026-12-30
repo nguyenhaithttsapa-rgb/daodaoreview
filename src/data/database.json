@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19843873_69638978",
+    "slug": "mac-do-cong-nhan-di-hop-lop-chi-co-co-ay-len-tieng-bao-ve-toi-mot-buoi-8978",
+    "title": "MẶC ĐỒ CÔNG NHÂN ĐI HỌP LỚP – CHỈ CÓ CÔ ẤY LÊN TIẾNG BẢO VỆ TÔI Một buổi họp lớp tưởng chừng là dịp gặp lại (Full Trọn Bộ 3:18:52)",
+    "description": "Bộ phim \"MẶC ĐỒ CÔNG NHÂN ĐI HỌP LỚP – CHỈ CÓ CÔ ẤY LÊN TIẾNG BẢO VỆ TÔI Một buổi họp lớp tưởng chừng là dịp gặp lại\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 18 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1984387369638978",
+    "coverImage": "/api/thumbnail/1984387369638978",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-19843873_69638978",
+        "seriesId": "series-long-19843873_69638978",
+        "partNumber": 1,
+        "title": "MẶC ĐỒ CÔNG NHÂN ĐI HỌP LỚP – CHỈ CÓ CÔ ẤY LÊN TIẾNG BẢO VỆ TÔI Một buổi họp lớp tưởng chừng là dịp gặp lại (Full Trọn Bộ 3:18:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1984387369638978",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1984387369638978&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:18:52",
+        "thumbnail": "/api/thumbnail/1984387369638978",
+        "viewsCount": 38031,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-47344260_53494230",
     "slug": "quan-thuong-dung-hon-thiep-nua-phan-1-moi-nguoi-ung-ho-em-thi-vao-shop-4230",
     "title": "Quân Thượng Đừng Hôn Thiếp Nữa Phần 1 Mọi người ủng hộ em thì vào shoppe đặt vào món để em có kinh phí ra (Full Trọn Bộ 1:30:47)",
