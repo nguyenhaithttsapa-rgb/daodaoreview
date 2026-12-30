@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11280208_96536676",
+    "slug": "xuyen-khong-thanh-de-nhat-hoan-kho-phan-2-tiep-tuc-theo-chan-to-vu-vi--6676",
+    "title": "《 푻푹푶̣푵 푩푶̣̂ 》Xuyên Không Thành Đệ Nhất Hoàn Khố Phần 2 tiếp tục theo chân Tô Vũ – vị thiếu gia nổi tiếng ăn (Full Trọn Bộ 2:14:07)",
+    "description": "Tô Vũ, vị thiếu gia nổi tiếng ăn chơi, lại có một bí mật không ai biết đến. Anh ta là một người có khả năng xuyên không, có thể di chuyển qua các thời kỳ khác nhau. Trong phần 2 của Xuyên Không Thành Đệ Nhất Hoàn Khố, Tô Vũ lại gặp phải một biến cố mới khi anh ta bị mắc kẹt trong một thời kỳ khác. Anh ta phải tìm cách trở về thời kỳ hiện tại và giải quyết các vấn đề của mình. Khi xem Xuyên Không Thành Đệ Nhất Hoàn Khố Phần 2, người xem sẽ được trải nghiệm một nhịp độ cao trào đầy bất ngờ. Cốt truyện đầy rẫy những biến động và tình huống khó lường, khiến cho người xem phải theo dõi đến cuối cùng. Với thời lượng 2 giờ 14 phút, bộ phim này sẽ mang lại cho người xem một trải nghiệm đầy thú vị và hấp dẫn.",
+    "thumbnail": "/api/thumbnail/1128020896536676",
+    "coverImage": "/api/thumbnail/1128020896536676",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-11280208_96536676",
+        "seriesId": "series-long-11280208_96536676",
+        "partNumber": 1,
+        "title": "《 푻푹푶̣푵 푩푶̣̂ 》Xuyên Không Thành Đệ Nhất Hoàn Khố Phần 2 tiếp tục theo chân Tô Vũ – vị thiếu gia nổi tiếng ăn (Full Trọn Bộ 2:14:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1128020896536676",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1128020896536676&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:14:07",
+        "thumbnail": "/api/thumbnail/1128020896536676",
+        "viewsCount": 22245,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-15265984_86044613",
     "slug": "full-dinh-cao-tu-luc-canh-sinh-chieu-re-bang-5-lang-bac-u-khong-can-fu-4613",
     "title": "FULL Đỉnh cao tự lực cánh sinh Chiêu rể bằng 5 lạng bạc ư Không cần! (Full Trọn Bộ 3:01:20)",
