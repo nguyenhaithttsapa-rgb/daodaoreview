@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-47660669_16947865",
+    "slug": "phan-1-7-he-thong-vo-han-hop-thanh-dai-de-tong-mon-cua-ta-vo-dich-chu--7865",
+    "title": "Phần 1-7 - Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên (P/S: Tông chủ Phiêu Miểu Tông (Full Trọn Bộ 31:35)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Phần 1-7 - Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên (P/S: Tông chủ Phiêu Miểu Tông\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 31 phút, âm thanh thuyết minh rõ ràng do kênh Phim Hot 24h thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/4766066916947865",
+    "coverImage": "/api/thumbnail/4766066916947865",
+    "channelName": "Phim Hot 24h",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-30",
+    "episodes": [
+      {
+        "id": "ep-long-47660669_16947865",
+        "seriesId": "series-long-47660669_16947865",
+        "partNumber": 1,
+        "title": "Phần 1-7 - Hệ Thống Vô Hạn Hợp Thành Đại Đế, Tông Môn Của Ta Vô Địch Chư Thiên (P/S: Tông chủ Phiêu Miểu Tông (Full Trọn Bộ 31:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4766066916947865",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4766066916947865&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "31:35",
+        "thumbnail": "/api/thumbnail/4766066916947865",
+        "viewsCount": 44327,
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "series-long-10457205_28590198",
     "slug": "tron-bo-full-phan-3-tap-dich-ngoai-mon-moi-nam-mot-canh-gioi-lam-vien--0198",
     "title": "▶️ Trọn bộ: FULL PHẦN 3 - TẠP DỊCH NGOẠI MÔN - MỖI NĂM MỘT CẢNH GIỚI : LÂM VIỄN DƯƠNG Xem FULL 3 Phần inb ad... (Full Trọn Bộ 4:52:13)",
@@ -15714,7 +15751,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-23464224_52825534",
@@ -163947,7 +163984,7 @@
     ],
     "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-30",
     "episodes": [
       {
         "id": "ep-long-23464224_52825534",
