@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14924701_79042645",
+    "slug": "toi-mang-dui-heo-muoi-khong-lo-den-du-tiec-hop-lop-mot-buoi-hop-lop-sa-2645",
+    "title": "TÔI MANG ĐÙI HEO MUỐI KHỔNG LỒ ĐẾN DỰ TIỆC HỌP LỚP Một buổi họp lớp sang trọng, nơi những người bạn cũ gặp (Full Trọn Bộ 3:00:02)",
+    "description": "Bộ phim \"TÔI MANG ĐÙI HEO MUỐI KHỔNG LỒ ĐẾN DỰ TIỆC HỌP LỚP Một buổi họp lớp sang trọng, nơi những người bạn cũ gặp\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 3 giờ trọn vẹn được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1492470179042645",
+    "coverImage": "/api/thumbnail/1492470179042645",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-14924701_79042645",
+        "seriesId": "series-long-14924701_79042645",
+        "partNumber": 1,
+        "title": "TÔI MANG ĐÙI HEO MUỐI KHỔNG LỒ ĐẾN DỰ TIỆC HỌP LỚP Một buổi họp lớp sang trọng, nơi những người bạn cũ gặp (Full Trọn Bộ 3:00:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1492470179042645",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1492470179042645&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "3:00:02",
+        "thumbnail": "/api/thumbnail/1492470179042645",
+        "viewsCount": 51098,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-18649634_27955839",
     "slug": "xuyen-toi-thap-nien-ta-co-he-thong-diem-danh-phan-4-ai-chua-xem-p1-2-3-5839",
     "title": "Xuyên Tới Thập Niên: Ta Có Hệ Thống Điểm Danh (Phần 4) Ai chưa xem P1+2+3 thì ghé qua đây nha: P1+2: P3: | Ô (Full Trọn Bộ 2:07:50)",
