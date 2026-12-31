@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17448289_10326364",
+    "slug": "he-thong-ket-duyen-cang-ket-giao-cang-manh-full-tron-bo-7-27-13-6364",
+    "title": "HỆ THỐNG KẾT DUYÊN – CÀNG KẾT GIAO, CÀNG MẠNH! (Full Trọn Bộ 7:27:13)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"HỆ THỐNG KẾT DUYÊN – CÀNG KẾT GIAO, CÀNG MẠNH!\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 27 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Xíu Review Phim 3D Tu Tiên thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1744828910326364",
+    "coverImage": "/api/thumbnail/1744828910326364",
+    "channelName": "Xíu Review Phim 3D Tu Tiên",
+    "genres": [
+      "Hoạt Hình 3D Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-17448289_10326364",
+        "seriesId": "series-long-17448289_10326364",
+        "partNumber": 1,
+        "title": "HỆ THỐNG KẾT DUYÊN – CÀNG KẾT GIAO, CÀNG MẠNH! (Full Trọn Bộ 7:27:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1744828910326364",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1744828910326364&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:27:13",
+        "thumbnail": "/api/thumbnail/1744828910326364",
+        "viewsCount": 38777,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-11744368_75228317",
     "slug": "tron-bo-dem-tinh-lang-co-em-full-tron-bo-5-12-33-8317",
     "title": "Trọn bộ: Đêm Tĩnh Lặng Có Em! (Full Trọn Bộ 5:12:33)",
