@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12236083_43957958",
+    "slug": "khong-muon-tu-tien-chi-muon-an-nhan-nao-ngo-van-thanh-bat-kha-chien-ba-7958",
+    "title": "Không Muốn Tu Tiên Chỉ Muốn An Nhàn - Nào Ngờ Vẫn Thành Bất Khả Chiến Bại. (Full Trọn Bộ 15:07:09)",
+    "description": "Bộ phim \"Không Muốn Tu Tiên Chỉ Muốn An Nhàn - Nào Ngờ Vẫn Thành Bất Khả Chiến Bại\" kể câu chuyện về cuộc sống của một người phụ nữ trung niên, vốn đã từng trải qua nhiều khó khăn và thử thách trong cuộc đời. Cô đã mất đi người thân yêu và phải đối mặt với những áp lực từ gia đình và xã hội. Trong bối cảnh này, cô quyết định tìm kiếm một cuộc sống an nhàn và bình yên. Nhịp độ cao trào của bộ phim đến từ những khoảnh khắc cảm động và khó quên khi nhân vật chính phải đối mặt với những khó khăn và thử thách. Mỗi cảnh quay đều mang lại cảm giác chân thực và gần gũi, giúp người xem dễ dàng liên hệ với nhân vật chính. Bộ phim kéo dài 15 giờ 7 phút, tạo ra một trải nghiệm xem bản dài trọn bộ đầy cảm xúc và đáng nhớ.",
+    "thumbnail": "/api/thumbnail/1223608343957958",
+    "coverImage": "/api/thumbnail/1223608343957958",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-12236083_43957958",
+        "seriesId": "series-long-12236083_43957958",
+        "partNumber": 1,
+        "title": "Không Muốn Tu Tiên Chỉ Muốn An Nhàn - Nào Ngờ Vẫn Thành Bất Khả Chiến Bại. (Full Trọn Bộ 15:07:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1223608343957958",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1223608343957958&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "15:07:09",
+        "thumbnail": "/api/thumbnail/1223608343957958",
+        "viewsCount": 35879,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-18986049_57809726",
     "slug": "review-phim-xuyen-khong-thanh-pha-gia-chi-tu-cong-tu-an-choi-dung-chie-9726",
     "title": "Review Phim : Xuyên không thành phá gia chi tử, công tử ăn chơi dùng chiêu độc làm chấn động cả triều đình (Full Trọn Bộ 5:38:57)",
