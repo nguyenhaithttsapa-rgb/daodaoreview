@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19073606_24033511",
+    "slug": "bo-toi-lam-nghe-boc-mo-full-tron-bo-32-01-3511",
+    "title": "Bố tôi làm nghề bốc mộ. (Full Trọn Bộ 32:01)",
+    "description": "Bộ phim \"Bố tôi làm nghề bốc mộ.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 32 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Truyện Hay Mỗi Đêm thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1907360624033511",
+    "coverImage": "/api/thumbnail/1907360624033511",
+    "channelName": "Truyện Hay Mỗi Đêm",
+    "genres": [
+      "Donghua Kiếm Lai 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-19073606_24033511",
+        "seriesId": "series-long-19073606_24033511",
+        "partNumber": 1,
+        "title": "Bố tôi làm nghề bốc mộ. (Full Trọn Bộ 32:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1907360624033511",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1907360624033511&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "32:01",
+        "thumbnail": "/api/thumbnail/1907360624033511",
+        "viewsCount": 62000,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-17783039_57113752",
     "slug": "xuyen-thanh-nu-phu-phan-dien-co-dinh-om-tien-bo-tron-nao-ngo-anh-chong-3752",
     "title": "Xuyên thành nữ phụ phản diện Cô định ôm tiền bỏ trốn, nào ngờ anh chồng lại cưng chiều hết mực | Review Phim Ngắn (Full Trọn Bộ 2:59:31)",
