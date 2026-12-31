@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11744368_75228317",
+    "slug": "tron-bo-dem-tinh-lang-co-em-full-tron-bo-5-12-33-8317",
+    "title": "Trọn bộ: Đêm Tĩnh Lặng Có Em! (Full Trọn Bộ 5:12:33)",
+    "description": "\"Đêm Tĩnh Lặng Có Em!\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 12 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Thỏ Phim 0H thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1174436875228317",
+    "coverImage": "/api/thumbnail/1174436875228317",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-11744368_75228317",
+        "seriesId": "series-long-11744368_75228317",
+        "partNumber": 1,
+        "title": "Trọn bộ: Đêm Tĩnh Lặng Có Em! (Full Trọn Bộ 5:12:33)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1174436875228317",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1174436875228317&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:33",
+        "thumbnail": "/api/thumbnail/1174436875228317",
+        "viewsCount": 13300,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-11981936_79213974",
     "slug": "full-dinh-cao-thuc-tinh-cua-me-bau-chong-bat-nhuong-xe-cho-tra-xanh-co-3974",
     "title": "FULL Đỉnh cao thức tỉnh của mẹ bầu Chồng bắt nhường xe cho trà xanh, cô lập tức quay lưng buông tay khiến anh (Full Trọn Bộ 1:38:41)",
