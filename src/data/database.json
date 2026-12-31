@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-10242100_20318288",
+    "slug": "set-ao-dai-cach-tan-mua-2-tu-tien-khong-cau-truong-sinh-chi-cau-phat-t-8288",
+    "title": "SET ÁO DÀI CÁCH TÂN [ MÙA 2 ] TU TIÊN KHÔNG CẦU TRƯỜNG SINH, CHỈ CẦU PHÁT TÀI – NỮ ĐỆ TỬ BÁ ĐẠO KHUẤY ĐẢO TU CHÂN GIỚI! (Full Trọn Bộ 4:19:51)",
+    "description": "Trong bộ phim Set Áo Dài Cách Tân [ Mù a 2 ] Tu Tiên Không Cầu Trường Sinh, Chỉ Cầu Phát Tài - Nữ Đệ Tử Bá Đạo Khụy Đảo Tu Chân Giới!, chúng ta được thấy một tông môn có nợ nần chồng chất, dẫn đến sự bất ổn và căng thẳng trong cuộc sống của các thành viên. Sư phụ và sư đệ của tông môn đang phải tìm cách giải quyết vấn đề tài chính, nhưng mọi thứ lại trở nên phức tạp khi xuất hiện một nữ đệ tử tài giỏi và kiên định. Khi xem bộ phim này, người xem sẽ được trải nghiệm một câu chuyện đầy đủ và hấp dẫn, với các nhân vật được thiết kế một cách tinh tế và phức tạp. Bộ phim sẽ đưa người xem vào thế giới của tông môn, nơi mà họ phải đối mặt với các thử thách và khó khăn trong cuộc sống. Với thời lượng 4 giờ 19 phút, người xem sẽ được thấy sự phát triển và thay đổi của các nhân vật, cũng như sự kết thúc đầy đủ và thỏa mãn của câu chuyện.",
+    "thumbnail": "/api/thumbnail/1024210020318288",
+    "coverImage": "/api/thumbnail/1024210020318288",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-10242100_20318288",
+        "seriesId": "series-long-10242100_20318288",
+        "partNumber": 1,
+        "title": "SET ÁO DÀI CÁCH TÂN [ MÙA 2 ] TU TIÊN KHÔNG CẦU TRƯỜNG SINH, CHỈ CẦU PHÁT TÀI – NỮ ĐỆ TỬ BÁ ĐẠO KHUẤY ĐẢO TU CHÂN GIỚI! (Full Trọn Bộ 4:19:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1024210020318288",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1024210020318288&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:19:51",
+        "thumbnail": "/api/thumbnail/1024210020318288",
+        "viewsCount": 49902,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-17496186_93259759",
     "slug": "full-tap-01-486-hon-su-an-the-gia-lam-tho-xoa-bop-binh-thuong-nao-ngo--9759",
     "title": "[Full Tập 01~486] Hồn sư ẩn thế giả làm thợ xoa bóp bình thường Nào ngờ lại có cô con gái mang dòng máu kì bí (Full Trọn Bộ 6:59:34)",
