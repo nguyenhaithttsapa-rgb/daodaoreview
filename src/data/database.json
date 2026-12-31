@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12025310_72305693",
+    "slug": "co-song-thanh-lap-tong-lieu-mua-cuc-than-bi-an-phan-1-tap-1-100-115-ta-5693",
+    "title": "Cố Song Thành Lập Tông, Liều Mua Cục Than Bí Ẩn — Phần 1 (Tập 1–100/115 tập) (Lồng Tiếng Việt Full HD) Cố (Full Trọn Bộ 1:49:27)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Cố Song Thành Lập Tông, Liều Mua Cục Than Bí Ẩn — Phần 1 (Tập 1–100/115 tập) (Lồng Tiếng Việt Full HD) Cố\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 49 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyền Huyễn 3D Thần Tọa Full Mùa thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1202531072305693",
+    "coverImage": "/api/thumbnail/1202531072305693",
+    "channelName": "Huyền Huyễn 3D Thần Tọa Full Mùa #196.5",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-12025310_72305693",
+        "seriesId": "series-long-12025310_72305693",
+        "partNumber": 1,
+        "title": "Cố Song Thành Lập Tông, Liều Mua Cục Than Bí Ẩn — Phần 1 (Tập 1–100/115 tập) (Lồng Tiếng Việt Full HD) Cố (Full Trọn Bộ 1:49:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1202531072305693",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1202531072305693&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:49:27",
+        "thumbnail": "/api/thumbnail/1202531072305693",
+        "viewsCount": 32141,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-15491214_07315264",
     "slug": "full-bo-16-phim-hoat-hinh-xuyen-khong-ve-dai-duong-kich-hoat-tap-hoa-c-5264",
     "title": "Full bộ: [16+] Phim hoạt hình Xuyên Không Về Đại Đường, Kích Hoạt Tạp Hóa Chư Thiên, Kể về hành trình mang... (Full Trọn Bộ 2:01:49)",
