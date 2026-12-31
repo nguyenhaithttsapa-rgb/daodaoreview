@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17700638_24838875",
+    "slug": "phan-1-1-y-phi-tai-gia-vuong-gia-doi-danh-phan-full-tron-bo-4-05-23-8875",
+    "title": "Phần 1 (1): Y Phi Tái Giá, Vương Gia Đòi Danh Phận! (Full Trọn Bộ 4:05:23)",
+    "description": "Trong thế giới cổ đại, Vương phi bị chồng ghẻ lạnh và muội hãm hại, suýt mất mạng khi sinh con. Bất ngờ, cô được đưa trở lại thời hiện đại và trở thành nữ đội trưởng của một đội cứu hộ. Cô phải đối mặt với những thách thức mới và phải học cách thích nghi với cuộc sống hiện đại. Sau khi trở về thời hiện đại, Vương phi phải đối mặt với những xung đột giữa bản thân và những người xung quanh. Cô phải học cách thích nghi với cuộc sống hiện đại và phải đối mặt với những thách thức mới. Quá trình thích nghi và đối mặt với thách thức này mang lại cho người xem một trải nghiệm hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/1770063824838875",
+    "coverImage": "/api/thumbnail/1770063824838875",
+    "channelName": "Thỏ Phim 0H",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-17700638_24838875",
+        "seriesId": "series-long-17700638_24838875",
+        "partNumber": 1,
+        "title": "Phần 1 (1): Y Phi Tái Giá, Vương Gia Đòi Danh Phận! (Full Trọn Bộ 4:05:23)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1770063824838875",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1770063824838875&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "4:05:23",
+        "thumbnail": "/api/thumbnail/1770063824838875",
+        "viewsCount": 4300,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-22651923_74375733",
     "slug": "full-kich-hoat-he-thong-than-ky-co-thon-nu-tu-luc-canh-sinh-xay-dung-c-5733",
     "title": "[FULL] Kích hoạt hệ thống thần kỳ Cô thôn nữ tự lực cánh sinh, xây dựng cuộc sống an yên bình dị giữa chốn thôn quê! (Full Trọn Bộ 5:50:20)",
