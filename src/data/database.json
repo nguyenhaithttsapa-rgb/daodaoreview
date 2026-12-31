@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15013046_51446863",
+    "slug": "chan-vay-da-xuyen-khong-ve-thap-nien-70-mang-theo-ca-nong-trai-khong-l-6863",
+    "title": "Chân Váy Dạ XUYÊN KHÔNG VỀ THẬP NIÊN 70, MANG THEO CẢ NÔNG TRẠI KHỔNG LỒ! (Full Trọn Bộ 4:28:45)",
+    "description": "Bộ phim \"Chân Váy Dạ XUYÊN KHÔNG VỀ THẬP NIÊN 70, MANG THEO CẢ NÔNG TRẠI KHỔNG LỒ!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 28 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh BBTV Review thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1501304651446863",
+    "coverImage": "/api/thumbnail/1501304651446863",
+    "channelName": "BBTV Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-15013046_51446863",
+        "seriesId": "series-long-15013046_51446863",
+        "partNumber": 1,
+        "title": "Chân Váy Dạ XUYÊN KHÔNG VỀ THẬP NIÊN 70, MANG THEO CẢ NÔNG TRẠI KHỔNG LỒ! (Full Trọn Bộ 4:28:45)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1501304651446863",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1501304651446863&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:28:45",
+        "thumbnail": "/api/thumbnail/1501304651446863",
+        "viewsCount": 2600,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-22376000_90481452",
     "slug": "full-tap-01-196-loi-nguyen-tan-nuong-thu-99-nang-doi-dau-nghich-canh-b-1452",
     "title": "[FULL Tập 01~196] Lời nguyền tân nương thứ 99 Nàng đối đầu nghịch cảnh, bước vào địa phủ nắm giữ quyền năng (Full Trọn Bộ 3:56:38)",
