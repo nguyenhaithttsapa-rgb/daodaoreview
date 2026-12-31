@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-23653459_44241609",
+    "slug": "xuyen-thanh-do-pha-gia-ta-mo-duong-doi-doi-phan-1-long-tieng-viet-full-1609",
+    "title": "Xuyên Thành Đồ Phá Gia, Ta Mở Đường Đổi Đời — Phần 1 (Lồng Tiếng Việt Full HD) Xuyên không thành công tử phá (Full Trọn Bộ 1:20:47)",
+    "description": "Trong thế giới hiện đại, nơi mà công nghệ và thời gian đã trở thành những yếu tố quan trọng trong cuộc sống, một cậu bé tên Lâm Thần đã mở mắt và bắt đầu cuộc phiêu lưu của mình. Cậu là một người không thành công, luôn gặp rắc rối và phá hoại cuộc sống của gia đình. Cha của Lâm Thần luôn lo lắng về hành động của con trai mình, sợ rằng cậu sẽ mang họa cho gia đình. Nhịp độ của phim tăng cao khi Lâm Thần bắt đầu khám phá thế giới xung quanh và gặp gỡ những người bạn mới. Cảm xúc của người xem được đẩy lên cao khi họ chứng kiến cuộc phiêu lưu đầy thách thức và thử thách của cậu bé này. Với thời lượng 1 giờ 20 phút, phim mang đến cho người xem một trải nghiệm đầy hấp dẫn và thú vị.",
+    "thumbnail": "/api/thumbnail/2365345944241609",
+    "coverImage": "/api/thumbnail/2365345944241609",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-23653459_44241609",
+        "seriesId": "series-long-23653459_44241609",
+        "partNumber": 1,
+        "title": "Xuyên Thành Đồ Phá Gia, Ta Mở Đường Đổi Đời — Phần 1 (Lồng Tiếng Việt Full HD) Xuyên không thành công tử phá (Full Trọn Bộ 1:20:47)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2365345944241609",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2365345944241609&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:20:47",
+        "thumbnail": "/api/thumbnail/2365345944241609",
+        "viewsCount": 30552,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-11964054_66582193",
     "slug": "full-bi-gai-bay-ga-di-gan-no-cho-anh-trai-co-gai-tron-len-nui-cao-nao--2193",
     "title": "[FULL] Bị gài bẫy gả đi gán nợ cho anh trai Cô gái trốn lên núi cao, nào ngờ gặp đúng chân ái được cưng chiều (Full Trọn Bộ 2:29:52)",
