@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11713936_99006507",
+    "slug": "full-tuong-toi-im-lang-vi-con-yeu-ban-trai-cu-lam-dau-ngo-toi-dang-am--6507",
+    "title": "[FULL] Tưởng tôi im lặng vì còn yêu bạn trai cũ lắm Đâu ngờ tôi đang âm thầm lưu từng bằng chứng để tiễn anh (Full Trọn Bộ 1:39:13)",
+    "description": "Bộ phim \"Tưởng tôi im lặng vì còn yêu bạn trai cũ lắm\" kể về một cô gái vẫn còn yêu thương người bạn trai cũ của mình. Mặc dù đã chia tay, cô vẫn lưu giữ mọi bằng chứng để chứng minh rằng người yêu cũ của mình đã phản bội mình. Cô đã âm thầm thu thập các bằng chứng để khi nào có cơ hội, cô sẽ tiễn người yêu cũ ra khỏi cuộc sống một cách cay đắng. Bộ phim mang đến một nhịp độ cao trào đầy thú vị, giúp người xem trải nghiệm cảm xúc mạnh mẽ. Khi xem bản dài trọn bộ, bạn sẽ được chiêm ngưỡng cuộc đấu trí giữa người yêu cũ và cô gái vẫn còn yêu thương mình. Cảm xúc đầy phức tạp và mâu thuẫn sẽ được thể hiện một cách chân thực, giúp bạn có thể hiểu rõ hơn về tâm lý của các nhân vật.",
+    "thumbnail": "/api/thumbnail/1171393699006507",
+    "coverImage": "/api/thumbnail/1171393699006507",
+    "channelName": "Chị Đại Review",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-11713936_99006507",
+        "seriesId": "series-long-11713936_99006507",
+        "partNumber": 1,
+        "title": "[FULL] Tưởng tôi im lặng vì còn yêu bạn trai cũ lắm Đâu ngờ tôi đang âm thầm lưu từng bằng chứng để tiễn anh (Full Trọn Bộ 1:39:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1171393699006507",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1171393699006507&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:39:13",
+        "thumbnail": "/api/thumbnail/1171393699006507",
+        "viewsCount": 50273,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-15013327_38026831",
     "slug": "trong-sinh-dung-di-nang-giup-chong-ngoc-va-ca-doi-thoat-canh-doi-ngheo-6831",
     "title": "Trọng sinh dùng dị năng Giúp chồng ngốc và cả đội thoát cảnh đói nghèo | Review Phim Ngắn (Full Trọn Bộ 1:39:05)",
