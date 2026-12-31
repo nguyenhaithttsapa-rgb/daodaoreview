@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11213972_37621883",
+    "slug": "xuyen-sach-thap-nien-70-doi-truong-mat-lanh-quyet-lay-than-bao-dap-rev-1883",
+    "title": "Xuyên Sách Thập Niên 70 Đội Truởng Mặt Lạnh quyết Lấy Thân Báo Đáp | Review Phim Ngắn (Full Trọn Bộ 2:47:19)",
+    "description": "\"Xuyên Sách Thập Niên 70 Đội Truởng Mặt Lạnh quyết Lấy Thân Báo Đáp\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 47 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Reel by Review Phim Ngắn thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1121397237621883",
+    "coverImage": "/api/thumbnail/1121397237621883",
+    "channelName": "Reel by Review Phim Ngắn",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-11213972_37621883",
+        "seriesId": "series-long-11213972_37621883",
+        "partNumber": 1,
+        "title": "Xuyên Sách Thập Niên 70 Đội Truởng Mặt Lạnh quyết Lấy Thân Báo Đáp | Review Phim Ngắn (Full Trọn Bộ 2:47:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1121397237621883",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1121397237621883&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:47:19",
+        "thumbnail": "/api/thumbnail/1121397237621883",
+        "viewsCount": 55276,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-17227336_22817541",
     "slug": "ma-than-nhan-sinh-khi-tu-van-thien-mua-2-mang-trong-minh-huyet-mach-ma-7541",
     "title": "MA THẦN NHÂN SINH: KHÍ TỬ VẤN THIÊN – MÙA 2 ️ Mang trong mình huyết mạch Ma Thần, Diệp Thu trở thành mục tiêu (Full Trọn Bộ 7:15:17)",
