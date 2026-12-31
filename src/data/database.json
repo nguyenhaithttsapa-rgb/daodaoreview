@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15471253_07267359",
+    "slug": "san-bat-o-bac-dai-hoang-bat-dau-tu-viec-den-nuong-nho-co-ruot-dat-chan-7359",
+    "title": "SĂN BẮT Ở BẮC ĐẠI HOANG – BẮT ĐẦU TỪ VIỆC ĐẾN NƯƠNG NHỜ CÔ RUỘT Đặt chân đến vùng Bắc Đại Hoang lạnh giá để (Full Trọn Bộ 5:31:29)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"SĂN BẮT Ở BẮC ĐẠI HOANG – BẮT ĐẦU TỪ VIỆC ĐẾN NƯƠNG NHỜ CÔ RUỘT Đặt chân đến vùng Bắc Đại Hoang lạnh giá để\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 31 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1547125307267359",
+    "coverImage": "/api/thumbnail/1547125307267359",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-15471253_07267359",
+        "seriesId": "series-long-15471253_07267359",
+        "partNumber": 1,
+        "title": "SĂN BẮT Ở BẮC ĐẠI HOANG – BẮT ĐẦU TỪ VIỆC ĐẾN NƯƠNG NHỜ CÔ RUỘT Đặt chân đến vùng Bắc Đại Hoang lạnh giá để (Full Trọn Bộ 5:31:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1547125307267359",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1547125307267359&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:31:29",
+        "thumbnail": "/api/thumbnail/1547125307267359",
+        "viewsCount": 45252,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-17448289_10326364",
     "slug": "he-thong-ket-duyen-cang-ket-giao-cang-manh-full-tron-bo-7-27-13-6364",
     "title": "HỆ THỐNG KẾT DUYÊN – CÀNG KẾT GIAO, CÀNG MẠNH! (Full Trọn Bộ 7:27:13)",
