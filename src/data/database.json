@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18986049_57809726",
+    "slug": "review-phim-xuyen-khong-thanh-pha-gia-chi-tu-cong-tu-an-choi-dung-chie-9726",
+    "title": "Review Phim : Xuyên không thành phá gia chi tử, công tử ăn chơi dùng chiêu độc làm chấn động cả triều đình (Full Trọn Bộ 5:38:57)",
+    "description": "Trong thế giới này, có một công tử ăn chơi nổi tiếng trên kinh thành, người ta gọi anh là Hoạt Diêm Vương. Dù danh tiếng không mấy tốt đẹp, nhưng anh ta lại sở hữu một khả năng đặc biệt, đó là có thể xuyên không. Một ngày nọ, anh được gọi đến triều đình, nơi anh đã gặp gỡ một người phụ nữ có sức mạnh phi thường, người này đã trở thành đối tượng của một âm mưu bí ẩn. Cuộc chiến giữa Hoạt Diêm Vương và những kẻ xấu đã bắt đầu. Với khả năng xuyên không của mình, anh đã lật đổ được những kẻ thù của mình và dần dần đã trở thành một nhân vật nổi tiếng trên toàn quốc. Những chiêu độc của anh đã làm chấn động cả triều đình, nhưng liệu anh có thể giữ được danh tiếng của mình trong tương lai? Trải nghiệm xem bộ phim này sẽ mang lại cho bạn một cảm giác phấn khích và bất ngờ, đặc biệt là khi bạn biết được bí mật về khả năng xuyên không của Hoạt Diêm Vương.",
+    "thumbnail": "/api/thumbnail/1898604957809726",
+    "coverImage": "/api/thumbnail/1898604957809726",
+    "channelName": "Vương Phi Độc Nhất Review Trọn Bộ #136.5",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-18986049_57809726",
+        "seriesId": "series-long-18986049_57809726",
+        "partNumber": 1,
+        "title": "Review Phim : Xuyên không thành phá gia chi tử, công tử ăn chơi dùng chiêu độc làm chấn động cả triều đình (Full Trọn Bộ 5:38:57)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1898604957809726",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1898604957809726&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "5:38:57",
+        "thumbnail": "/api/thumbnail/1898604957809726",
+        "viewsCount": 4500,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-52949221_44067589",
     "slug": "tron-bo-mua-6-den-mua-10-748-tap-lien-mach-full-tron-bo-10-52-01-7589",
     "title": "Trọn bộ Mùa 6 đến Mùa 10 (748 tập liền mạch)! (Full Trọn Bộ 10:52:01)",
