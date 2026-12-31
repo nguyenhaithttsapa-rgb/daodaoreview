@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19232898_15687951",
+    "slug": "dau-tam-giup-lam-sach-lam-diu-va-duong-am-danh-cho-da-kho-da-nhay-cam--7951",
+    "title": "Dầu tắm giúp làm sạch, làm dịu và dưỡng ẩm dành cho da khô, da nhạy cảm Bioderma Atoderm Huile De Douche 1L (Full Trọn Bộ 4:37:43)",
+    "description": "Trong năm 1982, một cô gái trẻ đã quyết định trở lại với quá khứ để thay đổi số phận của mình. Cô gái này không có hôn nhân hạnh phúc và đang tìm kiếm một cơ hội mới để tạo ra một cuộc sống tốt đẹp hơn. Bối cảnh phim được đặt ở một thời điểm đặc biệt, khi xã hội và công nghệ còn khá hạn chế. Cô gái trẻ này đã quyết định sử dụng một loại dầu tắm đặc biệt để giúp làm sạch, làm dịu và dưỡng ẩm cho da khô, da nhạy cảm của mình. Phim dài 4 giờ 37 phút này mang đến một trải nghiệm xem phim đầy thú vị và hấp dẫn. Với nhịp độ cao trào, người xem sẽ được theo dõi hành trình của cô gái trẻ này và cách thức cô đã sử dụng dầu tắm Bioderma Atoderm Huile De Douche 1L để cải thiện tình trạng da của mình. Phim sẽ mang đến cho người xem một cảm xúc sâu sắc và trải nghiệm xem phim đầy thú vị.",
+    "thumbnail": "/api/thumbnail/1923289815687951",
+    "coverImage": "/api/thumbnail/1923289815687951",
+    "channelName": "Tủn Mũm Mĩm Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-19232898_15687951",
+        "seriesId": "series-long-19232898_15687951",
+        "partNumber": 1,
+        "title": "Dầu tắm giúp làm sạch, làm dịu và dưỡng ẩm dành cho da khô, da nhạy cảm Bioderma Atoderm Huile De Douche 1L (Full Trọn Bộ 4:37:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1923289815687951",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1923289815687951&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:37:43",
+        "thumbnail": "/api/thumbnail/1923289815687951",
+        "viewsCount": 26486,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-95617341_4248221",
     "slug": "bi-mang-la-do-dien-cao-duong-van-nhat-quyet-tiep-chi-ra-trieu-full-tro-8221",
     "title": "Bị mắng là đồ điên, Cao Dương vẫn nhất quyết tiếp chỉ ra triều. (Full Trọn Bộ 2:45:45)",
