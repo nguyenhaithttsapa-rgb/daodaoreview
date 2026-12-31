@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15664086_65330574",
+    "slug": "kich-ban-sat-kinh-di-tong-hop-pho-ban-thon-phuong-vu-tron-bo-the-loai--0574",
+    "title": "Kịch Bản Sát Kinh Dị Tổng Hợp Phó Bản Thôn Phượng Vũ (TRỌN BỘ) Thể loại: Thế giới song song, Dị giới & Quy tắc quái đàm. (Full Trọn Bộ 42:12)",
+    "description": "Ở ngôi làng hẻo lánh mang tên Phượng Vũ, nhóm người chơi bất ngờ bị cuốn vào thế giới song song bí ẩn. Họ sớm nhận ra rằng làng này có một lịch sử phức tạp và những quy tắc kỳ lạ. Trước hết, họ phải đối mặt với những người dân làng, những người có vẻ ngoài bình thường nhưng ẩn chứa một sức mạnh đáng sợ. Đáng nói, những người chơi này không thể rời khỏi làng, và họ bắt đầu nhận ra rằng họ đã trở thành phần của một kịch bản sát kinh dị. Khi họ cố gắng tìm cách thoát khỏi làng, họ phải đối mặt với những thử thách khó khăn và những tình huống bất ngờ. Cảm giác sợ hãi và bất an bao quanh họ, và họ phải quyết định liệu họ có thể vượt qua được những thử thách này hay không. Qua đó, họ khám phá được những bí mật đằng sau làng Phượng Vũ và phải đối mặt với những hậu quả của những hành động của mình.",
+    "thumbnail": "/api/thumbnail/1566408665330574",
+    "coverImage": "/api/thumbnail/1566408665330574",
+    "channelName": "Thế Giới Đoản Kịch Đổi Đời Triệu View #115.4",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-15664086_65330574",
+        "seriesId": "series-long-15664086_65330574",
+        "partNumber": 1,
+        "title": "Kịch Bản Sát Kinh Dị Tổng Hợp Phó Bản Thôn Phượng Vũ (TRỌN BỘ) Thể loại: Thế giới song song, Dị giới & Quy tắc quái đàm. (Full Trọn Bộ 42:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1566408665330574",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1566408665330574&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "42:12",
+        "thumbnail": "/api/thumbnail/1566408665330574",
+        "viewsCount": 44478,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-27468940_39067067",
     "slug": "full-phan-6-trong-sinh-ve-thoi-bao-cap-co-gai-dung-linh-tuyen-cuu-chua-7067",
     "title": "[FULL] Phần 6 Trọng sinh về thời bao cấp Cô gái dùng linh tuyền cứu chữa quân nhân, nhận lại cha mẹ ruột đổi đời rực rỡ! (Full Trọn Bộ 5:55:40)",
