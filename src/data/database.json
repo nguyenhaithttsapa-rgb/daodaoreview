@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-yt_XYKdCwgdmnU",
+    "slug": "full-phim-cung-trong-sinh-nam-1988-em-trai-chon-lam-re-nha-giau-anh-tr-dmnu",
+    "title": "[Full Phim] Cùng Trọng Sinh Năm 1988- Em Trai Chọn Làm Rể Nhà Giàu, Anh Trai Cầm Tiền Lập Nghiệp | Phim ngôn (Full Trọn Bộ 2:11:50)",
+    "description": "Bộ phim \"Cùng Trọng Sinh Năm 1988- Em Trai Chọn Làm Rể Nhà Giàu, Anh Trai Cầm Tiền Lập Nghiệp\" xoay quanh cuộc sống của hai người trẻ, một em trai chọn làm rể nhà giàu và một anh trai quyết tâm lập nghiệp. Câu chuyện bắt đầu khi em trai của anh trai này chọn con đường dễ dàng hơn, chấp nhận làm rể nhà giàu để được hưởng thụ cuộc sống tiện nghi và giàu có. Trong khi đó, anh trai của em trai này vẫn kiên trì theo đuổi ước mơ của mình, quyết tâm lập nghiệp và tự chủ cuộc sống. Cùng nhau theo dõi hai nhân vật chính trong cuộc sống đầy thách thức và thử thách, bạn sẽ được trải nghiệm một câu chuyện đầy cảm xúc và ý nghĩa. Với nhịp độ cao trào và những tình huống bất ngờ, bộ phim sẽ khiến bạn không thể rời mắt. Hãy xem bản dài trọn bộ 2 giờ 11 phút để hiểu rõ hơn về cuộc sống và lựa chọn của hai người trẻ này.",
+    "thumbnail": "/api/thumbnail/yt_XYKdCwgdmnU",
+    "coverImage": "/api/thumbnail/yt_XYKdCwgdmnU",
+    "channelName": "Phim ngôn tình lãng mạn",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-yt_XYKdCwgdmnU",
+        "seriesId": "series-long-yt_XYKdCwgdmnU",
+        "partNumber": 1,
+        "title": "[Full Phim] Cùng Trọng Sinh Năm 1988- Em Trai Chọn Làm Rể Nhà Giàu, Anh Trai Cầm Tiền Lập Nghiệp | Phim ngôn (Full Trọn Bộ 2:11:50)",
+        "originalUrl": "https://www.youtube.com/watch?v=XYKdCwgdmnU",
+        "embedUrl": "https://www.youtube.com/embed/XYKdCwgdmnU?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:11:50",
+        "thumbnail": "/api/thumbnail/yt_XYKdCwgdmnU",
+        "viewsCount": 47521,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-42565133_54484277",
     "slug": "full-phan-4-doi-ban-than-cung-xuyen-khong-ve-thap-nien-lam-chi-em-dau--4277",
     "title": "[FULL] Phần 4 Đôi bạn thân cùng xuyên không về thập niên làm chị em dâu Quá thân thiết đến mức hai ông chồng (Full Trọn Bộ 2:23:41)",
