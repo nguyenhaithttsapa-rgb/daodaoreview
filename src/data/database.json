@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-22650092_37445517",
+    "slug": "ta-lam-hoang-thuc-o-dai-duong-mua-1-2-xiu-review-phim-hanquoc-full-tro-5517",
+    "title": "Ta Làm Hoàng Thúc Ở Đại Đường – Mùa 1+2 | Xíu Review Phim Hànquốc (Full Trọn Bộ 7:28:19)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Ta Làm Hoàng Thúc Ở Đại Đường – Mùa 1+2\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 28 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Xíu Review Phim 3D Tu Tiên thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2265009237445517",
+    "coverImage": "/api/thumbnail/2265009237445517",
+    "channelName": "Xíu Review Phim 3D Tu Tiên",
+    "genres": [
+      "Hoạt Hình 3D Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-22650092_37445517",
+        "seriesId": "series-long-22650092_37445517",
+        "partNumber": 1,
+        "title": "Ta Làm Hoàng Thúc Ở Đại Đường – Mùa 1+2 | Xíu Review Phim Hànquốc (Full Trọn Bộ 7:28:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2265009237445517",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2265009237445517&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:28:19",
+        "thumbnail": "/api/thumbnail/2265009237445517",
+        "viewsCount": 47819,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-17078520_97648245",
     "slug": "full-co-gai-tron-hon-cuu-mang-chang-trai-la-sa-co-lo-van-nao-ngo-anh-l-8245",
     "title": "[FULL] Cô gái trốn hôn cưu mang chàng trai lạ sa cơ lỡ vận Nào ngờ anh lại là thiếu gia quyền quý, si tình (Full Trọn Bộ 2:00:06)",
