@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15171078_99848252",
+    "slug": "ta-chinh-la-phap-su-ma-phap-dao-phap-cung-la-phap-full-tron-bo-9-16-15-8252",
+    "title": "Ta Chính Là Pháp Sư Ma Pháp Đạo Pháp Cũng Là Pháp. (Full Trọn Bộ 9:16:15)",
+    "description": "Trong bộ phim \"Ta Chính Là Pháp Sư Ma Pháp Đạo Pháp Cũng Là Pháp\", chúng ta được đưa vào thế giới của một người đàn ông bí ẩn và quyền lực, người tự xưng là Pháp Sư Ma Pháp. Anh ta sở hữu một sự thông minh và tài năng phi thường, nhưng cũng có một bóng tối trong tâm hồn. Cuộc đời của Pháp Sư Ma Pháp xoay quanh một sự kiện đặc biệt khi anh ta nhận được một hộp mật ong đặc biệt từ một người bạn cũ. Mật ong này chứa đựng một bí mật lớn và một nguy cơ tiềm ẩn, khiến Pháp Sư Ma Pháp phải đối mặt với một quyết định khó khăn. Bộ phim này mang lại một nhịp độ cao trào không ngừng, với những tình huống bất ngờ và những cuộc đấu trí đầy thú vị. Người xem sẽ phải theo dõi chặt chẽ để hiểu được những bí mật đằng sau hộp mật ong và hậu quả của nó. Với thời lượng 9 giờ 16 phút, bộ phim này chắc chắn sẽ mang lại một trải nghiệm xem đầy thách thức và thú vị cho người xem.",
+    "thumbnail": "/api/thumbnail/1517107899848252",
+    "coverImage": "/api/thumbnail/1517107899848252",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-15171078_99848252",
+        "seriesId": "series-long-15171078_99848252",
+        "partNumber": 1,
+        "title": "Ta Chính Là Pháp Sư Ma Pháp Đạo Pháp Cũng Là Pháp. (Full Trọn Bộ 9:16:15)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1517107899848252",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1517107899848252&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:16:15",
+        "thumbnail": "/api/thumbnail/1517107899848252",
+        "viewsCount": 20221,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-17948498_34924238",
     "slug": "khong-thiep-moi-khong-dan-su-lenh-cung-chang-quen-truong-lao-nao-be-nh-4238",
     "title": "Không thiệp mời, không Đan Sư Lệnh, cũng chẳng quen trưởng lão nào — bé Nhu Nhu 6 tuổi tới Dược Vương Cốc tìm (Full Trọn Bộ 1:32:04)",
