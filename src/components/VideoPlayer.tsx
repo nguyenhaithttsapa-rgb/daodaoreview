@@ -46,6 +46,7 @@ interface FbPlayerInstance {
   getDuration?: () => number;
   pause?: () => void;
   play?: () => void;
+  subscribe?: (eventName: string, cb: () => void) => void;
 }
 
 declare global {
@@ -107,6 +108,32 @@ function ensureYouTubeApiLoaded(): Promise<void> {
 
 function ensureFacebookSdkLoaded(): Promise<void> {
   if (typeof window === 'undefined') return Promise.resolve();
+  // Chặn m.facebook.com tự động cướp Fullscreen trên thẻ iframe con ngay cú chạm Play đầu tiên trên điện thoại (che mất nút ±10s)
+  const winAny = window as unknown as { __ddrPatchedFbIframeFs?: boolean };
+  if (!winAny.__ddrPatchedFbIframeFs && typeof HTMLIFrameElement !== 'undefined') {
+    winAny.__ddrPatchedFbIframeFs = true;
+    const isTouchMobile =
+      typeof window.matchMedia === 'function' && window.matchMedia('(pointer: coarse)').matches;
+    if (isTouchMobile) {
+      const origSetAttr = HTMLIFrameElement.prototype.setAttribute;
+      HTMLIFrameElement.prototype.setAttribute = function (name: string, value: string) {
+        const lower = name.toLowerCase();
+        const id = this.id || '';
+        if (lower === 'allowfullscreen' && !id.startsWith('ddr_yt_')) {
+          return;
+        }
+        if (lower === 'src' && value.includes('facebook.com') && value.includes('plugins/video.php')) {
+          this.removeAttribute('allowfullscreen');
+          origSetAttr.call(
+            this,
+            'allow',
+            "autoplay; encrypted-media; picture-in-picture; fullscreen 'none'"
+          );
+        }
+        return origSetAttr.call(this, name, value);
+      };
+    }
+  }
   if (!window.__ddrFbReadyListeners) {
     window.__ddrFbReadyListeners = new Map();
   }
@@ -131,10 +158,20 @@ function ensureFacebookSdkLoaded(): Promise<void> {
       if (window.FB) {
         window.FB.init({ xfbml: false, version: 'v19.0' });
         window.FB.Event.subscribe('xfbml.ready', (msg) => {
-          if (msg?.type === 'video' && msg.id && msg.instance) {
-            window.__ddrFbInstancesCache?.set(msg.id, msg.instance);
-            const listener = window.__ddrFbReadyListeners?.get(msg.id);
-            if (listener) listener(msg.instance);
+          if (msg?.type === 'video' && msg.instance) {
+            if (msg.id) {
+              window.__ddrFbInstancesCache?.set(msg.id, msg.instance);
+              const listener = window.__ddrFbReadyListeners?.get(msg.id);
+              if (listener) {
+                listener(msg.instance);
+                return;
+              }
+            }
+            if (window.__ddrFbReadyListeners && window.__ddrFbReadyListeners.size === 1) {
+              const [[onlyId, onlyCb]] = Array.from(window.__ddrFbReadyListeners.entries());
+              window.__ddrFbInstancesCache?.set(onlyId, msg.instance);
+              onlyCb(msg.instance);
+            }
           }
         });
       }
@@ -190,8 +227,22 @@ export default function VideoPlayer({
   const fbHostRef = useRef<HTMLDivElement>(null);
   const ytPlayerRef = useRef<YtPlayerInstance | null>(null);
   const fbPlayerRef = useRef<FbPlayerInstance | null>(null);
+  // Cầu nối postMessage trực tiếp cho YouTube Mobile & WebView (hoạt động ngay cả khi YT.Player onReady trễ)
+  const ytLiveTimeRef = useRef<number>(0);
+  const ytLiveDurRef = useRef<number>(0);
+  const ytBridgeReadyRef = useRef<boolean>(false);
+  // Bộ đệm vị trí tua cộng dồn liên tiếp (tap-tap-tap +10s/+20s/+30s mượt trên mạng 4G Mobile không bị dội ngược về mốc cũ)
+  const optimisticSeekRef = useRef<{ target: number; expiresAt: number } | null>(null);
+  // Đồng hồ mềm bổ trợ cho m.facebook.com trên iOS khi getCurrentPosition() chỉ cập nhật theo sự kiện
+  const fbClockRef = useRef<{ baseSec: number; startedAtMs: number | null; lastRawPos: number }>({
+    baseSec: 0,
+    startedAtMs: null,
+    lastRawPos: 0,
+  });
 
-  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [isNativeFullscreen, setIsNativeFullscreen] = useState(false);
+  const [isPseudoFullscreen, setIsPseudoFullscreen] = useState(false);
+  const isFullscreen = isNativeFullscreen || isPseudoFullscreen;
   const [transitioning, setTransitioning] = useState<{
     direction: 'next' | 'prev';
     title: string;
@@ -287,6 +338,7 @@ export default function VideoPlayer({
         if (typeof document !== 'undefined' && document.fullscreenElement) {
           document.exitFullscreen().catch(() => {});
         }
+        setIsPseudoFullscreen(false);
         // @ts-ignore
         if (typeof screen !== 'undefined' && screen.orientation && screen.orientation.unlock) {
           try {
@@ -315,13 +367,63 @@ export default function VideoPlayer({
     setUsePlainFbIframe(false);
     ytPlayerRef.current = null;
     fbPlayerRef.current = null;
+    ytLiveTimeRef.current = 0;
+    ytLiveDurRef.current = 0;
+    ytBridgeReadyRef.current = false;
+    optimisticSeekRef.current = null;
+    fbClockRef.current = { baseSec: 0, startedAtMs: null, lastRawPos: 0 };
   }, [episode.id, cleanEmbedUrl]);
 
-  // Khởi tạo cầu nối điều khiển YouTube IFrame API (0ms delay hiển thị vì gắn trực tiếp lên iframe sẵn có)
+  // Cầu nối YouTube kép: vừa gắn YT.Player IFrame API vừa bắt trực tiếp postMessage (infoDelivery) để tua ±10s nhạy 100% trên mọi trình duyệt Mobile/WebView
+  const sendYtListeningHandshake = useCallback(() => {
+    try {
+      ytIframeRef.current?.contentWindow?.postMessage(
+        JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }),
+        '*'
+      );
+    } catch {}
+  }, []);
+
   useEffect(() => {
     if (!isYoutube || isSleepPaused) return;
     let cancelled = false;
     let localPlayer: YtPlayerInstance | null = null;
+
+    const handleYtMessage = (ev: MessageEvent) => {
+      if (cancelled) return;
+      if (typeof ev.origin === 'string' && !ev.origin.includes('youtube')) return;
+      if (typeof ev.data !== 'string' || !ev.data.startsWith('{')) return;
+      try {
+        const payload = JSON.parse(ev.data);
+        if (
+          (payload?.event === 'initialDelivery' || payload?.event === 'infoDelivery') &&
+          payload.info
+        ) {
+          ytBridgeReadyRef.current = true;
+          if (typeof payload.info.currentTime === 'number') {
+            ytLiveTimeRef.current = payload.info.currentTime;
+          }
+          if (typeof payload.info.duration === 'number' && payload.info.duration > 0) {
+            ytLiveDurRef.current = payload.info.duration;
+          }
+        } else if (payload?.event === 'onReady') {
+          ytBridgeReadyRef.current = true;
+        }
+      } catch {}
+    };
+
+    window.addEventListener('message', handleYtMessage);
+    sendYtListeningHandshake();
+
+    let attempts = 0;
+    const handshakeTimer = window.setInterval(() => {
+      if (cancelled || ytBridgeReadyRef.current || attempts >= 15) {
+        window.clearInterval(handshakeTimer);
+        return;
+      }
+      attempts += 1;
+      sendYtListeningHandshake();
+    }, 1000);
 
     void ensureYouTubeApiLoaded().then(() => {
       if (cancelled || !ytIframeRef.current || !window.YT?.Player) return;
@@ -331,6 +433,7 @@ export default function VideoPlayer({
             onReady: (ev) => {
               if (!cancelled) {
                 ytPlayerRef.current = ev.target;
+                ytBridgeReadyRef.current = true;
               }
             },
           },
@@ -340,30 +443,80 @@ export default function VideoPlayer({
 
     return () => {
       cancelled = true;
+      window.removeEventListener('message', handleYtMessage);
+      window.clearInterval(handshakeTimer);
       ytPlayerRef.current = null;
       void localPlayer;
     };
-  }, [isYoutube, cleanEmbedUrl, isSleepPaused]);
+  }, [isYoutube, cleanEmbedUrl, isSleepPaused, sendYtListeningHandshake]);
 
-  // Khởi tạo cầu nối điều khiển Facebook Embedded Video API (+ tự lùi về iframe thuần sau 4s nếu AdBlock chặn SDK)
+  // Khởi tạo cầu nối điều khiển Facebook Embedded Video API (+ chặn m.facebook.com tự chiếm fullscreen đè mất nút ±10s trên iPhone)
   useEffect(() => {
     if (!isFacebook || !fbCanonicalHref || isSleepPaused || usePlainFbIframe) return;
     let cancelled = false;
 
-    const onReady = (instance: FbPlayerInstance) => {
-      if (!cancelled) {
-        fbPlayerRef.current = instance;
+    const stripIframeFullscreenHijack = () => {
+      const iframe = fbHostRef.current?.querySelector('iframe');
+      if (iframe) {
+        if (iframe.hasAttribute('allowfullscreen')) {
+          iframe.removeAttribute('allowfullscreen');
+        }
+        const curAllow = iframe.getAttribute('allow') || '';
+        if (!curAllow.includes('autoplay')) {
+          iframe.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture');
+        }
       }
+    };
+
+    const observer =
+      typeof MutationObserver !== 'undefined' && fbHostRef.current
+        ? new MutationObserver(() => stripIframeFullscreenHijack())
+        : null;
+    if (observer && fbHostRef.current) {
+      observer.observe(fbHostRef.current, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        attributeFilter: ['allowfullscreen'],
+      });
+    }
+
+    const bindFbEvents = (instance: FbPlayerInstance) => {
+      if (cancelled) return;
+      fbPlayerRef.current = instance;
+      try {
+        instance.subscribe?.('startedPlaying', () => {
+          const cur = Number(instance.getCurrentPosition?.() || 0);
+          if (cur > 0) {
+            fbClockRef.current.baseSec = cur;
+            fbClockRef.current.lastRawPos = cur;
+          }
+          fbClockRef.current.startedAtMs = Date.now();
+        });
+        const onStopTick = () => {
+          const clock = fbClockRef.current;
+          const cur = Number(instance.getCurrentPosition?.() || 0);
+          if (cur > 0 && Math.abs(cur - clock.lastRawPos) > 0.25) {
+            clock.baseSec = cur;
+            clock.lastRawPos = cur;
+          } else if (clock.startedAtMs !== null) {
+            clock.baseSec += Math.max(0, (Date.now() - clock.startedAtMs) / 1000);
+          }
+          clock.startedAtMs = null;
+        };
+        instance.subscribe?.('paused', onStopTick);
+        instance.subscribe?.('finishedPlaying', onStopTick);
+      } catch {}
     };
 
     if (!window.__ddrFbReadyListeners) {
       window.__ddrFbReadyListeners = new Map();
     }
-    window.__ddrFbReadyListeners.set(fbDomId, onReady);
+    window.__ddrFbReadyListeners.set(fbDomId, bindFbEvents);
 
     const cached = window.__ddrFbInstancesCache?.get(fbDomId);
     if (cached) {
-      fbPlayerRef.current = cached;
+      bindFbEvents(cached);
     }
 
     void ensureFacebookSdkLoaded().then(() => {
@@ -371,6 +524,7 @@ export default function VideoPlayer({
       if (window.FB?.XFBML && fbHostRef.current) {
         try {
           window.FB.XFBML.parse(fbHostRef.current);
+          stripIframeFullscreenHijack();
         } catch {
           setUsePlainFbIframe(true);
         }
@@ -379,16 +533,20 @@ export default function VideoPlayer({
       }
     });
 
+    // Chờ đủ 10s trên mạng 4G di động trước khi kết luận AdBlock chặn connect.facebook.net
     const fallbackTimer = window.setTimeout(() => {
       if (cancelled) return;
       const hasRenderedIframe = Boolean(fbHostRef.current?.querySelector('iframe'));
       if (!hasRenderedIframe) {
         setUsePlainFbIframe(true);
+      } else {
+        stripIframeFullscreenHijack();
       }
-    }, 4000);
+    }, 10000);
 
     return () => {
       cancelled = true;
+      observer?.disconnect();
       window.clearTimeout(fallbackTimer);
       window.__ddrFbReadyListeners?.delete(fbDomId);
       window.__ddrFbInstancesCache?.delete(fbDomId);
@@ -425,16 +583,42 @@ export default function VideoPlayer({
         }, 950);
       };
 
-      // 1. Luồng YouTube IFrame API
-      if (isYoutube && ytPlayerRef.current && typeof ytPlayerRef.current.seekTo === 'function') {
+      const now = Date.now();
+
+      // 1. Luồng YouTube (kết hợp YT.Player API + postMessage trực tiếp cho Mobile Safari/Chrome/WebView)
+      const hasYtApi = Boolean(ytPlayerRef.current && typeof ytPlayerRef.current.seekTo === 'function');
+      const hasYtPostBridge = Boolean(ytBridgeReadyRef.current && ytIframeRef.current?.contentWindow);
+      if (isYoutube && (hasYtApi || hasYtPostBridge)) {
         try {
-          const cur = Number(ytPlayerRef.current.getCurrentTime?.() || 0);
-          const dur = Number(ytPlayerRef.current.getDuration?.() || 0);
+          const apiCur = hasYtApi ? Number(ytPlayerRef.current?.getCurrentTime?.() || 0) : 0;
+          const liveCur = apiCur > 0 ? apiCur : ytLiveTimeRef.current;
+          const baseCur =
+            optimisticSeekRef.current && now < optimisticSeekRef.current.expiresAt
+              ? optimisticSeekRef.current.target
+              : liveCur;
+          const dur = Number(ytPlayerRef.current?.getDuration?.() || ytLiveDurRef.current || 0);
           const target =
             dur > 0
-              ? Math.min(Math.max(0, cur + deltaSec), Math.max(0, dur - 1))
-              : Math.max(0, cur + deltaSec);
-          ytPlayerRef.current.seekTo(target, true);
+              ? Math.min(Math.max(0, baseCur + deltaSec), Math.max(0, dur - 1))
+              : Math.max(0, baseCur + deltaSec);
+
+          optimisticSeekRef.current = { target, expiresAt: now + 2000 };
+          ytLiveTimeRef.current = target;
+
+          if (hasYtApi) {
+            ytPlayerRef.current?.seekTo?.(target, true);
+          } else {
+            ytIframeRef.current?.contentWindow?.postMessage(
+              JSON.stringify({
+                event: 'command',
+                func: 'seekTo',
+                args: [target, true],
+                id: 1,
+                channel: 'widget',
+              }),
+              '*'
+            );
+          }
           showToast(deltaSec, target);
           trackGaEvent('video_seek_10s', {
             episode_id: episode.id,
@@ -445,15 +629,42 @@ export default function VideoPlayer({
         } catch {}
       }
 
-      // 2. Luồng Facebook Embedded Video Player API
+      // 2. Luồng Facebook Embedded Video Player API (hỗ trợ cả Desktop, Android & m.facebook.com trên iOS)
       if (isFacebook && fbPlayerRef.current && typeof fbPlayerRef.current.seek === 'function') {
         try {
-          const cur = Number(fbPlayerRef.current.getCurrentPosition?.() || 0);
+          const rawCur = Number(fbPlayerRef.current.getCurrentPosition?.() || 0);
           const dur = Number(fbPlayerRef.current.getDuration?.() || 0);
+          const clock = fbClockRef.current;
+
+          if (rawCur > 0 && Math.abs(rawCur - clock.lastRawPos) > 0.25) {
+            clock.baseSec = rawCur;
+            clock.lastRawPos = rawCur;
+            if (clock.startedAtMs !== null) {
+              clock.startedAtMs = now;
+            }
+          }
+
+          let baseCur: number;
+          if (optimisticSeekRef.current && now < optimisticSeekRef.current.expiresAt) {
+            baseCur = optimisticSeekRef.current.target;
+          } else if (clock.startedAtMs !== null && Math.abs(rawCur - clock.lastRawPos) <= 0.25) {
+            baseCur = clock.baseSec + Math.max(0, (now - clock.startedAtMs) / 1000);
+          } else {
+            baseCur = rawCur > 0 ? rawCur : clock.baseSec;
+          }
+
           const target =
             dur > 0
-              ? Math.min(Math.max(0, cur + deltaSec), Math.max(0, dur - 1))
-              : Math.max(0, cur + deltaSec);
+              ? Math.min(Math.max(0, baseCur + deltaSec), Math.max(0, dur - 1))
+              : Math.max(0, baseCur + deltaSec);
+
+          optimisticSeekRef.current = { target, expiresAt: now + 2200 };
+          clock.baseSec = target;
+          clock.lastRawPos = target;
+          if (clock.startedAtMs !== null) {
+            clock.startedAtMs = now;
+          }
+
           fbPlayerRef.current.seek(target);
           try {
             fbPlayerRef.current.play?.();
@@ -556,14 +767,37 @@ export default function VideoPlayer({
     };
   }, [episode.id, episode.seriesId, episode.partNumber, episode.platform, episode.aspectRatio, episode.duration]);
 
-  // Lắng nghe sự kiện thoát Fullscreen
+  // Lắng nghe sự kiện thoát Fullscreen (chỉ bật cờ khi chính khung containerRef đang Fullscreen để không ẩn nhầm thanh nút ±10s)
   useEffect(() => {
     const handleFullscreenChange = () => {
-      setIsFullscreen(!!document.fullscreenElement);
+      const fsEl =
+        document.fullscreenElement ||
+        (document as unknown as { webkitFullscreenElement?: Element | null }).webkitFullscreenElement ||
+        null;
+      setIsNativeFullscreen(Boolean(fsEl && fsEl === containerRef.current));
     };
     document.addEventListener('fullscreenchange', handleFullscreenChange);
-    return () => document.removeEventListener('fullscreenchange', handleFullscreenChange);
+    document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
+    return () => {
+      document.removeEventListener('fullscreenchange', handleFullscreenChange);
+      document.removeEventListener('webkitfullscreenchange', handleFullscreenChange);
+    };
   }, []);
+
+  // Khóa cuộn nền khi dùng chế độ Toàn màn hình CSS trên iPhone Safari (nơi div.requestFullscreen không khả dụng)
+  useEffect(() => {
+    if (!isPseudoFullscreen || typeof document === 'undefined') return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onEsc = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsPseudoFullscreen(false);
+    };
+    window.addEventListener('keydown', onEsc);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onEsc);
+    };
+  }, [isPseudoFullscreen]);
 
   const navigateToPrev = useCallback(() => {
     if (!prevFilm?.slug) return;
@@ -611,26 +845,47 @@ export default function VideoPlayer({
 
   const toggleFullscreen = async () => {
     try {
-      if (!document.fullscreenElement) {
-        await containerRef.current?.requestFullscreen();
-        setIsFullscreen(true);
+      if (isPseudoFullscreen) {
+        setIsPseudoFullscreen(false);
+        return;
+      }
+      const fsEl =
+        document.fullscreenElement ||
+        (document as unknown as { webkitFullscreenElement?: Element | null }).webkitFullscreenElement;
+      if (!fsEl) {
+        const el = containerRef.current as (HTMLDivElement & {
+          webkitRequestFullscreen?: () => Promise<void> | void;
+        }) | null;
+        if (el && typeof el.requestFullscreen === 'function') {
+          await el.requestFullscreen();
+          setIsNativeFullscreen(true);
+        } else if (el && typeof el.webkitRequestFullscreen === 'function') {
+          await el.webkitRequestFullscreen();
+          setIsNativeFullscreen(true);
+        } else {
+          // iPhone Safari không hỗ trợ requestFullscreen trên thẻ <div> -> bật Fullscreen khung viền CSS để giữ cụm nút -10s/+10s nổi trên màn hình
+          setIsPseudoFullscreen(true);
+        }
         trackGaEvent('episode_fullscreen', { episode_id: episode.id, platform: episode.platform });
         // @ts-ignore
-        if (screen.orientation && screen.orientation.lock) {
+        if (typeof screen !== 'undefined' && screen.orientation && screen.orientation.lock) {
           // @ts-ignore
           await screen.orientation.lock('landscape').catch(() => {});
         }
       } else {
-        await document.exitFullscreen();
-        setIsFullscreen(false);
+        if (typeof document.exitFullscreen === 'function') {
+          await document.exitFullscreen();
+        }
+        setIsNativeFullscreen(false);
         // @ts-ignore
-        if (screen.orientation && screen.orientation.unlock) {
+        if (typeof screen !== 'undefined' && screen.orientation && screen.orientation.unlock) {
           // @ts-ignore
           screen.orientation.unlock();
         }
       }
-    } catch (err) {
-      console.log('Fullscreen error:', err);
+    } catch {
+      // Fallback sang Pseudo Fullscreen nếu trình duyệt di động từ chối requestFullscreen trên thẻ div
+      setIsPseudoFullscreen((prev) => !prev);
     }
   };
 
@@ -638,15 +893,17 @@ export default function VideoPlayer({
     <div
       ref={containerRef}
       className={`flex flex-col relative group items-center transition-all duration-300 ${
-        isFullscreen
-          ? 'w-full h-full bg-black p-0 justify-center overflow-hidden'
-          : `overflow-visible rounded-2xl shadow-[0_0_30px_rgba(168,85,247,0.15)] border border-purple-900/40 p-2 sm:p-3.5 space-y-2.5 ${
-              lightsOff ? 'z-[55] ring-2 ring-cyan-400/50 shadow-[0_0_60px_rgba(6,182,212,0.3)]' : ''
-            } ${
-              isVertical
-                ? 'w-full max-w-[420px] mx-auto bg-[#0a0514]/95 backdrop-blur-xl'
-                : 'w-full bg-[#0a0514]/95 backdrop-blur-md'
-            }`
+        isPseudoFullscreen
+          ? 'fixed inset-0 z-[9999] w-screen h-[100dvh] bg-black p-0 justify-center overflow-hidden'
+          : isNativeFullscreen
+            ? 'w-full h-full bg-black p-0 justify-center overflow-hidden'
+            : `overflow-visible rounded-2xl shadow-[0_0_30px_rgba(168,85,247,0.15)] border border-purple-900/40 p-2 sm:p-3.5 space-y-2.5 ${
+                lightsOff ? 'z-[55] ring-2 ring-cyan-400/50 shadow-[0_0_60px_rgba(6,182,212,0.3)]' : ''
+              } ${
+                isVertical
+                  ? 'w-full max-w-[420px] mx-auto bg-[#0a0514]/95 backdrop-blur-xl'
+                  : 'w-full bg-[#0a0514]/95 backdrop-blur-md'
+              }`
       }`}
     >
       {/* Màn che Tắt đèn Rạp phim (bấm ra ngoài để bật lại đèn ngay) */}
@@ -691,7 +948,7 @@ export default function VideoPlayer({
             <button
               type="button"
               onClick={() => handleSeekBy(-10)}
-              className="bg-black/75 hover:bg-black/95 active:scale-95 text-cyan-200 px-3 py-2 rounded-full border border-cyan-500/60 backdrop-blur-md text-xs font-extrabold flex items-center gap-1 shadow-lg transition cursor-pointer"
+              className="touch-manipulation bg-black/75 hover:bg-black/95 active:scale-95 text-cyan-200 px-3 py-2 rounded-full border border-cyan-500/60 backdrop-blur-md text-xs font-extrabold flex items-center gap-1 shadow-lg transition cursor-pointer"
               title="Tua lùi 10 giây"
             >
               <RotateCcw className="w-3.5 h-3.5 text-cyan-400" />
@@ -700,7 +957,7 @@ export default function VideoPlayer({
             <button
               type="button"
               onClick={() => handleSeekBy(10)}
-              className="bg-black/75 hover:bg-black/95 active:scale-95 text-cyan-200 px-3 py-2 rounded-full border border-cyan-500/60 backdrop-blur-md text-xs font-extrabold flex items-center gap-1 shadow-lg transition cursor-pointer"
+              className="touch-manipulation bg-black/75 hover:bg-black/95 active:scale-95 text-cyan-200 px-3 py-2 rounded-full border border-cyan-500/60 backdrop-blur-md text-xs font-extrabold flex items-center gap-1 shadow-lg transition cursor-pointer"
               title="Tua tới 10 giây"
             >
               <span>+10s</span>
@@ -712,7 +969,7 @@ export default function VideoPlayer({
         <button
           type="button"
           onClick={toggleFullscreen}
-          className="bg-black/75 hover:bg-black/95 text-white p-2.5 rounded-full shadow-[0_0_15px_rgba(6,182,212,0.5)] border border-cyan-500/80 backdrop-blur-sm transition-all flex items-center justify-center opacity-90 hover:opacity-100 cursor-pointer"
+          className="touch-manipulation bg-black/75 hover:bg-black/95 text-white p-2.5 rounded-full shadow-[0_0_15px_rgba(6,182,212,0.5)] border border-cyan-500/80 backdrop-blur-sm transition-all flex items-center justify-center opacity-90 hover:opacity-100 cursor-pointer"
           title={isFullscreen ? 'Thoát toàn màn hình' : 'Toàn màn hình (Tự xoay ngang trên điện thoại)'}
         >
           {isFullscreen ? (
@@ -769,9 +1026,9 @@ export default function VideoPlayer({
           <div key={fbDomId} ref={fbHostRef} className="absolute inset-0 w-full h-full bg-black">
             <div
               id={fbDomId}
-              className="fb-video w-full h-full [&>span]:!w-full [&>span]:!h-full [&>span]:!block [&>span]:!absolute [&>span]:!inset-0 [&_iframe]:!w-full [&_iframe]:!h-full [&_iframe]:!block [&_iframe]:!absolute [&_iframe]:!inset-0 [&_iframe]:!border-0"
+              className="fb-video w-full h-full"
               data-href={fbCanonicalHref}
-              data-allowfullscreen="true"
+              data-allowfullscreen="false"
               data-autoplay="false"
               data-show-text="false"
             />
@@ -783,6 +1040,7 @@ export default function VideoPlayer({
             key={cleanEmbedUrl}
             src={cleanEmbedUrl}
             title={episode.title}
+            onLoad={isYoutube ? sendYtListeningHandshake : undefined}
             width={isVertical ? 420 : 896}
             height={isVertical ? 746 : 504}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -852,7 +1110,7 @@ export default function VideoPlayer({
             <button
               type="button"
               onClick={() => handleSeekBy(-10)}
-              className="min-h-[40px] px-3 sm:px-3.5 py-2 rounded-xl bg-cyan-950/80 hover:bg-cyan-900/90 active:scale-95 border border-cyan-500/45 hover:border-cyan-400 text-cyan-200 text-xs sm:text-sm font-extrabold flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.18)] transition cursor-pointer"
+              className="touch-manipulation min-h-[40px] px-3 sm:px-3.5 py-2 rounded-xl bg-cyan-950/80 hover:bg-cyan-900/90 active:scale-95 border border-cyan-500/45 hover:border-cyan-400 text-cyan-200 text-xs sm:text-sm font-extrabold flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.18)] transition cursor-pointer"
               title="Tua lùi 10 giây (Phím tắt: Mũi tên Trái hoặc J)"
             >
               <RotateCcw className="w-4 h-4 text-cyan-400" />
@@ -862,7 +1120,7 @@ export default function VideoPlayer({
             <button
               type="button"
               onClick={() => handleSeekBy(10)}
-              className="min-h-[40px] px-3 sm:px-3.5 py-2 rounded-xl bg-cyan-950/80 hover:bg-cyan-900/90 active:scale-95 border border-cyan-500/45 hover:border-cyan-400 text-cyan-200 text-xs sm:text-sm font-extrabold flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.18)] transition cursor-pointer"
+              className="touch-manipulation min-h-[40px] px-3 sm:px-3.5 py-2 rounded-xl bg-cyan-950/80 hover:bg-cyan-900/90 active:scale-95 border border-cyan-500/45 hover:border-cyan-400 text-cyan-200 text-xs sm:text-sm font-extrabold flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.18)] transition cursor-pointer"
               title="Tua tới 10 giây (Phím tắt: Mũi tên Phải hoặc L)"
             >
               <span>+10s</span>
@@ -941,7 +1199,7 @@ export default function VideoPlayer({
             <button
               type="button"
               onClick={toggleFullscreen}
-              className="sm:hidden min-h-[40px] px-2.5 py-2 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-cyan-500/40 text-cyan-300 text-xs font-bold flex items-center gap-1 cursor-pointer"
+              className="touch-manipulation sm:hidden min-h-[40px] px-2.5 py-2 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-cyan-500/40 text-cyan-300 text-xs font-bold flex items-center gap-1 cursor-pointer"
               title="Phóng to xoay ngang màn hình"
             >
               <Maximize className="w-3.5 h-3.5" />

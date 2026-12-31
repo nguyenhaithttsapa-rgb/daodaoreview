@@ -95,3 +95,33 @@ body.cinema-lights-off header:hover,
 body.cinema-lights-off [data-cinema-dim="true"]:hover {
   opacity: 0.95;
 }
+
+/* Khóa cứng kích thước Facebook Embedded Video SDK trên Tailwind v4 & Mobile (chống co 0px do .fb_iframe_widget_fluid) */
+.fb-video,
+.fb-video.fb_iframe_widget,
+.fb-video.fb_iframe_widget_fluid,
+.fb-video.fb_iframe_widget_fluid_desktop {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+.fb-video > span {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  vertical-align: top !important;
+}
+.fb-video iframe {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  border: 0 !important;
+}
