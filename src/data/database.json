@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12175047_44061352",
+    "slug": "tu-tien-chi-can-vo-mong-la-thang-cap-he-thong-luu-manh-bat-ta-vo-mong--1352",
+    "title": "Tu Tiên Chỉ Cần Vỗ Mông Là Thăng Cấp - Hệ Thống Lưu Manh Bắt Ta Vỗ Mông Mỹ Nữ. (Full Trọn Bộ 8:06:49)",
+    "description": "\"Tu Tiên Chỉ Cần Vỗ Mông Là Thăng Cấp - Hệ Thống Lưu Manh Bắt Ta Vỗ Mông Mỹ Nữ.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 8 giờ 6 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1217504744061352",
+    "coverImage": "/api/thumbnail/1217504744061352",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-12175047_44061352",
+        "seriesId": "series-long-12175047_44061352",
+        "partNumber": 1,
+        "title": "Tu Tiên Chỉ Cần Vỗ Mông Là Thăng Cấp - Hệ Thống Lưu Manh Bắt Ta Vỗ Mông Mỹ Nữ. (Full Trọn Bộ 8:06:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1217504744061352",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1217504744061352&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:06:49",
+        "thumbnail": "/api/thumbnail/1217504744061352",
+        "viewsCount": 42971,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-19073606_24033511",
     "slug": "bo-toi-lam-nghe-boc-mo-full-tron-bo-32-01-3511",
     "title": "Bố tôi làm nghề bốc mộ. (Full Trọn Bộ 32:01)",
