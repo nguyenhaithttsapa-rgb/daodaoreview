@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-24276782_17981965",
+    "slug": "xuyen-den-thoi-gia-tinh-chang-chang-co-ky-uc-cua-than-xac-nay-hay-lo-d-1965",
+    "title": "Xuyên đến thời Gia Tĩnh, chàng chẳng có ký ức của thân xác này hay lộ dẫn vào thành. (Full Trọn Bộ 56:10)",
+    "description": "Trong thời đại Gia Tĩnh, một chàng trai bất ngờ xuất hiện trong thành phố. Tuy nhiên, anh ta không nhớ bất kỳ điều gì về bản thân mình, kể cả thân xác mà mình đang sở hữu. Anh ta chỉ có một khả năng đặc biệt - niệm lực, giúp anh ta có thể phát huy toàn lực trong phạm vi một mét. Nhưng điều này không giúp anh ta nhớ lại bất kỳ điều gì về quá khứ của mình. Khi anh ta bắt đầu khám phá thành phố, anh ta phát hiện ra một kẻ xuyên thời gian khác. Câu chuyện bắt đầu trở nên thú vị và đầy bất ngờ. Với thời lượng chỉ 56 phút, phim mang lại một trải nghiệm nhanh chóng và hấp dẫn. Người xem sẽ được theo dõi cuộc phiêu lưu của chàng trai này và khám phá bí mật về bản thân mình.",
+    "thumbnail": "/api/thumbnail/2427678217981965",
+    "coverImage": "/api/thumbnail/2427678217981965",
+    "channelName": "Thiều Gia Phim",
+    "genres": [
+      "Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-24276782_17981965",
+        "seriesId": "series-long-24276782_17981965",
+        "partNumber": 1,
+        "title": "Xuyên đến thời Gia Tĩnh, chàng chẳng có ký ức của thân xác này hay lộ dẫn vào thành. (Full Trọn Bộ 56:10)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2427678217981965",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2427678217981965&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "56:10",
+        "thumbnail": "/api/thumbnail/2427678217981965",
+        "viewsCount": 21826,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-12087767_05004148",
     "slug": "full-gai-que-lem-linh-gia-lam-vo-chan-bay-doi-truong-goa-phu-me-tit-gi-4148",
     "title": "[FULL] Gái quê lém lỉnh giả làm vợ chặn bẫy đội trưởng góa phụ Mê tít giữ chặt để rồi vớ được anh chồng xịn (Full Trọn Bộ 2:12:59)",
