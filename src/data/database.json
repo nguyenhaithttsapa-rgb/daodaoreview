@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15491214_07315264",
+    "slug": "full-bo-16-phim-hoat-hinh-xuyen-khong-ve-dai-duong-kich-hoat-tap-hoa-c-5264",
+    "title": "Full bộ: [16+] Phim hoạt hình Xuyên Không Về Đại Đường, Kích Hoạt Tạp Hóa Chư Thiên, Kể về hành trình mang... (Full Trọn Bộ 2:01:49)",
+    "description": "Trong \"bộ: [16+] Phim hoạt hình Xuyên Không Về Đại Đường, Kích Hoạt Tạp Hóa Chư Thiên, Kể về hành trình mang...\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 1 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hoạt hình full thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1549121407315264",
+    "coverImage": "/api/thumbnail/1549121407315264",
+    "channelName": "Hoạt hình full",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-15491214_07315264",
+        "seriesId": "series-long-15491214_07315264",
+        "partNumber": 1,
+        "title": "Full bộ: [16+] Phim hoạt hình Xuyên Không Về Đại Đường, Kích Hoạt Tạp Hóa Chư Thiên, Kể về hành trình mang... (Full Trọn Bộ 2:01:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1549121407315264",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1549121407315264&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:01:49",
+        "thumbnail": "/api/thumbnail/1549121407315264",
+        "viewsCount": 22815,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-16010439_32086332",
     "slug": "phim-hay-tron-bo-full-ep-cuoi-hop-dong-3-nam-bi-me-chong-tinh-ke-co-ma-6332",
     "title": "Phim Hay Trọn Bộ Full: Ép Cưới Hợp Đồng 3 Năm Bị Mẹ Chồng Tính Kế, Cô Mang Thai Bỏ Trốn Khiến Tổng Tài Phát (Full Trọn Bộ 3:40:55)",
@@ -11090,7 +11127,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2026-12-31",
     "episodes": [
       {
         "id": "ep-long-10486323_37610296",
