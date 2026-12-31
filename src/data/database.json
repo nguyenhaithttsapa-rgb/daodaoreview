@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16580579_05517094",
+    "slug": "phim-hay-ket-dep-hon-ngot-phan-3-lac-vao-kinh-nghe-nguyen-om-em-vao-lo-7094",
+    "title": "(PHIM HAY, KẾT ĐẸP, HÔN NGỌT, PHẦN 3) - Lạc Vào Kinh Nghê, Nguyện Ôm Em Vào Lòng. (Full Trọn Bộ 5:27:27)",
+    "description": "Bộ phim \"Lạc Vào Kinh Nghê, Nguyện Ôm Em Vào Lòng\" là một câu chuyện tình yêu đầy cảm xúc và hài hước. Cốt truyện xoay quanh tiểu thư Thẩm gia - Thẩm Kinh Nghê, một cô gái xinh đẹp và thông minh. Cô vô tình nhận nhầm người vì muốn giành được đơn hàng Tống Cẩm quý giá và từ đó, cuộc sống của cô trở nên phức tạp. Khi nhân vật chính bắt đầu tìm hiểu về người mình nhận nhầm, họ khám phá ra một thế giới đầy thú vị và tình yêu thực sự. Bộ phim mang đến cho người xem một trải nghiệm xem phim đầy hấp dẫn và cảm xúc. Với thời lượng dài 5 giờ 27 phút, người xem sẽ được theo dõi từng bước chuyển biến của nhân vật chính, từ sự bất ngờ đến tình yêu chân thành.",
+    "thumbnail": "/api/thumbnail/1658057905517094",
+    "coverImage": "/api/thumbnail/1658057905517094",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2026-12-31",
+    "episodes": [
+      {
+        "id": "ep-long-16580579_05517094",
+        "seriesId": "series-long-16580579_05517094",
+        "partNumber": 1,
+        "title": "(PHIM HAY, KẾT ĐẸP, HÔN NGỌT, PHẦN 3) - Lạc Vào Kinh Nghê, Nguyện Ôm Em Vào Lòng. (Full Trọn Bộ 5:27:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1658057905517094",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1658057905517094&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:27:27",
+        "thumbnail": "/api/thumbnail/1658057905517094",
+        "viewsCount": 3400,
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "series-long-yt__TCZ2bKo5U4",
     "slug": "he-thong-bach-nguyet-quang-nu-phu-ai-moi-ngay-full-tron-bo-4-22-27-o5u4",
     "title": "Hệ Thống Bạch Nguyệt Quang Nữ Phụ !!! | AI Mỗi Ngày (Full Trọn Bộ 4:22:27)",
