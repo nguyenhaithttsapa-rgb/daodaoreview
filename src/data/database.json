@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20641325_67633996",
+    "slug": "phim-hay-tron-bo-thien-tam-hai-duong-phim-thuyet-minh-moi-nhat-phim-ai-3996",
+    "title": "Phim hay trọn bộ Thiên tâm hải đường, phim thuyết minh mới nhất, phim AI | Phim ngắn tổng tài (Full Trọn Bộ 45:03)",
+    "description": "\"Phim hay trọn bộ Thiên tâm hải đường\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Tác phẩm khai thác sâu những góc khuất tình cảm nơi hào môn và gia tộc, nơi sự chân thành từng bị xem nhẹ trước tham vọng và hiểu lầm kéo dài. Sau quãng thời gian dài nhẫn nhịn và chịu nhiều tổn thương, nhân vật chính dứt khoát buông bỏ ràng buộc cũ để tìm lại giá trị bản thân. Chính bước ngoặt bản lĩnh này đã đẩy đối phương vào thế hối hận muộn màng, mở ra chuỗi màn đối đầu căng thẳng lẫn những lần lật ngược tình thế đầy bất ngờ. Phiên bản trọn bộ có thời lượng khoảng 45 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phim Ngắn Tổng Tài Hay thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2064132567633996",
+    "coverImage": "/api/thumbnail/2064132567633996",
+    "channelName": "Phim Ngắn Tổng Tài Hay",
+    "genres": [
+      "Tổng Tài & Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-20641325_67633996",
+        "seriesId": "series-long-20641325_67633996",
+        "partNumber": 1,
+        "title": "Phim hay trọn bộ Thiên tâm hải đường, phim thuyết minh mới nhất, phim AI | Phim ngắn tổng tài (Full Trọn Bộ 45:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2064132567633996",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2064132567633996&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "45:03",
+        "thumbnail": "/api/thumbnail/2064132567633996",
+        "viewsCount": 43069,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-11646832_03110038",
     "slug": "full-mua-4-6-thai-huyen-thai-chau-truyen-tiep-noi-hanh-trinh-nghich-th-0038",
     "title": "[FULL MÙA 4 - 6] THÁI HUYỀN THAI CHÂU TRUYỆN Tiếp nối hành trình nghịch thiên cải mệnh của Trần Trường An (Full Trọn Bộ 6:28:27)",
