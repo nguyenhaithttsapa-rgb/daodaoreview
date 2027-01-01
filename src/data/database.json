@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12011351_85970512",
+    "slug": "thien-dao-xin-nhap-tiec-thung-24-hop-sua-hat-9-loai-hat-vinamilk-it-du-0512",
+    "title": "Thiên Đạo Xin Nhập Tiệc. Thùng 24 hộp Sữa hạt 9 loại hạt Vinamilk ít đường - hộp 180ml | Hà Nhân (Full Trọn Bộ 7:49:55)",
+    "description": "Trong \"Thiên Đạo Xin Nhập Tiệc. Thùng 24 hộp Sữa hạt 9 loại hạt Vinamilk ít đường - hộp 180ml\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 49 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1201135185970512",
+    "coverImage": "/api/thumbnail/1201135185970512",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-12011351_85970512",
+        "seriesId": "series-long-12011351_85970512",
+        "partNumber": 1,
+        "title": "Thiên Đạo Xin Nhập Tiệc. Thùng 24 hộp Sữa hạt 9 loại hạt Vinamilk ít đường - hộp 180ml | Hà Nhân (Full Trọn Bộ 7:49:55)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1201135185970512",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1201135185970512&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:49:55",
+        "thumbnail": "/api/thumbnail/1201135185970512",
+        "viewsCount": 3900,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-10535063_77115949",
     "slug": "bi-ac-nhan-day-xuong-song-suyt-mat-mang-tinh-day-co-nhan-duoc-khong-gi-5949",
     "title": "Bi Ác Nhân Đẩy Xuống Sông Suýt Mất Mạng, Tỉnh Dậy Cô Nhận Được Không Gian Bí Ẩn, Bán Bánh Rán Đổi Đời (Full Trọn Bộ 2:01:15)",
