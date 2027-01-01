@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-96142752_0109679",
+    "slug": "phim-tan-the-nhan-ban-do-an-1-thanh-trieu-lay-boi-canh-the-gioi-roi-va-9679",
+    "title": "\"Phim \"\"Tận Thế Nhân Bản Đồ Ăn: 1 Thành Triệu\"\" lấy bối cảnh thế giới rơi vào nạn đói toàn cầu sau tận thế. (Full Trọn Bộ 2:04:42)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"\"Phim \"\"Tận Thế Nhân Bản Đồ Ăn: 1 Thành Triệu\"\" lấy bối cảnh thế giới rơi vào nạn đói toàn cầu sau tận thế.\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 4 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Đại Đạo Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/961427520109679",
+    "coverImage": "/api/thumbnail/961427520109679",
+    "channelName": "Đại Đạo Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-96142752_0109679",
+        "seriesId": "series-long-96142752_0109679",
+        "partNumber": 1,
+        "title": "\"Phim \"\"Tận Thế Nhân Bản Đồ Ăn: 1 Thành Triệu\"\" lấy bối cảnh thế giới rơi vào nạn đói toàn cầu sau tận thế. (Full Trọn Bộ 2:04:42)",
+        "originalUrl": "https://www.facebook.com/watch/?v=961427520109679",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D961427520109679&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:04:42",
+        "thumbnail": "/api/thumbnail/961427520109679",
+        "viewsCount": 34591,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-16026372_61671419",
     "slug": "dai-can-doc-si-duong-muu-de-tam-thien-co-full-tron-bo-3-19-50-1419",
     "title": "Đại Càn Độc Sĩ, Dương Mưu Đệ Tam Thiên Cổ! (Full Trọn Bộ 3:19:50)",
