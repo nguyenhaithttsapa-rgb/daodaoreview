@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-44815062_48780428",
+    "slug": "truong-lao-hoa-than-moi-ve-mon-phai-be-ut-van-chon-cac-su-huynh-mua-1--0428",
+    "title": "Trưởng lão Hóa Thần mời về môn phái, bé út vẫn chọn các sư huynh | MÙA 1 - TẬP 3/6 Sau khi rời Huyễn Thú Mê (Full Trọn Bộ 43:35)",
+    "description": "\"Trưởng lão Hóa Thần mời về môn phái, bé út vẫn chọn các sư huynh\" (MÙA 1) thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 43 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyền Huyễn 3D Kiếm Lai Triệu Lượt Xem thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/4481506248780428",
+    "coverImage": "/api/thumbnail/4481506248780428",
+    "channelName": "Huyền Huyễn 3D Kiếm Lai Triệu Lượt Xem #285",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-44815062_48780428",
+        "seriesId": "series-long-44815062_48780428",
+        "partNumber": 1,
+        "title": "Trưởng lão Hóa Thần mời về môn phái, bé út vẫn chọn các sư huynh | MÙA 1 - TẬP 3/6 Sau khi rời Huyễn Thú Mê (Full Trọn Bộ 43:35)",
+        "originalUrl": "https://www.facebook.com/watch/?v=4481506248780428",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D4481506248780428&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "43:35",
+        "thumbnail": "/api/thumbnail/4481506248780428",
+        "viewsCount": 1900,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-26654305_00643276",
     "slug": "full-bi-gia-toc-ep-tu-hon-va-cu-lat-ngua-than-phan-nu-vuong-bong-toi-k-3276",
     "title": "FULL] Bị gia tộc ép từ hôn và cú lật ngửa thân phận Nữ vương bóng tối khiến ai nấy khiếp vía! (Full Trọn Bộ 2:03:37)",
