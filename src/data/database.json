@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17921386_28518051",
+    "slug": "mua-2-ban-gai-qua-mang-cua-toi-ai-ngo-la-hoa-khoi-oan-gia-tieu-y-tien--8051",
+    "title": "[Mùa 2] Bạn Gái Qua Mạng Của Tôi, Ai Ngờ Là Hoa Khôi Oan Gia | Tiểu Y Tiên Sub (Full Trọn Bộ 5:21:29)",
+    "description": "Trong \"[Mùa 2] Bạn Gái Qua Mạng Của Tôi, Ai Ngờ Là Hoa Khôi Oan Gia\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 21 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiểu Y Tiên Sub thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1792138628518051",
+    "coverImage": "/api/thumbnail/1792138628518051",
+    "channelName": "Tiểu Y Tiên Sub",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-17921386_28518051",
+        "seriesId": "series-long-17921386_28518051",
+        "partNumber": 1,
+        "title": "[Mùa 2] Bạn Gái Qua Mạng Của Tôi, Ai Ngờ Là Hoa Khôi Oan Gia | Tiểu Y Tiên Sub (Full Trọn Bộ 5:21:29)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1792138628518051",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1792138628518051&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:21:29",
+        "thumbnail": "/api/thumbnail/1792138628518051",
+        "viewsCount": 48366,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-10794190_95172723",
     "slug": "phan-5-bach-tu-gia-doc-sung-rieng-em-full-tron-bo-3-29-21-2723",
     "title": "Phần 5: Bạch Tứ Gia Độc Sủng Riêng Em! (Full Trọn Bộ 3:29:21)",
