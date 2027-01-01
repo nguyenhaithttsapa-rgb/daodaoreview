@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16237618_59512347",
+    "slug": "set-ao-dai-me-va-be-phan-1-1-y-phi-tai-gia-vuong-gia-doi-danh-phan-ful-2347",
+    "title": "set áo dài mẹ và bé Phần 1 (1): Y Phi Tái Giá, Vương Gia Đòi Danh Phận! (Full Trọn Bộ 4:05:23)",
+    "description": "Trong \"set áo dài mẹ và bé Phần 1 (1): Y Phi Tái Giá, Vương Gia Đòi Danh Phận!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bức tranh cổ trang đầy sóng gió hiện lên qua những cuộc đấu trí chốn hậu cung, triều đường và giang hồ, nơi một nước đi sai có thể xoay chuyển cả cục diện. Đối mặt với cạm bẫy quyền mưu và sự đố kỵ chốn hoàng thành, nhân vật chính dùng mưu lược sắc bén cùng khí phách kiên định để lật tẩy kẻ gian, bảo vệ người thân cận và khẳng định vị thế vững chắc. Âm mưu đan xen duyên phận tạo nên chiều sâu kịch tính, mang đến những cao trào vừa gay cấn vừa giàu cảm xúc. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 5 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh THỎ PHIM thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1623761859512347",
+    "coverImage": "/api/thumbnail/1623761859512347",
+    "channelName": "THỎ PHIM",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-16237618_59512347",
+        "seriesId": "series-long-16237618_59512347",
+        "partNumber": 1,
+        "title": "set áo dài mẹ và bé Phần 1 (1): Y Phi Tái Giá, Vương Gia Đòi Danh Phận! (Full Trọn Bộ 4:05:23)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1623761859512347",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1623761859512347&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "4:05:23",
+        "thumbnail": "/api/thumbnail/1623761859512347",
+        "viewsCount": 30985,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-21602563_47960407",
     "slug": "phan-1-giua-ha-chieu-thu-dai-su-huyen-hoc-di-hoc-luat-pho-bien-lam-sao-0407",
     "title": "Phần 1 | Giữa Hạ Chiều Thu (Đại Sư Huyền Học Đi Học Luật, Phổ Biến Lắm Sao?) Mang trong mình số mệnh đặc (Full Trọn Bộ 3:00:59)",
