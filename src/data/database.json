@@ -1,5 +1,70 @@
 [
   {
+    "id": "series-long-11943548_33244891",
+    "slug": "ban-full-phan-3-moi-nguoi-cung-chieu-cho-su-muoi-su-mon-cua-toi-toan-d-4891",
+    "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
+    "description": "\"Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 1 phút, âm thanh thuyết minh rõ ràng do kênh Trùm Đoản Kịch Trọng Sinh Hot Trend thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1194354833244891",
+    "coverImage": "/api/thumbnail/1194354833244891",
+    "channelName": "Trùm Đoản Kịch Trọng Sinh Hot Trend #123.2",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-26644613_97400999",
+        "seriesId": "series-long-11943548_33244891",
+        "partNumber": 1,
+        "title": "Bản full: PHẦN 2; Ôm Đùi Các Đại Lão, Mang Theo Không Gian Làm Giàu | Dulcie (Full Trọn Bộ 52:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2664461397400999",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2664461397400999&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "52:51",
+        "thumbnail": "/api/thumbnail/2664461397400999",
+        "viewsCount": 33774,
+        "publishedAt": "2026-12-31"
+      },
+      {
+        "id": "ep-long-11943548_33244891",
+        "seriesId": "series-long-11943548_33244891",
+        "partNumber": 2,
+        "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:01:56",
+        "thumbnail": "/api/thumbnail/1194354833244891",
+        "viewsCount": 22009,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-11943548_33244891",
+        "partNumber": 3,
+        "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/1885625589298539",
+        "viewsCount": 30982,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-14057243_81635455",
     "slug": "tay-du-giang-lam-luong-kiep-tiet-ca-hanh-khi-tiet-giao-tai-xuat-nghich-5455",
     "title": "TÂY DU GIÁNG LÂM: LƯỢNG KIẾP TIỆT CA HÀNH | KHI TIỆT GIÁO TÁI XUẤT NGHỊCH THIÊN CẢI MỆNH! (Full Trọn Bộ 2:24:01)",
@@ -5342,9 +5407,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-26644613_97400999",
@@ -5361,9 +5426,23 @@
         "publishedAt": "2026-12-31"
       },
       {
-        "id": "ep-long-18856255_89298539",
+        "id": "ep-long-11943548_33244891",
         "seriesId": "series-long-26644613_97400999",
         "partNumber": 2,
+        "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:01:56",
+        "thumbnail": "/api/thumbnail/1194354833244891",
+        "viewsCount": 22009,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-26644613_97400999",
+        "partNumber": 3,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
@@ -55586,9 +55665,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-26644613_97400999",
@@ -55605,9 +55684,23 @@
         "publishedAt": "2026-12-31"
       },
       {
-        "id": "ep-long-18856255_89298539",
+        "id": "ep-long-11943548_33244891",
         "seriesId": "series-long-18856255_89298539",
         "partNumber": 2,
+        "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:01:56",
+        "thumbnail": "/api/thumbnail/1194354833244891",
+        "viewsCount": 22009,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-18856255_89298539",
+        "partNumber": 3,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
