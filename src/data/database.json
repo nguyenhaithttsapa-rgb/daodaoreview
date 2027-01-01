@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19382026_47535412",
+    "slug": "tron-bo-tieu-the-tu-dai-nao-cuop-co-dau-ve-lam-me-ke-alan-full-tron-bo-5412",
+    "title": "Trọn bộ: Tiểu Thế Tử Đại Náo, Cướp Cô Dâu Về Làm Mẹ Kế | Alan (Full Trọn Bộ 12:54:13)",
+    "description": "Trong \"Tiểu Thế Tử Đại Náo, Cướp Cô Dâu Về Làm Mẹ Kế\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản hiện tại đã tổng hợp 15 phần/tập liền mạch với tổng thời lượng khoảng 12 giờ 54 phút, âm thanh thuyết minh rõ ràng do kênh Alan thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1938202647535412",
+    "coverImage": "/api/thumbnail/1938202647535412",
+    "channelName": "Alan",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-19382026_47535412",
+        "seriesId": "series-long-19382026_47535412",
+        "partNumber": 1,
+        "title": "Trọn bộ: Tiểu Thế Tử Đại Náo, Cướp Cô Dâu Về Làm Mẹ Kế | Alan (Full Trọn Bộ 12:54:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1938202647535412",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1938202647535412&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "12:54:13",
+        "thumbnail": "/api/thumbnail/1938202647535412",
+        "viewsCount": 54447,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-11154652_28175229",
     "slug": "tron-bo-phan-14-doc-si-dai-can-thien-co-de-tam-duong-muu-cuc-cang-o-ph-5229",
     "title": "[TRỌN BỘ PHẦN 14] ĐỘC SĨ ĐẠI CÀN: THIÊN CỔ ĐỆ TAM DƯƠNG MƯU ️ Cực căng ở Phần 14! (Full Trọn Bộ 6:00:11)",
@@ -10754,7 +10791,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-12121146_64506919",
