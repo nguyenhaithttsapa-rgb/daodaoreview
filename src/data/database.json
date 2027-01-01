@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-21960579_61325446",
+    "slug": "16-mua-7-cao-vu-toi-tro-thanh-vo-gia-toan-he-noi-dung-giai-tri-hu-cau--5446",
+    "title": "[16+] Mùa 7 | Cao Vũ: Tôi Trở Thành Võ Giả Toàn Hệ (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả (Full Trọn Bộ 4:06:49)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"Mùa 7\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 6 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Đế Tôn Đỉnh Cao Review Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2196057961325446",
+    "coverImage": "/api/thumbnail/2196057961325446",
+    "channelName": "Đế Tôn Đỉnh Cao Review Phim #111.2",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-21960579_61325446",
+        "seriesId": "series-long-21960579_61325446",
+        "partNumber": 1,
+        "title": "[16+] Mùa 7 | Cao Vũ: Tôi Trở Thành Võ Giả Toàn Hệ (Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả (Full Trọn Bộ 4:06:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2196057961325446",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2196057961325446&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:06:49",
+        "thumbnail": "/api/thumbnail/2196057961325446",
+        "viewsCount": 1100,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-20641325_67633996",
     "slug": "phim-hay-tron-bo-thien-tam-hai-duong-phim-thuyet-minh-moi-nhat-phim-ai-3996",
     "title": "Phim hay trọn bộ Thiên tâm hải đường, phim thuyết minh mới nhất, phim AI | Phim ngắn tổng tài (Full Trọn Bộ 45:03)",
