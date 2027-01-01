@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-18122860_16520438",
+    "slug": "tang-thien-thap-thieu-chu-tong-mon-phe-tu-vi-am-tham-tu-thanh-tu-vi-vo-0438",
+    "title": "Táng Thiên Tháp - Thiếu Chủ Tông Môn Phế Tu Vi - Âm Thầm Tu Thành Tu Vi Vô Địch. (Full Trọn Bộ 17:28:39)",
+    "description": "\"Táng Thiên Tháp - Thiếu Chủ Tông Môn Phế Tu Vi - Âm Thầm Tu Thành Tu Vi Vô Địch.\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 17 giờ 28 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1812286016520438",
+    "coverImage": "/api/thumbnail/1812286016520438",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-18122860_16520438",
+        "seriesId": "series-long-18122860_16520438",
+        "partNumber": 1,
+        "title": "Táng Thiên Tháp - Thiếu Chủ Tông Môn Phế Tu Vi - Âm Thầm Tu Thành Tu Vi Vô Địch. (Full Trọn Bộ 17:28:39)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1812286016520438",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1812286016520438&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "17:28:39",
+        "thumbnail": "/api/thumbnail/1812286016520438",
+        "viewsCount": 37790,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-17172729_83177293",
     "slug": "full-bo-phan-11-cam-sung-xuyen-khong-ve-trieu-tong-esther-full-tron-bo-7293",
     "title": "Full bộ: Phần 11: Cầm Súng Xuyên Không Về Triều Tống | Esther (Full Trọn Bộ 2:27:43)",
