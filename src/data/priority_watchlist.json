@@ -1,5 +1,86 @@
 [
   {
+    "slug": "than-an-vuong-toa-tron-bo-thuyet-minh-vietsub-long-hao-than-full-hd",
+    "seriesId": "series-than-an-vuong-toa-3d-long-hao-than",
+    "displayName": "Thần Ấn Vương Tọa 3D (神印王座 - Long Hạo Thần × Thánh Thái Nhi)",
+    "currentMaxEpisode": 201,
+    "markerKind": "episode",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "Thần\\s*Ấn\\s*Vương\\s*Tọa.*Tập",
+    "preferredChannels": [
+      "Hoạt Hình Việt Nam"
+    ],
+    "queryTemplates": [
+      "Thần Ấn Vương Tọa Tập {n} Hoạt Hình Việt Nam",
+      "THUYẾT MINH Thần Ấn Vương Tọa Tập Hoạt Hình Việt Nam"
+    ],
+    "active": true,
+    "addedAt": "2027-01-01T14:43:12.435Z",
+    "lastCheckedAt": "2027-01-01T14:43:12.435Z",
+    "lastEpisodeAddedAt": "2027-01-01T14:43:12.435Z"
+  },
+  {
+    "slug": "1-xu-doi-100-nam-tu-vi-tu-ong-lao-100-tuoi-tu-thanh-dai-de-bat-tu-full",
+    "seriesId": "series-1-xu-doi-100-nam-tu-vi-lam-dong-thang",
+    "displayName": "1 Xu Đổi 100 Năm Tu Vi - Ông Lão 100 Tuổi Lâm Đông Thăng (Thảo Lác)",
+    "currentMaxEpisode": 2,
+    "markerKind": "part",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "1\\s*Xu\\s*Đổi\\s*100\\s*Năm\\s*Tu\\s*Vi",
+    "preferredChannels": [
+      "Thảo Lác",
+      "Thảo Lác Review"
+    ],
+    "queryTemplates": [
+      "Phần 3 1 Xu Đổi 100 Năm Tu Vi Thảo Lác",
+      "Phần {n} 1 Xu Đổi 100 Năm Tu Vi Đại Đế Bất Tử"
+    ],
+    "active": true,
+    "addedAt": "2027-01-01T14:43:12.435Z",
+    "lastCheckedAt": "2027-01-01T14:43:12.435Z",
+    "lastEpisodeAddedAt": "2027-01-01T14:43:12.435Z"
+  },
+  {
+    "slug": "toan-dan-mac-lo-cau-sinh-lan-nay-ta-se-di-den-cuoi-con-duong-full",
+    "seriesId": "series-toan-dan-mac-lo-cau-sinh-ly-trinh",
+    "displayName": "Toàn Dân Mạc Lộ Cầu Sinh - Lý Trinh (Kas Vietsub)",
+    "currentMaxEpisode": 2,
+    "markerKind": "part",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "Toàn\\s*Dân\\s*Mạc\\s*Lộ\\s*Cầu\\s*Sinh",
+    "preferredChannels": [
+      "Kas Vietsub"
+    ],
+    "queryTemplates": [
+      "Phần 3 Toàn Dân Mạc Lộ Cầu Sinh Kas Vietsub",
+      "Phần {n} Toàn Dân Mạc Lộ Cầu Sinh Lần Này Ta Sẽ Đi Đến Cuối Con Đường"
+    ],
+    "active": true,
+    "addedAt": "2027-01-01T14:43:12.435Z",
+    "lastCheckedAt": "2027-01-01T14:43:12.435Z",
+    "lastEpisodeAddedAt": "2027-01-01T14:43:12.435Z"
+  },
+  {
+    "slug": "trong-sinh-truoc-mat-the-3-ngay-nhay-tu-thap-300-met-thuc-tinh-that-dai-toi-sss",
+    "seriesId": "series-trong-sinh-truoc-mat-the-3-ngay-that-dai-toi-sss",
+    "displayName": "Trọng Sinh Trước Mạt Thế 3 Ngày Thức Tỉnh Thất Đại Tội SSS (Lâm Tiêu)",
+    "currentMaxEpisode": 1,
+    "markerKind": "part",
+    "minDurationSec": 1800,
+    "mustMatchPattern": "Thất\\s*Đại\\s*Tội\\s*SSS",
+    "preferredChannels": [
+      "Cửu Thiên Vietsub"
+    ],
+    "queryTemplates": [
+      "Phần 2 Trọng Sinh Trước Mạt Thế 3 Ngày Thất Đại Tội SSS",
+      "Lâm Tiêu Thất Đại Tội SSS Cửu Thiên Vietsub"
+    ],
+    "active": true,
+    "addedAt": "2027-01-01T14:43:12.435Z",
+    "lastCheckedAt": "2027-01-01T14:43:12.435Z",
+    "lastEpisodeAddedAt": "2027-01-01T14:43:12.435Z"
+  },
+  {
     "slug": "kiem-lai-tron-bo-mua-1-mua-2-thuyet-minh-vietsub-tran-binh-an-full-hd",
     "seriesId": "series-kiem-lai-3d-tran-binh-an",
     "displayName": "Kiếm Lai 3D Mùa 1 & Mùa 2 (剑来 - Trần Bình An × Ninh Diêu)",
@@ -19,7 +100,7 @@
     ],
     "active": true,
     "addedAt": "2027-01-01T14:10:38.910Z",
-    "lastCheckedAt": "2027-01-01T14:10:38.910Z",
+    "lastCheckedAt": "2027-01-01T14:22:20.222Z",
     "lastEpisodeAddedAt": "2027-01-01T14:10:38.910Z"
   },
   {
@@ -42,7 +123,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-30T14:39:33.692Z",
-    "lastCheckedAt": "2027-01-01T00:08:15.061Z",
+    "lastCheckedAt": "2027-01-01T14:22:22.263Z",
     "lastEpisodeAddedAt": "2026-12-30T14:39:33.692Z"
   },
   {
@@ -62,7 +143,7 @@
       "Bị Cổ Trùng Cắn Biến Dạng Khiến 4 Anh Em Trốn Cưới Phần {n}"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T00:08:35.551Z"
+    "lastCheckedAt": "2027-01-01T14:22:25.124Z"
   },
   {
     "slug": "tu-tien-hai-van-nam-ve-hien-dai-lao-to-lang-tieu-cuoi-rong-trang-full-tron-bo",
@@ -81,7 +162,7 @@
       "Full P{n} Tu Tiên Mãn Cấp Về Hiện Đại Lão Tổ Cưỡi Rồng Trắng"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T00:08:51.850Z"
+    "lastCheckedAt": "2027-01-01T14:22:26.388Z"
   },
   {
     "slug": "trung-sinh-vit-con-xau-xi-loi-nguoc-dong-thanh-van-nguoi-me-full-tron-bo",
@@ -100,13 +181,13 @@
       "Mùa {n} Pháo Hôi Trọng Sinh Vịt Con Xấu Xí Lốp Tổng Tài"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T00:09:07.738Z"
+    "lastCheckedAt": "2027-01-01T14:22:27.509Z"
   },
   {
     "slug": "hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan-youku",
     "seriesId": "series-hoa-thanh-ca-thuyet-minh-tong-y-nhan-ton-to-quan",
     "displayName": "Hoa Thanh Ca (Thuyết Minh)",
-    "currentMaxEpisode": 35,
+    "currentMaxEpisode": 36,
     "markerKind": "episode",
     "minDurationSec": 1800,
     "mustMatchPattern": "Hoa Thanh Ca",
@@ -117,14 +198,14 @@
       "Hoa Thanh Ca THUYẾT MINH EP{n} YOUKU"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T00:09:18.686Z",
-    "lastEpisodeAddedAt": "2026-12-31T23:48:15.212Z"
+    "lastCheckedAt": "2027-01-01T14:22:28.959Z",
+    "lastEpisodeAddedAt": "2027-01-01T14:17:50.221Z"
   },
   {
     "slug": "ac-y-xinh-dep-ac-y-dep-de-tron-bo-tap-1-15-thuyet-minh",
     "seriesId": "series-yt-ac-y-xinh-dep-2026",
     "displayName": "Ác Ý Xinh Đẹp (Ác Ý Đẹp Đẽ - 漂亮的恶意)",
-    "currentMaxEpisode": 19,
+    "currentMaxEpisode": 20,
     "minDurationSec": 420,
     "mustMatchPattern": "(ác\\s*ý\\s*(xinh\\s*đẹp|đẹp\\s*đẽ)|漂亮的恶意|cô\\s*du\\s*học\\s*sinh\\s*không\\s*tầm\\s*thường)",
     "preferredChannels": [
@@ -145,8 +226,8 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:09:26.582Z",
-    "lastEpisodeAddedAt": "2026-12-30T14:42:54.243Z"
+    "lastCheckedAt": "2027-01-01T14:22:29.643Z",
+    "lastEpisodeAddedAt": "2027-01-01T14:13:07.081Z"
   },
   {
     "slug": "hoan-doi-co-the-nu-sinh-nhat-nhat-ky-hoan-doi-than-xac-tap-1-8",
@@ -173,7 +254,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T13:40:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:10:07.291Z",
+    "lastCheckedAt": "2027-01-01T14:22:32.386Z",
     "lastEpisodeAddedAt": "2026-12-27T08:10:42.566Z"
   },
   {
@@ -202,7 +283,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:01:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:10:46.831Z",
+    "lastCheckedAt": "2027-01-01T14:22:35.190Z",
     "lastEpisodeAddedAt": "2026-12-20T14:09:00.000Z"
   },
   {
@@ -230,7 +311,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T14:25:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:11:16.575Z",
+    "lastCheckedAt": "2027-01-01T14:22:37.717Z",
     "lastEpisodeAddedAt": "2026-12-23T05:44:15.995Z"
   },
   {
@@ -257,7 +338,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:32:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:11:42.265Z",
+    "lastCheckedAt": "2027-01-01T14:22:40.046Z",
     "lastEpisodeAddedAt": "2026-12-20T15:32:00.000Z"
   },
   {
@@ -285,7 +366,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:46:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:12:19.493Z",
+    "lastCheckedAt": "2027-01-01T14:22:42.781Z",
     "lastEpisodeAddedAt": "2026-12-20T15:46:00.000Z"
   },
   {
@@ -313,7 +394,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T15:58:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:12:56.780Z",
+    "lastCheckedAt": "2027-01-01T14:22:45.833Z",
     "lastEpisodeAddedAt": "2026-12-20T16:02:11.917Z"
   },
   {
@@ -339,7 +420,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:06:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:13:18.519Z",
+    "lastCheckedAt": "2027-01-01T14:22:48.183Z",
     "lastEpisodeAddedAt": "2026-12-29T04:49:29.435Z"
   },
   {
@@ -367,7 +448,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-20T16:14:00.000Z",
-    "lastCheckedAt": "2027-01-01T00:13:49.708Z",
+    "lastCheckedAt": "2027-01-01T14:22:50.654Z",
     "lastEpisodeAddedAt": "2026-12-20T16:14:00.000Z"
   },
   {
@@ -390,7 +471,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:03:14.129Z",
-    "lastCheckedAt": "2027-01-01T00:14:12.305Z",
+    "lastCheckedAt": "2027-01-01T14:22:52.735Z",
     "lastEpisodeAddedAt": "2026-12-22T13:03:14.130Z"
   },
   {
@@ -414,7 +495,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:40:56.930Z",
-    "lastCheckedAt": "2027-01-01T00:14:37.560Z",
+    "lastCheckedAt": "2027-01-01T14:22:54.566Z",
     "lastEpisodeAddedAt": "2026-12-22T13:40:56.931Z"
   },
   {
@@ -437,7 +518,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:45:13.152Z",
-    "lastCheckedAt": "2027-01-01T00:14:52.796Z",
+    "lastCheckedAt": "2027-01-01T14:22:55.780Z",
     "lastEpisodeAddedAt": "2026-12-22T13:45:13.153Z"
   },
   {
@@ -461,7 +542,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T13:53:05.140Z",
-    "lastCheckedAt": "2027-01-01T00:15:12.449Z",
+    "lastCheckedAt": "2027-01-01T14:22:56.918Z",
     "lastEpisodeAddedAt": "2026-12-22T13:53:05.141Z"
   },
   {
@@ -480,7 +561,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T14:05:42.412Z",
-    "lastCheckedAt": "2027-01-01T00:15:29.126Z",
+    "lastCheckedAt": "2027-01-01T14:22:58.113Z",
     "lastEpisodeAddedAt": "2026-12-23T05:44:40.403Z"
   },
   {
@@ -506,7 +587,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T14:15:35.465Z",
-    "lastCheckedAt": "2027-01-01T00:15:35.989Z",
+    "lastCheckedAt": "2027-01-01T14:22:58.826Z",
     "lastEpisodeAddedAt": "2026-12-22T14:15:35.467Z"
   },
   {
@@ -529,7 +610,7 @@
     ],
     "active": true,
     "addedAt": "2026-12-22T15:54:53.228Z",
-    "lastCheckedAt": "2027-01-01T00:15:58.194Z",
+    "lastCheckedAt": "2027-01-01T14:23:00.530Z",
     "lastEpisodeAddedAt": "2026-12-22T15:54:53.230Z"
   }
 ]
