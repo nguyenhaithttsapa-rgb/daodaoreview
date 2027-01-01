@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-11808703_77895383",
+    "slug": "gai-que-len-pho-ra-tay-cuu-nguy-full-tron-bo-2-43-46-5383",
+    "title": "GÁI QUÊ LÊN PHỐ RA TAY CỨU NGUY! (Full Trọn Bộ 2:43:46)",
+    "description": "Trong \"GÁI QUÊ LÊN PHỐ RA TAY CỨU NGUY!\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 43 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hoạt Hình 3D Trung Quốc thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1180870377895383",
+    "coverImage": "/api/thumbnail/1180870377895383",
+    "channelName": "Hoạt Hình 3D Trung Quốc",
+    "genres": [
+      "Donghua 3D Tu Tiên",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-11808703_77895383",
+        "seriesId": "series-long-11808703_77895383",
+        "partNumber": 1,
+        "title": "GÁI QUÊ LÊN PHỐ RA TAY CỨU NGUY! (Full Trọn Bộ 2:43:46)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1180870377895383",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1180870377895383&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:43:46",
+        "thumbnail": "/api/thumbnail/1180870377895383",
+        "viewsCount": 36747,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-44815062_48780428",
     "slug": "truong-lao-hoa-than-moi-ve-mon-phai-be-ut-van-chon-cac-su-huynh-mua-1--0428",
     "title": "Trưởng lão Hóa Thần mời về môn phái, bé út vẫn chọn các sư huynh | MÙA 1 - TẬP 3/6 Sau khi rời Huyễn Thú Mê (Full Trọn Bộ 43:35)",
@@ -18665,7 +18702,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-18421561_24576650",
