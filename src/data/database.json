@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17063206_20872785",
+    "slug": "phan-2-quan-lau-am-phu-sot-cham-caytedai-x1-cay-vua-sot-muoi-cham-lam--2785",
+    "title": "Phần 2 - Quán Lẩu Âm Phủ. Sốt Chấm CayTeDai x1 CAY VỪA - Sốt Muối Chấm Lâm Vlog Cay Tê Dại x1 | Hà Nhân (Full Trọn Bộ 7:33:43)",
+    "description": "\"Phần 2 - Quán Lẩu Âm Phủ. Sốt Chấm CayTeDai x1 CAY VỪA - Sốt Muối Chấm Lâm Vlog Cay Tê Dại x1\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 7 giờ 33 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1706320620872785",
+    "coverImage": "/api/thumbnail/1706320620872785",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-17063206_20872785",
+        "seriesId": "series-long-17063206_20872785",
+        "partNumber": 1,
+        "title": "Phần 2 - Quán Lẩu Âm Phủ. Sốt Chấm CayTeDai x1 CAY VỪA - Sốt Muối Chấm Lâm Vlog Cay Tê Dại x1 | Hà Nhân (Full Trọn Bộ 7:33:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1706320620872785",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1706320620872785&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:33:43",
+        "thumbnail": "/api/thumbnail/1706320620872785",
+        "viewsCount": 28504,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-31661150_03731414",
     "slug": "giup-nguoi-lien-co-thuong-he-thong-hanh-hiep-truong-nghia-full-tron-bo-1414",
     "title": "GIÚP NGƯỜI LIỀN CÓ THƯỞNG – HỆ THỐNG HÀNH HIỆP TRƯỢNG NGHĨA! (Full Trọn Bộ 5:44:27)",
