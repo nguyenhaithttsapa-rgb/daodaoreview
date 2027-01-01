@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-19068283_00446960",
+    "slug": "ban-full-xuyen-khong-den-tien-gioi-thuc-tinh-he-thong-vo-dich-tu-vi-ta-6960",
+    "title": "Bản full: Xuyên Không Đến Tiên Giới Thức Tỉnh Hệ Thống Vô Địch Tu Vi Ta Càn Quét Chư Thiên Vạn Giới (Phần 1 (Full Trọn Bộ 9:23:07)",
+    "description": "Trong \"Bản full: Xuyên Không Đến Tiên Giới Thức Tỉnh Hệ Thống Vô Địch Tu Vi Ta Càn Quét Chư Thiên Vạn Giới (Phần 1\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 9 giờ 23 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Phản Xuyên Vô Địch Full Tập thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1906828300446960",
+    "coverImage": "/api/thumbnail/1906828300446960",
+    "channelName": "Phản Xuyên Vô Địch Full Tập #138.3",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-19068283_00446960",
+        "seriesId": "series-long-19068283_00446960",
+        "partNumber": 1,
+        "title": "Bản full: Xuyên Không Đến Tiên Giới Thức Tỉnh Hệ Thống Vô Địch Tu Vi Ta Càn Quét Chư Thiên Vạn Giới (Phần 1 (Full Trọn Bộ 9:23:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1906828300446960",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1906828300446960&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:23:07",
+        "thumbnail": "/api/thumbnail/1906828300446960",
+        "viewsCount": 24095,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-26967883_20654475",
     "slug": "full-tron-bo-phi-thuy-dai-mon-phim-top-trending-phim-top-trending-full-4475",
     "title": "[Full trọn bộ] PHỈ THÚY ĐẠI MÔN - Phim top trending | Phim Top Trending (Full Trọn Bộ 1:36:06)",
@@ -26260,7 +26297,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-14575286_69880019",
