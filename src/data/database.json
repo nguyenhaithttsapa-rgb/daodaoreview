@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14057243_81635455",
+    "slug": "tay-du-giang-lam-luong-kiep-tiet-ca-hanh-khi-tiet-giao-tai-xuat-nghich-5455",
+    "title": "TÂY DU GIÁNG LÂM: LƯỢNG KIẾP TIỆT CA HÀNH | KHI TIỆT GIÁO TÁI XUẤT NGHỊCH THIÊN CẢI MỆNH! (Full Trọn Bộ 2:24:01)",
+    "description": "Bộ phim \"TÂY DU GIÁNG LÂM: LƯỢNG KIẾP TIỆT CA HÀNH | KHI TIỆT GIÁO TÁI XUẤT NGHỊCH THIÊN CẢI MỆNH!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hiện Đại Về Cổ Đại Vô Địch Hài Hước Trọn Bộ thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1405724381635455",
+    "coverImage": "/api/thumbnail/1405724381635455",
+    "channelName": "Hiện Đại Về Cổ Đại Vô Địch Hài Hước Trọn Bộ #90.4",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-14057243_81635455",
+        "seriesId": "series-long-14057243_81635455",
+        "partNumber": 1,
+        "title": "TÂY DU GIÁNG LÂM: LƯỢNG KIẾP TIỆT CA HÀNH | KHI TIỆT GIÁO TÁI XUẤT NGHỊCH THIÊN CẢI MỆNH! (Full Trọn Bộ 2:24:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1405724381635455",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1405724381635455&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:24:01",
+        "thumbnail": "/api/thumbnail/1405724381635455",
+        "viewsCount": 48255,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-26487568_35632340",
     "slug": "16-mua-15-bat-dau-tu-viec-lua-doi-than-minh-dien-vien-kich-noi-lam-ngu-2340",
     "title": "[16+] Mùa 15 | Bắt Đầu Từ Việc Lừa Dối Thần Minh Diễn viên kịch nói Lâm Ngự vô tình bị cuốn vào một cuộc thử (Full Trọn Bộ 2:27:14)",
