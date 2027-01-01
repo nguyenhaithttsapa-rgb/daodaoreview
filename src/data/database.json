@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-13990450_04498095",
+    "slug": "full-tron-bo-tu-mot-co-gai-nha-nong-bi-chong-quyen-quy-coi-thuong-nang-8095",
+    "title": "[ FULL TRỌN BỘ ] Từ một cô gái nhà nông bị chồng quyền quý coi thường Nàng từng bước trở thành người khiến cả (Full Trọn Bộ 1:27:09)",
+    "description": "Trong bộ phim \"Từ một cô gái nhà nông bị chồng quyền quý coi thường Nàng từng bước trở thành người khiến cả phủ phải cúi đầu - thôn nữ vinh hoa\", chúng ta được theo dõi cuộc đời của một cô gái xuất thân từ nông thôn, người phụ nữ này đã phải chịu đựng sự coi thường và bỏ bê của chồng mình, một người đàn ông quyền quý. Cuộc đời cô gái này đã được thay đổi hoàn toàn khi cô quyết định thay đổi và trở thành một người phụ nữ quyền lực, khiến cả phủ phải cúi đầu. Nhịp độ cao trào của bộ phim này thật sự hấp dẫn, mang lại cho người xem một cảm giác thú vị và bất ngờ. Mỗi bước chuyển biến của nhân vật chính đều khiến người xem cảm thấy bất ngờ và muốn xem tiếp. Với thời lượng 1 giờ 27 phút, bộ phim này sẽ mang lại cho người xem một trải nghiệm thú vị và hài hước.",
+    "thumbnail": "/api/thumbnail/1399045004498095",
+    "coverImage": "/api/thumbnail/1399045004498095",
+    "channelName": "Vita Tomahawk",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-13990450_04498095",
+        "seriesId": "series-long-13990450_04498095",
+        "partNumber": 1,
+        "title": "[ FULL TRỌN BỘ ] Từ một cô gái nhà nông bị chồng quyền quý coi thường Nàng từng bước trở thành người khiến cả (Full Trọn Bộ 1:27:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1399045004498095",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1399045004498095&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:27:09",
+        "thumbnail": "/api/thumbnail/1399045004498095",
+        "viewsCount": 2300,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-16586797_16060249",
     "slug": "mang-theo-ai-xuyen-khong-ta-sang-tao-than-cong-thu-nhan-toan-thien-tai-0249",
     "title": "Mang Theo AI Xuyên Không, Ta Sáng Tạo Thần Công Thu Nhận Toàn Thiên Tài Bị Phế. (Full Trọn Bộ 2:34:13)",
