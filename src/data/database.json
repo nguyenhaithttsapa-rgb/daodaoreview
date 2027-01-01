@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20739703_63227184",
+    "slug": "tap-3-phim-hay-tron-bo-quan-huyen-tham-lam-phim-thuyet-minh-moi-nhat-p-7184",
+    "title": "Tập 3 : phim hay trọn bộ Quan huyện tham lam, phim thuyết minh mới nhất, phim AI | Mr1987 (Full Trọn Bộ 32:18)",
+    "description": "Bộ phim \"Tập 3 : phim hay trọn bộ Quan huyện tham lam\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 32 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyền Huyễn 3D Đấu Phá Cực Phẩm 3D thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2073970363227184",
+    "coverImage": "/api/thumbnail/2073970363227184",
+    "channelName": "Huyền Huyễn 3D Đấu Phá Cực Phẩm 3D #221.4",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-20739703_63227184",
+        "seriesId": "series-long-20739703_63227184",
+        "partNumber": 1,
+        "title": "Tập 3 : phim hay trọn bộ Quan huyện tham lam, phim thuyết minh mới nhất, phim AI | Mr1987 (Full Trọn Bộ 32:18)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2073970363227184",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2073970363227184&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "32:18",
+        "thumbnail": "/api/thumbnail/2073970363227184",
+        "viewsCount": 47405,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-12215728_40429408",
     "slug": "vu-dong-can-khon-phan-6-tap-7-9-thuyet-minh-full-4k-vu-dong-can-khon-f-9408",
     "title": "Vũ Động Càn Khôn Phần 6 Tập 7 - 9 Thuyết Minh Full 4K | Vũ Động Càn Khôn (Full Trọn Bộ 59:15)",
