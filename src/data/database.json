@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-20266477_61336630",
+    "slug": "full-phan-7-di-co-tran-bac-phu-thieu-chu-tran-bac-phu-tom-tat-phan-7-g-6630",
+    "title": "FULL PHẦN 7 | DI CÔ TRẤN BẮC PHỦ – THIẾU CHỦ TRẤN BẮC PHỦ Tóm tắt Phần 7: Gánh vác huyết hải thâm thù của cả (Full Trọn Bộ 2:08:03)",
+    "description": "\"PHẦN 7 | DI CÔ TRẤN BẮC PHỦ – THIẾU CHỦ TRẤN BẮC PHỦ Tóm tắt Phần 7: Gánh vác huyết hải thâm thù của cả\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 8 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Vũ Trụ 3D Thôn Phệ Full Mùa thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2026647761336630",
+    "coverImage": "/api/thumbnail/2026647761336630",
+    "channelName": "Vũ Trụ 3D Thôn Phệ Full Mùa #124.5",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-20266477_61336630",
+        "seriesId": "series-long-20266477_61336630",
+        "partNumber": 1,
+        "title": "FULL PHẦN 7 | DI CÔ TRẤN BẮC PHỦ – THIẾU CHỦ TRẤN BẮC PHỦ Tóm tắt Phần 7: Gánh vác huyết hải thâm thù của cả (Full Trọn Bộ 2:08:03)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2026647761336630",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2026647761336630&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:08:03",
+        "thumbnail": "/api/thumbnail/2026647761336630",
+        "viewsCount": 15000,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-11568024_93867924",
     "slug": "thay-em-gai-xuong-nong-thon-nam-chinh-thuc-tinh-he-thong-thu-phuc-muon-7924",
     "title": "Thay em gái xuống nông thôn Nam chính thức tỉnh hệ thống thu phục muôn loài để làm giàu | Review Phim Ngắn (Full Trọn Bộ 2:52:02)",
