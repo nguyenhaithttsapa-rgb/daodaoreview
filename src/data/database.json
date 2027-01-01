@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15129793_30304667",
+    "slug": "p1-full-bi-me-nuoi-vu-oan-ep-xuong-nong-thon-chiu-cuc-co-gai-tu-lap-vu-4667",
+    "title": "[P1 - Full] Bị Mẹ Nuôi Vu Oan Ép Xuống Nông Thôn Chịu Cực Cô Gái Tự Lập Vươn Lên Dựng Nên Cả Cơ Nghiệp Nghìn (Full Trọn Bộ 2:19:19)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[P1 - Full] Bị Mẹ Nuôi Vu Oan Ép Xuống Nông Thôn Chịu Cực Cô Gái Tự Lập Vươn Lên Dựng Nên Cả Cơ Nghiệp Nghìn\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từng phân đoạn kiếm sống, tích lũy tài nguyên và chăm lo gia đình được kể mạch lạc, chân thực, mang lại cảm giác ấm áp và hả hê trọn vẹn. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 19 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Đại Miêu Review thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1512979330304667",
+    "coverImage": "/api/thumbnail/1512979330304667",
+    "channelName": "Đại Miêu Review",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-15129793_30304667",
+        "seriesId": "series-long-15129793_30304667",
+        "partNumber": 1,
+        "title": "[P1 - Full] Bị Mẹ Nuôi Vu Oan Ép Xuống Nông Thôn Chịu Cực Cô Gái Tự Lập Vươn Lên Dựng Nên Cả Cơ Nghiệp Nghìn (Full Trọn Bộ 2:19:19)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1512979330304667",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1512979330304667&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:19:19",
+        "thumbnail": "/api/thumbnail/1512979330304667",
+        "viewsCount": 42685,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-20926300_54785653",
     "slug": "full-tron-bo-tien-tay-tang-mieng-bang-ca-nhan-hinh-qua-cam-nao-ngo-ton-5653",
     "title": "[Full Trọn Bộ] Tiện Tay Tặng Miếng Băng Cá Nhân Hình Quả Cam Nào Ngờ Tổng Tài Khắc Ghi Suốt 10 Năm Tìm Nàng Về Làm Vợ! (Full Trọn Bộ 2:07:24)",
