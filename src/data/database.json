@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-16113551_51037659",
+    "slug": "dau-pha-thuong-khung-tieu-viem-dam-hai-nguoi-cua-ta-c-h-e-t-dau-pha-th-7659",
+    "title": "Đấu Phá Thương Khung: Tiêu Viêm: Dám hại người của ta...C.H.Ế.T | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 1:19:14)",
+    "description": "Bộ phim \"Đấu Phá Thương Khung: Tiêu Viêm: Dám hại người của ta...C.H.Ế.T | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 4 phần/tập liền mạch với tổng thời lượng khoảng 1 giờ 19 phút, âm thanh thuyết minh rõ ràng do kênh Hoạt Hình 3D Thuyết Minh thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1611355151037659",
+    "coverImage": "/api/thumbnail/1611355151037659",
+    "channelName": "Hoạt Hình 3D Thuyết Minh",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-16113551_51037659",
+        "seriesId": "series-long-16113551_51037659",
+        "partNumber": 1,
+        "title": "Đấu Phá Thương Khung: Tiêu Viêm: Dám hại người của ta...C.H.Ế.T | Đấu Phá Thương Khung - Hoạt Hình 3D Thuyết Minh (Full Trọn Bộ 1:19:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1611355151037659",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1611355151037659&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:19:14",
+        "thumbnail": "/api/thumbnail/1611355151037659",
+        "viewsCount": 8500,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-20686516_07148278",
     "slug": "vua-xuyen-khong-da-bi-lua-the-tham-nao-ngo-he-thong-ban-ngay-tu-vi-toi-8278",
     "title": "Vừa Xuyên Không Đã Bị Lừa Thê Thảm, Nào Ngờ Hệ Thống Ban Ngay Tu Vi Tối Đa Khiến Thiên Hạ Khiếp Sợ! (Full Trọn Bộ 3:25:46)",
@@ -265235,7 +265272,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-15627033_81306785",
@@ -265300,7 +265337,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-15627033_81306785",
@@ -265996,7 +266033,7 @@
     ],
     "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-15627033_81306785",
