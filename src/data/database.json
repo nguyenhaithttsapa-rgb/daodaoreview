@@ -1,5 +1,121 @@
 [
   {
+    "id": "series-long-21410757_93193880",
+    "slug": "ban-full-phan-3-man-lat-keo-dinh-cao-cua-tu-tieu-thu-vu-thuy-quynh-ful-3880",
+    "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
+    "description": "Bộ phim \"Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 4 phần/tập liền mạch với tổng thời lượng khoảng 2 giờ 30 phút, âm thanh thuyết minh rõ ràng do kênh Tiểu Thư Lật Kèo Full Mùa thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2141075793193880",
+    "coverImage": "/api/thumbnail/2141075793193880",
+    "channelName": "Tiểu Thư Lật Kèo Full Mùa #80",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 4,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-26644613_97400999",
+        "seriesId": "series-long-21410757_93193880",
+        "partNumber": 1,
+        "title": "Bản full: PHẦN 2; Ôm Đùi Các Đại Lão, Mang Theo Không Gian Làm Giàu | Dulcie (Full Trọn Bộ 52:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2664461397400999",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2664461397400999&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "52:51",
+        "thumbnail": "/api/thumbnail/2664461397400999",
+        "viewsCount": 33774,
+        "publishedAt": "2026-12-31"
+      },
+      {
+        "id": "ep-long-21410757_93193880",
+        "seriesId": "series-long-21410757_93193880",
+        "partNumber": 2,
+        "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:30:01",
+        "thumbnail": "/api/thumbnail/2141075793193880",
+        "viewsCount": 19975,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-11943548_33244891",
+        "seriesId": "series-long-21410757_93193880",
+        "partNumber": 3,
+        "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:01:56",
+        "thumbnail": "/api/thumbnail/1194354833244891",
+        "viewsCount": 22009,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-21410757_93193880",
+        "partNumber": 4,
+        "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/1885625589298539",
+        "viewsCount": 30982,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "series-long-15698377_02874967",
+    "slug": "full-bo-phan-3-man-lat-keo-dinh-cao-cua-tu-tieu-thu-daniel-full-tron-b-4967",
+    "title": "Full bộ: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Daniel (Full Trọn Bộ 2:30:01)",
+    "description": "\"bộ: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 30 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tiểu Thư Lật Kèo Full Mùa thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1569837702874967",
+    "coverImage": "/api/thumbnail/1569837702874967",
+    "channelName": "Tiểu Thư Lật Kèo Full Mùa #80",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-15698377_02874967",
+        "seriesId": "series-long-15698377_02874967",
+        "partNumber": 1,
+        "title": "Full bộ: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Daniel (Full Trọn Bộ 2:30:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1569837702874967",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1569837702874967&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:30:01",
+        "thumbnail": "/api/thumbnail/1569837702874967",
+        "viewsCount": 23990,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-15105110_47620656",
     "slug": "full-tron-bo-vietsub-moi-nhat-2026-tong-tai-lanh-lung-full-tron-bo-1-4-0656",
     "title": "FULL TRỌN BỘ VIETSUB MỚI NHẤT 2026 | Tổng Tài Lạnh Lùng (Full Trọn Bộ 1:42:52)",
@@ -5183,7 +5299,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
     "updatedAt": "2027-01-01",
     "episodes": [
@@ -5202,9 +5318,23 @@
         "publishedAt": "2026-12-31"
       },
       {
-        "id": "ep-long-11943548_33244891",
+        "id": "ep-long-21410757_93193880",
         "seriesId": "series-long-11943548_33244891",
         "partNumber": 2,
+        "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:30:01",
+        "thumbnail": "/api/thumbnail/2141075793193880",
+        "viewsCount": 19975,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-11943548_33244891",
+        "seriesId": "series-long-11943548_33244891",
+        "partNumber": 3,
         "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
@@ -5218,7 +5348,7 @@
       {
         "id": "ep-long-18856255_89298539",
         "seriesId": "series-long-11943548_33244891",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
@@ -10059,7 +10189,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
     "updatedAt": "2027-01-01",
     "episodes": [
@@ -10078,9 +10208,23 @@
         "publishedAt": "2026-12-31"
       },
       {
-        "id": "ep-long-11943548_33244891",
+        "id": "ep-long-21410757_93193880",
         "seriesId": "series-long-26644613_97400999",
         "partNumber": 2,
+        "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:30:01",
+        "thumbnail": "/api/thumbnail/2141075793193880",
+        "viewsCount": 19975,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-11943548_33244891",
+        "seriesId": "series-long-26644613_97400999",
+        "partNumber": 3,
         "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
@@ -10094,7 +10238,7 @@
       {
         "id": "ep-long-18856255_89298539",
         "seriesId": "series-long-26644613_97400999",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
@@ -60367,7 +60511,7 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 3,
+    "totalEpisodes": 4,
     "featured": true,
     "updatedAt": "2027-01-01",
     "episodes": [
@@ -60386,9 +60530,23 @@
         "publishedAt": "2026-12-31"
       },
       {
-        "id": "ep-long-11943548_33244891",
+        "id": "ep-long-21410757_93193880",
         "seriesId": "series-long-18856255_89298539",
         "partNumber": 2,
+        "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:30:01",
+        "thumbnail": "/api/thumbnail/2141075793193880",
+        "viewsCount": 19975,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-11943548_33244891",
+        "seriesId": "series-long-18856255_89298539",
+        "partNumber": 3,
         "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
@@ -60402,7 +60560,7 @@
       {
         "id": "ep-long-18856255_89298539",
         "seriesId": "series-long-18856255_89298539",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
