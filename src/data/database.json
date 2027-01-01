@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17172729_83177293",
+    "slug": "full-bo-phan-11-cam-sung-xuyen-khong-ve-trieu-tong-esther-full-tron-bo-7293",
+    "title": "Full bộ: Phần 11: Cầm Súng Xuyên Không Về Triều Tống | Esther (Full Trọn Bộ 2:27:43)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"bộ: Phần 11: Cầm Súng Xuyên Không Về Triều Tống\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 27 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Esther thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1717272983177293",
+    "coverImage": "/api/thumbnail/1717272983177293",
+    "channelName": "Esther",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-17172729_83177293",
+        "seriesId": "series-long-17172729_83177293",
+        "partNumber": 1,
+        "title": "Full bộ: Phần 11: Cầm Súng Xuyên Không Về Triều Tống | Esther (Full Trọn Bộ 2:27:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1717272983177293",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1717272983177293&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:27:43",
+        "thumbnail": "/api/thumbnail/1717272983177293",
+        "viewsCount": 28911,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-27332678_37104574",
     "slug": "phan-4-giua-ha-chieu-thu-dai-su-huyen-hoc-di-hoc-luat-pho-bien-lam-sao-4574",
     "title": "Phần 4 | Giữa Hạ Chiều Thu (Đại Sư Huyền Học Đi Học Luật, Phổ Biến Lắm Sao?) Hạ Vãn Ca tình cờ gặp gỡ Lục Thu (Full Trọn Bộ 2:57:13)",
@@ -55602,7 +55639,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-10034323_12517465",
