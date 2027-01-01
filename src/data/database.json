@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-26898459_41461994",
+    "slug": "full-62-tap-12-con-giap-doi-dau-12-cung-hoang-dao-toan-nhan-loai-bi-ep-1994",
+    "title": "[Full 62 Tập] | 12 Con Giáp Đối Đầu 12 Cung Hoàng Đạo: Toàn Nhân Loại Bị Ép Chọn Phe | Thuyết Minh Toàn bộ (Full Trọn Bộ 1:04:30)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"[Full 62 Tập] | 12 Con Giáp Đối Đầu 12 Cung Hoàng Đạo: Toàn Nhân Loại Bị Ép Chọn Phe\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 4 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Tu La Đỉnh Cao Thuyết Minh thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/2689845941461994",
+    "coverImage": "/api/thumbnail/2689845941461994",
+    "channelName": "Tu La Đỉnh Cao Thuyết Minh #199",
+    "genres": [
+      "Chiến Thần & Dị Năng Đô Thị",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-26898459_41461994",
+        "seriesId": "series-long-26898459_41461994",
+        "partNumber": 1,
+        "title": "[Full 62 Tập] | 12 Con Giáp Đối Đầu 12 Cung Hoàng Đạo: Toàn Nhân Loại Bị Ép Chọn Phe | Thuyết Minh Toàn bộ (Full Trọn Bộ 1:04:30)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2689845941461994",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2689845941461994&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:04:30",
+        "thumbnail": "/api/thumbnail/2689845941461994",
+        "viewsCount": 48215,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-15978055_18833365",
     "slug": "ao-hoodie-nu-thien-tai-tung-dung-dau-toan-tinh-vuc-ra-tu-sau-3-nam-khi-3365",
     "title": "Áo HOODIE NỮ THIÊN TÀI TỪNG ĐỨNG ĐẦU TOÀN TINH VỰC RA TÙ SAU 3 NĂM, KHIẾN CẢ THẾ GIỚI CHẤN ĐỘNG! (Full Trọn Bộ 5:20:24)",
@@ -37709,7 +37746,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-22869331_45537133",
