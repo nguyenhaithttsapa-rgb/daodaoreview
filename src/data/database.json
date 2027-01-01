@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15010417_54786202",
+    "slug": "xuyen-khong-thanh-phe-vat-diem-danh-nhan-trung-dong-sieu-cuu-pham-full-6202",
+    "title": "Xuyên Không Thành Phế Vật, Điểm Danh Nhận Trùng Đồng Siêu Cửu Phẩm. (Full Trọn Bộ 21:15:14)",
+    "description": "Trong \"Xuyên Không Thành Phế Vật, Điểm Danh Nhận Trùng Đồng Siêu Cửu Phẩm.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 21 giờ 15 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1501041754786202",
+    "coverImage": "/api/thumbnail/1501041754786202",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-15010417_54786202",
+        "seriesId": "series-long-15010417_54786202",
+        "partNumber": 1,
+        "title": "Xuyên Không Thành Phế Vật, Điểm Danh Nhận Trùng Đồng Siêu Cửu Phẩm. (Full Trọn Bộ 21:15:14)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1501041754786202",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1501041754786202&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "21:15:14",
+        "thumbnail": "/api/thumbnail/1501041754786202",
+        "viewsCount": 18298,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-21410757_93193880",
     "slug": "ban-full-phan-3-man-lat-keo-dinh-cao-cua-tu-tieu-thu-vu-thuy-quynh-ful-3880",
     "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
