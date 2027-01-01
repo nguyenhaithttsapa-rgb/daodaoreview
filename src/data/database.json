@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15105110_47620656",
+    "slug": "full-tron-bo-vietsub-moi-nhat-2026-tong-tai-lanh-lung-full-tron-bo-1-4-0656",
+    "title": "FULL TRỌN BỘ VIETSUB MỚI NHẤT 2026 | Tổng Tài Lạnh Lùng (Full Trọn Bộ 1:42:52)",
+    "description": "Bộ phim \"Trọn Bộ\" là một tác phẩm hấp dẫn thuộc thể loại donghua 3D tu tiên và huyền huyễn. Cốt truyện xoay quanh nhân vật chính, một người đàn ông bình thường, nhưng sau một sự kiện bất ngờ, anh được đưa đến thế giới tu tiên, nơi mà những người có khả năng tu luyện và sử dụng phép thuật là những người có quyền lực. Sự kiện mở đầu của bộ phim là việc nhân vật chính được đưa đến thế giới tu tiên, nơi anh phải đối mặt với nhiều thử thách và nguy hiểm. Anh phải học cách sử dụng phép thuật và chiến đấu với những kẻ thù nguy hiểm. Xung đột cốt truyện chính là sự đối đầu giữa nhân vật chính và những kẻ thù mạnh mẽ, cũng như sự cạnh tranh giữa anh với những người khác trong thế giới tu tiên. Bộ phim \"Trọn Bộ\" mang lại cho người xem một trải nghiệm hấp dẫn và đầy màu sắc. Với nhịp độ cao trào và những cảnh hành động mãn nhãn, bộ phim này sẽ không khiến bạn thất vọng.",
+    "thumbnail": "/api/thumbnail/1510511047620656",
+    "coverImage": "/api/thumbnail/1510511047620656",
+    "channelName": "Miêu Miu Vietsub",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-15105110_47620656",
+        "seriesId": "series-long-15105110_47620656",
+        "partNumber": 1,
+        "title": "FULL TRỌN BỘ VIETSUB MỚI NHẤT 2026 | Tổng Tài Lạnh Lùng (Full Trọn Bộ 1:42:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1510511047620656",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1510511047620656&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "1:42:52",
+        "thumbnail": "/api/thumbnail/1510511047620656",
+        "viewsCount": 54411,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-34120413_92330319",
     "slug": "tron-bo-full-phan-1-2-xuyen-thanh-me-ruot-dai-phan-dien-to-mieu-bat-ng-0319",
     "title": "Trọn bộ: FULL PHẦN 1 & 2 - XUYÊN THÀNH MẸ RUỘT ĐẠI PHẢN DIỆN Tô Miểu bất ngờ xuyên vào một cuốn tiểu thuyế... (Full Trọn Bộ 5:07:37)",
