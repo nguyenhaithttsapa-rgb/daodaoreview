@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15676498_73098239",
+    "slug": "xem-tiep-full-phan-3-4-bi-ket-trong-game-tu-tien-doanh-hoai-hu-xoai-da-8239",
+    "title": "Xem tiếp: FULL PHẦN 3 & 4 - BỊ KẸT TRONG GAME TU TIÊN - DOANH HOÀI HƯ Xoài đã up FULL từ PHẦN 1 → PHẦN 4... | Rowan (Full Trọn Bộ 6:16:12)",
+    "description": "\"Xem tiếp: FULL PHẦN 3 & 4 - BỊ KẸT TRONG GAME TU TIÊN - DOANH HOÀI HƯ Xoài đã up FULL từ PHẦN 1 → PHẦN 4...\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 6 giờ 16 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Rowan thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1567649873098239",
+    "coverImage": "/api/thumbnail/1567649873098239",
+    "channelName": "Rowan",
+    "genres": [
+      "Donghua 3D Tu Tiên & Huyền Huyễn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-15676498_73098239",
+        "seriesId": "series-long-15676498_73098239",
+        "partNumber": 1,
+        "title": "Xem tiếp: FULL PHẦN 3 & 4 - BỊ KẸT TRONG GAME TU TIÊN - DOANH HOÀI HƯ Xoài đã up FULL từ PHẦN 1 → PHẦN 4... | Rowan (Full Trọn Bộ 6:16:12)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1567649873098239",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1567649873098239&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:16:12",
+        "thumbnail": "/api/thumbnail/1567649873098239",
+        "viewsCount": 30610,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-25878997_75034389",
     "slug": "bi-che-lao-gia-het-co-duyen-ai-ngo-da-thu-linh-sang-ruc-troi-phan-1-ta-4389",
     "title": "Bị Chê Lão Già Hết Cơ Duyên, Ai Ngờ Đá Thử Linh Sáng Rực Trời — Phần 1 (Tập 1–100/513 tập) Một ông lão trăm (Full Trọn Bộ 1:29:40)",
@@ -35334,7 +35371,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-24612232_51349473",
