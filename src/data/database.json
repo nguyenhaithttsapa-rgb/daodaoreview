@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-27332678_37104574",
+    "slug": "phan-4-giua-ha-chieu-thu-dai-su-huyen-hoc-di-hoc-luat-pho-bien-lam-sao-4574",
+    "title": "Phần 4 | Giữa Hạ Chiều Thu (Đại Sư Huyền Học Đi Học Luật, Phổ Biến Lắm Sao?) Hạ Vãn Ca tình cờ gặp gỡ Lục Thu (Full Trọn Bộ 2:57:13)",
+    "description": "Trong \"Phần 4 | Giữa Hạ Chiều Thu (Đại Sư Huyền Học Đi Học Luật, Phổ Biến Lắm Sao?) Hạ Vãn Ca tình cờ gặp gỡ Lục Thu\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 57 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Góc Nhỏ Có Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2733267837104574",
+    "coverImage": "/api/thumbnail/2733267837104574",
+    "channelName": "Góc Nhỏ Có Phim",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-27332678_37104574",
+        "seriesId": "series-long-27332678_37104574",
+        "partNumber": 1,
+        "title": "Phần 4 | Giữa Hạ Chiều Thu (Đại Sư Huyền Học Đi Học Luật, Phổ Biến Lắm Sao?) Hạ Vãn Ca tình cờ gặp gỡ Lục Thu (Full Trọn Bộ 2:57:13)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2733267837104574",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2733267837104574&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:57:13",
+        "thumbnail": "/api/thumbnail/2733267837104574",
+        "viewsCount": 1200,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-15010417_54786202",
     "slug": "xuyen-khong-thanh-phe-vat-diem-danh-nhan-trung-dong-sieu-cuu-pham-full-6202",
     "title": "Xuyên Không Thành Phế Vật, Điểm Danh Nhận Trùng Đồng Siêu Cửu Phẩm. (Full Trọn Bộ 21:15:14)",
