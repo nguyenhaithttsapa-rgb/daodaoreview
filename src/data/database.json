@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12141242_81175970",
+    "slug": "mua-15-thai-huyen-thai-chau-truyen-tom-tat-tu-mot-ke-van-nam-khong-the-5970",
+    "title": "MÙA 15 | THÁI HUYỀN THAI CHÂU TRUYỆN Tóm tắt: Từ một kẻ vạn năm không thể tu luyện, bị sư môn ruồng bỏ, Trần (Full Trọn Bộ 2:26:36)",
+    "description": "Trần Trường An, một kẻ vạn năm không thể tu luyện, đã bị sư môn ruồng bỏ vì sự bất lực của mình. Tuy nhiên, nhờ cơ duyên cộng sinh cùng chín viên Thai Châu, ông đã mở ra con đường tu luyện mới. Với sự giúp đỡ của những viên Thai Châu này, Trần Trường An bắt đầu chinh phục những thách thức trong thế giới tu luyện, đồng thời khám phá bản thân mình. Mùa 15 mang đến một câu chuyện đầy hấp dẫn và hành động sôi nổi. Với thời lượng 2 giờ 26 phút, bộ phim này sẽ mang bạn vào một thế giới đầy màu sắc và xung đột. Cảm xúc và trải nghiệm sẽ được đẩy đến mức tối đa khi bạn theo dõi hành trình của Trần Trường An và chín viên Thai Châu. Một trải nghiệm xem phim tuyệt vời đang chờ đợi bạn!",
+    "thumbnail": "/api/thumbnail/1214124281175970",
+    "coverImage": "/api/thumbnail/1214124281175970",
+    "channelName": "Thái Huyền Thai Châu Truyện: Vạn Năm Tu Tiên",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-12141242_81175970",
+        "seriesId": "series-long-12141242_81175970",
+        "partNumber": 1,
+        "title": "MÙA 15 | THÁI HUYỀN THAI CHÂU TRUYỆN Tóm tắt: Từ một kẻ vạn năm không thể tu luyện, bị sư môn ruồng bỏ, Trần (Full Trọn Bộ 2:26:36)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1214124281175970",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1214124281175970&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:26:36",
+        "thumbnail": "/api/thumbnail/1214124281175970",
+        "viewsCount": 56957,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-11913015_57161908",
     "slug": "bi-day-den-tay-bac-co-bong-thuc-tinh-suoi-linh-tuyen-dao-sam-doi-doi-r-1908",
     "title": "Bị dày đến Tây Bắc cô bỗng thức tỉnh suối linh tuyền, đào sâm đổi đời | Review Phim Ngắn (Full Trọn Bộ 2:03:16)",
