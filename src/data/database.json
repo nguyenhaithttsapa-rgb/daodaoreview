@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-17448720_33254325",
+    "slug": "full-xuyen-khong-bat-hack-ban-hang-rong-main-khien-thuc-khach-san-don--4325",
+    "title": "[Full] Xuyên Không Bật Hack Bán Hàng Rong, Main Khiến Thực Khách Săn Đón! (Full Trọn Bộ 3:58:00)",
+    "description": "Bộ phim \"[Full] Xuyên Không Bật Hack Bán Hàng Rong, Main Khiến Thực Khách Săn Đón!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Lấy bối cảnh giai đoạn thập niên xưa đầy thiếu thốn nhưng giàu nghị lực vươn lên, câu chuyện mở ra hành trình xoay chuyển vận mệnh bằng trí tuệ và bàn tay vàng hiếm có. Từ xuất phát điểm bị chèn ép, thiếu ăn thiếu mặc hay bị người thân hắt hủi, nhân vật chính tận dụng cơ duyên đặc biệt để gây dựng cuộc sống sung túc, khéo léo hóa giải mưu mô của những kẻ ganh ghét xung quanh. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 58 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Em Bưởi Review Phim Hoạt Hình 3D thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1744872033254325",
+    "coverImage": "/api/thumbnail/1744872033254325",
+    "channelName": "Em Bưởi Review Phim Hoạt Hình 3D",
+    "genres": [
+      "Xuyên Không & Hài Hước Đổi Đời",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-17448720_33254325",
+        "seriesId": "series-long-17448720_33254325",
+        "partNumber": 1,
+        "title": "[Full] Xuyên Không Bật Hack Bán Hàng Rong, Main Khiến Thực Khách Săn Đón! (Full Trọn Bộ 3:58:00)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1744872033254325",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1744872033254325&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:58:00",
+        "thumbnail": "/api/thumbnail/1744872033254325",
+        "viewsCount": 24687,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-19504834_92784406",
     "slug": "set-ao-dai-me-va-be-phan-1-hoac-tong-xin-cho-em-gat-dau-full-tron-bo-4-4406",
     "title": "set áo dài mẹ và bé Phần 1: Hoắc Tổng, Xin Chờ Em Gật Đầu! (Full Trọn Bộ 4:49:05)",
@@ -18224,7 +18261,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-10468361_67787211",
