@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15541446_56398657",
+    "slug": "phan-11-xuyen-khong-bi-day-ra-bien-ai-vo-toi-than-khai-hoang-nuoi-chon-8657",
+    "title": "Phần 11 Xuyên Không Bị Đày Ra Biên Ải, Vợ Tội Thần Khai Hoang Nuôi Chồng Thành Đại Tướng Quân SET BỘ ĐÙI MẶC (Full Trọn Bộ 1:08:43)",
+    "description": "Trong \"Phần 11 Xuyên Không Bị Đày Ra Biên Ải, Vợ Tội Thần Khai Hoang Nuôi Chồng Thành Đại Tướng Quân SET BỘ ĐÙI MẶC\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Đặt nhân vật vào thế giới sinh tồn khốc liệt trước làn sóng dị biến và những quy tắc trò chơi tàn khốc, mọi quyết định sai lầm đều phải trả giá bằng sinh mạng. Nhờ nắm giữ thiên phú thức tỉnh vượt chuẩn cùng hệ thống hỗ trợ độc nhất, nhân vật chính nhanh chóng bứt khỏi đám đông, thu phục đồng minh mạnh mẽ và từng bước xây dựng thế lực bất khả xâm phạm. Phiên bản trọn bộ có thời lượng khoảng 1 giờ 8 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chiến Thần Giả Nghèo Full Mùa thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1554144656398657",
+    "coverImage": "/api/thumbnail/1554144656398657",
+    "channelName": "Chiến Thần Giả Nghèo Full Mùa #157.4",
+    "genres": [
+      "Đô Thị Thần Hào & Hệ Thống",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-15541446_56398657",
+        "seriesId": "series-long-15541446_56398657",
+        "partNumber": 1,
+        "title": "Phần 11 Xuyên Không Bị Đày Ra Biên Ải, Vợ Tội Thần Khai Hoang Nuôi Chồng Thành Đại Tướng Quân SET BỘ ĐÙI MẶC (Full Trọn Bộ 1:08:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1554144656398657",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1554144656398657&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "1:08:43",
+        "thumbnail": "/api/thumbnail/1554144656398657",
+        "viewsCount": 40803,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-14336223_11851268",
     "slug": "review-phim-tron-bo-trang-nguyen-nha-nong-noi-dung-phim-xuyen-khong-th-1268",
     "title": "Review Phim trọn Bộ: Trạng nguyên nhà nông Nội dung phim: Xuyên không thành con trai nhà nghèo ở Đại Càn, anh (Full Trọn Bộ 2:28:41)",
@@ -165751,7 +165788,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-29T10:08:00.000Z",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-21382276_06823578",
