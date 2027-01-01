@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14758310_34738297",
+    "slug": "16-mua-10-nhat-mong-thanh-huyen-tieu-su-muoi-doan-sung-nhat-kiem-pha-c-8297",
+    "title": "[16+] Mùa 10 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên (Nội dung giải trí hư (Full Trọn Bộ 2:56:49)",
+    "description": "\"Mùa 10 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên (Nội dung giải trí hư\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Trước hàng loạt thử thách và những âm mưu ngấm ngầm từ đối thủ, nhân vật từng bước giữ vững bản lĩnh, xoay chuyển cục diện từ thế yếu sang chủ động và khiến những kẻ từng xem thường phải trả giá xứng đáng. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 56 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hột Xoàn Săn Phim thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1475831034738297",
+    "coverImage": "/api/thumbnail/1475831034738297",
+    "channelName": "Hột Xoàn Săn Phim",
+    "genres": [
+      "Hoạt Hình 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-14758310_34738297",
+        "seriesId": "series-long-14758310_34738297",
+        "partNumber": 1,
+        "title": "[16+] Mùa 10 | Nhất Mộng Thanh Huyền: Tiểu sư muội đoàn sủng, Nhất Kiếm Phá Cửu Thiên (Nội dung giải trí hư (Full Trọn Bộ 2:56:49)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1475831034738297",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1475831034738297&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:56:49",
+        "thumbnail": "/api/thumbnail/1475831034738297",
+        "viewsCount": 26276,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-26021450_46977504",
     "slug": "xuyen-ve-nam-1970-gia-doi-ngat-khien-ca-lang-doi-duoi-me-ke-review-phi-7504",
     "title": "Xuyên Về Năm 1970 Giả Đói Ngất Khiến Cả Làng Đòi Đuổi Mẹ Kế | Review Phim Ngắn (Full Trọn Bộ 2:03:49)",
@@ -23521,7 +23558,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-21295952_31011601",
@@ -105727,7 +105764,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-18491690_52962206",
