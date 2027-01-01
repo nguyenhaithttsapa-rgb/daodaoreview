@@ -1,5 +1,144 @@
 [
   {
+    "id": "series-long-18989759_11528311",
+    "slug": "phu-dao-tien-nhan-phan-12-tap-linh-can-bi-coi-la-phe-vat-thuc-tinh-tru-8311",
+    "title": "PHÙ ĐẠO TIÊN NHÂN – PHẦN 12 | TẠP LINH CĂN BỊ COI LÀ PHẾ VẬT, THỨC TỈNH TRUYỀN THỪA PHÙ ĐẠO THƯỢNG CỔ, NGHỊCH (Full Trọn Bộ 9:11:43)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"PHÙ ĐẠO TIÊN NHÂN – PHẦN 12 | TẠP LINH CĂN BỊ COI LÀ PHẾ VẬT, THỨC TỈNH TRUYỀN THỪA PHÙ ĐẠO THƯỢNG CỔ, NGHỊCH\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản hiện tại đã tổng hợp 3 phần/tập liền mạch với tổng thời lượng khoảng 9 giờ 11 phút, âm thanh thuyết minh rõ ràng do kênh Nghịch Thiên Tà Thần 3D thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1898975911528311",
+    "coverImage": "/api/thumbnail/1898975911528311",
+    "channelName": "Nghịch Thiên Tà Thần 3D",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 3,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-34154983_11983148",
+        "seriesId": "series-long-18989759_11528311",
+        "partNumber": 1,
+        "title": "PHÙ ĐẠO TIÊN NHÂN – PHẦN 9 | TẠP LINH CĂN BỊ COI LÀ PHẾ VẬT, THỨC TỈNH TRUYỀN THỪA PHÙ ĐẠO THƯỢNG CỔ, NGHỊCH (Full Trọn Bộ 8:59:23)",
+        "originalUrl": "https://www.facebook.com/watch/?v=3415498311983148",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D3415498311983148&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "8:59:23",
+        "thumbnail": "/api/thumbnail/3415498311983148",
+        "viewsCount": 43948,
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "ep-long-11577661_67108513",
+        "seriesId": "series-long-18989759_11528311",
+        "partNumber": 2,
+        "title": "Phù Đạo Tiên Nhân – Phần 10 (Full Trọn Bộ 11:50:08)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1157766167108513",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1157766167108513&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "11:50:08",
+        "thumbnail": "/api/thumbnail/1157766167108513",
+        "viewsCount": 19551,
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-18989759_11528311",
+        "seriesId": "series-long-18989759_11528311",
+        "partNumber": 3,
+        "title": "PHÙ ĐẠO TIÊN NHÂN – PHẦN 12 | TẠP LINH CĂN BỊ COI LÀ PHẾ VẬT, THỨC TỈNH TRUYỀN THỪA PHÙ ĐẠO THƯỢNG CỔ, NGHỊCH (Full Trọn Bộ 9:11:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1898975911528311",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1898975911528311&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:11:43",
+        "thumbnail": "/api/thumbnail/1898975911528311",
+        "viewsCount": 18358,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "series-long-12195130_47285519",
+    "slug": "phim-03-tron-bo-tap-701-800-3h-thoa-man-tu-bao-tien-bon-tap-dich-ngu-h-5519",
+    "title": "[PHIM 03: TRỌN BỘ - TẬP 701 → 800] ⏰ 3H THỎA MÃN TỤ BẢO TIÊN BỒN – TẠP DỊCH NGŨ HÀNH LINH CĂN NGHỊCH THIÊN (Full Trọn Bộ 3:01:04)",
+    "description": "\"[PHIM 03: TRỌN BỘ - TẬP 701 → 800] ⏰ 3H THỎA MÃN TỤ BẢO TIÊN BỒN – TẠP DỊCH NGŨ HÀNH LINH CĂN NGHỊCH THIÊN\" thu hút người xem ngay từ mở đầu nhờ xung đột trực diện và hành trình lội ngược dòng đầy thuyết phục. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 3 giờ 1 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Nghịch Thiên Tà Thần 3D thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1219513047285519",
+    "coverImage": "/api/thumbnail/1219513047285519",
+    "channelName": "Nghịch Thiên Tà Thần 3D",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-12195130_47285519",
+        "seriesId": "series-long-12195130_47285519",
+        "partNumber": 1,
+        "title": "[PHIM 03: TRỌN BỘ - TẬP 701 → 800] ⏰ 3H THỎA MÃN TỤ BẢO TIÊN BỒN – TẠP DỊCH NGŨ HÀNH LINH CĂN NGHỊCH THIÊN (Full Trọn Bộ 3:01:04)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1219513047285519",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1219513047285519&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:01:04",
+        "thumbnail": "/api/thumbnail/1219513047285519",
+        "viewsCount": 37462,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "series-long-30328909_37679633_9",
+    "slug": "phim-04-tron-bo-tap-601-800-2h30-thoa-man-van-dinh-tien-do-dap-toai-ti-6339",
+    "title": "[PHIM 04: TRỌN BỘ | TẬP 601 → 800] ⏰ 2H30 THỎA MÃN VẤN ĐỈNH TIÊN ĐỒ – ĐẠP TOÁI TIÊN PHÀM !! (Full Trọn Bộ 2:29:27)",
+    "description": "Bộ phim \"[PHIM 04: TRỌN BỘ | TẬP 601 → 800] ⏰ 2H30 THỎA MÃN VẤN ĐỈNH TIÊN ĐỒ – ĐẠP TOÁI TIÊN PHÀM !!\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Những trường đoạn chiến đấu mãn nhãn, hệ thống tu luyện rõ ràng và nhịp kể chuyện cuốn hút tạo nên trải nghiệm giải trí đậm chất tiên hiệp. Phiên bản trọn bộ có thời lượng khoảng 2 giờ 29 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Nghịch Thiên Tà Thần 3D thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/30328909376796339",
+    "coverImage": "/api/thumbnail/30328909376796339",
+    "channelName": "Nghịch Thiên Tà Thần 3D",
+    "genres": [
+      "Tu Chân Huyền Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-01",
+    "episodes": [
+      {
+        "id": "ep-long-30328909_37679633_9",
+        "seriesId": "series-long-30328909_37679633_9",
+        "partNumber": 1,
+        "title": "[PHIM 04: TRỌN BỘ | TẬP 601 → 800] ⏰ 2H30 THỎA MÃN VẤN ĐỈNH TIÊN ĐỒ – ĐẠP TOÁI TIÊN PHÀM !! (Full Trọn Bộ 2:29:27)",
+        "originalUrl": "https://www.facebook.com/watch/?v=30328909376796339",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D30328909376796339&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "2:29:27",
+        "thumbnail": "/api/thumbnail/30328909376796339",
+        "viewsCount": 43538,
+        "publishedAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "series-long-18422868_27055577",
     "slug": "mua-3-mua-5-sinh-ton-tren-duong-cao-toc-chi-minh-ta-co-the-hop-thanh-t-5577",
     "title": "Mùa 3 - Mùa 5 | Sinh Tồn Trên Đường Cao Tốc: Chỉ Mình Ta Có Thể Hợp Thành Tiến Hóa Vô Hạn Người chơi toàn cầu (Full Trọn Bộ 13:57:33)",
@@ -11389,9 +11528,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-34154983_11983148",
@@ -11420,6 +11559,20 @@
         "thumbnail": "/api/thumbnail/1157766167108513",
         "viewsCount": 19551,
         "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-18989759_11528311",
+        "seriesId": "series-long-34154983_11983148",
+        "partNumber": 3,
+        "title": "PHÙ ĐẠO TIÊN NHÂN – PHẦN 12 | TẠP LINH CĂN BỊ COI LÀ PHẾ VẬT, THỨC TỈNH TRUYỀN THỪA PHÙ ĐẠO THƯỢNG CỔ, NGHỊCH (Full Trọn Bộ 9:11:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1898975911528311",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1898975911528311&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:11:43",
+        "thumbnail": "/api/thumbnail/1898975911528311",
+        "viewsCount": 18358,
+        "publishedAt": "2027-01-01"
       }
     ]
   },
@@ -26275,9 +26428,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 2,
+    "totalEpisodes": 3,
     "featured": true,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "episodes": [
       {
         "id": "ep-long-34154983_11983148",
@@ -26306,6 +26459,20 @@
         "thumbnail": "/api/thumbnail/1157766167108513",
         "viewsCount": 19551,
         "publishedAt": "2026-12-27"
+      },
+      {
+        "id": "ep-long-18989759_11528311",
+        "seriesId": "series-long-11577661_67108513",
+        "partNumber": 3,
+        "title": "PHÙ ĐẠO TIÊN NHÂN – PHẦN 12 | TẠP LINH CĂN BỊ COI LÀ PHẾ VẬT, THỨC TỈNH TRUYỀN THỪA PHÙ ĐẠO THƯỢNG CỔ, NGHỊCH (Full Trọn Bộ 9:11:43)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1898975911528311",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1898975911528311&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "9:11:43",
+        "thumbnail": "/api/thumbnail/1898975911528311",
+        "viewsCount": 18358,
+        "publishedAt": "2027-01-01"
       }
     ]
   },
