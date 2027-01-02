@@ -1,5 +1,56 @@
 [
   {
+    "id": "series-long-17413400_54016973",
+    "slug": "vo-cu-cua-bui-tien-sinh-khong-de-theo-duoi-phan-3-hua-tri-y-x-bui-hanh-6973",
+    "title": "《VỢ CŨ CỦA BÙI TIÊN SINH KHÔNG DỄ THEO ĐUỔI - Phần 3》 _ Hứa Tri Ý x Bùi Hành _ Áo dài tết: Nội dung: Sau (Full Trọn Bộ 7:33:41)",
+    "description": "Bộ phim \"《VỢ CŨ CỦA BÙI TIÊN SINH KHÔNG DỄ THEO ĐUỔI - Phần 3》 _ Hứa Tri Ý x Bùi Hành _ Áo dài tết: Nội dung: Sau\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản hiện tại đã tổng hợp 2 phần/tập liền mạch với tổng thời lượng khoảng 7 giờ 33 phút, âm thanh thuyết minh rõ ràng do kênh Fuong mê AI 1 thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1741340054016973",
+    "coverImage": "/api/thumbnail/1741340054016973",
+    "channelName": "Fuong mê AI 1",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 2,
+    "featured": true,
+    "updatedAt": "2027-01-02",
+    "episodes": [
+      {
+        "id": "ep-long-18420932_30384463",
+        "seriesId": "series-long-17413400_54016973",
+        "partNumber": 1,
+        "title": "《VỢ CŨ CỦA BÙI TIÊN SINH KHÔNG DỄ THEO ĐUỔI - Phần 2 ( Tập 1-8) 》 _ Hứa Tri Ý x Bùi Hành _ Giấy Top Gia:(Full Trọn Bộ 58:02)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1842093230384463",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1842093230384463&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "58:02",
+        "thumbnail": "/api/thumbnail/1842093230384463",
+        "viewsCount": 1400,
+        "publishedAt": "2026-12-26"
+      },
+      {
+        "id": "ep-long-17413400_54016973",
+        "seriesId": "series-long-17413400_54016973",
+        "partNumber": 2,
+        "title": "《VỢ CŨ CỦA BÙI TIÊN SINH KHÔNG DỄ THEO ĐUỔI - Phần 3》 _ Hứa Tri Ý x Bùi Hành _ Áo dài tết: Nội dung: Sau (Full Trọn Bộ 7:33:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1741340054016973",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1741340054016973&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:33:41",
+        "thumbnail": "/api/thumbnail/1741340054016973",
+        "viewsCount": 20984,
+        "publishedAt": "2027-01-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-17571742_65986975",
     "slug": "full-co-gai-bi-gia-dinh-bat-ga-ban-vi-sinh-le-dem-toi-chay-tron-di-tim-6975",
     "title": "[FULL] Cô gái bị gia đình bắt gả bán vì sính lễ Đêm tối chạy trốn đi tìm người giúp đỡ, lại may mắn gặp ngay (Full Trọn Bộ 1:57:37)",
@@ -38819,9 +38870,9 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 1,
+    "totalEpisodes": 2,
     "featured": true,
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-18420932_30384463",
@@ -38836,6 +38887,20 @@
         "thumbnail": "/api/thumbnail/1842093230384463",
         "viewsCount": 1400,
         "publishedAt": "2026-12-26"
+      },
+      {
+        "id": "ep-long-17413400_54016973",
+        "seriesId": "series-long-18420932_30384463",
+        "partNumber": 2,
+        "title": "《VỢ CŨ CỦA BÙI TIÊN SINH KHÔNG DỄ THEO ĐUỔI - Phần 3》 _ Hứa Tri Ý x Bùi Hành _ Áo dài tết: Nội dung: Sau (Full Trọn Bộ 7:33:41)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1741340054016973",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1741340054016973&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "7:33:41",
+        "thumbnail": "/api/thumbnail/1741340054016973",
+        "viewsCount": 20984,
+        "publishedAt": "2027-01-02"
       }
     ]
   },
