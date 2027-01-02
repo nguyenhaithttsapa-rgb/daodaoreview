@@ -1,5 +1,98 @@
 [
   {
+    "id": "series-long-30031994_64309150_9",
+    "slug": "ban-full-phan-2-tuong-ga-mo-hoa-trum-cuoi-robert-full-tron-bo-3-06-26-1509",
+    "title": "Bản full: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Robert (Full Trọn Bộ 3:06:26)",
+    "description": "Bộ phim \"Phần 2: Tưởng Gà Mờ Hóa Trùm Cuối\" bắt đầu bằng câu chuyện về một nhân vật chính, người đã từng là một kẻ đáng khinh ghét trong mắt mọi người. Anh ta từng bị bắt và giam giữ vì những hành động tội ác của mình. Tuy nhiên, sau khi được thả ra, anh ta đã thay đổi và trở thành một người đàn ông mới, có tham vọng trở thành một vị trí cao cấp trong xã hội. Anh ta đã bắt đầu bằng việc tìm kiếm sự giúp đỡ từ những người xung quanh, và nhanh chóng trở thành một người có ảnh hưởng lớn. Tuy nhiên, không ai có thể ngờ được rằng anh ta đã có một kế hoạch để trở thành một vị trí cao cấp trong xã hội, và anh ta sẵn sàng làm bất cứ điều gì để đạt được mục tiêu của mình. Bộ phim \"Phần 2: Tưởng Gà Mờ Hóa Trùm Cuối\" là một câu chuyện đầy kịch tính và đầy bất ngờ.",
+    "thumbnail": "/api/thumbnail/30031994643091509",
+    "coverImage": "/api/thumbnail/30031994643091509",
+    "channelName": "Trùm Cuối",
+    "genres": [
+      "Đoản Kịch & Phim Ngắn Triệu View",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 5,
+    "featured": true,
+    "updatedAt": "2027-01-02",
+    "episodes": [
+      {
+        "id": "ep-long-30031994_64309150_9",
+        "seriesId": "series-long-30031994_64309150_9",
+        "partNumber": 1,
+        "title": "Bản full: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Robert (Full Trọn Bộ 3:06:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=30031994643091509",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D30031994643091509&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:26",
+        "thumbnail": "/api/thumbnail/30031994643091509",
+        "viewsCount": 44291,
+        "publishedAt": "2027-01-02"
+      },
+      {
+        "id": "ep-long-26644613_97400999",
+        "seriesId": "series-long-30031994_64309150_9",
+        "partNumber": 2,
+        "title": "Bản full: PHẦN 2; Ôm Đùi Các Đại Lão, Mang Theo Không Gian Làm Giàu | Dulcie (Full Trọn Bộ 52:51)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2664461397400999",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2664461397400999&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "52:51",
+        "thumbnail": "/api/thumbnail/2664461397400999",
+        "viewsCount": 33774,
+        "publishedAt": "2026-12-31"
+      },
+      {
+        "id": "ep-long-21410757_93193880",
+        "seriesId": "series-long-30031994_64309150_9",
+        "partNumber": 3,
+        "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:30:01",
+        "thumbnail": "/api/thumbnail/2141075793193880",
+        "viewsCount": 19975,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-11943548_33244891",
+        "seriesId": "series-long-30031994_64309150_9",
+        "partNumber": 4,
+        "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "9:16",
+        "duration": "2:01:56",
+        "thumbnail": "/api/thumbnail/1194354833244891",
+        "viewsCount": 22009,
+        "publishedAt": "2027-01-01"
+      },
+      {
+        "id": "ep-long-18856255_89298539",
+        "seriesId": "series-long-30031994_64309150_9",
+        "partNumber": 5,
+        "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:12:07",
+        "thumbnail": "/api/thumbnail/1885625589298539",
+        "viewsCount": 30982,
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "series-long-17024975_15003700",
     "slug": "tron-bo-be-con-nhat-duoc-hoa-ra-la-thien-kim-that-su-raymond-full-tron-3700",
     "title": "Trọn bộ: Bé Con Nhặt Được Hóa Ra Là Thiên Kim Thật Sự | Raymond (Full Trọn Bộ 2:20:15)",
@@ -275,14 +368,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
+      {
+        "id": "ep-long-30031994_64309150_9",
+        "seriesId": "series-long-21410757_93193880",
+        "partNumber": 1,
+        "title": "Bản full: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Robert (Full Trọn Bộ 3:06:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=30031994643091509",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D30031994643091509&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:26",
+        "thumbnail": "/api/thumbnail/30031994643091509",
+        "viewsCount": 44291,
+        "publishedAt": "2027-01-02"
+      },
       {
         "id": "ep-long-26644613_97400999",
         "seriesId": "series-long-21410757_93193880",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Bản full: PHẦN 2; Ôm Đùi Các Đại Lão, Mang Theo Không Gian Làm Giàu | Dulcie (Full Trọn Bộ 52:51)",
         "originalUrl": "https://www.facebook.com/watch/?v=2664461397400999",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2664461397400999&show_text=0&autoplay=0",
@@ -296,7 +403,7 @@
       {
         "id": "ep-long-21410757_93193880",
         "seriesId": "series-long-21410757_93193880",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
         "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
@@ -310,7 +417,7 @@
       {
         "id": "ep-long-11943548_33244891",
         "seriesId": "series-long-21410757_93193880",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
@@ -324,7 +431,7 @@
       {
         "id": "ep-long-18856255_89298539",
         "seriesId": "series-long-21410757_93193880",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
@@ -3736,7 +3843,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -5558,14 +5665,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
+      {
+        "id": "ep-long-30031994_64309150_9",
+        "seriesId": "series-long-11943548_33244891",
+        "partNumber": 1,
+        "title": "Bản full: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Robert (Full Trọn Bộ 3:06:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=30031994643091509",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D30031994643091509&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:26",
+        "thumbnail": "/api/thumbnail/30031994643091509",
+        "viewsCount": 44291,
+        "publishedAt": "2027-01-02"
+      },
       {
         "id": "ep-long-26644613_97400999",
         "seriesId": "series-long-11943548_33244891",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Bản full: PHẦN 2; Ôm Đùi Các Đại Lão, Mang Theo Không Gian Làm Giàu | Dulcie (Full Trọn Bộ 52:51)",
         "originalUrl": "https://www.facebook.com/watch/?v=2664461397400999",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2664461397400999&show_text=0&autoplay=0",
@@ -5579,7 +5700,7 @@
       {
         "id": "ep-long-21410757_93193880",
         "seriesId": "series-long-11943548_33244891",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
         "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
@@ -5593,7 +5714,7 @@
       {
         "id": "ep-long-11943548_33244891",
         "seriesId": "series-long-11943548_33244891",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
@@ -5607,7 +5728,7 @@
       {
         "id": "ep-long-18856255_89298539",
         "seriesId": "series-long-11943548_33244891",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
@@ -10448,14 +10569,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
+      {
+        "id": "ep-long-30031994_64309150_9",
+        "seriesId": "series-long-26644613_97400999",
+        "partNumber": 1,
+        "title": "Bản full: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Robert (Full Trọn Bộ 3:06:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=30031994643091509",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D30031994643091509&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:26",
+        "thumbnail": "/api/thumbnail/30031994643091509",
+        "viewsCount": 44291,
+        "publishedAt": "2027-01-02"
+      },
       {
         "id": "ep-long-26644613_97400999",
         "seriesId": "series-long-26644613_97400999",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Bản full: PHẦN 2; Ôm Đùi Các Đại Lão, Mang Theo Không Gian Làm Giàu | Dulcie (Full Trọn Bộ 52:51)",
         "originalUrl": "https://www.facebook.com/watch/?v=2664461397400999",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2664461397400999&show_text=0&autoplay=0",
@@ -10469,7 +10604,7 @@
       {
         "id": "ep-long-21410757_93193880",
         "seriesId": "series-long-26644613_97400999",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
         "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
@@ -10483,7 +10618,7 @@
       {
         "id": "ep-long-11943548_33244891",
         "seriesId": "series-long-26644613_97400999",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
@@ -10497,7 +10632,7 @@
       {
         "id": "ep-long-18856255_89298539",
         "seriesId": "series-long-26644613_97400999",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
@@ -11750,7 +11885,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -11983,7 +12118,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -14880,7 +15015,7 @@
     ],
     "totalEpisodes": 1,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-12119364_71359726",
@@ -15028,7 +15163,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -27138,7 +27273,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -27445,7 +27580,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -28048,7 +28183,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -32486,7 +32621,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -33691,7 +33826,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -37990,7 +38125,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -41731,7 +41866,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -41964,7 +42099,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -47759,7 +47894,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -52724,7 +52859,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -57035,7 +57170,7 @@
     ],
     "totalEpisodes": 15,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
       {
         "id": "ep-long-30910529_67903805",
@@ -60770,14 +60905,28 @@
       "Phim Dài Full",
       "Review Tóm Tắt"
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 5,
     "featured": true,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "episodes": [
+      {
+        "id": "ep-long-30031994_64309150_9",
+        "seriesId": "series-long-18856255_89298539",
+        "partNumber": 1,
+        "title": "Bản full: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Robert (Full Trọn Bộ 3:06:26)",
+        "originalUrl": "https://www.facebook.com/watch/?v=30031994643091509",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D30031994643091509&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "3:06:26",
+        "thumbnail": "/api/thumbnail/30031994643091509",
+        "viewsCount": 44291,
+        "publishedAt": "2027-01-02"
+      },
       {
         "id": "ep-long-26644613_97400999",
         "seriesId": "series-long-18856255_89298539",
-        "partNumber": 1,
+        "partNumber": 2,
         "title": "Bản full: PHẦN 2; Ôm Đùi Các Đại Lão, Mang Theo Không Gian Làm Giàu | Dulcie (Full Trọn Bộ 52:51)",
         "originalUrl": "https://www.facebook.com/watch/?v=2664461397400999",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2664461397400999&show_text=0&autoplay=0",
@@ -60791,7 +60940,7 @@
       {
         "id": "ep-long-21410757_93193880",
         "seriesId": "series-long-18856255_89298539",
-        "partNumber": 2,
+        "partNumber": 3,
         "title": "Bản full: Phần 3: Màn lật kèo đỉnh cao của Tứ tiểu thư | Vũ Thụy Quỳnh (Full Trọn Bộ 2:30:01)",
         "originalUrl": "https://www.facebook.com/watch/?v=2141075793193880",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2141075793193880&show_text=0&autoplay=0",
@@ -60805,7 +60954,7 @@
       {
         "id": "ep-long-11943548_33244891",
         "seriesId": "series-long-18856255_89298539",
-        "partNumber": 3,
+        "partNumber": 4,
         "title": "Bản full: PHẦN 3: Mọi người cưng chiều chó sư muội, sư môn của tôi toàn đại yêu | Phoebe (Full Trọn Bộ 2:01:56)",
         "originalUrl": "https://www.facebook.com/watch/?v=1194354833244891",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1194354833244891&show_text=0&autoplay=0",
@@ -60819,7 +60968,7 @@
       {
         "id": "ep-long-18856255_89298539",
         "seriesId": "series-long-18856255_89298539",
-        "partNumber": 4,
+        "partNumber": 5,
         "title": "Bản full: Phần 17 - Tụ Bảo Bồn (Full Trọn Bộ 5:12:07)",
         "originalUrl": "https://www.facebook.com/watch/?v=1885625589298539",
         "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885625589298539&show_text=0&autoplay=0",
