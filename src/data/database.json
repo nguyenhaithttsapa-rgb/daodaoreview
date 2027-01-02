@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-12332843_55692607",
+    "slug": "hoan-tra-van-lan-de-tu-truc-co-ta-truc-tiep-thanh-tien-nguoi-khac-phai-2607",
+    "title": "HOÀN TRẢ VẠN LẦN – ĐỆ TỬ TRÚC CƠ, TA TRỰC TIẾP THÀNH TIÊN Người khác phải khổ luyện hàng trăm, hàng nghìn năm (Full Trọn Bộ 6:24:52)",
+    "description": "Nếu bạn yêu thích dòng phim tóm tắt có nhịp kể dồn dập, \"HOÀN TRẢ VẠN LẦN – ĐỆ TỬ TRÚC CƠ, TA TRỰC TIẾP THÀNH TIÊN Người khác phải khổ luyện hàng trăm, hàng nghìn năm\" là lựa chọn nổi bật với chuỗi tình tiết đan xen kịch tính. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 6 giờ 24 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Huyễn Ảnh TV thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/1233284355692607",
+    "coverImage": "/api/thumbnail/1233284355692607",
+    "channelName": "Huyễn Ảnh TV",
+    "genres": [
+      "Khoa Huyễn 3D",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-02",
+    "episodes": [
+      {
+        "id": "ep-long-12332843_55692607",
+        "seriesId": "series-long-12332843_55692607",
+        "partNumber": 1,
+        "title": "HOÀN TRẢ VẠN LẦN – ĐỆ TỬ TRÚC CƠ, TA TRỰC TIẾP THÀNH TIÊN Người khác phải khổ luyện hàng trăm, hàng nghìn năm (Full Trọn Bộ 6:24:52)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1233284355692607",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1233284355692607&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "6:24:52",
+        "thumbnail": "/api/thumbnail/1233284355692607",
+        "viewsCount": 46049,
+        "publishedAt": "2027-01-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-15959551_65625795",
     "slug": "full-kiep-truoc-khong-cha-khong-me-co-doc-trong-sinh-tinh-day-thay-co--5795",
     "title": "[FULL] Kiếp trước không cha không mẹ cô độc Trọng sinh tỉnh dậy thấy có đủ bố mẹ, anh chị và cả cô bạn thân (Full Trọn Bộ 3:54:50)",
