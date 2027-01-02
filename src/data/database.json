@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-25268239_51389404",
+    "slug": "hai-din-cuoi-mun-tat-tho-tron-bo-co-ket-co-gai-thon-que-suc-manh-phi-t-9404",
+    "title": "(HÀI ĐIN, CƯỜI MÚN TẮT THỞ, TRỌN BỘ CÓ KẾT) - Cô Gái Thôn Quê Sức Mạnh Phi Thường, Thanh Niên Tri Thức Đẹp Tựa Như Hoa. (Full Trọn Bộ 4:01:09)",
+    "description": "Bộ phim \"(HÀI ĐIN, CƯỜI MÚN TẮT THỞ, TRỌN BỘ CÓ KẾT) - Cô Gái Thôn Quê Sức Mạnh Phi Thường, Thanh Niên Tri Thức Đẹp Tựa Như Hoa.\" mang đến câu chuyện lôi cuốn xoay quanh hành trình vượt qua nghịch cảnh và giành lại công bằng cho nhân vật trung tâm. Câu chuyện mở ra với tình huống giàu kịch tính, đưa khán giả theo sát hành trình nhân vật chính đối mặt với biến cố lớn làm đảo lộn cuộc sống quen thuộc. Mạch truyện gọn gàng, cao trào nối tiếp nhau hợp lý cùng nhiều bước ngoặt khó đoán giúp người xem dễ dàng theo dõi liền mạch. Phiên bản trọn bộ có thời lượng khoảng 4 giờ 1 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Chang Hiện Đại thực hiện, giúp bạn thưởng thức trọn vẹn nội dung trên Đao Đao Review mà không bị ngắt quãng.",
+    "thumbnail": "/api/thumbnail/2526823951389404",
+    "coverImage": "/api/thumbnail/2526823951389404",
+    "channelName": "Chang Hiện Đại",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-02",
+    "episodes": [
+      {
+        "id": "ep-long-25268239_51389404",
+        "seriesId": "series-long-25268239_51389404",
+        "partNumber": 1,
+        "title": "(HÀI ĐIN, CƯỜI MÚN TẮT THỞ, TRỌN BỘ CÓ KẾT) - Cô Gái Thôn Quê Sức Mạnh Phi Thường, Thanh Niên Tri Thức Đẹp Tựa Như Hoa. (Full Trọn Bộ 4:01:09)",
+        "originalUrl": "https://www.facebook.com/watch/?v=2526823951389404",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D2526823951389404&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "4:01:09",
+        "thumbnail": "/api/thumbnail/2526823951389404",
+        "viewsCount": 3500,
+        "publishedAt": "2027-01-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-19115372_53198978",
     "slug": "phan-3-ngot-ngao-danh-rieng-em-chi-yeu-minh-em-full-tron-bo-3-51-33-8978",
     "title": "Phần 3: Ngọt Ngào Dành Riêng Em – Chỉ Yêu Mình Em! (Full Trọn Bộ 3:51:33)",
