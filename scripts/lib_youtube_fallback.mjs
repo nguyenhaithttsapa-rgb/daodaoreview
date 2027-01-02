@@ -410,8 +410,11 @@ export async function downloadAndStoreYoutubeThumbnail(videoId) {
 }
 
 async function searchYoutubeLongCandidates(query) {
+  const safeQuery = typeof String.prototype.toWellFormed === 'function'
+    ? String(query || '').toWellFormed()
+    : String(query || '').replace(/[\uD800-\uDFFF]/g, '');
   const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(
-    query
+    safeQuery
   )}&sp=${YT_LONG_VIDEO_SP}&hl=vi&gl=VN`;
 
   try {
