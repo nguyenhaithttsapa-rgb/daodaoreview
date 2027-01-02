@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-15043057_58501792",
+    "slug": "dan-cong-chua-truong-lac-di-dao-thoi-hien-dai-hoang-de-ba-trieu-dung-n-1792",
+    "title": "Dẫn Công Chúa Trường Lạc Đi Dạo Thời Hiện Đại, Hoàng Đế Ba Triều Đứng Ngồi Không Yên! (Full Trọn Bộ 5:28:17)",
+    "description": "Trong thế giới hiện đại, Chu Mộc bất ngờ tỉnh giấc và phát hiện mình đang nằm trong tẩm điện của công chúa Trường Lạc triều. Không hiểu làm thế nào, anh đã được chuyển đến thời đại này và trở thành một phần của cuộc sống của công chúa. Tuy nhiên, cuộc sống của công chúa không phải lúc nào cũng dễ dàng, vì cô phải đối mặt với những thử thách và nguy hiểm từ mọi phía. Phim \"Dẫn Công Chúa Trường Lạc Đi Dạo Thời Hiện Đại, Hoàng Đế Ba Triều Đứng Ngồi Không Yên!\" là một trải nghiệm hấp dẫn và đầy màu sắc, với nhịp độ cao trào và cảm xúc mạnh mẽ. Với thời lượng dài 5 giờ 28 phút, người xem sẽ được tận hưởng một hành trình đầy thú vị và bất ngờ. Cùng theo dõi Chu Mộc và công chúa Trường Lạc triều trong cuộc phiêu lưu đầy thử thách và cảm xúc này.",
+    "thumbnail": "/api/thumbnail/1504305758501792",
+    "coverImage": "/api/thumbnail/1504305758501792",
+    "channelName": "Phượng Hoàng Thật Giả Triệu Người Xem #281.3",
+    "genres": [
+      "Nữ Cường & Trọng Sinh Báo Thù",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-02",
+    "episodes": [
+      {
+        "id": "ep-long-15043057_58501792",
+        "seriesId": "series-long-15043057_58501792",
+        "partNumber": 1,
+        "title": "Dẫn Công Chúa Trường Lạc Đi Dạo Thời Hiện Đại, Hoàng Đế Ba Triều Đứng Ngồi Không Yên! (Full Trọn Bộ 5:28:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1504305758501792",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1504305758501792&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:28:17",
+        "thumbnail": "/api/thumbnail/1504305758501792",
+        "viewsCount": 38866,
+        "publishedAt": "2027-01-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-30031994_64309150_9",
     "slug": "ban-full-phan-2-tuong-ga-mo-hoa-trum-cuoi-robert-full-tron-bo-3-06-26-1509",
     "title": "Bản full: PHẦN 2: Tưởng Gà Mờ Hóa Trùm Cuối | Robert (Full Trọn Bộ 3:06:26)",
