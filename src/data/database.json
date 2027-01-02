@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-yt_LdSSnsTZUes",
+    "slug": "co-gai-xuyen-khong-ve-co-dai-cung-2-con-dung-khong-gian-linh-tuyen-lam-zues",
+    "title": "Cô Gái Xuyên Không Về Cổ Đại Cùng 2 Con Dùng Không Gian Linh Tuyền Làm Giàu | Review Phim Ngắn (Full Trọn Bộ 2:21:28)",
+    "description": "Trong thời đại cổ đại, một cô gái kỳ lạ có khả năng xuyên không gian. Cô ấy không biết từ đâu đến và không biết trở về nơi nào. Trong một lần vô tình xuyên không gian, cô gái gặp phải hai con quái vật đáng sợ. Những con vật này ban đầu là con quái vật nguy hiểm nhưng sau đó lại trở thành bạn bè thân thiết của cô gái. Cô gái phải sử dụng khả năng của mình để bảo vệ hai con vật này khỏi những kẻ thù nguy hiểm. Cô gái và hai con vật cùng nhau khám phá thế giới cổ đại, gặp gỡ nhiều nhân vật thú vị và trải qua nhiều cuộc phiêu lưu đầy hấp dẫn. Qua đó, cô gái không chỉ kiếm được nhiều lợi ích mà còn học hỏi được nhiều bài học quý giá. Bộ phim này mang lại cho người xem một trải nghiệm thú vị và đầy cảm xúc, đặc biệt là khi xem trọn bộ với thời lượng 2 giờ 21 phút.",
+    "thumbnail": "/api/thumbnail/yt_LdSSnsTZUes",
+    "coverImage": "/api/thumbnail/yt_LdSSnsTZUes",
+    "channelName": "Reel by Review Phim Ngắn",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-02",
+    "episodes": [
+      {
+        "id": "ep-long-yt_LdSSnsTZUes",
+        "seriesId": "series-long-yt_LdSSnsTZUes",
+        "partNumber": 1,
+        "title": "Cô Gái Xuyên Không Về Cổ Đại Cùng 2 Con Dùng Không Gian Linh Tuyền Làm Giàu | Review Phim Ngắn (Full Trọn Bộ 2:21:28)",
+        "originalUrl": "https://www.youtube.com/watch?v=LdSSnsTZUes",
+        "embedUrl": "https://www.youtube.com/embed/LdSSnsTZUes?rel=0&iv_load_policy=3&modestbranding=1",
+        "platform": "youtube",
+        "aspectRatio": "16:9",
+        "duration": "2:21:28",
+        "thumbnail": "/api/thumbnail/yt_LdSSnsTZUes",
+        "viewsCount": 49569,
+        "publishedAt": "2027-01-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-15043057_58501792",
     "slug": "dan-cong-chua-truong-lac-di-dao-thoi-hien-dai-hoang-de-ba-trieu-dung-n-1792",
     "title": "Dẫn Công Chúa Trường Lạc Đi Dạo Thời Hiện Đại, Hoàng Đế Ba Triều Đứng Ngồi Không Yên! (Full Trọn Bộ 5:28:17)",
