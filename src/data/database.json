@@ -1,5 +1,42 @@
 [
   {
+    "id": "series-long-14416704_64706917",
+    "slug": "100-tuoi-bi-con-chau-ruong-bo-ta-thuc-tinh-he-thong-tu-tien-full-tron--6917",
+    "title": "100 Tuổi Bị Con Cháu Ruồng Bỏ, Ta Thức Tỉnh Hệ Thống Tu Tiên. (Full Trọn Bộ 5:18:17)",
+    "description": "Trong \"100 Tuổi Bị Con Cháu Ruồng Bỏ, Ta Thức Tỉnh Hệ Thống Tu Tiên.\", khán giả sẽ được dõi theo từng bước chuyển mình đầy bất ngờ từ những biến cố tưởng chừng như bế tắc nhất. Bước vào thế giới tu chân khắc nghiệt lấy thực lực làm tôn, nơi mỗi bước đột phá cảnh giới đều gắn liền với sinh tử, cơ duyên và những bí mật cổ xưa. Dù mang xuất thân bình phàm hoặc từng bị đồng môn khinh rẻ vì tư chất thấp kém, nhân vật chính vẫn âm thầm bứt phá nhờ nghị lực kiên cường cùng kỳ ngộ nghịch thiên, từng bước nghiền ép thiên kiêu và vén màn âm mưu sau hậu trường. Phiên bản trọn bộ có thời lượng khoảng 5 giờ 18 phút được biên tập liền mạch, âm thanh thuyết minh rõ ràng do kênh Hà Nhân thực hiện, mang lại trải nghiệm xem trọn vẹn và liền mạch trên Đao Đao Review.",
+    "thumbnail": "/api/thumbnail/1441670464706917",
+    "coverImage": "/api/thumbnail/1441670464706917",
+    "channelName": "Hà Nhân",
+    "genres": [
+      "Phim Ngắn",
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "categories": [
+      "Phim Dài Full",
+      "Review Tóm Tắt"
+    ],
+    "totalEpisodes": 1,
+    "featured": true,
+    "updatedAt": "2027-01-02",
+    "episodes": [
+      {
+        "id": "ep-long-14416704_64706917",
+        "seriesId": "series-long-14416704_64706917",
+        "partNumber": 1,
+        "title": "100 Tuổi Bị Con Cháu Ruồng Bỏ, Ta Thức Tỉnh Hệ Thống Tu Tiên. (Full Trọn Bộ 5:18:17)",
+        "originalUrl": "https://www.facebook.com/watch/?v=1441670464706917",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1441670464706917&show_text=0&autoplay=0",
+        "platform": "facebook",
+        "aspectRatio": "16:9",
+        "duration": "5:18:17",
+        "thumbnail": "/api/thumbnail/1441670464706917",
+        "viewsCount": 51936,
+        "publishedAt": "2027-01-02"
+      }
+    ]
+  },
+  {
     "id": "series-long-16081968_51361997",
     "slug": "trong-sinh-co-khong-gian-cung-me-ke-quyen-luc-review-phim-ngan-full-tr-1997",
     "title": "Trọng Sinh Có Không Gian cùng Mẹ Kế Quyền Lực | Review Phim Ngắn (Full Trọn Bộ 2:00:41)",
